@@ -208,14 +208,24 @@ document.querySelectorAll('.filter-pill').forEach(pill => {
   const path = location.pathname.replace(/\.html$/, '').replace(/^\/+|\/+$/g, '');
   const page = (path || 'home').replace(/\//g, '-');
   const feelings = /^feelings/.test(page);
+  // A visitor who arrived from a tagged link (surfacingapp.com/?src=reddit) keeps that source for the visit, so a
+  // social profile can carry ONE link that works for both phones and still names where people came from.
+  let src = null;
+  try {
+    const q = new URLSearchParams(location.search).get('src');
+    if (q && /^[a-z0-9-]{1,24}$/.test(q)) sessionStorage.setItem('surf_src', q);
+    src = sessionStorage.getItem('surf_src');
+  } catch (e) { /* storage blocked: no source */ }
   const tag = (a, share) => {
     const h = a.getAttribute('href') || '';
     if (/action=write-review|showAllReviews/.test(h)) return;
     if (/apps\.apple\.com\/(us\/)?app\/(surfacing\/)?id6764362634/.test(h)) {
-      const ct = share ? 'share' : feelings ? 'site-feelings' : 'site';
+      const ct = share ? 'share' : src || (feelings ? 'site-feelings' : 'site');
       a.href = `${APPLE}?pt=128839716&ct=${ct}&mt=8`;
     } else if (/play\.google\.com\/store\/apps\/details\?id=com\.surfacing\.app/.test(h)) {
-      const ref = `utm_source=${share ? 'share' : 'surfacingapp'}&utm_medium=website&utm_campaign=${page}`;
+      const ref = share ? `utm_source=share&utm_medium=website&utm_campaign=${page}`
+        : src ? `utm_source=${src}&utm_medium=social&utm_campaign=${page}`
+        : `utm_source=surfacingapp&utm_medium=website&utm_campaign=${page}`;
       a.href = `${PLAY}&referrer=${encodeURIComponent(ref)}`;
     }
   };
