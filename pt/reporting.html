@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Relatórios criptografados de saúde mental - Surfacing</title>
+<meta name="description" content="O Surfacing gera relatórios clínicos em HTML autossuficientes, criptografados com AES-256, para seu terapeuta. Gráficos, filtros e histórico completo, compartilhados só quando você decidir.">
+<link rel="canonical" href="https://surfacingapp.com/pt/reporting.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/reporting.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/reporting.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/reporting.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/reporting.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/reporting.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/reporting.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/reporting.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/reporting.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/reporting.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/reporting.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/reporting.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/reporting.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/reporting.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/pt/reporting.html">
+<meta property="og:title" content="Relatórios clínicos criptografados de saúde mental - Surfacing">
+<meta property="og:description" content="Relatórios HTML autossuficientes, criptografados com AES-256. Zero atividade de rede. Funciona offline. Design alinhado à HIPAA. Compartilhe diretamente com seu terapeuta.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Relatórios clínicos criptografados - Surfacing">
+<meta name="twitter:description" content="Relatórios HTML autossuficientes e criptografados para seu terapeuta. Abrem offline. Sem conta, sem envio, sem nuvem.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.step-pill {
+  display: flex; align-items: center; gap: 20px;
+  padding: 24px 28px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-pill-num {
+  width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 16px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-pill h4 { font-weight: 700; margin-bottom: 4px; }
+.step-pill p  { color: var(--text2); font-size: 14px; }
+
+.report-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.report-card-header {
+  display: flex; align-items: center; gap: 14px;
+  padding: 18px 24px; border-bottom: 1px solid var(--border);
+  background: var(--surface2);
+}
+.report-card-header .icon { font-size: 20px; }
+.report-card-header h4 { font-weight: 700; font-size: 15px; margin-bottom: 2px; }
+.report-card-header p { font-size: 12px; color: var(--text3); }
+.report-card-body { padding: 16px 24px; }
+.rf { display: flex; justify-content: space-between; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--border2); font-size: 14px; }
+.rf:last-child { border-bottom: none; }
+.rf .k { color: var(--text2); }
+.rf .v { font-weight: 600; }
+.rf .v.g { color: #4ade80; }
+.rf .v.w { color: var(--amber); }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box .icon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; }
+.disclaimer-box strong { color: var(--amber); }
+
+.ai-highlight {
+  background: linear-gradient(135deg, rgba(139,92,246,0.08) 0%, rgba(59,142,240,0.06) 100%);
+  border: 1px solid rgba(139,92,246,0.2); border-radius: var(--radius-lg);
+  padding: 28px 32px;
+}
+
+/* ── Isometric report graphic ─────────────────────────── */
+.iso-wrapper { perspective: 1200px; display: flex; justify-content: center; margin: 48px 0 16px; }
+.iso-box {
+  width: 580px; max-width: 100%;
+  background: #0C1F36; border: 1px solid rgba(59,142,240,0.25);
+  border-radius: 10px; overflow: hidden;
+  transform: rotateX(18deg) rotateY(-16deg);
+  box-shadow: -52px 52px 110px rgba(0,0,0,0.75);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 9px; line-height: 1.4; color: #cdd6e0;
+}
+.iso-chrome {
+  background: #0A1628; padding: 9px 14px;
+  display: flex; align-items: center; gap: 10px;
+  border-bottom: 1px solid rgba(59,142,240,0.2);
+}
+.iso-dot { width: 8px; height: 8px; border-radius: 50%; }
+.iso-url {
+  background: #0D1F35; border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 4px; padding: 3px 10px; font-size: 8px;
+  color: #6b7a8d; flex: 1;
+}
+.iso-filters {
+  display: flex; gap: 6px; padding: 8px 14px;
+  background: rgba(59,142,240,0.06);
+  border-bottom: 1px solid rgba(59,142,240,0.12);
+  flex-wrap: wrap;
+}
+.iso-chip {
+  background: rgba(59,142,240,0.18); border: 1px solid rgba(59,142,240,0.35);
+  border-radius: 20px; padding: 2px 8px; font-size: 8px; color: #3B8EF0;
+}
+.iso-chip.active { background: #3B8EF0; color: #fff; }
+.iso-stats { display: flex; border-bottom: 1px solid rgba(59,142,240,0.12); }
+.iso-stat {
+  flex: 1; padding: 8px 12px;
+  border-right: 1px solid rgba(59,142,240,0.12);
+}
+.iso-stat:last-child { border-right: none; }
+.iso-stat-num { font-size: 14px; font-weight: 700; color: #3B8EF0; }
+.iso-stat-lbl { font-size: 7px; color: #6b7a8d; margin-top: 1px; }
+.iso-chart { padding: 10px 14px; border-bottom: 1px solid rgba(59,142,240,0.12); }
+.iso-chart-lbl { font-size: 7px; color: #6b7a8d; margin-bottom: 6px; text-transform: uppercase; letter-spacing: .5px; }
+.iso-bars { display: flex; align-items: flex-end; gap: 3px; height: 44px; }
+.iso-bar { flex: 1; background: rgba(59,142,240,0.22); border-radius: 2px 2px 0 0; }
+.iso-bar.hi { background: rgba(59,142,240,0.6); }
+.iso-bar.peak { background: #3B8EF0; }
+.iso-entries { padding: 4px 0; }
+.iso-entry {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 14px; border-bottom: 1px solid rgba(255,255,255,0.04);
+  font-size: 8px;
+}
+.iso-entry:last-child { border-bottom: none; }
+.iso-badge {
+  width: 20px; height: 20px; border-radius: 4px; flex-shrink: 0;
+  font-size: 9px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+}
+.iso-badge.red   { background: rgba(239,68,68,0.2);  color: #f87171; }
+.iso-badge.amber { background: rgba(245,158,11,0.2); color: #fbbf24; }
+.iso-badge.green { background: rgba(74,222,128,0.15);color: #4ade80; }
+.iso-entry-detail { flex: 1; color: #8a99a8; }
+.iso-entry-skill { color: #4ECDC4; font-size: 7px; flex-shrink: 0; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Encrypted Mental Health Clinical Reports - How Surfacing Reporting Works",
+  "description": "AES-256 encrypted, self-contained HTML clinical reports for your therapist. Zero network activity, HIPAA-aligned design.",
+  "url": "https://surfacingapp.com/reporting.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/pt/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/pt/patients.html">Pacientes</a></li>
+      <li><a href="/pt/clinicians.html">Profissionais</a></li>
+      <li><a href="/research.html">Pesquisa</a></li>
+      <li><a href="/pt/reporting.html" class="active">Relatórios</a></li>
+      <li><a href="/pt/ai-analytics.html">Análise com IA</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Sentimentos</a></li>
+      <li><a href="/pt/download.html">Baixar</a></li>
+      <li><a href="#contact" class="nav-cta">Contato</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Apoie o desenvolvedor</span><span class="ns-short">Apoiar</span></button>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/pt/">Início</a><a href="/pt/patients.html">Pacientes</a><a href="/pt/clinicians.html">Profissionais</a> <a href="/research.html">Pesquisa</a><a href="/pt/reporting.html">Relatórios</a><a href="/pt/ai-analytics.html">Análise com IA</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Sentimentos</a><a href="/pt/download.html">Baixar</a><a href="#contact">Contato</a>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     TOP - BRIEF SUMMARY
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-blue" style="margin-bottom:20px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:5px"><line x1="3" y1="20" x2="21" y2="20"/><line x1="6" y1="20" x2="6" y2="13"/><line x1="12" y1="20" x2="12" y2="7"/><line x1="18" y1="20" x2="18" y2="10"/></svg>Relatórios</span>
+    <h1 class="h1">Seus dados, fáceis de ler. <br>Do seu jeito.</h1>
+    <p class="lead" style="margin-top:16px;">O Surfacing transforma seus registros em um relatório clínico totalmente criptografado - um arquivo, aberto localmente, legível por qualquer profissional em qualquer navegador. Se quiser, exporte o JSON bruto para explorar seus padrões com ferramentas de IA nos seus próprios termos.</p>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px;">
+      <span class="free-badge"><span class="check">✓</span> Não precisa de internet para ver</span> <span class="free-badge"><span class="check">✓</span> Funciona em qualquer navegador</span> <span class="free-badge"><span class="check">✓</span> Pensado com a conformidade com a HIPAA em mente</span>
+    </div>
+    <div style="margin-top:30px;">
+      <a href="/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Abrir um relatório de exemplo interativo →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:12px;">Abre em uma nova aba &middot; dados ilustrativos, não de uma pessoa real</p>
+    </div>
+  </div>
+</div>
+
+<!-- Quick 3-step -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-pill fade-up fade-up-delay-1">
+        <div class="step-pill-num">1</div>
+        <div>
+          <h4>Registre em tempo real</h4>
+          <p>Registros de 30 segundos feitos no momento em que as coisas acontecem, guardados com criptografia no seu aparelho.</p>
+        </div>
+      </div>
+      <div class="step-pill fade-up fade-up-delay-2">
+        <div class="step-pill-num">2</div>
+        <div>
+          <h4>Exporte &amp; proteja com senha</h4>
+          <p>Gere um arquivo HTML criptografado e autossuficiente, em inglês ou no idioma do seu app. Cada relatório recebe sua própria senha nova de 21 caracteres, criada no seu celular e enviada em uma mensagem separada. O Surfacing nunca a vê.</p>
+        </div>
+      </div>
+      <div class="step-pill fade-up fade-up-delay-3">
+        <div class="step-pill-num">3</div>
+        <div>
+          <h4>Aberto em um ambiente alinhado à HIPAA</h4>
+          <p>O arquivo criptografado é aberto localmente - zero atividade de rede, zero envio. As opções incluem transferência por um terminal de mensagens com segurança HIPAA diretamente para uma caixa de entrada clínica, e-mail criptografado dentro de um sistema de prontuário eletrônico (EHR) ou transferência segura de arquivos - cada etapa mantém a confidencialidade e a segurança dentro do ecossistema alinhado à HIPAA do profissional. <em style="color:var(--text3);font-size:12px;">Aviso: o Surfacing não controla o canal de transferência. Pacientes e profissionais devem usar um método seguro e alinhado à HIPAA, adequado às políticas da sua organização.</em></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     MIDDLE - IN DEPTH
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<!-- What's in the report -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">O relatório clínico</div>
+      <h2 class="h2">O que o profissional realmente vê</h2>
+      <p class="lead">Um painel interativo, não um PDF estático. Os profissionais podem filtrar por data, intensidade, horário do dia e segmento, mudar o intervalo de tempo de todos os gráficos com um único controle deslizante e clicar em qualquer linha para ler o registro completo. Tudo em um único arquivo local.</p>
+    </div>
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="report-card fade-up fade-up-delay-1">
+        <div class="report-card-header">
+          <div class="icon">📈</div>
+          <div><h4>Painel geral</h4><p>Resumo rápido do período do relatório</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Total de episódios registrados</span><span class="v">42</span></div>
+          <div class="rf"><span class="k">Período do relatório</span><span class="v">6 semanas</span></div>
+          <div class="rf"><span class="k">Dia com mais episódios</span><span class="v w">Domingo</span></div>
+          <div class="rf"><span class="k">Horário de pico dos episódios</span><span class="v w">16h a 19h</span></div>
+          <div class="rf"><span class="k">Habilidades usadas</span><span class="v">18 registros</span></div>
+          <div class="rf"><span class="k">Eficácia média das habilidades</span><span class="v g">7,2 / 10</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-2">
+        <div class="report-card-header">
+          <div class="icon">🧠</div>
+          <div><h4>Dados específicos da condição</h4><p>Cada campo registrado, exatamente como foi preenchido</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Condição</span><span class="v">TAG</span></div>
+          <div class="rf"><span class="k">Intensidade (média)</span><span class="v w">6,8 / 10</span></div>
+          <div class="rf"><span class="k">Principal tema de preocupação</span><span class="v">Trabalho / desempenho</span></div>
+          <div class="rf"><span class="k">Contexto social</span><span class="v">Sozinho(a): 61%</span></div>
+          <div class="rf"><span class="k">Faixa de duração</span><span class="v">15 a 90 min</span></div>
+          <div class="rf"><span class="k">Alívio obtido</span><span class="v g">Parcial: 48%</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-3">
+        <div class="report-card-header">
+          <div class="icon">🧰</div>
+          <div><h4>Tabela de eficácia das habilidades</h4><p>O que o paciente tentou e o quanto funcionou</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Respiração ritmada</span><span class="v g">8,1 / 10 · 11 usos</span></div>
+          <div class="rf"><span class="k">Aterramento (5-4-3-2-1)</span><span class="v g">7,4 / 10 · 6 usos</span></div>
+          <div class="rf"><span class="k">Reestruturação cognitiva</span><span class="v w">5,2 / 10 · 4 usos</span></div>
+          <div class="rf"><span class="k">TIPP</span><span class="v">6,8 / 10 · 3 usos</span></div>
+          <div class="rf"><span class="k">Autoacalmar-se</span><span class="v w">4,0 / 10 · 2 usos</span></div>
+          <div class="rf"><span class="k">Aceitação radical</span><span class="v">7,0 / 10 · 1 uso</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-4">
+        <div class="report-card-header">
+          <div class="icon">📅</div>
+          <div><h4>Linha do tempo completa</h4><p>Todos os registros, em ordem cronológica</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">3 nov. · 17h12</span><span class="v w">Intensidade 8 - gatilho de trabalho</span></div>
+          <div class="rf"><span class="k">4 nov. · 14h30</span><span class="v">Intensidade 4 - usou respiração</span></div>
+          <div class="rf"><span class="k">6 nov. · 18h00</span><span class="v w">Intensidade 9 - começou no domingo</span></div>
+          <div class="rf"><span class="k">8 nov. · 10h15</span><span class="v g">Intensidade 3 - habilidade eficaz</span></div>
+          <div class="rf"><span class="k">9 nov. · 16h45</span><span class="v w">Intensidade 7 - gatilho de reunião</span></div>
+          <div class="rf" style="justify-content:center;color:var(--text3);font-size:13px;border-bottom:none;">+ 37 registros</div>
+        </div>
+      </div>
+
+    </div>
+    <div class="callout" style="margin-top:28px;" class="fade-up">
+      <h4>📊 Os gráficos que combinam com as condições</h4>
+      <p>Intensidade média e maior intensidade ao longo do tempo, um calendário do ano inteiro, sentimentos e os sentimentos citados juntos, regiões do corpo, gatilhos, habilidades (com opção de marcar nos gráficos de tempo quando foram usadas) e um gráfico para cada pergunta das condições acompanhadas. Os gráficos criados no Criador de gráficos do app vão junto, e o relatório tem seu próprio Criador de gráficos. Cada gráfico abre em tela cheia ou como uma tabela simples. Setas amarelas mostram os controles na primeira vez, e um toque as esconde.</p>
+    </div>
+    <div class="disclaimer-box" style="margin-top:16px;">
+      <div class="icon">ℹ️</div>
+      <p><strong>Apenas para fins informativos.</strong> Os relatórios do Surfacing são ferramentas clínicas de referência destinadas a apoiar - não a substituir - a avaliação profissional. Os dados do relatório refletem o autorrelato do paciente e devem ser interpretados no contexto de uma relação terapêutica. O Surfacing não é um dispositivo médico e não oferece diagnóstico nem recomendações de tratamento.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Isometric Report Visual -->
+<section style="background:var(--bg);border-top:1px solid var(--border);overflow:hidden;">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Veja na prática</div>
+      <h2 class="h2">Como é o relatório de verdade</h2>
+      <p class="lead">Um painel interativo e com filtros, não um PDF estático. Cada gráfico é interativo e tem visualização em tabela, e os dados são exportados em CSV ou JSON a partir do mesmo arquivo autossuficiente.</p>
+    </div>
+    <div class="iso-wrapper fade-up">
+      <div class="iso-box">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#f87171;"></div>
+          <div class="iso-dot" style="background:#fbbf24;"></div>
+          <div class="iso-dot" style="background:#4ade80;"></div>
+          <div class="iso-url">surfacing-report_nov2026.html - 🔓 Descriptografado · Local · Sem rede</div>
+        </div>
+        <div class="iso-filters">
+          <span class="iso-chip active">Últimas 6 semanas</span> <span class="iso-chip">TAG</span> <span class="iso-chip">Todas as habilidades</span> <span class="iso-chip">Intensidade ≥ 5</span> <span class="iso-chip">Ordenar: data ↓</span>
+        </div>
+        <div class="iso-stats">
+          <div class="iso-stat">
+            <div class="iso-stat-num">42</div>
+            <div class="iso-stat-lbl">Episódios</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#fbbf24;">6.8</div>
+            <div class="iso-stat-lbl">Intensidade média</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#4ade80;">8.1</div>
+            <div class="iso-stat-lbl">Melhor nota de habilidade</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#4ECDC4;">18</div>
+            <div class="iso-stat-lbl">Habilidades usadas</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#f87171;">Dom.</div>
+            <div class="iso-stat-lbl">Dia de pico</div>
+          </div>
+        </div>
+        <div class="iso-chart">
+          <div class="iso-chart-lbl">Frequência de episódios - últimas 6 semanas por dia</div>
+          <div class="iso-bars">
+            <div class="iso-bar" style="height:28%;"></div>
+            <div class="iso-bar" style="height:42%;"></div>
+            <div class="iso-bar hi" style="height:58%;"></div>
+            <div class="iso-bar" style="height:32%;"></div>
+            <div class="iso-bar" style="height:48%;"></div>
+            <div class="iso-bar hi" style="height:72%;"></div>
+            <div class="iso-bar peak" style="height:100%;"></div>
+            <div class="iso-bar" style="height:38%;"></div>
+            <div class="iso-bar hi" style="height:64%;"></div>
+            <div class="iso-bar" style="height:30%;"></div>
+            <div class="iso-bar" style="height:52%;"></div>
+            <div class="iso-bar peak" style="height:88%;"></div>
+            <div class="iso-bar" style="height:44%;"></div>
+            <div class="iso-bar hi" style="height:76%;"></div>
+          </div>
+        </div>
+        <div class="iso-entries">
+          <div class="iso-entry">
+            <div class="iso-badge red">8</div>
+            <div class="iso-entry-detail">6 nov. · 18h00 · TAG · Ruminação sobre trabalho · Em casa, sozinho · 90 min · Tentou respiração ritmada</div>
+            <div class="iso-entry-skill">Respiração ritmada ✓ 8,5</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge amber">6</div>
+            <div class="iso-entry-detail">8 nov. · 14h15 · TAG · Preocupação com desempenho · Escritório · Colegas presentes · 45 min</div>
+            <div class="iso-entry-skill">Aterramento ✓ 7,0</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge red">9</div>
+            <div class="iso-entry-detail">10 nov. · 17h45 · TAG · Começou no domingo · Finanças + trabalho · Em casa, sozinho · 120 min</div>
+            <div class="iso-entry-skill">TIPP ✓ 6,8</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge green">3</div>
+            <div class="iso-entry-detail">12 nov. · 10h00 · TAG · Ansiedade leve de fundo · Casa · 15 min · Percebida cedo</div>
+            <div class="iso-entry-skill">Aceitação rad. ✓ 7,0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center;color:var(--text3);font-size:12px;margin-top:20px;" class="fade-up">Relatório de exemplo - dados apenas ilustrativos. Aberto localmente, sem conexão com a internet. Alinhado à HIPAA desde a concepção.</p>
+  </div>
+</section>
+
+<!-- AI Section -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Opcional - só para uso do paciente</div>
+      <h2 class="h2">Interpretação com ajuda de IA</h2>
+      <p class="lead">Os números dizem o que aconteceu. A IA pode dizer com o que isso se parece - em linguagem simples. O Surfacing permite exportar um arquivo JSON bruto com seus dados para você usar como quiser.</p>
+    </div>
+
+    <div class="grid-2" style="gap:32px;align-items:start;">
+      <div class="fade-up fade-up-delay-1">
+        <div class="ai-highlight" style="margin-bottom:24px;">
+          <div class="label" style="margin-bottom:12px;">O que a IA pode fazer com seus dados</div>
+          <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:16px;">Envie sua exportação JSON a qualquer assistente de IA - ChatGPT, Claude, Gemini - e peça que explique seus registros em linguagem simples. Por exemplo:</p>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--purple);">
+              “Resuma meus padrões de ansiedade das últimas seis semanas”
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--blue);">
+              “Quais habilidades de enfrentamento funcionaram melhor para mim e quando?”
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--teal);">
+              “Escreva um resumo curto para eu levar à minha próxima sessão de terapia”
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--amber);">
+              “Há algum padrão nos meus piores episódios que eu possa não estar percebendo?”
+            </div>
+          </div>
+        </div>
+
+        <div class="callout teal">
+          <h4>Dos números à narrativa</h4>
+          <p>Os dados que você registrou - notas de intensidade, gatilhos, datas e horários, notas de habilidades - podem virar uma história legível. “Você registrou 9 episódios de alta intensidade em seis semanas, 7 deles em noites de domingo, quase sempre ligados ao trabalho. Seus melhores resultados vieram da respiração ritmada, usada 11 vezes com eficácia média de 8,1.” Esse tipo de percepção em linguagem simples é difícil de enxergar só com uma tabela de números.</p>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+
+          <div class="disclaimer-box">
+            <div class="icon">⚠️</div>
+            <p><strong>Esta NÃO é uma transferência de dados alinhada à HIPAA.</strong> Quando você envia seu JSON a um serviço de IA de terceiros (ChatGPT, Claude, Gemini etc.), seus dados são transmitidos aos servidores dessa empresa e processados por eles conforme as políticas de privacidade dela - não as do Surfacing, nem o acordo HIPAA do seu profissional. Essa escolha é inteiramente sua.</p>
+          </div>
+
+          <div class="disclaimer-box">
+            <div class="icon">ℹ️</div>
+            <p><strong>Esta é uma ferramenta pessoal, não clínica.</strong> Resumos gerados por IA não são avaliações clínicas. Não são revisados por um profissional habilitado e não devem ser usados para tomar decisões clínicas. Use-os para entender seus próprios dados e se preparar para as sessões - não como substituto do julgamento clínico.</p>
+          </div>
+
+          <div class="card" style="border-color:var(--border);">
+            <h4 style="margin-bottom:16px;font-size:15px;">O que a exportação JSON contém</h4>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div class="rf" style="padding:6px 0;"><span class="k">Registros da condição</span><span class="v g">✓ Incluído</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Datas, horários &amp; durações</span><span class="v g">✓ Incluído</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Notas de intensidade</span><span class="v g">✓ Incluído</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Registros &amp; notas de habilidades</span><span class="v g">✓ Incluído</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Campos de gatilho &amp; contexto</span><span class="v g">✓ Incluído</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Nome ou identificadores pessoais</span><span class="v g">✗ Não coletado</span></div>
+              <div class="rf" style="padding:6px 0;border-bottom:none;"><span class="k">Conta / e-mail</span><span class="v g">✗ Não coletado</span></div>
+            </div>
+          </div>
+
+          <div class="card" style="border-color:var(--border);">
+            <h4 style="margin-bottom:10px;font-size:15px;">A escolha é toda sua</h4>
+            <p style="color:var(--text2);font-size:14px;line-height:1.75;">O Surfacing não envia seus dados a nenhum serviço de IA. A exportação JSON é um arquivo no seu aparelho - o que você faz com ele é decisão sua. Se não se sente à vontade para compartilhar dados de saúde mental com uma IA de terceiros, não compartilhe. O relatório clínico em HTML é o caminho que preserva a privacidade.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     BOTTOM - TECHNICAL / COMPLIANCE (BRIEF)
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Privacidade &amp; conformidade</div>
+      <h2 class="h2">Feito com a conformidade em mente desde o primeiro dia</h2>
+      <p class="lead">O relatório clínico foi pensado para funcionar dentro dos ecossistemas alinhados à HIPAA já existentes, sem criar novas obrigações de conformidade. Sem nova infraestrutura. Sem nova superfície de risco.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="card-icon">🔐</div>
+        <h3 class="h3" style="margin-bottom:10px;">Criptografado com AES-256</h3>
+        <p style="color:var(--text2);font-size:15px;">O conteúdo do relatório é criptografado antes de o arquivo ser gravado. Sem a senha, o arquivo é texto cifrado ilegível.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="card-icon" style="background:rgba(34,197,94,0.12);">📵</div>
+        <h3 class="h3" style="margin-bottom:10px;">Zero atividade de rede</h3>
+        <p style="color:var(--text2);font-size:15px;">O arquivo do relatório não faz nenhuma requisição de rede ao ser aberto. Todas as bibliotecas vêm embutidas. Funciona por completo em sistemas clínicos isolados da rede.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="card-icon" style="background:rgba(139,92,246,0.15);">🏥</div>
+        <h3 class="h3" style="margin-bottom:10px;">Encaixa nos fluxos de trabalho atuais</h3>
+        <p style="color:var(--text2);font-size:15px;">Anexe a um prontuário eletrônico (EHR), envie por mensagem segura ou entregue em mãos. Funciona universalmente dentro do ecossistema alinhado à HIPAA do profissional.</p>
+      </div>
+    </div>
+    <div class="callout amber" style="margin-top:32px;">
+      <h4>Nota de conformidade</h4>
+      <p>O Surfacing não é uma entidade coberta (covered entity), e o app em si não transmite PHI. O relatório clínico em HTML foi pensado para uso dentro dos seus canais de comunicação alinhados à HIPAA já existentes. A exportação JSON opcional para IA fica fora desse contexto - veja o aviso acima. Para informações técnicas detalhadas de conformidade, consulte nossa <a href="/hipaa.html" style="color:var(--amber);">visão geral da HIPAA</a>. Esta página não constitui aconselhamento jurídico nem de conformidade; consulte seu responsável pela privacidade ou um advogado sobre os requisitos específicos da sua jurisdição.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Perguntas frequentes</div>
+      <h2 class="h2">Dúvidas comuns</h2>
+    </div>
+    <div class="accordion fade-up">
+      <div class="accordion-item">
+        <div class="accordion-header">Qual é o formato de arquivo do relatório clínico?<span class="icon">+</span></div>
+        <div class="accordion-body">Um arquivo .html padrão - o mesmo formato de qualquer página da web. Os profissionais o abrem com dois cliques ou arrastando-o para uma janela do navegador. Sem visualizador especial, sem formato proprietário, sem software para instalar.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">E se o profissional esquecer a senha?<span class="icon">+</span></div>
+        <div class="accordion-body">A senha não pode ser recuperada - não há servidor que a guarde, nem mecanismo de redefinição, nem porta dos fundos. Se a senha for perdida, exporte um novo relatório. Cada exportação cria uma nova senha. É proposital: a segurança depende de o Surfacing não ter nenhum conhecimento da chave de descriptografia.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">O relatório pode ser anexado a um prontuário eletrônico (EHR)?<span class="icon">+</span></div>
+        <div class="accordion-body">Sim. O arquivo .html é um único anexo, como um PDF. Qualquer EHR que aceite anexos de arquivo pode guardá-lo. Ao abri-lo, o profissional cola a senha (ou a mensagem inteira em que ela veio) e o relatório interativo completo carrega, sem precisar de internet. Um relatório deixa de abrir 30 dias após a exportação; para um registro mais duradouro, peça uma nova exportação.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">É seguro usar a exportação JSON para IA?<span class="icon">+</span></div>
+        <div class="accordion-body">Depende da sua definição de “seguro”. Os dados JSON em si não contêm identificadores pessoais - o Surfacing nunca coleta seu nome, e-mail ou informações demográficas. No entanto, enviar dados de saúde mental a qualquer serviço de IA de terceiros fica, por natureza, fora da proteção da HIPAA e sujeito aos termos desse serviço. Se essa troca é aceitável, a decisão é inteiramente sua. O profissional que acompanha você não deve participar desse processo.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Posso compartilhar um relatório só de um período específico?<span class="icon">+</span></div>
+        <div class="accordion-body">Sim. Ao gerar uma exportação, você seleciona um período. Só os registros desse período são incluídos. Assim você compartilha apenas os dados desde a última sessão, em vez do histórico completo.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Qual é o tamanho do arquivo do relatório?<span class="icon">+</span></div>
+        <div class="accordion-body">Normalmente de 450 a 700 KB, independentemente de quantos registros contenha, porque o maior componente é o JavaScript embutido (tamanho fixo). Os dados dos registros em si são pequenos. Um relatório de 6 meses com registros diários tem mais ou menos o tamanho de uma foto em alta resolução.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Fale conosco</div>
+      <h2 class="h2" style="margin-bottom:16px;">Perguntas sobre o Surfacing?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">O Surfacing está disponível na App Store e no Google Play. Ficou com alguma dúvida? Escreva para nós.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Prefere e-mail? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Agradecemos! Entraremos em contato.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Nome</label>
+              <input type="text" id="fname" name="first_name" placeholder="Ana" required>
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="ana@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="reporting-interest">
+          <div class="form-group">
+            <label for="message">Perguntas sobre o formato do relatório?</label>
+            <textarea id="message" name="message" placeholder="Opcional…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Enviar mensagem</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/pt/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Um app privado, que funciona offline por padrão, para acompanhar sintomas e episódios de saúde mental. Todos os dados ficam no aparelho.</p><div class="footer-social" aria-label="Surfacing nas redes sociais"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing no Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing no X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing no Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>App</h5><ul><li><a href="/pt/patients.html">Para pacientes</a></li><li><a href="/pt/clinicians.html">Para profissionais</a></li><li><a href="/research.html">Para pesquisa</a></li>
+          <li><a href="/feelings.html">Sentimentos</a></li>
+          <li><a href="/mcp.html">Para assistentes de IA</a></li></ul></div>
+      <div class="footer-col"><h5>Relatórios</h5><ul><li><a href="/pt/reporting.html">Como funciona</a></li><li><a href="/pt/reporting.html#contact">Receber avisos</a></li><li><a href="/hipaa.html">Visão geral da HIPAA</a></li></ul></div>
+      <div class="footer-col"><h5>Contato</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/#contact">Consulta geral</a></li><li><a href="/pt/clinicians.html#contact">Parcerias clínicas</a></li><li><a href="/research.html#contact">Colaboração em pesquisa</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Já disponível em</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Baixar na</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Disponível no</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Todos os direitos reservados.</span> <span>O Surfacing não é um dispositivo médico · Não substitui o atendimento profissional</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=2" defer></script>
+<script src="/js/main.js?v=7" defer></script>
+</body>
+</html>

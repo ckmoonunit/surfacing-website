@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Versleutelde rapporten over mentale gezondheid - Surfacing</title>
+<meta name="description" content="Surfacing maakt AES-256-versleutelde, op zichzelf staande klinische HTML-rapporten voor je therapeut. Grafieken, filters en volledige geschiedenis, alleen gedeeld als jij dat kiest.">
+<link rel="canonical" href="https://surfacingapp.com/nl/reporting.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/reporting.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/reporting.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/reporting.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/reporting.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/reporting.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/reporting.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/reporting.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/reporting.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/reporting.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/reporting.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/reporting.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/reporting.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/reporting.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/nl/reporting.html">
+<meta property="og:title" content="Versleutelde klinische rapporten over mentale gezondheid - Surfacing">
+<meta property="og:description" content="AES-256-versleutelde, op zichzelf staande HTML-rapporten. Geen netwerkactiviteit. Werkt offline. Ontwerp afgestemd op HIPAA. Deel rechtstreeks met je therapeut.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Versleutelde klinische rapporten - Surfacing">
+<meta name="twitter:description" content="Op zichzelf staande, versleutelde HTML-rapporten voor je therapeut. Opent offline. Geen account, geen upload, geen cloud.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.step-pill {
+  display: flex; align-items: center; gap: 20px;
+  padding: 24px 28px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-pill-num {
+  width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 16px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-pill h4 { font-weight: 700; margin-bottom: 4px; }
+.step-pill p  { color: var(--text2); font-size: 14px; }
+
+.report-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.report-card-header {
+  display: flex; align-items: center; gap: 14px;
+  padding: 18px 24px; border-bottom: 1px solid var(--border);
+  background: var(--surface2);
+}
+.report-card-header .icon { font-size: 20px; }
+.report-card-header h4 { font-weight: 700; font-size: 15px; margin-bottom: 2px; }
+.report-card-header p { font-size: 12px; color: var(--text3); }
+.report-card-body { padding: 16px 24px; }
+.rf { display: flex; justify-content: space-between; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--border2); font-size: 14px; }
+.rf:last-child { border-bottom: none; }
+.rf .k { color: var(--text2); }
+.rf .v { font-weight: 600; }
+.rf .v.g { color: #4ade80; }
+.rf .v.w { color: var(--amber); }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box .icon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; }
+.disclaimer-box strong { color: var(--amber); }
+
+.ai-highlight {
+  background: linear-gradient(135deg, rgba(139,92,246,0.08) 0%, rgba(59,142,240,0.06) 100%);
+  border: 1px solid rgba(139,92,246,0.2); border-radius: var(--radius-lg);
+  padding: 28px 32px;
+}
+
+/* ── Isometric report graphic ─────────────────────────── */
+.iso-wrapper { perspective: 1200px; display: flex; justify-content: center; margin: 48px 0 16px; }
+.iso-box {
+  width: 580px; max-width: 100%;
+  background: #0C1F36; border: 1px solid rgba(59,142,240,0.25);
+  border-radius: 10px; overflow: hidden;
+  transform: rotateX(18deg) rotateY(-16deg);
+  box-shadow: -52px 52px 110px rgba(0,0,0,0.75);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 9px; line-height: 1.4; color: #cdd6e0;
+}
+.iso-chrome {
+  background: #0A1628; padding: 9px 14px;
+  display: flex; align-items: center; gap: 10px;
+  border-bottom: 1px solid rgba(59,142,240,0.2);
+}
+.iso-dot { width: 8px; height: 8px; border-radius: 50%; }
+.iso-url {
+  background: #0D1F35; border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 4px; padding: 3px 10px; font-size: 8px;
+  color: #6b7a8d; flex: 1;
+}
+.iso-filters {
+  display: flex; gap: 6px; padding: 8px 14px;
+  background: rgba(59,142,240,0.06);
+  border-bottom: 1px solid rgba(59,142,240,0.12);
+  flex-wrap: wrap;
+}
+.iso-chip {
+  background: rgba(59,142,240,0.18); border: 1px solid rgba(59,142,240,0.35);
+  border-radius: 20px; padding: 2px 8px; font-size: 8px; color: #3B8EF0;
+}
+.iso-chip.active { background: #3B8EF0; color: #fff; }
+.iso-stats { display: flex; border-bottom: 1px solid rgba(59,142,240,0.12); }
+.iso-stat {
+  flex: 1; padding: 8px 12px;
+  border-right: 1px solid rgba(59,142,240,0.12);
+}
+.iso-stat:last-child { border-right: none; }
+.iso-stat-num { font-size: 14px; font-weight: 700; color: #3B8EF0; }
+.iso-stat-lbl { font-size: 7px; color: #6b7a8d; margin-top: 1px; }
+.iso-chart { padding: 10px 14px; border-bottom: 1px solid rgba(59,142,240,0.12); }
+.iso-chart-lbl { font-size: 7px; color: #6b7a8d; margin-bottom: 6px; text-transform: uppercase; letter-spacing: .5px; }
+.iso-bars { display: flex; align-items: flex-end; gap: 3px; height: 44px; }
+.iso-bar { flex: 1; background: rgba(59,142,240,0.22); border-radius: 2px 2px 0 0; }
+.iso-bar.hi { background: rgba(59,142,240,0.6); }
+.iso-bar.peak { background: #3B8EF0; }
+.iso-entries { padding: 4px 0; }
+.iso-entry {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 14px; border-bottom: 1px solid rgba(255,255,255,0.04);
+  font-size: 8px;
+}
+.iso-entry:last-child { border-bottom: none; }
+.iso-badge {
+  width: 20px; height: 20px; border-radius: 4px; flex-shrink: 0;
+  font-size: 9px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+}
+.iso-badge.red   { background: rgba(239,68,68,0.2);  color: #f87171; }
+.iso-badge.amber { background: rgba(245,158,11,0.2); color: #fbbf24; }
+.iso-badge.green { background: rgba(74,222,128,0.15);color: #4ade80; }
+.iso-entry-detail { flex: 1; color: #8a99a8; }
+.iso-entry-skill { color: #4ECDC4; font-size: 7px; flex-shrink: 0; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Encrypted Mental Health Clinical Reports - How Surfacing Reporting Works",
+  "description": "AES-256 encrypted, self-contained HTML clinical reports for your therapist. Zero network activity, HIPAA-aligned design.",
+  "url": "https://surfacingapp.com/reporting.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/nl/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/nl/patients.html">Patiënten</a></li>
+      <li><a href="/nl/clinicians.html">Behandelaars</a></li>
+      <li><a href="/research.html">Onderzoek</a></li>
+      <li><a href="/nl/reporting.html" class="active">Rapporten</a></li>
+      <li><a href="/nl/ai-analytics.html">AI-analyse</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Gevoelens</a></li>
+      <li><a href="/nl/download.html">Download</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Steun de maker</span><span class="ns-short">Steun</span></button>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/nl/">Home</a><a href="/nl/patients.html">Patiënten</a><a href="/nl/clinicians.html">Behandelaars</a> <a href="/research.html">Onderzoek</a><a href="/nl/reporting.html">Rapporten</a><a href="/nl/ai-analytics.html">AI-analyse</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Gevoelens</a><a href="/nl/download.html">Download</a><a href="#contact">Contact</a>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     TOP - BRIEF SUMMARY
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-blue" style="margin-bottom:20px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:5px"><line x1="3" y1="20" x2="21" y2="20"/><line x1="6" y1="20" x2="6" y2="13"/><line x1="12" y1="20" x2="12" y2="7"/><line x1="18" y1="20" x2="18" y2="10"/></svg>Rapportage</span>
+    <h1 class="h1">Jouw gegevens, leesbaar gemaakt. <br>Op jouw manier.</h1>
+    <p class="lead" style="margin-top:16px;">Surfacing maakt van je notities een volledig versleuteld klinisch rapport: één bestand, lokaal geopend, leesbaar voor elke behandelaar in elke browser. Wil je dat, dan exporteer je de ruwe JSON om je patronen op je eigen voorwaarden met AI-hulpmiddelen te verkennen.</p>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px;">
+      <span class="free-badge"><span class="check">✓</span> Geen internet nodig om te bekijken</span> <span class="free-badge"><span class="check">✓</span> Werkt in elke browser</span> <span class="free-badge"><span class="check">✓</span> Ontworpen met HIPAA-compliance in gedachten</span>
+    </div>
+    <div style="margin-top:30px;">
+      <a href="/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Open een live voorbeeldrapport →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:12px;">Opent in een nieuw tabblad &middot; voorbeeldgegevens, geen echte persoon</p>
+    </div>
+  </div>
+</div>
+
+<!-- Quick 3-step -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-pill fade-up fade-up-delay-1">
+        <div class="step-pill-num">1</div>
+        <div>
+          <h4>Vastleggen op het moment zelf</h4>
+          <p>Notities van 30 seconden, vastgelegd zodra het gebeurt en versleuteld bewaard op je apparaat.</p>
+        </div>
+      </div>
+      <div class="step-pill fade-up fade-up-delay-2">
+        <div class="step-pill-num">2</div>
+        <div>
+          <h4>Exporteren &amp; beveiligen met wachtwoord</h4>
+          <p>Maak een op zichzelf staand, versleuteld HTML-bestand, in het Engels of in de taal van je app. Elk rapport krijgt een eigen nieuw wachtwoord van 21 tekens, gemaakt op je telefoon en in een apart bericht verstuurd. Surfacing ziet het nooit.</p>
+        </div>
+      </div>
+      <div class="step-pill fade-up fade-up-delay-3">
+        <div class="step-pill-num">3</div>
+        <div>
+          <h4>Geopend in een op HIPAA afgestemde omgeving</h4>
+          <p>Het versleutelde bestand wordt lokaal geopend: geen netwerkactiviteit, geen upload. Mogelijkheden zijn overdracht via een volgens HIPAA beveiligde berichtenterminal rechtstreeks naar een klinische inbox, versleutelde e-mail binnen een EPD-systeem of beveiligde bestandsoverdracht. Elke stap bewaart de vertrouwelijkheid en veiligheid binnen de op HIPAA afgestemde omgeving van de behandelaar. <em style="color:var(--text3);font-size:12px;">Let op: Surfacing heeft geen controle over het overdrachtskanaal. Patiënten en behandelaars moeten een veilige, op HIPAA afgestemde methode gebruiken die past bij het beleid van hun organisatie.</em></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     MIDDLE - IN DEPTH
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<!-- What's in the report -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Het klinische rapport</div>
+      <h2 class="h2">Wat je behandelaar echt ziet</h2>
+      <p class="lead">Een interactief overzicht, geen statische PDF. Behandelaars kunnen filteren op datum, intensiteit, tijdstip en segment, de tijdstap van elke grafiek met één schuifregelaar wijzigen en op een rij klikken om de hele notitie te lezen. Allemaal vanuit één lokaal bestand.</p>
+    </div>
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="report-card fade-up fade-up-delay-1">
+        <div class="report-card-header">
+          <div class="icon">📈</div>
+          <div><h4>Overzicht</h4><p>Samenvatting van de rapportperiode in één oogopslag</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Totaal vastgelegde episodes</span><span class="v">42</span></div>
+          <div class="rf"><span class="k">Rapportperiode</span><span class="v">6 weken</span></div>
+          <div class="rf"><span class="k">Dag met meeste episodes</span><span class="v w">Zondag</span></div>
+          <div class="rf"><span class="k">Tijd met meeste episodes</span><span class="v w">16 tot 19 uur</span></div>
+          <div class="rf"><span class="k">Vaardigheden gebruikt</span><span class="v">18 notities</span></div>
+          <div class="rf"><span class="k">Gem. effect van vaardigheden</span><span class="v g">7,2 / 10</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-2">
+        <div class="report-card-header">
+          <div class="icon">🧠</div>
+          <div><h4>Gegevens per aandoening</h4><p>Elk vastgelegd veld, precies zoals ingevoerd</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Aandoening</span><span class="v">GAS</span></div>
+          <div class="rf"><span class="k">Intensiteit (gem.)</span><span class="v w">6,8 / 10</span></div>
+          <div class="rf"><span class="k">Grootste piekeronderwerp</span><span class="v">Werk / prestaties</span></div>
+          <div class="rf"><span class="k">Sociale context</span><span class="v">Alleen: 61%</span></div>
+          <div class="rf"><span class="k">Spreiding in duur</span><span class="v">15 tot 90 min</span></div>
+          <div class="rf"><span class="k">Bereikte verlichting</span><span class="v g">Gedeeltelijk: 48%</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-3">
+        <div class="report-card-header">
+          <div class="icon">🧰</div>
+          <div><h4>Tabel met effect van vaardigheden</h4><p>Wat de patiënt probeerde en hoe goed het werkte</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Vertraagde ademhaling</span><span class="v g">8,1 / 10 · 11 keer</span></div>
+          <div class="rf"><span class="k">Grounding (5-4-3-2-1)</span><span class="v g">7,4 / 10 · 6 keer</span></div>
+          <div class="rf"><span class="k">Cognitieve herstructurering</span><span class="v w">5,2 / 10 · 4 keer</span></div>
+          <div class="rf"><span class="k">TIPP</span><span class="v">6,8 / 10 · 3 keer</span></div>
+          <div class="rf"><span class="k">Jezelf troosten</span><span class="v w">4,0 / 10 · 2 keer</span></div>
+          <div class="rf"><span class="k">Radicale acceptatie</span><span class="v">7,0 / 10 · 1 keer</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-4">
+        <div class="report-card-header">
+          <div class="icon">📅</div>
+          <div><h4>Volledige tijdlijn met notities</h4><p>Elke notitie, in chronologische volgorde</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">3 nov · 17:12</span><span class="v w">Intensiteit 8 - werktrigger</span></div>
+          <div class="rf"><span class="k">4 nov · 14:30</span><span class="v">Intensiteit 4 - ademhaling gebruikt</span></div>
+          <div class="rf"><span class="k">6 nov · 18:00</span><span class="v w">Intensiteit 9 - begon op zondag</span></div>
+          <div class="rf"><span class="k">8 nov · 10:15</span><span class="v g">Intensiteit 3 - vaardigheid werkte</span></div>
+          <div class="rf"><span class="k">9 nov · 16:45</span><span class="v w">Intensiteit 7 - vergadering als trigger</span></div>
+          <div class="rf" style="justify-content:center;color:var(--text3);font-size:13px;border-bottom:none;">+ nog 37 notities</div>
+        </div>
+      </div>
+
+    </div>
+    <div class="callout" style="margin-top:28px;" class="fade-up">
+      <h4>📊 De grafieken die bij de aandoeningen passen</h4>
+      <p>Gemiddelde en hoogste intensiteit in de loop van de tijd, een kalender van het hele jaar, gevoelens en de gevoelens die samen genoemd zijn, lichaamsgebieden, triggers, vaardigheden (met een optie om op de tijdgrafieken te markeren wanneer vaardigheden zijn gebruikt) en een grafiek voor elke vraag van de aandoeningen die worden bijgehouden. Grafieken uit de Grafiekmaker van de app gaan mee, en het rapport heeft een eigen Grafiekmaker. Elke grafiek opent op volledig scherm of als gewone tabel. Gele pijlen wijzen de eerste keer de bediening aan, en één tik verbergt ze.</p>
+    </div>
+    <div class="disclaimer-box" style="margin-top:16px;">
+      <div class="icon">ℹ️</div>
+      <p><strong>Alleen ter informatie.</strong> Rapporten van Surfacing zijn klinische naslagmiddelen, bedoeld om professionele beoordeling te ondersteunen, niet te vervangen. De gegevens in het rapport zijn zelfrapportage van de patiënt en moeten worden geïnterpreteerd binnen een therapeutische relatie. Surfacing is geen medisch hulpmiddel en geeft geen diagnose of behandeladvies.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Isometric Report Visual -->
+<section style="background:var(--bg);border-top:1px solid var(--border);overflow:hidden;">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Bekijk het in actie</div>
+      <h2 class="h2">Hoe het rapport er echt uitziet</h2>
+      <p class="lead">Een interactief overzicht met filters, geen platte PDF. Elke grafiek is live en heeft een tabelweergave, en de gegevens zijn vanuit hetzelfde op zichzelf staande bestand te exporteren als CSV of JSON.</p>
+    </div>
+    <div class="iso-wrapper fade-up">
+      <div class="iso-box">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#f87171;"></div>
+          <div class="iso-dot" style="background:#fbbf24;"></div>
+          <div class="iso-dot" style="background:#4ade80;"></div>
+          <div class="iso-url">surfacing-report_nov2026.html - 🔓 Ontsleuteld · Lokaal · Geen netwerk</div>
+        </div>
+        <div class="iso-filters">
+          <span class="iso-chip active">Afgelopen 6 weken</span> <span class="iso-chip">GAS</span> <span class="iso-chip">Alle vaardigheden</span> <span class="iso-chip">Intensiteit ≥ 5</span> <span class="iso-chip">Sorteren: datum ↓</span>
+        </div>
+        <div class="iso-stats">
+          <div class="iso-stat">
+            <div class="iso-stat-num">42</div>
+            <div class="iso-stat-lbl">Episodes</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#fbbf24;">6.8</div>
+            <div class="iso-stat-lbl">Gem. intensiteit</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#4ade80;">8.1</div>
+            <div class="iso-stat-lbl">Beste vaardigheidsscore</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#4ECDC4;">18</div>
+            <div class="iso-stat-lbl">Vaardigheden gebruikt</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#f87171;">zo</div>
+            <div class="iso-stat-lbl">Piekdag</div>
+          </div>
+        </div>
+        <div class="iso-chart">
+          <div class="iso-chart-lbl">Aantal episodes - afgelopen 6 weken per dag</div>
+          <div class="iso-bars">
+            <div class="iso-bar" style="height:28%;"></div>
+            <div class="iso-bar" style="height:42%;"></div>
+            <div class="iso-bar hi" style="height:58%;"></div>
+            <div class="iso-bar" style="height:32%;"></div>
+            <div class="iso-bar" style="height:48%;"></div>
+            <div class="iso-bar hi" style="height:72%;"></div>
+            <div class="iso-bar peak" style="height:100%;"></div>
+            <div class="iso-bar" style="height:38%;"></div>
+            <div class="iso-bar hi" style="height:64%;"></div>
+            <div class="iso-bar" style="height:30%;"></div>
+            <div class="iso-bar" style="height:52%;"></div>
+            <div class="iso-bar peak" style="height:88%;"></div>
+            <div class="iso-bar" style="height:44%;"></div>
+            <div class="iso-bar hi" style="height:76%;"></div>
+          </div>
+        </div>
+        <div class="iso-entries">
+          <div class="iso-entry">
+            <div class="iso-badge red">8</div>
+            <div class="iso-entry-detail">6 nov · 18:00 · GAS · Piekeren over werk · Alleen thuis · 90 min · Vertraagde ademhaling geprobeerd</div>
+            <div class="iso-entry-skill">Vertraagde ademhaling ✓ 8,5</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge amber">6</div>
+            <div class="iso-entry-detail">8 nov · 14:15 · GAS · Zorgen over prestaties · Kantoor · Collega's aanwezig · 45 min</div>
+            <div class="iso-entry-skill">Grounding ✓ 7,0</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge red">9</div>
+            <div class="iso-entry-detail">10 nov · 17:45 · GAS · Begon op zondag · Geld + werk · Alleen thuis · 120 min</div>
+            <div class="iso-entry-skill">TIPP ✓ 6,8</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge green">3</div>
+            <div class="iso-entry-detail">12 nov · 10:00 · GAS · Lichte angst op de achtergrond · Thuis · 15 min · Vroeg opgemerkt</div>
+            <div class="iso-entry-skill">Radicale accept. ✓ 7,0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center;color:var(--text3);font-size:12px;margin-top:20px;" class="fade-up">Voorbeeldrapport - alleen voorbeeldgegevens. Lokaal geopend zonder internetverbinding. Van opzet op HIPAA afgestemd.</p>
+  </div>
+</section>
+
+<!-- AI Section -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Optioneel - alleen voor patiënten</div>
+      <h2 class="h2">Interpretatie met hulp van AI</h2>
+      <p class="lead">Cijfers vertellen je wat er gebeurde. AI kan je vertellen hoe het eruitziet, in gewone taal. Met Surfacing exporteer je een ruw JSON-bestand van je gegevens, dat je gebruikt zoals je wilt.</p>
+    </div>
+
+    <div class="grid-2" style="gap:32px;align-items:start;">
+      <div class="fade-up fade-up-delay-1">
+        <div class="ai-highlight" style="margin-bottom:24px;">
+          <div class="label" style="margin-bottom:12px;">Wat AI met je gegevens kan</div>
+          <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:16px;">Upload je JSON-export naar een AI-assistent (ChatGPT, Claude, Gemini) en vraag om je notities in gewone taal uit te leggen. Bijvoorbeeld:</p>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--purple);">
+              "Vat mijn angstpatronen van de afgelopen zes weken samen"
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--blue);">
+              "Welke copingvaardigheden werkten het best voor mij, en wanneer?"
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--teal);">
+              "Schrijf een korte samenvatting die ik kan meenemen naar mijn volgende therapiesessie"
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--amber);">
+              "Zijn er patronen in mijn ergste episodes die ik misschien over het hoofd zie?"
+            </div>
+          </div>
+        </div>
+
+        <div class="callout teal">
+          <h4>Van cijfers naar verhaal</h4>
+          <p>Je vastgelegde gegevens (intensiteit, triggers, tijdstippen, vaardigheidsscores) kunnen een leesbaar verhaal worden. "Je hebt in zes weken 9 episodes met hoge intensiteit vastgelegd, waarvan 7 op zondagavond, bijna altijd in verband met werk. Je beste resultaten kwamen van vertraagde ademhaling, 11 keer gebruikt met een gemiddeld effect van 8,1." Zo'n inzicht in gewone taal haal je moeilijk uit alleen een tabel met cijfers.</p>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+
+          <div class="disclaimer-box">
+            <div class="icon">⚠️</div>
+            <p><strong>Dit is GEEN op HIPAA afgestemde gegevensoverdracht.</strong> Als je je JSON uploadt naar een AI-dienst van derden (ChatGPT, Claude, Gemini enz.), worden je gegevens verzonden naar en verwerkt door de servers van dat bedrijf, onder hun eigen privacybeleid, niet dat van Surfacing en niet de HIPAA-overeenkomst van je behandelaar. Die keuze is helemaal aan jou.</p>
+          </div>
+
+          <div class="disclaimer-box">
+            <div class="icon">ℹ️</div>
+            <p><strong>Dit is een persoonlijk hulpmiddel, geen klinisch hulpmiddel.</strong> Samenvattingen van AI zijn geen klinische beoordelingen. Ze zijn niet nagekeken door een bevoegde professional en mogen niet worden gebruikt voor klinische beslissingen. Gebruik ze om je eigen gegevens te begrijpen en sessies voor te bereiden, niet als vervanging voor een klinisch oordeel.</p>
+          </div>
+
+          <div class="card" style="border-color:var(--border);">
+            <h4 style="margin-bottom:16px;font-size:15px;">Wat de JSON-export bevat</h4>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div class="rf" style="padding:6px 0;"><span class="k">Notities per aandoening</span><span class="v g">✓ Inbegrepen</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Tijdstippen &amp; duur</span><span class="v g">✓ Inbegrepen</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Intensiteitsscores</span><span class="v g">✓ Inbegrepen</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Vaardigheden &amp; scores</span><span class="v g">✓ Inbegrepen</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Velden voor trigger &amp; context</span><span class="v g">✓ Inbegrepen</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Naam of persoonlijke kenmerken</span><span class="v g">✗ Niet verzameld</span></div>
+              <div class="rf" style="padding:6px 0;border-bottom:none;"><span class="k">Account / e-mail</span><span class="v g">✗ Niet verzameld</span></div>
+            </div>
+          </div>
+
+          <div class="card" style="border-color:var(--border);">
+            <h4 style="margin-bottom:10px;font-size:15px;">Helemaal jouw keuze</h4>
+            <p style="color:var(--text2);font-size:14px;line-height:1.75;">Surfacing stuurt je gegevens niet naar een AI-dienst. De JSON-export is een bestand op je apparaat; wat je ermee doet, bepaal jij. Deel je liever geen gegevens over je mentale gezondheid met een AI van derden, doe het dan niet. Het klinische HTML-rapport is de privacyveilige weg.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     BOTTOM - TECHNICAL / COMPLIANCE (BRIEF)
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Privacy &amp; compliance</div>
+      <h2 class="h2">Vanaf dag één gemaakt met compliance in gedachten</h2>
+      <p class="lead">Het klinische rapport is ontworpen om binnen bestaande, op HIPAA afgestemde omgevingen te werken zonder nieuwe complianceverplichtingen te scheppen. Geen nieuwe infrastructuur. Geen nieuw risico.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="card-icon">🔐</div>
+        <h3 class="h3" style="margin-bottom:10px;">AES-256-versleuteld</h3>
+        <p style="color:var(--text2);font-size:15px;">De inhoud van het rapport wordt versleuteld voordat het bestand wordt geschreven. Zonder het wachtwoord is het bestand onleesbare cijfertekst.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="card-icon" style="background:rgba(34,197,94,0.12);">📵</div>
+        <h3 class="h3" style="margin-bottom:10px;">Geen netwerkactiviteit</h3>
+        <p style="color:var(--text2);font-size:15px;">Het rapportbestand doet geen netwerkverzoeken als het wordt geopend. Alle bibliotheken zitten in het bestand. Werkt volledig op klinische systemen die van elk netwerk zijn afgesloten.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="card-icon" style="background:rgba(139,92,246,0.15);">🏥</div>
+        <h3 class="h3" style="margin-bottom:10px;">Past in bestaande werkwijzen</h3>
+        <p style="color:var(--text2);font-size:15px;">Voeg het toe aan een EPD, stuur het via een beveiligd bericht of geef het persoonlijk. Het werkt overal binnen hun op HIPAA afgestemde omgeving.</p>
+      </div>
+    </div>
+    <div class="callout amber" style="margin-top:32px;">
+      <h4>Opmerking over compliance</h4>
+      <p>Surfacing is geen covered entity en de app zelf verzendt geen PHI. Het klinische HTML-rapport is ontworpen voor gebruik binnen je bestaande, op HIPAA afgestemde communicatiekanalen. De optionele JSON-export voor AI valt buiten dit kader; zie de disclaimer hierboven. Zie ons <a href="/hipaa.html" style="color:var(--amber);">HIPAA-overzicht</a> voor gedetailleerde technische informatie over compliance. Deze pagina is geen juridisch advies of complianceadvies; raadpleeg je privacyfunctionaris of juridisch adviseur voor de eisen in jouw rechtsgebied.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">FAQ</div>
+      <h2 class="h2">Veelgestelde vragen</h2>
+    </div>
+    <div class="accordion fade-up">
+      <div class="accordion-item">
+        <div class="accordion-header">Welk bestandsformaat heeft het klinische rapport?<span class="icon">+</span></div>
+        <div class="accordion-body">Een standaard .html-bestand, hetzelfde formaat als elke webpagina. Behandelaars openen het door te dubbelklikken of het naar een browservenster te slepen. Geen speciale viewer, geen eigen formaat, geen software om te installeren.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Wat als de behandelaar het wachtwoord vergeet?<span class="icon">+</span></div>
+        <div class="accordion-body">Het wachtwoord kan niet worden hersteld: er is geen server die het bewaart, geen resetmogelijkheid en geen achterdeur. Is het wachtwoord kwijt, exporteer dan een nieuw rapport. Elke export maakt een nieuw wachtwoord. Dat is met opzet: de beveiliging berust erop dat Surfacing de ontsleutelingssleutel op geen enkele manier kent.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Kan het rapport aan een EPD worden toegevoegd?<span class="icon">+</span></div>
+        <div class="accordion-body">Ja. Het .html-bestand is één bijlage, net als een PDF. Elk EPD dat bestandsbijlagen ondersteunt, kan het opslaan. Een behandelaar die het opent, plakt het wachtwoord (of het hele bericht waarin het stond) en het volledige interactieve rapport wordt geladen, zonder internet. Een rapport opent niet meer vanaf 30 dagen na de export, dus vraag voor een langer verslag om een nieuwe export.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Is de JSON-export voor AI veilig om te gebruiken?<span class="icon">+</span></div>
+        <div class="accordion-body">Dat hangt af van wat je onder "veilig" verstaat. De JSON-gegevens zelf bevatten geen persoonlijke kenmerken: Surfacing verzamelt nooit je naam, e-mail of demografische gegevens. Maar gegevens over mentale gezondheid uploaden naar een AI-dienst van derden valt per definitie buiten de bescherming van HIPAA en onder de voorwaarden van die dienst. Of die afweging acceptabel is, bepaal je helemaal zelf. Je behandelaar hoort bij dit proces niet betrokken te zijn.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Kan ik een rapport over alleen een bepaalde periode delen?<span class="icon">+</span></div>
+        <div class="accordion-body">Ja. Bij het maken van een export kies je een periode. Alleen notities binnen die periode worden opgenomen. Zo kun je alleen de gegevens sinds je laatste sessie delen, in plaats van je hele geschiedenis.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Hoe groot is het rapportbestand?<span class="icon">+</span></div>
+        <div class="accordion-body">Meestal 450 tot 700 KB, hoeveel notities het ook bevat, omdat het grootste onderdeel de ingebouwde JavaScript is (vaste omvang). De notities zelf zijn klein. Een rapport over 6 maanden met dagelijkse notities is ongeveer zo groot als een foto in hoge resolutie.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Neem contact op</div>
+      <h2 class="h2" style="margin-bottom:16px;">Vragen over Surfacing?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing staat in de App Store en op Google Play. Heb je een vraag? Stuur ons een berichtje.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Liever mailen? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Bedankt! We nemen contact op.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Voornaam</label>
+              <input type="text" id="fname" name="first_name" placeholder="Anna" required>
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="anna@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="reporting-interest">
+          <div class="form-group">
+            <label for="message">Vragen over het rapportformaat?</label>
+            <textarea id="message" name="message" placeholder="Optioneel…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Bericht versturen</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/nl/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Een privé-app, offline in opzet, om psychische klachten en episodes bij te houden. Alle gegevens blijven op het apparaat.</p><div class="footer-social" aria-label="Surfacing op sociale media"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing op Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing op X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing op Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>App</h5><ul><li><a href="/nl/patients.html">Voor patiënten</a></li><li><a href="/nl/clinicians.html">Voor behandelaars</a></li><li><a href="/research.html">Voor onderzoek</a></li>
+          <li><a href="/feelings.html">Gevoelens</a></li>
+          <li><a href="/mcp.html">Voor AI-assistenten</a></li></ul></div>
+      <div class="footer-col"><h5>Rapporten</h5><ul><li><a href="/nl/reporting.html">Hoe het werkt</a></li><li><a href="/nl/reporting.html#contact">Blijf op de hoogte</a></li><li><a href="/hipaa.html">HIPAA-overzicht</a></li></ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/#contact">Algemene vraag</a></li><li><a href="/nl/clinicians.html#contact">Klinische partners</a></li><li><a href="/research.html#contact">Onderzoek samen</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Nu beschikbaar op</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Download in de</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Ontdek het op</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Alle rechten voorbehouden.</span> <span>Surfacing is geen medisch hulpmiddel · Geen vervanging voor professionele zorg</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=2" defer></script>
+<script src="/js/main.js?v=7" defer></script>
+</body>
+</html>

@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kostenlose Symptomerfassung zwischen den Sitzungen - Surfacing</title>
+<meta name="description" content="Ein Werkzeug zur Selbstbeobachtung zwischen den Sitzungen: ein strukturierter Check-in im Moment und ein verschlüsselter Bericht, den Sie lesen können. HIPAA-orientiert, kostenlos.">
+<link rel="canonical" href="https://surfacingapp.com/de/clinicians.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/clinicians.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/clinicians.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/clinicians.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/clinicians.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/clinicians.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/clinicians.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/clinicians.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/clinicians.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/clinicians.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/clinicians.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/clinicians.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/clinicians.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/clinicians.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/de/clinicians.html">
+<meta property="og:title" content="Kostenlose HIPAA-orientierte Symptomerfassung für die Therapie - Surfacing">
+<meta property="og:description" content="Empfehlen Sie Surfacing Ihren Klientinnen und Klienten. Kostenlos, HIPAA-orientiert, ohne Server. Sehen Sie verschlüsselte Daten zu DBT-, CBT- und ACT-Strategien und klinische Berichte zwischen den Sitzungen durch.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HIPAA-orientierte Symptomerfassung für die Therapie - Surfacing">
+<meta name="twitter:description" content="Kostenlos. HIPAA-orientiert. Weder Server noch Konto nötig. Das Werkzeug für die Zeit zwischen den Sitzungen, das Ihre Klientinnen und Klienten wirklich nutzen werden.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.filter-pill {
+  padding: 7px 18px; border-radius: 100px; font-size: 13px; font-weight: 600;
+  background: var(--surface2); border: 1.5px solid var(--border); color: var(--text2);
+  cursor: pointer; transition: all 0.18s;
+}
+.filter-pill.active, .filter-pill:hover {
+  background: var(--teal-dim); border-color: var(--teal); color: var(--teal);
+}
+.condition-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 24px; transition: all 0.18s;
+}
+.condition-card:hover { border-color: rgba(78,205,196,0.3); transform: translateY(-2px); }
+.condition-card h4 { font-weight: 700; margin-bottom: 8px; }
+.condition-card p { color: var(--text2); font-size: 14px; line-height: 1.6; }
+.field-tag {
+  display: inline-block; padding: 3px 10px; border-radius: 100px; font-size: 11px;
+  font-weight: 600; background: var(--surface3); color: var(--text3); margin: 2px;
+}
+.free-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 18px; border-radius: 100px; font-size: 14px; font-weight: 600;
+  background: rgba(78,205,196,0.1); border: 1.5px solid rgba(78,205,196,0.3); color: var(--teal);
+}
+.free-badge .check { font-style: normal; }
+.iso-wrapper { perspective:1400px; display:flex; justify-content:center; padding:48px 24px 64px; overflow:hidden; }
+.iso-frame { width:min(700px,100%); background:#091929; border-radius:10px; border:1px solid rgba(255,255,255,0.1); transform:rotateX(18deg) rotateY(-16deg); transform-style:preserve-3d; box-shadow:-52px 52px 110px rgba(0,0,0,0.75),0 0 0 1px rgba(255,255,255,0.04),inset 0 1px 0 rgba(255,255,255,0.07); }
+.iso-chrome { background:#0C1F3A; padding:8px 14px; display:flex; align-items:center; gap:6px; border-bottom:1px solid rgba(255,255,255,0.06); }
+.iso-dot { width:9px; height:9px; border-radius:50%; }
+.iso-url-bar { flex:1; background:rgba(255,255,255,0.05); border-radius:4px; height:20px; margin:0 8px; display:flex; align-items:center; padding:0 10px; font-size:10px; color:rgba(255,255,255,0.3); font-family:monospace; }
+.iso-rpt-header { padding:10px 16px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,0.06); }
+.iso-filters { padding:8px 16px; display:flex; gap:6px; flex-wrap:wrap; background:rgba(255,255,255,0.02); border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-filter-chip { padding:3px 10px; border-radius:100px; font-size:9px; font-weight:600; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); color:rgba(255,255,255,0.4); }
+.iso-filter-chip.active { background:rgba(59,142,240,0.2); border-color:rgba(59,142,240,0.5); color:#7AAED5; }
+.iso-stats { display:flex; border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-stat { flex:1; padding:10px; text-align:center; border-right:1px solid rgba(255,255,255,0.05); }
+.iso-stat:last-child { border-right:none; }
+.iso-stat-num { font-size:18px; font-weight:900; color:#3B8EF0; line-height:1; }
+.iso-stat-label { font-size:8px; color:rgba(255,255,255,0.3); margin-top:3px; letter-spacing:.5px; text-transform:uppercase; }
+.iso-chart { padding:10px 16px; border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-chart-bars { display:flex; align-items:flex-end; gap:3px; height:56px; margin-top:6px; }
+.iso-bar { flex:1; border-radius:2px 2px 0 0; background:linear-gradient(to top,#1A5CC0,#3B8EF0); min-height:4px; }
+.iso-entry { display:flex; align-items:center; gap:8px; padding:8px 16px; border-bottom:1px solid rgba(255,255,255,0.04); font-size:10px; }
+.iso-entry-dot { width:6px; height:6px; border-radius:50%; flex-shrink:0; }
+.iso-entry-time { color:rgba(255,255,255,0.3); width:80px; flex-shrink:0; }
+.iso-entry-text { flex:1; color:rgba(255,255,255,0.7); }
+.iso-entry-score { font-weight:700; color:#3B8EF0; }
+/* extra iso graph panels (same isometric format) */
+.iso-grid { display:grid; grid-template-columns:1fr 1fr; gap:56px; perspective:1700px; max-width:1040px; margin:0 auto; }
+.iso-grid .iso-frame { width:100%; transform:rotateX(15deg) rotateY(-13deg); }
+.iso-chart-title { font-size:9px; color:rgba(255,255,255,0.35); font-weight:700; letter-spacing:.6px; }
+.iso-hbar { display:flex; align-items:center; gap:8px; padding:6px 16px; font-size:10px; }
+.iso-hbar-label { width:78px; flex-shrink:0; color:rgba(255,255,255,0.6); }
+.iso-hbar-track { flex:1; height:9px; background:rgba(255,255,255,0.06); border-radius:100px; overflow:hidden; }
+.iso-hbar-fill { height:100%; border-radius:100px; }
+.iso-hbar-val { width:22px; flex-shrink:0; text-align:right; font-weight:700; color:rgba(255,255,255,0.85); }
+@media (max-width:820px){ .iso-grid{ grid-template-columns:1fr; gap:72px; } .iso-grid .iso-frame{ width:min(440px,100%); margin:0 auto; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Surfacing - Free HIPAA-Aligned Patient Symptom Tracking for Therapists",
+  "description": "Recommend Surfacing to clients as a free, HIPAA-aligned between-session tracker. DBT, CBT & ACT skill data and clinical reports.",
+  "url": "https://surfacingapp.com/clinicians.html",
+  "audience": { "@type": "MedicalAudience", "audienceType": "Clinician" }
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/de/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/de/patients.html">Betroffene</a></li>
+      <li><a href="/de/clinicians.html" class="active">Fachleute</a></li>
+      <li><a href="/research.html">Forschung</a></li>
+      <li><a href="/de/reporting.html">Berichte</a></li>
+      <li><a href="/de/ai-analytics.html">KI-Analyse</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Gefühle</a></li>
+      <li><a href="/de/download.html">Download</a></li>
+      <li><a href="#contact" class="nav-cta">Kontakt</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Entwickler unterstützen</span><span class="ns-short">Unterstützen</span></button>
+    <button class="hamburger" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/de/">Start</a><a href="/de/patients.html">Betroffene</a><a href="/de/clinicians.html">Fachleute</a> <a href="/research.html">Forschung</a><a href="/de/reporting.html">Berichte</a><a href="/de/ai-analytics.html">KI-Analyse</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Gefühle</a><a href="/de/download.html">Download</a><a href="#contact">Kontakt</a>
+</div>
+
+<!-- ── Hero ──────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:5px"><path d="M4 3v6a5 5 0 0 0 10 0V3"/><path d="M9 18a4 4 0 0 0 8 0v-1"/><circle cx="19" cy="14" r="2"/></svg>Für Fachleute aus Praxis &amp; Therapie</span>
+    <h1 class="h1">Daten zwischen den Sitzungen, <br>die wirklich zählen.</h1>
+    <p class="lead" style="margin-top:16px;">Klientinnen und Klienten tragen Episoden in dem Moment ein, in dem sie auftreten, mit einem kurzen, strukturierten Check-in. Es ist dieselbe Selbstbeobachtung, die eine Tagebuchkarte verlangt, und sie schafft zugleich einen kurzen Moment zwischen Auslöser und Reaktion. Zur Sitzung wissen Sie beide bereits, wie die Woche aussah.</p>
+    <div style="margin-top:28px;display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center;">
+      <span class="free-badge"><span class="check">✓</span> Völlig kostenlos</span> <span class="free-badge"><span class="check">✓</span> HIPAA-orientiertes Design</span> <span class="free-badge"><span class="check">✓</span> Auf Ihrer Seite weder Konto noch App nötig</span>
+    </div>
+    <div style="margin-top:30px;">
+      <a href="/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Beispielbericht live öffnen →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:12px;">Öffnet sich in einem neuen Tab &middot; Beispieldaten, keine reale Person</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── No app required (self-contained) ──────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Keine Installation &middot; Kein Konto</div>
+      <h2 class="h2">Sie brauchen die App nicht. Die Daten kommen zu Ihnen.</h2>
+      <p class="lead">Das Erfassen übernehmen Ihre Klientinnen und Klienten. Bei Ihnen kommt eine einzige, in sich geschlossene Datei an: ein verschlüsselter HTML-Bericht, der sich in jedem Browser öffnet, den Sie schon nutzen, und sich nie mit dem Internet verbindet. Nichts zu installieren, kein Login, kein Portal, kein neues System zu lernen.</p>
+    </div>
+    <div class="grid-3 fade-up" style="gap:24px;">
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon teal" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20"/><circle cx="5" cy="6.5" r="0.5" fill="#4ECDC4"/><circle cx="7.5" cy="6.5" r="0.5" fill="#4ECDC4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Öffnet sich in jedem Browser</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Chrome, Safari, Firefox, Edge. Datei doppelklicken, das Passwort (oder die ganze Nachricht, in der es kam) einfügen, und die vollständige Übersicht lädt, auf dem HIPAA-orientierten Arbeitsplatz, den Sie schon haben.</p>
+      </div>
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3B8EF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Vollständig in sich geschlossen</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Diagramme, Filter und alle Einträge stecken in dieser einen Datei. Eine Internetverbindung wird nie benötigt und nie genutzt. Es wird nichts von einem Server geladen und nichts irgendwohin gesendet.</p>
+      </div>
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon purple" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="17" y1="8" x2="22" y2="13"/><line x1="22" y1="8" x2="17" y2="13"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Kein Aufwand auf Ihrer Seite</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Keine App zu installieren, kein Konto anzulegen, kein Abo. Ihre Klientin oder Ihr Klient installiert Surfacing; Sie öffnen einfach, was Sie bekommen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Export workflow ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">So funktioniert es</div>
+      <h2 class="h2">In 3 Schritten von der Episode zur Sitzung</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/><path d="M9 6h6"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">Schritt 1</div>
+        <h3 class="h3" style="margin-bottom:12px;">Eintrag in Echtzeit</h3>
+        <p style="color:var(--text2);font-size:15px;">Episoden werden innerhalb von Sekunden nach ihrem Auftreten in Feldern passend zur Erkrankung eingetragen. Alle Daten bleiben verschlüsselt auf dem Gerät der Klientin oder des Klienten.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">Schritt 2</div>
+        <h3 class="h3" style="margin-bottom:12px;">Export einer Datei für die Sitzung</h3>
+        <p style="color:var(--text2);font-size:15px;">Vor dem Termin exportiert Ihre Klientin oder Ihr Klient eine passwortgeschützte HTML-Datei über einen frei gewählten Zeitraum. Geteilt wird sie auf beliebigem Weg, und das Passwort kommt in einer separaten Nachricht.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">Schritt 3</div>
+        <h3 class="h3" style="margin-bottom:12px;">Sie sehen ihn in jedem Browser durch</h3>
+        <p style="color:var(--text2);font-size:15px;">Öffnen Sie die Datei in einem beliebigen Browser an Ihrem HIPAA-orientierten Arbeitsplatz und geben Sie das Passwort des Berichts ein. Sie wird vollständig auf Ihrem Rechner zu einem kompletten Verlauf entschlüsselt, den Sie filtern und in Diagrammen darstellen können. Kein Internet, keine App, keine PHI auf externen Servern.</p>
+      </div>
+    </div>
+    <div class="callout" style="margin-top:32px;" class="fade-up">
+      <h4>⚠️ Wichtig: Kein Dritter berührt je die Daten</h4>
+      <p>Der Bericht geht direkt von Ihrer Klientin oder Ihrem Klienten an Sie, von Person zu Person, genau wie jedes Dokument, das Ihnen in der Sitzung übergeben wird. Er ist PHI, und Sie behandeln ihn nach den HIPAA-Pflichten, die für Sie bereits gelten. Aber kein Surfacing-Server und kein Cloud-Anbieter erhält ihn je. Es gibt also keinen neuen Business Associate und keine zusätzliche Angriffsfläche für Datenpannen, und Sie entscheiden, ob Sie die Datei aufbewahren. Lesen Sie <a href="/hipaa.html">unsere vollständige Compliance-Dokumentation.</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ── The report: mockup + charts + live sample ────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Der Bericht</div>
+      <h2 class="h2">Das öffnen Sie in Ihrem Browser</h2>
+      <p class="lead">Interaktiv, filterbar und komplett offline. Er wird mit dem Passwort des Berichts entschlüsselt und lädt sofort, ohne Internet, ohne App, ohne Konto. Durchschnittliche und Höchste Stärke im Zeitverlauf, ein Jahreskalender, Gefühle und Gefühlspaare, Auslöser, Strategien und ein Diagramm für jede Frage zur Erkrankung stehen beim Öffnen bereit. Alles Weitere deckt ein Bereich zum Zusammenklicken eigener Diagramme ab.</p>
+    </div>
+    <div class="iso-wrapper fade-up">
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div>
+          <div class="iso-dot" style="background:#ffbd2e"></div>
+          <div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">surfacing-report-dec2026.html &nbsp;·&nbsp; <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2.5" style="vertical-align:-1px"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Lokal entschlüsselt</div>
+        </div>
+        <div class="iso-rpt-header">
+          <div>
+            <div style="font-size:11px;font-weight:800;color:rgba(255,255,255,0.9);">Klinischer Bericht von Surfacing</div>
+            <div style="font-size:9px;color:rgba(255,255,255,0.3);margin-top:2px;">1. Nov. bis 15. Dez. 2026 &nbsp;·&nbsp; GAS + PTBS &nbsp;·&nbsp; 42 Einträge</div>
+          </div>
+          <div style="font-size:9px;color:#3B8EF0;font-weight:600;">Filter ▾</div>
+        </div>
+        <div class="iso-filters">
+          <div class="iso-filter-chip active">Alle Erkrankungen</div>
+          <div class="iso-filter-chip">GAS</div>
+          <div class="iso-filter-chip">PTBS</div>
+          <div class="iso-filter-chip">Nur Strategien</div>
+          <div class="iso-filter-chip" style="margin-left:auto;">1. Nov. bis 15. Dez. ▾</div>
+        </div>
+        <div class="iso-stats">
+          <div class="iso-stat"><div class="iso-stat-num">42</div><div class="iso-stat-label">Episoden</div></div>
+          <div class="iso-stat"><div class="iso-stat-num" style="color:#f59e0b;">7.4</div><div class="iso-stat-label">Ø Stärke</div></div>
+          <div class="iso-stat"><div class="iso-stat-num" style="color:#4ade80;">7.2</div><div class="iso-stat-label">Strategiewert</div></div>
+          <div class="iso-stat"><div class="iso-stat-num">18</div><div class="iso-stat-label">Eingetragene Strategien</div></div>
+        </div>
+        <div class="iso-chart">
+          <div style="font-size:9px;color:rgba(255,255,255,0.3);font-weight:600;letter-spacing:.5px;">EPISODEN PRO WOCHE</div>
+          <div class="iso-chart-bars">
+            <div class="iso-bar" style="height:30%"></div><div class="iso-bar" style="height:65%"></div>
+            <div class="iso-bar" style="height:42%"></div><div class="iso-bar" style="height:88%"></div>
+            <div class="iso-bar" style="height:55%"></div><div class="iso-bar" style="height:72%"></div>
+            <div class="iso-bar" style="height:38%"></div><div class="iso-bar" style="height:95%"></div>
+            <div class="iso-bar" style="height:60%"></div><div class="iso-bar" style="height:78%"></div>
+            <div class="iso-bar" style="height:48%"></div><div class="iso-bar" style="height:85%"></div>
+            <div class="iso-bar" style="height:66%"></div><div class="iso-bar" style="height:52%"></div>
+          </div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#e05555"></div>
+          <div class="iso-entry-time">So., 6. Nov. · 17:12</div>
+          <div class="iso-entry-text">PTBS · Sich aufdrängende Erinnerung · Autobahn · Erdung genutzt</div>
+          <div class="iso-entry-score">8/10</div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#f59e0b"></div>
+          <div class="iso-entry-time">Mo., 7. Nov. · 14:30</div>
+          <div class="iso-entry-text">GAS · Arbeit/Finanzen · Homeoffice · Gleichmäßiges Atmen</div>
+          <div class="iso-entry-score">5/10</div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#4ade80"></div>
+          <div class="iso-entry-time">Mi., 9. Nov. · 10:15</div>
+          <div class="iso-entry-text">GAS · Stärke 3 · Wirkung der Strategie 9/10 · Volle Erleichterung</div>
+          <div class="iso-entry-score">3/10</div>
+        </div>
+        <div class="iso-entry" style="opacity:0.45">
+          <div class="iso-entry-dot" style="background:rgba(255,255,255,0.2)"></div>
+          <div class="iso-entry-time">+ 39 weitere</div>
+          <div class="iso-entry-text" style="color:rgba(255,255,255,0.3);">Scrollen für alle Einträge im Zeitverlauf ···</div>
+          <div class="iso-entry-score" style="color:rgba(255,255,255,0.2);">···</div>
+        </div>
+      </div>
+    </div>
+    <div class="iso-grid fade-up">
+
+      <!-- Panel: intensity over time -->
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div><div class="iso-dot" style="background:#ffbd2e"></div><div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">Stärke im Zeitverlauf</div>
+        </div>
+        <div class="iso-chart" style="border-bottom:none;padding:14px 16px 16px;">
+          <div class="iso-chart-title">SYMPTOMSTÄRKE · 12 WOCHEN</div>
+          <svg viewBox="0 0 280 96" width="100%" style="margin-top:8px;display:block;height:auto;" role="img" aria-label="Liniendiagramm: Symptomstärke mit sinkendem Verlauf über zwölf Wochen">
+            <defs><linearGradient id="isoLine" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#e05555"/><stop offset="0.55" stop-color="#f59e0b"/><stop offset="1" stop-color="#facc15"/>
+            </linearGradient></defs>
+            <line x1="0" y1="22" x2="280" y2="22" stroke="rgba(255,255,255,0.05)"/>
+            <line x1="0" y1="59" x2="280" y2="59" stroke="rgba(255,255,255,0.05)"/>
+            <polyline fill="none" stroke="url(#isoLine)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+              points="6,20 30,12 54,28 78,18 102,40 126,33 150,52 174,45 198,66 222,57 246,76 270,70"/>
+            <g fill="#0C1F3A" stroke="#facc15" stroke-width="2">
+              <circle cx="6" cy="20" r="2.6"/><circle cx="30" cy="12" r="2.6"/><circle cx="54" cy="28" r="2.6"/><circle cx="78" cy="18" r="2.6"/>
+              <circle cx="102" cy="40" r="2.6"/><circle cx="126" cy="33" r="2.6"/><circle cx="150" cy="52" r="2.6"/><circle cx="174" cy="45" r="2.6"/>
+              <circle cx="198" cy="66" r="2.6"/><circle cx="222" cy="57" r="2.6"/><circle cx="246" cy="76" r="2.6"/><circle cx="270" cy="70" r="2.6"/>
+            </g>
+          </svg>
+          <div style="display:flex;justify-content:space-between;font-size:7px;color:rgba(255,255,255,0.25);margin-top:5px;"><span>Wo. 1</span><span>Wo. 6</span><span>Wo. 12</span></div>
+        </div>
+      </div>
+
+      <!-- Panel: skill effectiveness -->
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div><div class="iso-dot" style="background:#ffbd2e"></div><div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">Wirkung der Strategien</div>
+        </div>
+        <div class="iso-chart" style="border-bottom:none;padding:14px 0 16px;">
+          <div class="iso-chart-title" style="padding:0 16px 6px;">WIRKUNG DER STRATEGIEN · Ø /10</div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Box-Atmung</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:70%;background:linear-gradient(90deg,#1A5CC0,#4ade80)"></div></div><div class="iso-hbar-val">7.0</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Erdung</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:68%;background:linear-gradient(90deg,#1A5CC0,#4ade80)"></div></div><div class="iso-hbar-val">6.8</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Kaltes Wasser</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:57%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">5.7</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">5-4-3-2-1</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:50%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">5.0</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Bodyscan</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:48%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">4.8</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Orientierung</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:47%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">4.7</div></div>
+        </div>
+      </div>
+
+    </div>
+    <p style="text-align:center;font-size:13px;color:var(--text3);margin-top:44px;">
+      <em>Mockups zur Veranschaulichung. Der echte Bericht zeigt alles aus den tatsächlichen Einträgen der Klientin oder des Klienten.</em>
+    </p>
+    <div class="fade-up" style="text-align:center;margin-top:36px;">
+      <a href="/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Beispielbericht live öffnen →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:14px;">Öffnet sich in einem neuen Tab &middot; Beispieldaten, keine reale Person</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Clinical value prop ────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;">
+      <div class="fade-up">
+        <div class="label" style="margin-bottom:14px;">Die klinische Lücke</div>
+        <h2 class="h2" style="margin-bottom:20px;">Ihre Klientinnen und Klienten raten. Sie arbeiten mit einer Skizze.</h2>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:24px;">
+          Rückblickende Selbstauskünfte sind der ambulante Normalfall. Aber Erinnerung wird rekonstruiert, Trauma staucht Zeitabläufe, und Zustände mit hohem Affekt überlagern das Erinnern. Sie entscheiden über die Behandlung auf Basis unvollständiger Daten.
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          Surfacing ändert die Ausgangsdaten. Klientinnen und Klienten tragen in Echtzeit ein (Stärke, Auslöser, Ort, Strategie, Ergebnis), sodass jeder Eintrag im Grunde eine kleine Kettenanalyse ist: Vorgeschichte, Reaktion, Strategie, Ergebnis. Die Sitzung beginnt mit strukturierten Aufzeichnungen dessen, was tatsächlich passiert ist.
+        </p>
+        <div class="callout">
+          <h4>Daten auf EMA-Niveau ohne Forschungsaufbau</h4>
+          <p>Ecological Momentary Assessment ist der Goldstandard für Daten zur psychischen Gesundheit. Surfacing liefert es in einer App für alle: kein IRB, keine Studienkosten, keine technische Hürde.</p>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-2">
+        <div class="card">
+          <div class="label" style="margin-bottom:16px;">Was bei Ihrer klinischen Durchsicht ankommt</div>
+          <div class="ep-entries" style="display:flex;flex-direction:column;gap:12px;">
+
+            <!-- Entry 1: PTSD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">MO · 11:34 · Stärke 8/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">PTBS-Episode - Fahrt zur Arbeit, Autobahn (allein)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Art des Flashbacks: Sich aufdrängende Erinnerung · Bekannter Auslöser: Ja · Gefühle: Angst, Scham, Hypervigilanz</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Körperliche Symptome: Herzrasen, Schwitzen, Dissoziation · Dauer: ~25 Min.</div>
+              <div style="font-size:13px;color:var(--teal);">Strategie: Erdung (5-4-3-2-1) · Wirkung: 6/10 · Situation verlassen: Ja</div>
+            </div>
+
+            <!-- Entry 2: GAD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">MI · 19:12 · Stärke 5/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">GAS-Episode - Homeoffice (andere in der Nähe)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Sorgenthemen: Arbeitsleistung, Finanzen · Vermeidung: Nein · Körperlich: Anspannung, Unruhe</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Soziales Umfeld: Mit anderen · Dauer: ~40 Min. · Gefühle: Grauen, Hilflosigkeit</div>
+              <div style="font-size:13px;color:var(--teal);">Strategie: Gleichmäßiges Atmen · Wirkung: 9/10 · Erleichterung: Voll</div>
+            </div>
+
+            <!-- Entry 3: MDD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">FR · 03:48 · Stärke 9/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">Episode bei Major Depression - Schlafzimmer (allein, wach seit 1 Uhr)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Energie: 2/10 · Schlaf: 3 Std. · Selbstfürsorge erledigt: Nein · Rückzug: Ja</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Gefühle: Hoffnungslosigkeit, Leere, Scham · Körperlich: Müdigkeit, schwerer Körper</div>
+              <div style="font-size:13px;color:#f59e0b;">Keine Strategie versucht · Tiefe Tage in Folge: 4</div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Low-friction capture ───────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;">
+
+      <div class="fade-up">
+        <div class="label" style="margin-bottom:14px;">Für die schwersten Momente gemacht</div>
+        <h2 class="h2" style="margin-bottom:20px;">Surfacing gibt Klientinnen und Klienten ein klinisch fundiertes Werkzeug zum Festhalten, das funktioniert, auch wenn sie es gerade nicht tun.</h2>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:20px;">
+          Die meisten Tagebuch-Apps versagen zuerst bei denen, die sie am dringendsten brauchen. Anmeldeseiten und leere Textfelder sind Hürden mitten in der Panik oder im Shutdown. Der Grundsatz von Surfacing: Eine Episode muss sich in weniger als 30 Sekunden und fast ohne kognitiven Aufwand festhalten lassen.
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          Menschen mit ADHS vergessen, weil die exekutiven Funktionen unter Belastung zusammenbrechen, nicht weil es ihnen egal ist. Ein strukturierter Ablauf zum Antippen kostet weniger Mühe als eine Textnachricht und erfasst mehr als jedes offene Tagebuch.
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          Zu beantworten, was es ausgelöst hat, wie stark es ist und zu welcher Strategie man gegriffen hat, ist ein kleiner, strukturierter Akt der Selbstbeobachtung im Moment. Den Eintrag, der dabei entsteht, besprechen Sie in der Sitzung.
+        </p>
+        <div class="callout teal">
+          <h4>Die Daten, die Sie nicht bekommen, sind die aus den schlimmsten Momenten</h4>
+          <p>Übliche Tagebücher erfassen die Episoden, an die man später beim Schreiben noch denkt. Surfacing erfasst Episoden, während sie noch andauern. Genau diese Details gehen bis zur nächsten Sitzung meist verloren.</p>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Weniger als 30 Sekunden für eine Episode</h4>
+              <p>Antippen, Schieberegler und Schnellauswahl passend zur Erkrankung. Gemacht für schnelles Erfassen in Zuständen mit hohem Affekt.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Mühelos bei ADHS, Autismus und Schwierigkeiten mit exekutiven Funktionen</h4>
+              <p>Keine leere Seite, kein „Wo fange ich an?“. Jedes Feld ist eine konkrete, beantwortbare Frage und umgeht die exekutive Last des freien Schreibens.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><line x1="2" y1="2" x2="22" y2="22"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Komplett offline - Einträge überall und sofort</h4>
+              <p>Kein WLAN, kein Empfang, kein Konto. Episoden passieren im Auto oder um 23 Uhr auf einem Parkplatz, und Surfacing ist bei allen dabei.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Einmal entsperren zwischen Belastung und Daten</h4>
+              <p>Face ID oder Fingerabdruck öffnet die App sofort. Kein Login zwischen Belastung und Erfassen, sodass der Moment eingetragen wird, solange er noch real ist.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Mühelose, strukturierte Berichte - kein Schreiben von Hand</h4>
+              <p>Jede Episode wird automatisch Teil eines formatierten, filterbaren Berichts. Kein Erzählen für die Klientin oder den Klienten, kein Zusammenfassen für Sie.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Condition scenarios ─────────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Klinische Einsatzbeispiele</div>
+      <h2 class="h2">Einträge passend zur Erkrankung, von Haus aus</h2>
+      <p class="lead">Surfacing enthält evidenzinformierte Felder für über 30 Erkrankungen. Sie richten sich jeweils nach dem, was diagnostisch bedeutsam ist, statt nur allgemein die „Stimmung“ zu erfassen.</p>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px;justify-content:center;" class="fade-up">
+      <button class="filter-pill active" data-filter="all">Alle Erkrankungen</button>
+      <button class="filter-pill" data-filter="anxiety">Angst &amp; Trauma</button>
+      <button class="filter-pill" data-filter="mood">Affektive Störungen</button>
+      <button class="filter-pill" data-filter="neuro">Neuroentwicklung</button>
+      <button class="filter-pill" data-filter="ocd">Zwangsspektrum</button>
+      <button class="filter-pill" data-filter="other">Sonstiges</button>
+    </div>
+    <div class="grid-3 fade-up" style="gap:16px;" id="condition-grid">
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">PTBS</div>
+        <h4>Posttraumatische Belastung</h4>
+        <p>Erfasst den bekannten Auslöser (ja/nein), die Art des Flashbacks und Umstände. Hilft zu erkennen, ob sich Episoden um bestimmte Auslöser oder Zeiten häufen.</p>
+        <div style="margin-top:12px;"><span class="field-tag">known_trigger</span><span class="field-tag">flashback_type</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">GAS</div>
+        <h4>Generalisierte Angst</h4>
+        <p>Erfasst Sorgenthemen mit anpassbaren Kategorien, Vermeidungsverhalten und das Ergebnis der Strategie. Zeigt inhaltliche Muster im ängstlichen Denken.</p>
+        <div style="margin-top:12px;"><span class="field-tag">worry_topic</span><span class="field-tag">did_avoid</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Soziale Angst</div>
+        <h4>Soziale Angststörung</h4>
+        <p>Unterscheidet Erwartungsangst von reaktiver Angst, erfasst die Art der Situation und ob sie ganz gemieden wurde. Entscheidend für die Arbeit mit der Expositionshierarchie.</p>
+        <div style="margin-top:12px;"><span class="field-tag">anticipatory_reactive</span><span class="field-tag">situation_type</span><span class="field-tag">avoided_entirely</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Spezifische Phobie</div>
+        <h4>Spezifische Phobie</h4>
+        <p>Erfasst die Art der Phobie, ob eine Exposition stattfand und Vermeidungsverhalten. Unterstützt es, die Umsetzung von Expositionsübungen zwischen den Sitzungen zu verfolgen.</p>
+        <div style="margin-top:12px;"><span class="field-tag">phobia_type</span><span class="field-tag">exposure_occurred</span><span class="field-tag">avoided</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Panikstörung</div>
+        <h4>Panikstörung</h4>
+        <p>Erfasst die Dauer der Episode, ob die Situation verlassen wurde und die Art des Umfelds. Unterstützt das Erfassen interozeptiver wie situativer Exposition.</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_duration</span><span class="field-tag">left_situation</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Agoraphobie</div>
+        <h4>Agoraphobie</h4>
+        <p>Erfasst bestimmte gefürchtete Situationen (Verkehrsmittel, Menschenmengen, offene Plätze), Vermeidung und Sicherheitsverhalten. Unverzichtbar für die Planung gestufter Exposition.</p>
+        <div style="margin-top:12px;"><span class="field-tag">situation_type</span><span class="field-tag">avoided_entirely</span><span class="field-tag">safety_behavior</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">MDD</div>
+        <h4>Major Depression</h4>
+        <p>Erfasst das Energielevel (umgekehrte Skala: hoch = grün), Schlafstunden, erledigte Selbstfürsorge und sozialen Rückzug, die Verhaltensmerkmale depressiver Episoden.</p>
+        <div style="margin-top:12px;"><span class="field-tag">energy_level</span><span class="field-tag">sleep_hours</span><span class="field-tag">self_care</span><span class="field-tag">isolated</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">Bipolare Störung</div>
+        <h4>Bipolar I &amp; II</h4>
+        <p>Erfasst die Stimmungslage über das ganze Spektrum (depressiv → manisch), Energielevel, Gedankenrasen und impulsives Verhalten. Entscheidend, um Phasen zu verfolgen.</p>
+        <div style="margin-top:12px;"><span class="field-tag">mood_state</span><span class="field-tag">energy_level</span><span class="field-tag">racing_thoughts</span><span class="field-tag">impulsive_behavior</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">BPS</div>
+        <h4>Borderline-Persönlichkeit</h4>
+        <p>Erfasst den Auslöser-Typ (Verlassenheitsreiz, Ablehnung, Abwertung), ob nach dem Gefühl gehandelt wurde und das Ausmaß des Bedauerns. Ideal für die DBT-Kettenanalyse.</p>
+        <div style="margin-top:12px;"><span class="field-tag">trigger_type</span><span class="field-tag">acted_on_emotion</span><span class="field-tag">action_taken</span><span class="field-tag">regret_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">PMDS</div>
+        <h4>Prämenstruelle Dysphorie</h4>
+        <p>Erfasst die Zyklusphase, die Art des Symptoms (Reizbarkeit, Depression, Angst, Müdigkeit) und die Auswirkung auf den Alltag. Zeigt Muster der Lutealphase über Monate.</p>
+        <div style="margin-top:12px;"><span class="field-tag">cycle_phase</span><span class="field-tag">symptom_type</span><span class="field-tag">functioning_impact</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">ADHS</div>
+        <h4>ADHS</h4>
+        <p>Erfasst die Art der Episode (Hyperfokus, Shutdown, RSD, Impulsivität) und die Einnahme der Medikamente. Hilft, Muster an Tagen mit und ohne Medikamente zu erkennen.</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_type</span><span class="field-tag">medication_taken</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">Autismus-Spektrum</div>
+        <h4>Autismus-Spektrum-Störung</h4>
+        <p>Erfasst die Art der Episode (Meltdown oder Shutdown), den sensorischen Auslöser und die geschätzte Erholungszeit. Nützlich, um Belastbarkeit und Bedarf an Anpassungen zu verstehen.</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_type</span><span class="field-tag">sensory_trigger</span><span class="field-tag">recovery_time</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">RSD</div>
+        <h4>Ablehnungsempfindliche Dysphorie</h4>
+        <p>Erfasst die wahrgenommene Quelle des Auslösers, die Dauer der Episode und ob nach dem Gefühl gehandelt wurde. Hilft, RSD von der Reaktivität bei Borderline zu unterscheiden.</p>
+        <div style="margin-top:12px;"><span class="field-tag">trigger_source</span><span class="field-tag">episode_duration</span><span class="field-tag">acted_on_it</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">Trichotillomanie</div>
+        <h4>Trichotillomanie</h4>
+        <p>Erfasst, ob dem Drang nachgegeben wurde, die Dauer, die Körperstelle und den Grad der Bewusstheit (automatisch oder fokussiert). Unterstützt die Verlaufsbeobachtung bei HRT/ACT.</p>
+        <div style="margin-top:12px;"><span class="field-tag">acted_on_urge</span><span class="field-tag">duration</span><span class="field-tag">awareness_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">Dermatillomanie</div>
+        <h4>Dermatillomanie (Hautzupfen)</h4>
+        <p>Erfasst Drang, Dauer, Körperstelle, Bewusstheit und Auslöser (Spiegel, Stress, Langeweile). Ermöglicht die Analyse von Verhaltensmustern für ERP und HRT.</p>
+        <div style="margin-top:12px;"><span class="field-tag">acted_on_urge</span><span class="field-tag">trigger</span><span class="field-tag">awareness_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">KDS</div>
+        <h4>Körperdysmorphe Störung</h4>
+        <p>Erfasst die Art des Kontrollverhaltens (Spiegel, Foto, Vergleich), Vermeidungsverhalten und die Zeit, die mit Sorgen um das Aussehen verbracht wird. Zentrale Ansatzpunkte für ERP.</p>
+        <div style="margin-top:12px;"><span class="field-tag">checking_behavior</span><span class="field-tag">avoidance_behavior</span><span class="field-tag">appearance_time</span></div>
+      </div>
+
+      <div class="condition-card" data-category="other">
+        <div class="badge" style="margin-bottom:12px;background:rgba(224,85,85,0.1);color:var(--danger);border:1px solid rgba(224,85,85,0.25);">Chronische Schmerzen</div>
+        <h4>Chronische Schmerzen</h4>
+        <p>Erfasst Stunden mit erheblichen Schmerzen und die Auswirkung auf Alltagstätigkeiten. Unterstützt die Verzahnung mit der Schmerzpsychologie und die medizinische Mitbehandlung.</p>
+        <div style="margin-top:12px;"><span class="field-tag">duration</span><span class="field-tag">affected_function</span></div>
+      </div>
+
+      <div class="condition-card" data-category="other">
+        <div class="badge badge-teal" style="margin-bottom:12px;">+ Eigene</div>
+        <h4>Eigene Erkrankungen anlegen</h4>
+        <p>Erkrankung nicht dabei? Legen Sie eine eigene mit eigenen Feldtypen an: Bewertungen, Zahlenräder, Einfachauswahl, Mehrfachauswahl und Freitext. Ideal für seltenere Erscheinungsbilder.</p>
+        <div style="margin-top:12px;"><span class="field-tag">jeder Feldtyp</span><span class="field-tag">von Fachleuten gestaltet</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Patient Safety & Data Integrity ───────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Patientensicherheit &amp; Datenintegrität</div>
+      <h2 class="h2">Symptome, sicher übermittelt in Ihrer HIPAA-orientierten Umgebung</h2>
+      <p class="lead">Die Daten bleiben auf dem Gerät der Klientin oder des Klienten, bis sie geteilt werden. Dann kommen sie als passwortgeschützte, mit AES-256 verschlüsselte Datei an, die sich in Ihren vorhandenen sicheren Werkzeugen öffnet. Kein Dritter berührt sie. Kein Surfacing-Server empfängt sie.</p>
+    </div>
+
+    <div class="grid-3 fade-up" style="gap:24px;margin-bottom:40px;">
+      <div class="card" style="padding:28px;">
+        <div class="card-icon" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3B8EF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Bei jedem Schritt verschlüsselt</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Die Daten sind auf dem Gerät der Klientin oder des Klienten mit AES-256 verschlüsselt, in der Exportdatei verschlüsselt und werden nur lokal auf Ihrem Rechner entschlüsselt, wenn Sie das Passwort des Berichts eingeben. Sie laufen nie über einen Server.</p>
+      </div>
+      <div class="card" style="padding:28px;">
+        <div class="card-icon teal" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Passt in Ihren bestehenden HIPAA-Ablauf</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Öffnen Sie den Bericht in einem beliebigen Browser an Ihrem vorhandenen HIPAA-orientierten Arbeitsplatz. Er fügt sich in Ihre jetzige Einrichtung ein: keine neue Software, keine neue Compliance-Fläche, keine Ausnahmen zu beantragen.</p>
+      </div>
+      <div class="card" style="padding:28px;">
+        <div class="card-icon purple" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Durchsicht durch Fachleute, keine Speicherung</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Sie erhalten eine Datei direkt von Ihrer Klientin oder Ihrem Klienten, genau wie jedes Dokument, das in die Sitzung mitgebracht wird. Sie ist PHI, die Sie nach Ihren bestehenden HIPAA-Pflichten behandeln, aber sie gelangt in kein neues System: Wenn Sie sie nach der Durchsicht nicht speichern, wird sie Ihren Unterlagen nicht hinzugefügt. Klären Sie Aufbewahrungspflichten in Ihrem Rechtsraum immer mit Ihrer für den Datenschutz zuständigen Stelle.</p>
+      </div>
+    </div>
+
+    <div class="fade-up" style="max-width:820px;margin:0 auto;background:rgba(245,158,11,0.08);border:1.5px solid rgba(245,158,11,0.35);border-radius:var(--radius);padding:24px 28px;">
+      <p style="color:#f59e0b;font-size:13px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;margin:0 0 12px;">⚠️ So nutzen Sie es verantwortungsvoll</p>
+      <ul style="color:var(--text2);font-size:14px;line-height:1.8;margin:0;padding-left:20px;">
+        <li><strong style="color:var(--text);">Es ergänzt validierte Instrumente,</strong> es ersetzt sie nicht. Surfacing fügt Ihrem PHQ-9, GAD-7, PCL-5 und klinischen Urteil ökologische Daten aus dem Moment hinzu. Es ist keine normierte Bewertungsskala.</li>
+        <li><strong style="color:var(--text);">Es ist zur Durchsicht in der Sitzung gedacht, nicht zur Überwachung in Echtzeit oder zur Krisenhilfe.</strong> Sie sehen die Daten, wenn Ihre Klientin oder Ihr Klient sie mitbringt. Wer sich in einer Krise befindet, sollte die 988 (USA) oder den Notruf kontaktieren, statt einen Eintrag zu machen.</li>
+        <li><strong style="color:var(--text);">Es ist eine Selbstauskunft.</strong> Die eingetragenen Daten spiegeln die Wahrnehmung der betroffenen Person wider. Klinische Entscheidungen sollten nie allein auf App-Daten beruhen. Surfacing ist kein Medizinprodukt und stellt keine Diagnose- oder Behandlungsaussagen auf.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ────────────────────────────────────────────────────────────────── -->
+<section id="contact" style="background:var(--surface);border-top:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Partner werden</div>
+      <h2 class="h2">Surfacing in Ihre Praxis einbinden</h2>
+      <p class="lead">Wir arbeiten mit Einzelpraxen, Gemeinschaftspraxen und ambulanten Programmen. Schreiben Sie uns, um über Ihre Situation zu sprechen.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Lieber per E-Mail? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+    </div>
+    <div style="max-width:600px;margin:0 auto;" class="fade-up">
+      <div id="form-success" class="form-success">✓ Nachricht erhalten! Wir melden uns innerhalb von 48 Stunden.</div>
+      <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+        <div class="form-row">
+          <div class="form-group"><label>Vorname</label><input type="text" name="first_name" placeholder="Dr. Erika" required></div>
+          <div class="form-group"><label>Nachname</label><input type="text" name="last_name" placeholder="Mustermann" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>E-Mail</label><input type="email" name="email" placeholder="erika@example.com" required></div>
+          <div class="form-group"><label>Praxis / Organisation</label><input type="text" name="organization" placeholder="Praxis Mustermann"></div>
+        </div>
+        <div class="form-group">
+          <label>Klinischer Schwerpunkt</label>
+          <select name="specialty">
+            <option value="">Fachgebiet auswählen</option>
+            <option>Trauma &amp; PTBS</option><option>Angststörungen</option>
+            <option>Affektive Störungen</option><option>DBT-Programm</option>
+            <option>Essstörungen</option><option>Substanzgebrauch</option>
+            <option>Neuroentwicklung</option><option>Allgemein ambulant</option>
+            <option>Sonstiges</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Wie können wir helfen?</label><textarea name="message" placeholder="Erzählen Sie uns von Ihrer Praxis und wie Sie Surfacing nutzen möchten…" required></textarea></div>
+        <input type="hidden" name="role" value="clinician">
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">An das Klinik-Team senden</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/de/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a><p>Ein privater Tracker für psychische Symptome und Episoden, der offline funktioniert. Alle Daten bleiben auf dem Gerät.</p><div class="footer-social" aria-label="Surfacing in sozialen Medien"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing auf Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing auf X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing auf Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div></div>
+      <div class="footer-col"><h5>App</h5><ul><li><a href="/de/patients.html">Für Betroffene</a></li><li><a href="/de/clinicians.html">Für Fachleute</a></li><li><a href="/research.html">Für Forschung</a></li>
+          <li><a href="/feelings.html">Gefühle</a></li>
+          <li><a href="/mcp.html">Für KI-Assistenten</a></li></ul></div>
+      <div class="footer-col"><h5>Compliance</h5><ul><li><a href="/hipaa.html">HIPAA-Überblick</a></li><li><a href="/hipaa.html#architecture">Architektur</a></li><li><a href="/hipaa.html#faq">FAQ</a></li></ul></div>
+      <div class="footer-col"><h5>Kontakt</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/#contact">Allgemeine Anfrage</a></li><li><a href="/de/clinicians.html#contact">Klinische Partner</a></li><li><a href="/research.html#contact">Forschungskooperation</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Jetzt verfügbar bei</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Laden im</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Jetzt bei</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Surfacing. Alle Rechte vorbehalten.</span><span>Datenschutz von Grund auf · Keine Datenerfassung · Niemals.</span></div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=2" defer></script>
+<script src="/js/main.js?v=7" defer></script>
+</body>
+</html>

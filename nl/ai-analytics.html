@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI-analyse van patronen in mentale gezondheid - Surfacing</title>
+<meta name="description" content="Exporteer je Surfacing-gegevens als JSON en vraag ChatGPT, Claude of Gemini om patronen te tonen. Jouw gegevens, jouw prompt, jouw apparaat. Niets wordt automatisch verstuurd.">
+<link rel="canonical" href="https://surfacingapp.com/nl/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/nl/ai-analytics.html">
+<meta property="og:title" content="AI-analyse van patronen in mentale gezondheid - Surfacing AI-analyse">
+<meta property="og:description" content="Upload je JSON-export naar ChatGPT, Claude of Gemini en krijg inzichten in gewone taal die je grafieken niet laten zien. Optioneel, in handen van de patiënt.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI-inzichten in mentale gezondheid - Surfacing">
+<meta name="twitter:description" content="Vraag ChatGPT of Claude om je gegevens over mentale gezondheid in gewone taal uit te leggen. Patronen die je grafieken nooit laten zien.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/nl/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/nl/patients.html">Patiënten</a></li>
+      <li><a href="/nl/clinicians.html">Behandelaars</a></li>
+      <li><a href="/research.html">Onderzoek</a></li>
+      <li><a href="/nl/reporting.html">Rapporten</a></li>
+      <li><a href="/nl/ai-analytics.html" class="active">AI-analyse</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Gevoelens</a></li>
+      <li><a href="/nl/download.html">Download</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Steun de maker</span><span class="ns-short">Steun</span></button>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/nl/">Home</a><a href="/nl/patients.html">Patiënten</a><a href="/nl/clinicians.html">Behandelaars</a> <a href="/research.html">Onderzoek</a><a href="/nl/reporting.html">Rapporten</a><a href="/nl/ai-analytics.html">AI-analyse</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Gevoelens</a><a href="/nl/download.html">Download</a><a href="#contact">Contact</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 AI-analyse</span>
+    <h1 class="h1">Je gegevens zijn cijfers. <br>AI maakt er een verhaal van.</h1>
+    <p class="lead" style="margin-top:16px;">Deel je je persoonlijke gegevens over mentale gezondheid gerust met een AI-assistent om inzicht te krijgen, dan kun je ervoor kiezen je JSON te exporteren en een AI-assistent te vragen je episodes, beoordelingen en vaardigheidsscores in gewone taal om te zetten: patronen, verbanden en observaties die grafieken en cijfers alleen nooit naar boven halen.</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>Dit is GEEN op HIPAA afgestemde gegevensoverdracht.</strong> Gezondheidsgegevens uploaden naar een AI-dienst van derden valt buiten het HIPAA-kader. Deze functie is volledig optioneel en in handen van de patiënt. Surfacing stuurt je gegevens nergens heen; jij bepaalt of en wanneer je de functie gebruikt.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>Exporteer je JSON</h4>
+          <p>Tik in de Surfacing-app op Exporteren → kies JSON. Een tekstbestand met al je notities wordt op je apparaat gezet.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>Upload naar een AI</h4>
+          <p>Open ChatGPT, Claude of Gemini. Voeg het JSON-bestand toe of plak de inhoud en stel je vraag in gewone taal.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>Lees het verhaal</h4>
+          <p>De AI vertaalt je cijfers naar patronen, samenvattingen in gewone taal en observaties die een tabel gewoon niet kan laten zien.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Geschikte hulpmiddelen</div>
+      <h2 class="h2">Werkt met elke grote AI-assistent</h2>
+      <p class="lead">Upload de JSON als bijlage of plak de inhoud direct. Er is niets speciaals voor nodig.</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>Voeg JSON toe als bestand: uitstekend in gegevensanalyse en verhalende tekst. Gebruik de data-analistmodus voor grafieken.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>Plak JSON direct of upload het als bestand. Sterk in het herkennen van genuanceerde patronen en in invoelende, heldere samenvattingen.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>Upload JSON als bijlage. Goed in het analyseren van tijdpatronen over grote aantallen notities.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>Plakken of toevoegen. Werkt goed voor gestructureerde samenvattingen die je direct in een document of sessienotities zet.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Voorbeeldgesprekken</div>
+      <h2 class="h2">Wat AI kan zien en je grafieken niet</h2>
+      <p class="lead">Dit zijn echte voorbeelden van het soort inzicht dat AI uit JSON-gegevens van Surfacing haalt. De patronen hieronder zijn precies wat een tabel met cijfers onzichtbaar maakt.</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">GAS - 6 weken gegevens</div>
+        <div style="font-size:13px;color:var(--text3);">42 notities · worry_topic, intensity, vaardigheden</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Jij</div>
+          Hier zijn mijn gegevens uit de Surfacing-app van de afgelopen 6 weken. Welke patronen zie je in mijn angstepisodes? Wat moet ik mijn therapeut vertellen?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Antwoord van AI</div>
+          <p>Als ik naar je gegevens kijk, is je angst niet willekeurig: die is <span class="highlight-warn">sterk verbonden met de zondagavond en de overgang naar de werkweek.</span> Van je 42 vastgelegde episodes waren er 28 op doordeweekse dagen, en <span class="highlight-warn">9 van je 12 notities met de hoogste intensiteit (score 8 of hoger) waren op zondag tussen 16 en 20 uur.</span> Op zaterdagochtend is je gemiddelde intensiteit het laagst (3,1), zelfs als je de nacht ervoor slecht sliep.</p>
+          <br>
+          <p>Je piekeronderwerpen vertellen een consistent verhaal: <span class="highlight-phrase">"werkprestaties"</span> kwam voor in 67% van je notities met hoge intensiteit, en <span class="highlight-phrase">"geld"</span> hoopte zich juist op in de laatste week van elke maand. Het samen voorkomen valt op: in je ergste notities komen beide onderwerpen vaak in dezelfde sessie voor.</p>
+          <br>
+          <p>Wat vaardigheden betreft: <span class="highlight-insight">vertraagde ademhaling is duidelijk je sterkste hulpmiddel (gemiddeld effect 8,1, 11 keer gebruikt).</span> Maar er zit een patroon in de timing: het werkt aanzienlijk beter als je het binnen 10 minuten na het begin van een episode vastlegt. Drie van je vier laagste effectscores kwamen uit notities waarin je aangaf dat de episode al 30+ minuten bezig was. <span class="highlight-insight">Er vroeger bij zijn lijkt voor jou veel uit te maken.</span></p>
+          <br>
+          <p>Een patroon dat geen enkele grafiek ooit zou aanwijzen: <span class="highlight-insight">op 5 van de 6 dagen waarop je betekenisvol contact met goede vrienden of familie vastlegde, was je gemiddelde intensiteit per episode die dag 3,6, tegenover 7,1 op vergelijkbare dagen alleen of met collega's.</span> Drie van je zaterdagnotities met de laagste intensiteit noemden allemaal tijd met mensen die je kalmerend of aardend noemde. Je gegevens vertellen je misschien stilletjes dat bepaalde relaties niet alleen fijn zijn: ze lijken je zenuwstelsel meetbaar te reguleren, op een manier die in de cijfers alleen onzichtbaar blijft.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Dit is het soort inzicht dat in een staafdiagram onzichtbaar is: het zit in de samenhang tussen sociale context, tijdstip en intensiteit over tientallen notities. Er was AI voor nodig, die alle drie de velden met elkaar vergeleek, om het naar boven te halen.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">Borderline - DBT-vaardigheden bijhouden</div>
+        <div style="font-size:13px;color:var(--text3);">31 notities · vaardigheden, soorten triggers, mate van spijt</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Jij</div>
+          Ik houd mijn DBT-vaardigheden al twee maanden bij met Surfacing. Wat werkt er echt voor mij en wat niet? Ik heb het gevoel dat niets werkt, maar de gegevens vertellen misschien een ander verhaal.
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Antwoord van AI</div>
+          <p>Je gegevens over vaardigheden vertellen een genuanceerder verhaal dan "niets werkt", en het is de moeite waard om goed naar de context te kijken, niet alleen naar de gemiddelden.</p>
+          <br>
+          <p><span class="highlight-insight">TIPP scoort 100% "enige verlichting" bij alle 3 keren</span>, en alle drie waren episodes met hoge intensiteit (score 8 of hoger) die 's avonds zijn vastgelegd. Het is je minst gebruikte vaardigheid, maar misschien past die juist bij je momenten van sterkste ontregeling.</p>
+          <br>
+          <p>Vertraagde ademhaling, je meest gebruikte vaardigheid (11 keer), toont <span class="highlight-warn">de grootste spreiding van alle vaardigheden in je gegevens:</span> een effect van 9 in de ochtend of rond het middaguur, dalend naar gemiddeld 5 na 19 uur. De late avondnotities waarin het tegenviel hebben iets gemeen: <span class="highlight-warn">in 8 van die 11 notities stond "verlatingssignaal" als soort trigger.</span> Dat is lichamelijk en emotioneel een andere toestand dan algemene stress, en ademtechnieken werken misschien minder goed als die ontregeling al op gang is.</p>
+          <br>
+          <p>De notities waarin je naar een emotie handelde (7 van 31) zijn ook het bekijken waard. Zes van die zeven lieten 20 tot 40 minuten later veel spijt zien. Maar bij die ene zonder, een notitie op dinsdagavond, gebruikte je radicale acceptatie en gaf je het effect een 7/10. <span class="highlight-insight">Kleine steekproef, maar dat is de enige notitie waarin je naar de emotie handelde zonder veel spijt achteraf.</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Iets om met je DBT-therapeut te verkennen: TIPP bij sterke ontregeling laat op de avond, en beter kijken naar wat episodes met een verlatingssignaal anders maakt dan andere triggers.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">PTSS + chronische pijn - samen bijgehouden</div>
+        <div style="font-size:13px;color:var(--text3);">58 notities over 2 aandoeningen · 9 weken</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Jij</div>
+          Ik houd zowel mijn PTSS-episodes als de opvlammingen van mijn chronische pijn bij in Surfacing. Is er in mijn gegevens een verband tussen die twee?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Antwoord van AI</div>
+          <p>Ja, en een duidelijk verband. <span class="highlight-warn">In 7 van de 9 weken waarin je gegevens vastlegde, kwamen je PTSS-episodes met de hoogste intensiteit binnen 48 uur na een opvlamming van chronische pijn met score 7 of hoger.</span> Het lijkt beide kanten op te gaan: pijnopvlammingen lijken vooraf te gaan aan PTSS-pieken, maar drie van je pijnnotities met de hoogste intensiteit volgden ook binnen 24 uur op een PTSS-episode met hoge intensiteit.</p>
+          <br>
+          <p>Concreet: je ergste pijnopvlammingen (score 8 tot 10) hebben een gemiddelde intensiteit van 4,1 op dagen zonder vastgelegde PTSS-activiteit. Op dagen binnen 24 uur na een PTSS-episode springt dat gemiddelde naar <span class="highlight-warn">7,8.</span> Dat is geen willekeurige schommeling, dat is een consistent patroon in twee richtingen over al je gegevens.</p>
+          <br>
+          <p>Er loopt ook een lijn via slaap: <span class="highlight-phrase">elke keer dat je minder dan 4 uur slaap vastlegde, volgde binnen 36 uur minstens één notitie bij beide aandoeningen.</span> Slecht slapen lijkt de gemeenschappelijke factor die steeds voorafgaat aan dagen met hoge intensiteit bij meerdere aandoeningen.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Dit is precies het soort patroon tussen aandoeningen dat onzichtbaar is als je klachten apart bijhoudt. Overweeg dit te delen met zowel je therapeut als je pijnspecialist; het kan veranderen hoe ze je zorg op elkaar afstemmen.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>Deze antwoorden zijn ter illustratie.</strong> Voor deze voorbeelden zijn voorbeeldgegevens gebruikt. Jouw antwoorden van AI weerspiegelen je eigen vastgelegde gegevens. Uitkomsten van AI zijn geen klinische beoordelingen en mogen niet worden gebruikt voor medische beslissingen of beslissingen over behandeling. Bespreek patronen altijd met een bevoegde professional.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Ideeën voor prompts</div>
+      <h2 class="h2">Wat je echt kunt vragen</h2>
+      <p class="lead">Kopieer deze prompts direct naar een AI-assistent nadat je je JSON-bestand hebt geüpload.</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">Sessie voorbereiden</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Schrijf een samenvatting van 3 alinea's in gewone taal van mijn gegevens over mentale gezondheid van de afgelopen 4 weken: welke patronen ontstaan er, welke vaardigheden werken en wat lijkt mijn ergste episodes aan te jagen."</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">Patronen vinden</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Zijn er patronen in mijn ergste episodes die ik misschien over het hoofd zie? Kijk naar tijdstip, dag van de week, soort trigger en wat ik vooraf deed."</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">Vaardigheden analyseren</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Welke copingvaardigheden werken volgens mijn gegevens het best voor mij? Wanneer werken ze, en wanneer niet? Wat zou ik vaker moeten gebruiken?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">Voortgang in de tijd</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Vergelijk mijn eerste 3 weken gegevens met mijn laatste 3 weken. Gaat het beter, slechter of gelijk? Wat verandert er?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">Triggers in kaart brengen</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Wat zijn mijn 5 belangrijkste triggers op basis van hoe vaak ze voorkomen en de intensiteit van de episodes? Zijn er bij die ik kan vermijden of veranderen?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">Successen en sterke punten</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Als je naar mijn gegevens kijkt, wat gaat er goed? Wat hebben mijn goede dagen gemeen? Wat zou ik vaker moeten doen?"</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Belangrijke mededelingen</div>
+      <h2 class="h2">Wat je moet weten voordat je dit gebruikt</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>NIET op HIPAA afgestemd.</strong> Gegevens over mentale gezondheid uploaden naar ChatGPT, Claude, Gemini of een andere AI-dienst van derden is geen op HIPAA afgestemde gegevensoverdracht. Deze diensten werken onder hun eigen privacybeleid en servicevoorwaarden, niet onder een Business Associate Agreement. Gebruik deze functie niet als je gegevens informatie over andere mensen bevatten, of als je een covered entity bent die patiëntgegevens deelt.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>Geen klinische beoordeling.</strong> Een AI-analyse van je Surfacing-gegevens is geen diagnose, geen risicotaxatie en geen klinisch advies. AI-modellen kunnen patronen in gegevens herkennen, maar kunnen klinische context, suïcidaliteit, decompensatie of het volledige beeld van je mentale gezondheid niet beoordelen. Deel samenvattingen van AI met je behandelaar; ga niet op die samenvattingen alleen af.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>Surfacing komt niet aan je AI-gegevens.</strong> De JSON-export is een bestand op je apparaat. Surfacing heeft geen betrokkenheid bij, zicht op of toegang tot gegevens die je naar een AI van derden uploadt. Wat je met een AI-dienst deelt, valt volledig onder de voorwaarden van die dienst; lees die voordat je gezondheidsinformatie uploadt.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>Volledig jouw keuze.</strong> Deze functie is optioneel. Veel gebruikers hebben veel aan samenvattingen van AI voor hun eigen begrip en om sessies voor te bereiden. Veel anderen houden hun gegevens liever helemaal privé. Beide zijn prima. Het klinische HTML-rapport blijft de privacyveilige, op HIPAA afgestemde weg om met je behandelaar te delen. Zie <a href="/nl/reporting.html">hoe rapporteren werkt</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Neem contact op</div>
+      <h2 class="h2" style="margin-bottom:16px;">Vragen over Surfacing?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing staat in de App Store en op Google Play. Heb je een vraag? Stuur ons een berichtje.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Liever mailen? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Bedankt! We nemen contact op.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Voornaam</label>
+              <input type="text" id="fname" name="first_name" placeholder="Anna" required>
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="anna@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">Vragen over de AI-exportfunctie?</label>
+            <textarea id="message" name="message" placeholder="Optioneel…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Bericht versturen</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/nl/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Een privé-app, offline in opzet, om psychische klachten en episodes bij te houden. Alle gegevens blijven op het apparaat.</p><div class="footer-social" aria-label="Surfacing op sociale media"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing op Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing op X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing op Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>App</h5><ul><li><a href="/nl/patients.html">Voor patiënten</a></li><li><a href="/nl/clinicians.html">Voor behandelaars</a></li><li><a href="/research.html">Voor onderzoek</a></li>
+          <li><a href="/feelings.html">Gevoelens</a></li>
+          <li><a href="/mcp.html">Voor AI-assistenten</a></li></ul></div>
+      <div class="footer-col"><h5>Analyse</h5><ul><li><a href="/nl/reporting.html">Klinische rapporten</a></li><li><a href="/nl/ai-analytics.html">AI-analyse</a></li><li><a href="/hipaa.html">HIPAA-overzicht</a></li></ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/#contact">Algemene vraag</a></li><li><a href="/nl/clinicians.html#contact">Klinische partners</a></li><li><a href="/research.html#contact">Onderzoek samen</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Nu beschikbaar op</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Download in de</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Ontdek het op</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Alle rechten voorbehouden.</span> <span>Surfacing is geen medisch hulpmiddel · Geen vervanging voor professionele zorg</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=2" defer></script>
+<script src="/js/main.js?v=7" defer></script>
+</body>
+</html>

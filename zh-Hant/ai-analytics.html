@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 心理健康模式分析 - Surfacing</title>
+<meta name="description" content="把 Surfacing 資料匯出為 JSON，請 ChatGPT、Claude 或 Gemini 找出模式。你的資料、你的提示詞、你的裝置。不會自動傳送任何東西。">
+<link rel="canonical" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<meta property="og:title" content="AI 心理健康模式分析 - Surfacing AI 分析">
+<meta property="og:description" content="把 JSON 匯出檔上傳到 ChatGPT、Claude 或 Gemini，取得圖表無法呈現的白話洞察。選用功能，由患者掌控。">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI 心理健康洞察 - Surfacing">
+<meta name="twitter:description" content="請 ChatGPT 或 Claude 用白話解讀你的心理健康資料。你的圖表永遠不會顯示的模式。">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/zh-Hant/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/zh-Hant/patients.html">患者</a></li>
+      <li><a href="/zh-Hant/clinicians.html">醫療人員</a></li>
+      <li><a href="/research.html">研究</a></li>
+      <li><a href="/zh-Hant/reporting.html">報告</a></li>
+      <li><a href="/zh-Hant/ai-analytics.html" class="active">AI 分析</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">感受清單</a></li>
+      <li><a href="/zh-Hant/download.html">下載</a></li>
+      <li><a href="#contact" class="nav-cta">聯絡我們</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">支持開發者</span><span class="ns-short">支持</span></button>
+    <button class="hamburger" aria-label="選單"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/zh-Hant/">首頁</a><a href="/zh-Hant/patients.html">患者</a><a href="/zh-Hant/clinicians.html">醫療人員</a> <a href="/research.html">研究</a><a href="/zh-Hant/reporting.html">報告</a><a href="/zh-Hant/ai-analytics.html">AI 分析</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">感受清單</a><a href="/zh-Hant/download.html">下載</a><a href="#contact">聯絡我們</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 AI 分析</span>
+    <h1 class="h1">你的資料是數字。<br>AI 把它變成故事。</h1>
+    <p class="lead" style="margin-top:16px;">如果你願意為了獲得洞察而與 AI 助理分享個人心理健康資料，可以選擇匯出 JSON，請任何 AI 助理把你的發作、評分和技巧分數轉成白話：模式、關聯，以及光靠圖表和數字永遠不會浮現的觀察。</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>這不是依循 HIPAA 原則的資料傳輸。</strong>把健康資料上傳到任何第三方 AI 服務，都不在 HIPAA 框架之內。這項功能完全選用，由患者掌控。Surfacing 不會把你的資料傳送到任何地方，是否使用、何時使用，由你決定。</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>匯出你的 JSON</h4>
+          <p>在 Surfacing 應用程式中，點選「匯出」→ 選擇 JSON。包含所有紀錄的純文字檔就會下載到你的裝置。</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>上傳到任何 AI</h4>
+          <p>開啟 ChatGPT、Claude 或 Gemini。附加 JSON 檔案或貼上內容，然後用白話提問。</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>閱讀敘事</h4>
+          <p>AI 會把你的數字轉成模式、白話摘要，以及表格呈現不出來的觀察。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">相容的工具</div>
+      <h2 class="h2">適用於任何主要 AI 助理</h2>
+      <p class="lead">將 JSON 以附件上傳，或直接貼上內容。不需特別設定。</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>以檔案附加 JSON，擅長資料分析與敘事產生。需要圖表時可使用資料分析模式。</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude（Anthropic）</h4><p>直接貼上 JSON 或以檔案上傳。擅長細膩的模式辨識，以及有同理心、清楚的摘要。</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini（Google）</h4><p>以附件上傳 JSON。擅長分析大量紀錄中的時間模式。</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>貼上或附加皆可。適合製作結構化摘要，可直接放進文件或會談筆記。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">對話範例</div>
+      <h2 class="h2">AI 看得到、圖表看不到的事</h2>
+      <p class="lead">以下是 AI 從 Surfacing JSON 資料產生的那類洞察的真實例子。這些模式正是數字表格看不出來的。</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">GAD - 6 週的資料</div>
+        <div style="font-size:13px;color:var(--text3);">42 筆紀錄 · worry_topic、強度、技巧紀錄</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">你</div>
+          這是我過去 6 週的 Surfacing 應用程式資料。你在我的焦慮發作中看到哪些模式？我應該告訴治療師什麼？
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI 回應</div>
+          <p>從你的資料來看，你的焦慮並不是隨機的，而是<span class="highlight-warn">與星期日傍晚和進入工作週的過渡期密切相關。</span>在你記錄的 42 次發作中，28 次發生在平日，而且<span class="highlight-warn">強度最高的 12 筆紀錄（評分 8 以上）中，有 9 筆發生在星期日下午 4 點到 8 點之間。</span>你的星期六早上平均強度最低（3.1），即使前一晚睡得不好也是如此。</p>
+          <br>
+          <p>你擔憂的主題透露出一致的故事：<span class="highlight-phrase">「工作表現」</span>出現在 67% 的高強度紀錄中，而<span class="highlight-phrase">「財務」</span>則特別集中在每個月的最後一週。值得注意的是兩者同時出現：你最糟的紀錄往往在同一次中結合了這兩個主題。</p>
+          <br>
+          <p>在技巧方面，<span class="highlight-insight">調節呼吸顯然是你最強的工具（平均成效 8.1，使用 11 次）。</span>但有一個時機上的模式：在發作開始後 10 分鐘內記錄時，它的效果明顯更好。成效分數最低的四次中，有三次來自你註明發作已持續 30+ 分鐘的紀錄。<span class="highlight-insight">對你來說，及早察覺似乎相當重要。</span></p>
+          <br>
+          <p>有一個模式是任何圖表都不會標示的：<span class="highlight-insight">在你記錄與親友有意義社交互動的 6 天中，有 5 天當日的平均發作強度為 3.6；相較之下，獨自一人或與同事在一起的類似日子為 7.1。</span>你強度最低的星期六紀錄中，有三筆都提到和你形容為讓人平靜或安定的人相處。你的資料可能正悄悄告訴你，某些關係不只是令人愉快，它們似乎對你的神經系統有可衡量的調節作用，而這光看數字是看不出來的。</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>這種洞察在長條圖中是看不到的，它存在於數十筆紀錄中社交情境、一天中的時段和強度之間的關係裡。要由 AI 交叉比對這三個欄位，才能讓它浮現。</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">BPD - DBT 技巧追蹤</div>
+        <div style="font-size:13px;color:var(--text3);">31 筆紀錄 · 技巧紀錄、誘發因素類型、後悔程度</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">你</div>
+          我用 Surfacing 追蹤 DBT 技巧兩個月了。哪些對我真的有效，哪些沒有？我覺得什麼都沒用，但資料也許會說出不同的故事。
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI 回應</div>
+          <p>你的技巧資料說出的故事比「什麼都沒用」更細膩，值得仔細看看情境，而不只是平均值。</p>
+          <br>
+          <p><span class="highlight-insight">TIPP 在全部 3 次使用中，「有些緩解」的比率是 100%</span>，而且三次都是在傍晚記錄的高強度發作（評分 8 以上）。這是你最少使用的技巧，但可能特別適合你最調節不過來的時刻。</p>
+          <br>
+          <p>調節呼吸是你最常用的技巧（11 次），也呈現<span class="highlight-warn">你資料中所有技巧裡最大的變異：</span>在早上或中午使用時成效為 9，晚上 7 點後平均降到 5。表現不佳的深夜紀錄有一個共同點：<span class="highlight-warn">這 11 筆紀錄中有 8 筆將「被拋下的線索」記為誘發因素類型。</span>那在生理和情緒上都是與一般壓力不同的狀態，一旦失調已經啟動，呼吸技巧可能就沒那麼有效。</p>
+          <br>
+          <p>你依情緒行動的紀錄（31 筆中的 7 筆）也值得一看。七筆中有六筆在 20 到 40 分鐘後記錄了高度後悔。但沒有後悔的那一筆，是星期二傍晚的紀錄，使用了全然接納，成效評為 7/10。<span class="highlight-insight">樣本很小，但那是唯一一筆依情緒行動而事後沒有高度後悔的紀錄。</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>可以和你的 DBT 治療師探討：在深夜高度失調的狀態使用 TIPP，並仔細看看被拋下線索的發作與其他誘發因素有何不同。</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">PTSD + 慢性疼痛 - 共病追蹤</div>
+        <div style="font-size:13px;color:var(--text3);">2 種健康狀況共 58 筆紀錄 · 9 週</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">你</div>
+          我在 Surfacing 中同時追蹤 PTSD 發作和慢性疼痛的加劇。我的資料中，兩者之間有任何關聯嗎？
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI 回應</div>
+          <p>有，而且很清楚。<span class="highlight-warn">在你記錄資料的 9 週中，有 7 週強度最高的 PTSD 發作，是在評分 7 以上的慢性疼痛加劇後 48 小時內發生的。</span>方向似乎是雙向的：疼痛加劇似乎先於 PTSD 高峰，但強度最高的疼痛紀錄中，也有三筆在高強度 PTSD 發作後 24 小時內出現。</p>
+          <br>
+          <p>具體來說：你最嚴重的疼痛加劇（8 到 10 分範圍），在沒有記錄 PTSD 活動的日子，平均強度為 4.1。在 PTSD 發作後 24 小時內的日子，平均則躍升到 <span class="highlight-warn">7.8。</span>這不是隨機變異，而是貫穿你整份資料的一致雙向模式。</p>
+          <br>
+          <p>還有一條睡眠的線索：<span class="highlight-phrase">每一次你記錄睡眠少於 4 小時之後，36 小時內兩種健康狀況都至少各有一筆紀錄。</span>睡眠不佳似乎是共同的上游因素，總是先於多種狀況的高強度日子。</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>這正是在各自獨立的症狀追蹤工具中看不到的跨狀況模式。可以考慮把它分享給你的治療師和疼痛專科醫師，這可能會改變他們協調照護的方式。</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>這些回應僅為示範。</strong>這些例子是用範例資料產生的。你的 AI 回應會反映你實際記錄的資料。AI 的輸出不是臨床評估，不應用於醫療或治療決策。請務必與持照專業人員討論這些模式。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">提示詞點子</div>
+      <h2 class="h2">實際可以問什麼</h2>
+      <p class="lead">上傳 JSON 檔案後，把這些提示詞直接複製到任何 AI 助理。</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">會談準備</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">「請用白話為我過去 4 週的心理健康資料寫一份 3 段的摘要：正在出現哪些模式、哪些技巧有效，以及似乎是什麼造成我最糟的發作。」</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">找出模式</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">「我最糟的發作中，有沒有我可能忽略的模式？請看一天中的時段、星期幾、誘發因素類型，以及我在那之前在做什麼。」</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">技巧分析</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">「根據我的資料，哪些因應技巧對我最有效？什麼時候有效，什麼時候無效？我應該多用哪些？」</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">長期進展</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">「比較我前 3 週和最近 3 週的資料。我是變好、變差，還是維持不變？有什麼在改變？」</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">誘發因素對照</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">「依頻率和發作強度，我的前 5 大誘發因素是什麼？其中有哪些可以避免或調整？」</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">收穫與優勢</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">「從我的資料來看，哪些事進展順利？我的好日子有什麼共同點？我應該多做什麼？」</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">重要聲明</div>
+      <h2 class="h2">使用前你應該知道的事</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>並非依循 HIPAA 原則。</strong>把心理健康資料上傳到 ChatGPT、Claude、Gemini 或任何其他第三方 AI 服務，都不是依循 HIPAA 原則的資料傳輸。這些服務依照自己的隱私權政策和服務條款運作，而不是業務夥伴協議（Business Associate Agreement）。如果你的資料包含他人的資訊，或你是分享患者資料的受規範實體，請勿使用此功能。</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>不是臨床評估。</strong>AI 對你的 Surfacing 資料所做的分析，不是診斷、風險評估或臨床建議。AI 模型可以辨識資料中的模式，但無法評估臨床脈絡、自殺風險、病情惡化，或你心理健康的全貌。請把 AI 摘要分享給你的醫療人員，不要單憑它採取行動。</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>Surfacing 不會碰你的 AI 資料。</strong>JSON 匯出檔是你裝置上的一個檔案。你上傳到第三方 AI 的任何資料，Surfacing 都不參與、看不到，也無法存取。你與 AI 服務分享的內容完全受該服務的條款約束，上傳健康資訊前請先閱讀。</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>完全由你選擇。</strong>這項功能是選用的。許多使用者覺得 AI 產生的摘要對了解自己和準備會談很有價值。也有許多人寧可讓資料完全保持私密。兩者都合理。臨床 HTML 報告仍是與醫療人員分享時，保護隱私且依循 HIPAA 原則的途徑。請見<a href="/zh-Hant/reporting.html">報告如何運作</a>。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">與我們聯絡</div>
+      <h2 class="h2" style="margin-bottom:16px;">對 Surfacing 有疑問嗎？</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing 已在 App Store 和 Google Play 上架。有問題嗎？歡迎寫信給我們。</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">想用電子郵件？<a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ 謝謝！我們會與你聯絡。</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">名字</label>
+              <input type="text" id="fname" name="first_name" placeholder="美玲" required>
+            </div>
+            <div class="form-group">
+              <label for="email">電子郵件</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">對 AI 匯出功能有疑問嗎？</label>
+            <textarea id="message" name="message" placeholder="選填⋯⋯" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">傳送訊息</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/zh-Hant/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>私密、離線優先的心理健康症狀與發作追蹤工具。所有資料都留在裝置上。</p><div class="footer-social" aria-label="Surfacing 社群媒體"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing 的 Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing 的 X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing 的 Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>應用程式</h5><ul><li><a href="/zh-Hant/patients.html">給患者</a></li><li><a href="/zh-Hant/clinicians.html">給醫療人員</a></li><li><a href="/research.html">給研究人員</a></li>
+          <li><a href="/feelings.html">感受清單</a></li>
+          <li><a href="/mcp.html">給 AI 助理</a></li></ul></div>
+      <div class="footer-col"><h5>分析</h5><ul><li><a href="/zh-Hant/reporting.html">臨床報告</a></li><li><a href="/zh-Hant/ai-analytics.html">AI 分析</a></li><li><a href="/hipaa.html">HIPAA 說明</a></li></ul></div>
+      <div class="footer-col"><h5>聯絡</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/#contact">一般詢問</a></li><li><a href="/zh-Hant/clinicians.html#contact">臨床合作夥伴</a></li><li><a href="/research.html#contact">研究合作</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">現已推出於</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">立即下載</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">立即下載</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing。保留所有權利。</span> <span>Surfacing 不是醫療器材 · 不能取代專業照護</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=2" defer></script>
+<script src="/js/main.js?v=7" defer></script>
+</body>
+</html>

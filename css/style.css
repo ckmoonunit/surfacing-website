@@ -942,3 +942,5 @@ footer {
   html:not([lang="en"]) .hamburger { display: flex; order: 3; }
   html:not([lang="en"]) .nav-support { margin-left: auto; }
 }
+/* Form fields may shrink: long labels and placeholders in other scripts pushed the phone page sideways. */
+.form-row > *, .form-group, .form-group input, .form-group select, .form-group textarea { min-width: 0; max-width: 100%; }

@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 정신 건강 패턴 분석 - Surfacing</title>
+<meta name="description" content="Surfacing 데이터를 JSON으로 내보내고 ChatGPT, Claude, Gemini에게 패턴을 찾아 달라고 해 보세요. 내 데이터, 내 프롬프트, 내 기기. 자동으로 보내지는 것은 없어요.">
+<link rel="canonical" href="https://surfacingapp.com/ko/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/ko/ai-analytics.html">
+<meta property="og:title" content="AI 정신 건강 패턴 분석 - Surfacing AI 분석">
+<meta property="og:description" content="내보낸 JSON을 ChatGPT, Claude, Gemini에 올리고 차트로는 드러나지 않는 통찰을 쉬운 말로 받아 보세요. 선택 사항이며 환자가 직접 정해요.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI 정신 건강 통찰 - Surfacing">
+<meta name="twitter:description" content="ChatGPT나 Claude에게 내 정신 건강 데이터를 쉬운 말로 해석해 달라고 해 보세요. 차트가 보여 주지 않을 패턴이에요.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/ko/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/ko/patients.html">환자용</a></li>
+      <li><a href="/ko/clinicians.html">의료진용</a></li>
+      <li><a href="/research.html">연구</a></li>
+      <li><a href="/ko/reporting.html">보고서</a></li>
+      <li><a href="/ko/ai-analytics.html" class="active">AI 분석</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">감정 목록</a></li>
+      <li><a href="/ko/download.html">다운로드</a></li>
+      <li><a href="#contact" class="nav-cta">문의</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">개발자 후원하기</span><span class="ns-short">후원</span></button>
+    <button class="hamburger" aria-label="메뉴"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/ko/">홈</a><a href="/ko/patients.html">환자용</a><a href="/ko/clinicians.html">의료진용</a> <a href="/research.html">연구</a><a href="/ko/reporting.html">보고서</a><a href="/ko/ai-analytics.html">AI 분석</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">감정 목록</a><a href="/ko/download.html">다운로드</a><a href="#contact">문의</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 AI 분석</span>
+    <h1 class="h1">내 데이터는 숫자예요. <br>AI는 그것을 이야기로 만들어요.</h1>
+    <p class="lead" style="margin-top:16px;">통찰을 얻기 위해 개인 정신 건강 데이터를 AI 어시스턴트와 나누는 것이 편하다면, JSON을 내보내 어떤 AI 어시스턴트에게든 에피소드, 평가, 대처 방법 점수를 쉬운 말로 풀어 달라고 할 수 있어요. 차트와 숫자만으로는 드러나지 않는 패턴, 상관관계, 관찰을 볼 수 있어요.</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>이것은 HIPAA에 맞춘 데이터 전송이 아니에요.</strong> 건강 데이터를 제3자 AI 서비스에 올리는 것은 HIPAA의 틀 밖에 있어요. 이 기능은 전적으로 선택 사항이고 환자가 직접 정해요. Surfacing은 데이터를 어디로도 보내지 않아요. 쓸지, 언제 쓸지는 내가 정해요.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>JSON 내보내기</h4>
+          <p>Surfacing 앱에서 내보내기를 누르고 → JSON을 고르세요. 모든 기록이 담긴 텍스트 파일이 기기에 저장돼요.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>어떤 AI에든 올리기</h4>
+          <p>ChatGPT, Claude, Gemini를 여세요. JSON 파일을 첨부하거나 내용을 붙여 넣고, 쉬운 말로 질문하세요.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>이야기로 읽기</h4>
+          <p>AI가 숫자를 패턴, 쉬운 말 요약, 그리고 표로는 드러나지 않는 관찰로 옮겨 줘요.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">함께 쓸 수 있는 도구</div>
+      <h2 class="h2">주요 AI 어시스턴트와 모두 쓸 수 있어요</h2>
+      <p class="lead">JSON을 파일로 첨부하거나 내용을 바로 붙여 넣으세요. 특별한 설정은 필요 없어요.</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>JSON을 파일로 첨부하세요. 데이터 분석과 이야기 만들기에 뛰어나요. 차트는 데이터 분석가 모드를 쓰세요.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>JSON을 바로 붙여 넣거나 파일로 올리세요. 섬세한 패턴 인식과 공감 어린 명확한 요약에 강해요.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>파일 첨부로 JSON을 올리세요. 많은 기록에 걸친 시간 패턴 분석에 좋아요.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>붙여 넣거나 첨부하세요. 문서나 상담 메모에 바로 옮길 수 있는 구조화된 요약에 잘 맞아요.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">대화 예시</div>
+      <h2 class="h2">차트는 못 보지만 AI는 볼 수 있는 것</h2>
+      <p class="lead">AI가 Surfacing JSON 데이터에서 만들어 내는 통찰의 실제 예시예요. 아래 패턴들은 바로 숫자 표에서는 보이지 않는 것들이에요.</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">GAD - 6주 데이터</div>
+        <div style="font-size:13px;color:var(--text3);">기록 42개 · worry_topic, 강도, 대처 방법 기록</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">나</div>
+          지난 6주 동안의 내 Surfacing 앱 데이터야. 내 불안 에피소드에서 어떤 패턴이 보여? 상담사에게 무엇을 말하면 좋을까?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI 답변</div>
+          <p>데이터를 보면 불안이 무작위로 나타나는 것이 아니에요. <span class="highlight-warn">일요일 저녁, 그리고 한 주의 일이 시작되는 시점과 깊이 연결되어 있어요.</span> 기록한 에피소드 42개 중 28개가 평일에 있었고, <span class="highlight-warn">강도가 가장 높은 기록(8 이상) 12개 중 9개가 일요일 오후 4~8시 사이에 있었어요.</span> 토요일 아침은 전날 밤 잠을 잘 못 잤을 때에도 평균 강도가 가장 낮았어요(3.1).</p>
+          <br>
+          <p>걱정 주제는 일관된 이야기를 들려줘요. <span class="highlight-phrase">"업무 성과"</span>는 강도가 높은 기록의 67%에 나타났고, <span class="highlight-phrase">"재정"</span>은 특히 매달 마지막 주에 몰려 있었어요. 함께 나타난다는 점이 눈에 띄어요. 가장 심한 기록에서는 두 주제가 같은 세션에 함께 나오는 경향이 있어요.</p>
+          <br>
+          <p>대처 방법에서는 <span class="highlight-insight">호흡 조절이 단연 가장 강력한 도구예요(평균 효과 8.1, 11회 사용).</span> 다만 타이밍 패턴이 있어요. 에피소드가 시작되고 10분 안에 기록했을 때 효과가 훨씬 좋아요. 효과 점수가 가장 낮았던 네 번 중 세 번은 에피소드가 이미 30분 넘게 이어졌다고 적은 기록이었어요. <span class="highlight-insight">더 일찍 알아차리는 것이 상당히 중요한 것으로 보여요.</span></p>
+          <br>
+          <p>어떤 차트도 짚어 내지 못할 패턴이 하나 있어요. <span class="highlight-insight">가까운 친구나 가족과 의미 있는 시간을 보냈다고 기록한 6일 중 5일은 그날의 평균 에피소드 강도가 3.6이었어요. 혼자 있거나 동료들과 보낸 비슷한 날은 7.1이었고요.</span> 강도가 가장 낮았던 토요일 기록 중 세 개에는 모두 나를 차분하게 하거나 안정시켜 준다고 적은 사람들과 보낸 시간이 있었어요. 데이터는 특정 관계가 즐겁기만 한 것이 아니라, 숫자만으로는 보이지 않는 방식으로 신경계를 측정 가능하게 조절해 주는 것으로 보인다고 조용히 말하고 있는지도 몰라요.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>막대 차트에서는 보이지 않는 통찰이에요. 수십 개 기록에 걸친 사회적 맥락, 시간대, 강도의 관계 속에 있기 때문이에요. AI가 세 항목을 모두 교차해 살펴본 끝에야 드러났어요.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">BPD - DBT 대처 방법 기록</div>
+        <div style="font-size:13px;color:var(--text3);">기록 31개 · 대처 방법 기록, 유발 요인 유형, 후회 정도</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">나</div>
+          두 달 동안 Surfacing으로 DBT 대처 방법을 기록했어. 나에게 실제로 효과 있는 것과 없는 것은 뭐야? 아무것도 효과가 없는 것 같은데, 데이터는 다른 이야기를 할지도 몰라서.
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI 답변</div>
+          <p>대처 방법 데이터는 "아무것도 효과가 없다"보다 더 섬세한 이야기를 들려줘요. 평균만이 아니라 맥락을 자세히 볼 가치가 있어요.</p>
+          <br>
+          <p><span class="highlight-insight">TIPP은 3번 사용 모두에서 "어느 정도 안도감" 비율이 100%예요.</span> 그리고 세 번 모두 저녁에 기록한 강도가 높은(8 이상) 에피소드였어요. 가장 적게 쓴 대처 방법이지만, 조절이 가장 어려운 순간에 특히 맞을 수 있어요.</p>
+          <br>
+          <p>가장 많이 쓴 대처 방법인 호흡 조절(11회)은 <span class="highlight-warn">데이터에 있는 대처 방법 중 편차가 가장 커요.</span> 아침이나 낮에 쓰면 효과가 9지만, 오후 7시 이후에는 평균 5로 떨어져요. 효과가 낮았던 늦은 저녁 기록에는 공통점이 있어요. <span class="highlight-warn">그 11개 기록 중 8개의 유발 요인 유형이 "버림받는 느낌을 건드린 일"이었어요.</span> 이는 일반적인 스트레스와는 생리적으로도 감정적으로도 다른 상태이고, 그런 조절 곤란이 이미 활성화된 뒤에는 호흡법이 그만큼 효과적이지 않을 수 있어요.</p>
+          <br>
+          <p>감정대로 행동한 기록(31개 중 7개)도 살펴볼 만해요. 일곱 개 중 여섯 개는 20~40분 뒤에 높은 후회가 기록됐어요. 그렇지 않았던 하나, 화요일 저녁 기록에서는 철저한 수용을 쓰고 효과를 7/10으로 평가했어요. <span class="highlight-insight">표본은 작지만, 감정대로 행동하고도 이후 후회가 높지 않았던 유일한 기록이에요.</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>DBT 상담사와 함께 살펴볼 만한 것: 조절이 매우 어려운 늦은 저녁 상태에서의 TIPP, 그리고 버림받는 느낌을 건드린 에피소드가 다른 유발 요인과 무엇이 다른지 자세히 보기.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">PTSD + 만성 통증 - 동반 질환 기록</div>
+        <div style="font-size:13px;color:var(--text3);">건강 상태 2개에 걸친 기록 58개 · 9주</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">나</div>
+          Surfacing에 PTSD 에피소드와 만성 통증 악화를 둘 다 기록하고 있어. 내 데이터에서 둘 사이에 연관이 있어?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI 답변</div>
+          <p>네, 뚜렷한 연관이 있어요. <span class="highlight-warn">데이터를 기록한 9주 중 7주에서, 강도가 가장 높은 PTSD 에피소드가 7 이상으로 평가한 만성 통증 악화로부터 48시간 안에 일어났어요.</span> 방향은 양쪽 모두인 것으로 보여요. 통증 악화가 PTSD 급증보다 먼저 오는 듯하지만, 강도가 가장 높은 통증 기록 중 세 개는 강도가 높은 PTSD 에피소드 이후 24시간 안에 뒤따랐어요.</p>
+          <br>
+          <p>구체적으로, 가장 심한 통증 악화(8~10 범위)는 PTSD 활동이 기록되지 않은 날에는 평균 강도가 4.1이에요. PTSD 에피소드로부터 24시간 이내인 날에는 그 평균이 <span class="highlight-warn">7.8</span>로 뛰어올라요. 무작위 변동이 아니라, 전체 데이터에 걸쳐 일관된 양방향 패턴이에요.</p>
+          <br>
+          <p>수면이라는 실마리도 있어요. <span class="highlight-phrase">수면을 4시간 미만으로 기록한 모든 경우에 36시간 안에 두 건강 상태 모두에서 기록이 적어도 하나씩 뒤따랐어요.</span> 부족한 잠이 여러 건강 상태의 강도가 함께 높은 날에 꾸준히 앞서는 공통된 선행 요인으로 보여요.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>따로 떨어진 증상 기록 앱에서는 보이지 않는, 바로 그런 건강 상태 간 패턴이에요. 상담사와 통증 전문의 모두에게 보여 주는 것을 고려해 보세요. 치료를 조율하는 방식이 달라질 수도 있어요.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>이 답변들은 예시예요.</strong> 이 예시를 만드는 데 샘플 데이터를 썼어요. AI의 답변에는 내가 실제로 기록한 데이터가 반영돼요. AI의 결과물은 임상 평가가 아니며 의료나 치료에 관한 결정을 내리는 데 써서는 안 돼요. 패턴은 항상 면허가 있는 전문가와 상의하세요.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">프롬프트 아이디어</div>
+      <h2 class="h2">실제로 이렇게 물어보세요</h2>
+      <p class="lead">JSON 파일을 올린 뒤 이 프롬프트를 AI 어시스턴트에 그대로 복사해 넣으세요.</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">상담 준비</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"지난 4주 동안의 내 정신 건강 데이터를 쉬운 말로 3문단으로 요약해 줘. 어떤 패턴이 나타나는지, 어떤 대처 방법이 효과 있는지, 가장 심한 에피소드를 일으키는 것이 무엇으로 보이는지 알려 줘."</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">패턴 찾기</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"가장 심했던 에피소드들에서 내가 놓치고 있는 패턴이 있어? 시간대, 요일, 유발 요인 유형, 그 전에 무엇을 하고 있었는지 살펴봐 줘."</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">대처 방법 분석</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"데이터로 볼 때 나에게 가장 효과 있는 대처 방법은 뭐야? 언제 효과가 있고, 언제 없어? 무엇을 더 써야 할까?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">시간에 따른 변화</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"처음 3주 데이터와 마지막 3주 데이터를 비교해 줘. 나아지고 있어, 나빠지고 있어, 아니면 그대로야? 무엇이 달라지고 있어?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">유발 요인 지도</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"빈도와 에피소드 강도로 볼 때 내 유발 요인 상위 5가지는 뭐야? 그중 피하거나 바꿀 수 있는 것이 있어?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">잘된 일과 강점</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"내 데이터를 볼 때 잘되고 있는 것은 뭐야? 좋았던 날들의 공통점은 뭐야? 무엇을 더 하면 좋을까?"</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">중요한 고지</div>
+      <h2 class="h2">쓰기 전에 알아야 할 것</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>HIPAA에 맞춘 것이 아니에요.</strong> 정신 건강 데이터를 ChatGPT, Claude, Gemini 또는 다른 제3자 AI 서비스에 올리는 것은 HIPAA에 맞춘 데이터 전송이 아니에요. 이런 서비스는 업무 제휴 계약(Business Associate Agreement)이 아니라 자체 개인정보 처리방침과 이용 약관에 따라 운영돼요. 데이터에 다른 사람에 관한 정보가 있거나, 환자 데이터를 나누는 HIPAA 적용 대상 기관이라면 이 기능을 쓰지 마세요.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>임상 평가가 아니에요.</strong> AI가 만든 Surfacing 데이터 분석은 진단도, 위험 평가도, 임상 권고도 아니에요. AI 모델은 데이터에서 패턴을 찾을 수 있지만 임상적 맥락, 자살 위험성, 급격한 악화, 정신 건강의 전체 모습을 평가할 수 없어요. AI 요약은 담당 의료진과 나누고, 그것만 보고 행동하지 마세요.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>Surfacing은 AI에 올린 데이터에 관여하지 않아요.</strong> JSON 내보내기는 내 기기에 있는 파일이에요. Surfacing은 제3자 AI에 올린 데이터에 관여하지도, 그것을 보지도, 접근하지도 않아요. AI 서비스와 나눈 것은 전적으로 그 서비스의 약관을 따르므로, 건강 정보를 올리기 전에 약관을 읽어 보세요.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>온전히 나의 선택이에요.</strong> 이 기능은 선택 사항이에요. 많은 사용자가 자신을 이해하고 상담을 준비하는 데 AI 요약을 가치 있게 여겨요. 또 많은 사용자는 데이터를 완전히 혼자만 간직하고 싶어 해요. 둘 다 좋은 선택이에요. 담당 의료진과 나눌 때 프라이버시가 안전하고 HIPAA에 맞춘 길은 여전히 임상 HTML 보고서예요. <a href="/ko/reporting.html">보고서가 작동하는 방식</a>을 보세요.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">연락하기</div>
+      <h2 class="h2" style="margin-bottom:16px;">Surfacing에 대해 궁금한 점이 있나요?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing은 App Store와 Google Play에 나와 있어요. 궁금한 점이 있으면 편하게 보내 주세요.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">이메일이 더 편하신가요? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ 감사합니다! 곧 연락드리겠습니다.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">이름</label>
+              <input type="text" id="fname" name="first_name" placeholder="민지" required>
+            </div>
+            <div class="form-group">
+              <label for="email">이메일</label>
+              <input type="email" id="email" name="email" placeholder="minji@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">AI 내보내기 기능에 대해 궁금한 점이 있나요?</label>
+            <textarea id="message" name="message" placeholder="선택 사항…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">메시지 보내기</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/ko/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>오프라인 우선으로 설계된, 나만 보는 정신 건강 증상 및 에피소드 기록 앱. 모든 데이터는 기기에만 보관.</p><div class="footer-social" aria-label="소셜 미디어의 Surfacing"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Instagram의 Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="X의 Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Reddit의 Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>앱</h5><ul><li><a href="/ko/patients.html">환자용</a></li><li><a href="/ko/clinicians.html">의료진용</a></li><li><a href="/research.html">연구용</a></li>
+          <li><a href="/feelings.html">감정 목록</a></li>
+          <li><a href="/mcp.html">AI 어시스턴트용</a></li></ul></div>
+      <div class="footer-col"><h5>분석</h5><ul><li><a href="/ko/reporting.html">임상 보고서</a></li><li><a href="/ko/ai-analytics.html">AI 분석</a></li><li><a href="/hipaa.html">HIPAA 개요</a></li></ul></div>
+      <div class="footer-col"><h5>문의</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/#contact">일반 문의</a></li><li><a href="/ko/clinicians.html#contact">임상 파트너</a></li><li><a href="/research.html#contact">연구 협력</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">지금 이용할 수 있는 곳</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">다운로드하기</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">다운로드하기</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. All rights reserved.</span> <span>Surfacing은 의료 기기가 아님 · 전문적인 치료를 대신하지 않음</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=2" defer></script>
+<script src="/js/main.js?v=7" defer></script>
+</body>
+</html>

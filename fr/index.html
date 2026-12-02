@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));else if(location.pathname.endsWith("/index.html"))location.replace(location.href.replace("/index.html","/"));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surfacing - Suivi privé des symptômes de santé mentale</title>
+<meta name="description" content="Un outil privé de suivi des symptômes de santé mentale pour le TSPT, l'anxiété et 40+ problèmes de santé. Note ce qui s'est passé, vois tes schémas et partage un rapport chiffré avec ton thérapeute.">
+<link rel="canonical" href="https://surfacingapp.com/fr/">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/fr/">
+<meta property="og:title" content="Surfacing - Une pause sur le moment, une trace pour la thérapie">
+<meta property="og:description" content="Un outil privé et hors ligne de suivi des symptômes de santé mentale. Note ce qui s'est passé en quelques secondes, vois tes schémas et partage un rapport chiffré avec ton thérapeute.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Surfacing - Une pause sur le moment, une trace pour la thérapie">
+<meta name="twitter:description" content="Un point rapide qui t'offre un moment entre le déclencheur et la réaction, et une trace privée que la personne qui te soigne peut lire. Toutes les données restent sur l'appareil.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://surfacingapp.com/#org",
+      "name": "Surfacing",
+      "url": "https://surfacingapp.com/",
+      "logo": "https://surfacingapp.com/assets/icon-180.png",
+      "email": "service@surfacingapp.com",
+      "parentOrganization": { "@type": "Organization", "name": "Knight Developers LLC", "url": "https://knightdevelopers.com/" },
+      "sameAs": [
+        "https://www.instagram.com/surfacingapp/",
+        "https://x.com/SurfacingApp",
+        "https://www.reddit.com/user/SurfacingApp/",
+        "https://apps.apple.com/app/id6764362634",
+        "https://play.google.com/store/apps/details?id=com.surfacing.app"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "publisher": { "@id": "https://surfacingapp.com/#org" },
+      "name": "Surfacing",
+      "url": "https://surfacingapp.com/",
+      "description": "Private, offline mental health symptom tracker with encrypted reports a clinician can read"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Surfacing",
+      "description": "Private, offline mental health symptom tracker. Log what happened, how intense it was, the trigger and the skill used. Entries build an encrypted, password-protected report a clinician can read, with CSV and AI-readable JSON export. DBT/CBT/ACT skill logging, 30+ condition-specific field sets, AES-256 encryption, zero data collection.",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "iOS, Android",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "url": "https://surfacingapp.com/",
+      "publisher": { "@id": "https://surfacingapp.com/#org" },
+      "installUrl": "https://surfacingapp.com/download.html",
+      "downloadUrl": ["https://apps.apple.com/app/id6764362634", "https://play.google.com/store/apps/details?id=com.surfacing.app"],
+      "screenshot": "https://surfacingapp.com/assets/og-image.png",
+      "featureList": "Structured Check-In Logging, AES-256 Encryption, DBT/CBT/ACT Skill Tracking, 30+ Clinical Conditions, Encrypted Clinical Export, CSV and AI-Readable JSON Export, Zero Data Collection, Fully Offline, HIPAA-Aligned Design, Custom Condition Builder"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ── Nav ──────────────────────────────────────────────────────────────────── -->
+<nav>
+  <div class="nav-inner">
+    <a href="/fr/" class="nav-logo">
+      <img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">
+      Sur<span>facing</span> </a>
+    <ul class="nav-links">
+      <li><a href="/fr/patients.html">Patient·es</a></li>
+      <li><a href="/fr/clinicians.html">Soignant·es</a></li>
+      <li><a href="/research.html">Recherche</a></li>
+      <li><a href="/fr/reporting.html">Rapports</a></li>
+      <li><a href="/fr/ai-analytics.html">Analyse IA</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Ressentis</a></li>
+      <li><a href="/fr/download.html">Télécharger</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Soutenir le développeur</span><span class="ns-short">Soutenir</span></button>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/fr/">Accueil</a> <a href="/fr/patients.html">Patient·es</a> <a href="/fr/clinicians.html">Soignant·es</a> <a href="/research.html">Recherche</a> <a href="/fr/reporting.html">Rapports</a> <a href="/fr/ai-analytics.html">Analyse IA</a> <a href="/hipaa.html">HIPAA</a> <a href="/feelings.html">Ressentis</a> <a href="/fr/download.html">Télécharger</a> <a href="#contact">Contact</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<section class="hero" id="hero-section">
+  <!-- Bubbles -->
+  <div class="bubble" style="width:18px;height:18px;left:8%;bottom:10%;animation-duration:9s;animation-delay:0s;"></div>
+  <div class="bubble" style="width:32px;height:32px;left:16%;bottom:5%;animation-duration:13s;animation-delay:1.5s;"></div>
+  <div class="bubble" style="width:12px;height:12px;left:24%;bottom:15%;animation-duration:8s;animation-delay:3s;"></div>
+  <div class="bubble" style="width:48px;height:48px;left:4%;bottom:20%;animation-duration:16s;animation-delay:0.5s;"></div>
+  <div class="bubble" style="width:22px;height:22px;left:88%;bottom:8%;animation-duration:11s;animation-delay:2s;"></div>
+  <div class="bubble" style="width:36px;height:36px;left:78%;bottom:12%;animation-duration:14s;animation-delay:4s;"></div>
+  <div class="bubble" style="width:14px;height:14px;left:93%;bottom:25%;animation-duration:7s;animation-delay:1s;"></div>
+  <div class="bubble" style="width:60px;height:60px;left:70%;bottom:3%;animation-duration:18s;animation-delay:2.5s;"></div>
+  <div class="bubble" style="width:10px;height:10px;left:50%;bottom:18%;animation-duration:8s;animation-delay:5s;"></div>
+  <div class="bubble" style="width:26px;height:26px;left:38%;bottom:6%;animation-duration:12s;animation-delay:0.8s;"></div>
+
+  <div class="hero-split">
+    <div class="hero-left reveal-now">
+      <div class="hero-eyebrow">
+        <span class="hero-eyebrow-pill"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1px;margin-right:5px"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>100 % hors ligne &nbsp;·&nbsp; Zéro collecte de données</span>
+      </div>
+      <div class="hero-kicker">Plonge en profondeur. <span class="gradient-text">Remonte avec clarté.</span></div>
+      <h1 class="display hero-title">
+        <span class="gradient-text">Une pause sur le moment.<br> Une trace pour la thérapie.</span>
+      </h1>
+      <p class="lead hero-sub">
+        Surfacing est un outil privé de suivi des symptômes de santé mentale. Note ce qui s'est passé, avec quelle intensité, ce qui l'a déclenché et ce que tu as fait. Tes entrées montrent tes schémas au fil du temps et deviennent un rapport chiffré que ton thérapeute peut lire. 100 % hors ligne et chiffré sur ton appareil.
+      </p>
+      <div class="store-badges hero-stores">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Télécharger dans</span><span class="badge-name">l'App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Disponible sur</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+      <div class="hero-links">
+        <a href="/fr/patients.html">Pour les patient·es →</a> <a href="/fr/clinicians.html">Pour les soignant·es →</a> <a href="/research.html">Pour la recherche →</a>
+      </div>
+      <div class="free-badges">
+        <span class="free-badge"><span class="check">✓</span> Sans publicité</span> <span class="free-badge"><span class="check">✓</span> Sans abonnement payant</span> <span class="free-badge"><span class="check">✓</span> Sans positivité toxique</span>
+      </div>
+    </div>
+    <div class="hero-right reveal-now reveal-now-2">
+      <picture>
+  <source srcset="/assets/hero.webp?v=6" type="image/webp">
+  <img src="/assets/hero.jpg?v=6" alt="Saisie d'un épisode de santé mentale dans l'app Surfacing : intensité, déclencheurs et stratégies" width="824" height="1547" fetchpriority="high">
+</picture>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Défiler</span> <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 9l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </div>
+</section>
+
+<!-- ── Marquee strip ─────────────────────────────────────────────────────────── -->
+<div style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:18px 0;overflow:hidden;">
+  <div style="display:flex;gap:48px;white-space:nowrap;animation:marquee 28s linear infinite;">
+    <span style="color:var(--text3);font-size:13px;font-weight:600;letter-spacing:.5px;">Chiffrement AES-256</span> <span style="color:var(--teal);font-size:18px;">✦</span> <span style="color:var(--text3);font-size:13px;font-weight:600;letter-spacing:.5px;">30+ problèmes de santé cliniques</span> <span style="color:var(--teal);font-size:18px;">✦</span> <span style="color:var(--text3);font-size:13px;font-weight:600;letter-spacing:.5px;">Entièrement hors ligne</span> <span style="color:var(--teal);font-size:18px;">✦</span> <span style="color:var(--text3);font-size:13px;font-weight:600;letter-spacing:.5px;">Suivi des stratégies DBT / CBT / ACT</span> <span style="color:var(--teal);font-size:18px;">✦</span> <span style="color:var(--text3);font-size:13px;font-weight:600;letter-spacing:.5px;">Zéro collecte de données</span> <span style="color:var(--teal);font-size:18px;">✦</span> <span style="color:var(--text3);font-size:13px;font-weight:600;letter-spacing:.5px;">Export HTML chiffré</span> <span style="color:var(--teal);font-size:18px;">✦</span> <span style="color:var(--text3);font-size:13px;font-weight:600;letter-spacing:.5px;">Problèmes de santé personnalisés</span> <span style="color:var(--teal);font-size:18px;">✦</span> <span style="color:var(--text3);font-size:13px;font-weight:600;letter-spacing:.5px;">Chiffrement AES-256</span> <span style="color:var(--teal);font-size:18px;">✦</span> <span style="color:var(--text3);font-size:13px;font-weight:600;letter-spacing:.5px;">30+ problèmes de santé cliniques</span> <span style="color:var(--teal);font-size:18px;">✦</span> <span style="color:var(--text3);font-size:13px;font-weight:600;letter-spacing:.5px;">Entièrement hors ligne</span> <span style="color:var(--teal);font-size:18px;">✦</span> <span style="color:var(--text3);font-size:13px;font-weight:600;letter-spacing:.5px;">Suivi des stratégies DBT / CBT / ACT</span> <span style="color:var(--teal);font-size:18px;">✦</span>
+  </div>
+</div>
+<style>@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}</style>
+
+<!-- ── Stats ─────────────────────────────────────────────────────────────────── -->
+<section class="tight">
+  <div class="container">
+    <div class="stats-bar fade-up">
+      <div class="stat-item">
+        <div class="stat-num" data-target="30" data-suffix="+">30+</div>
+        <div class="stat-label">Problèmes de santé pris en charge</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="256">256</div>
+        <div class="stat-label">Bits de chiffrement AES</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="0">0</div>
+        <div class="stat-label">Donnée envoyée à un serveur</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-target="100" data-suffix="%">100%</div>
+        <div class="stat-label">Fonctionnement hors ligne</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── What it does: in the moment, for your clinician ───────────────────────── -->
+<section id="moment-and-record">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Ce que fait Surfacing</div>
+      <h2 class="h2">Note-le sur le moment. Partage-le en thérapie.</h2>
+      <p class="lead">Quand quelque chose te frappe, tu écris ce qui s'est passé tant que c'est encore frais. Ces entrées te montrent tes schémas, et ton thérapeute découvre la semaine telle qu'elle s'est déroulée.</p>
+    </div>
+    <div class="grid-2">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="card-icon teal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="10" y1="9" x2="10" y2="15"/><line x1="14" y1="9" x2="14" y2="15"/></svg></div>
+        <div class="label" style="color:var(--teal);margin-bottom:8px;">Pendant et entre les épisodes</div>
+        <h3 class="h3" style="margin-bottom:12px;">Un point rapide et structuré</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Quelques questions simples : ce qui s'est passé, à quelle intensité, ce qui l'a déclenché, ce que tu as fait et si ça a aidé. C'est l'idée d'auto-observation qui est à la base des fiches de pensées de la CBT et des cartes journalières de la DBT, dans un format qui prend moins de 30 secondes.</p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;margin-top:12px;">Entre les épisodes, le Bilan montre les déclencheurs qui reviennent et les stratégies que tu as jugées utiles. Tu abordes donc l'épisode suivant avec plus d'éléments.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="card-icon purple"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></div>
+        <div class="label" style="color:var(--purple);margin-bottom:8px;">Pour la personne qui te soigne</div>
+        <h3 class="h3" style="margin-bottom:12px;">Une trace vraiment lisible</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Chaque point laisse une entrée horodatée. Quand tu le souhaites, exporte un rapport protégé par mot de passe qui s'ouvre dans n'importe quel navigateur, avec graphiques, filtres, historique complet des entrées et téléchargements CSV ou JSON lisible par une IA.</p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;margin-top:12px;">Ton thérapeute voit la semaine telle qu'elle s'est déroulée, et non une reconstitution de mémoire. <a href="/fr/clinicians.html">Ce que voient les soignant·es &rarr;</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Easiest journal (try it) ──────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Conçu pour la vraie vie</div>
+      <h2 class="h2" style="margin:0 auto 14px;max-width:720px;">Le journal de santé mentale <span class="hero-accent">le plus simple</span> du marché.</h2>
+      <p class="lead" style="max-width:560px;margin:0 auto 30px;">Essaie, note un seul moment, et vois par toi-même à quel point c'est fluide.</p>
+      <div class="store-badges" style="justify-content:center;margin-bottom:16px;">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Télécharger dans</span><span class="badge-name">l'App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Disponible sur</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+      <p style="font-size:13px;color:var(--text3);">Gratuit &middot; moins de 30 secondes pour noter une entrée &middot; aucun compte nécessaire</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What is Surfacing ───────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Qu'est-ce que Surfacing ?</div>
+      <h2 class="h2">Conçu pour les moments que la thérapie ne peut pas couvrir</h2>
+      <p class="lead">Les épisodes n'arrivent pas dans le cabinet du thérapeute. Surfacing saisit ce qui se passe en temps réel - pour que, le jour de ta séance, tes données parlent d'elles-mêmes.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="card-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#3B8EF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x='8' y='2' width='8' height='4' rx='1'/><path d='M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2'/><path d='M9 12h6M9 16h4'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">Un suivi adapté à ton problème de santé</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Chaque entrée s'adapte à ton diagnostic. TSPT, personnalité limite, anxiété généralisée, autisme, douleur chronique : des champs pertinents, pas des cases génériques.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="card-icon purple"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1='3' y1='20' x2='21' y2='20'/><line x1='6' y1='20' x2='6' y2='13'/><line x1='12' y1='20' x2='12' y2='7'/><line x1='18' y1='20' x2='18' y2='10'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">Des bilans éclairants</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Les graphiques intégrés font ressortir tes déclencheurs, l'efficacité de tes stratégies et l'évolution de l'intensité au fil du temps.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="card-icon green"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z'/><path d='m9 12 2 2 4-4'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">La confidentialité dès la conception</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Chiffré avec AES-256, uniquement sur l'appareil. Pas de compte, pas de cloud, pas de statistiques d'usage. Rien à pirater.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-1">
+        <div class="card-icon amber"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='m3 8 2 2 4-4'/><path d='m3 16 2 2 4-4'/><line x1='13' y1='8' x2='21' y2='8'/><line x1='13' y1='16' x2='21' y2='16'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">Suivi des stratégies DBT, CBT et ACT</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Note les stratégies utilisées et évalue ce qui a marché. Des éléments concrets à apporter à chaque séance.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="card-icon red"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#e05555" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/><path d='M14 2v6h6'/><path d='M12 18v-6'/><path d='m9 15 3-3 3 3'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">Export clinique chiffré</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Remets à la personne qui te soigne un rapport HTML protégé par mot de passe. Il s'ouvre hors ligne et contient tout.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="card-icon teal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1='4' y1='21' x2='4' y2='14'/><line x1='4' y1='10' x2='4' y2='3'/><line x1='12' y1='21' x2='12' y2='12'/><line x1='12' y1='8' x2='12' y2='3'/><line x1='20' y1='21' x2='20' y2='16'/><line x1='20' y1='12' x2='20' y2='3'/><line x1='1' y1='14' x2='7' y2='14'/><line x1='9' y1='8' x2='15' y2='8'/><line x1='17' y1='16' x2='23' y2='16'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">Entièrement personnalisable</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Crée tes propres problèmes de santé, stratégies et graphiques. C'est l'app qui s'adapte à toi, pas l'inverse.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Real screenshots ──────────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Dans l'app</div>
+      <h2 class="h2">De vrais écrans. De vraies données.</h2>
+      <p class="lead">Pas de maquettes. C'est l'app réelle, sur un téléphone.</p>
+    </div>
+    <div class="shots fade-up">
+      <figure class="shot">
+        <img src="/assets/shots/shot-entry.webp" alt="Saisie d'une entrée de journal avec note d'intensité dans Surfacing" width="658" height="1241" loading="lazy">
+        <figcaption>Noter en quelques secondes<span>Des champs adaptés, à chaque fois</span></figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="/assets/shots/shot-dashboard.webp" alt="Bilan Surfacing avec le graphique de l'intensité des symptômes au fil du temps" width="658" height="1241" loading="lazy">
+        <figcaption>Voir les schémas<span>L'intensité au fil des semaines</span></figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="/assets/shots/shot-history.webp" alt="Historique Surfacing des épisodes notés, avec badges d'intensité" width="658" height="1241" loading="lazy">
+        <figcaption>Historique complet<span>Filtrer, marquer et relire</span></figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="/assets/shots/shot-export.webp" alt="Écran d'export du rapport chiffré de Surfacing" width="658" height="1241" loading="lazy">
+        <figcaption>Export chiffré<span>Un seul fichier pour ton suivi</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ── Who it's for ──────────────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Pour qui</div>
+      <h2 class="h2">Une app. Trois communautés.</h2>
+    </div>
+    <div class="grid-3">
+      <a href="/fr/patients.html" class="card glow-border fade-up fade-up-delay-1" style="text-decoration:none;">
+        <div class="card-icon teal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2'/><circle cx='12' cy='7' r='4'/></svg></div>
+        <h3 class="h3" style="margin-bottom:10px;color:var(--text);">Patient·es &amp; particuliers</h3>
+        <p style="color:var(--text2);font-size:15px;margin-bottom:20px;">Suis tes épisodes en privé, comprends tes schémas et arrive à chaque séance avec des données - pas seulement des impressions.</p>
+        <span class="badge badge-teal">En savoir plus →</span> </a> <a href="/fr/clinicians.html" class="card glow-border fade-up fade-up-delay-2" style="text-decoration:none;">
+        <div class="card-icon purple"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='M11 2v2'/><path d='M5 2v2'/><path d='M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1'/><path d='M8 15a6 6 0 0 0 6 6 6 6 0 0 0 6-6v-2'/><circle cx='20' cy='11' r='2'/></svg></div>
+        <h3 class="h3" style="margin-bottom:10px;color:var(--text);">Soignant·es &amp; thérapeutes</h3>
+        <p style="color:var(--text2);font-size:15px;margin-bottom:20px;">Recommandez Surfacing à vos patient·es comme outil entre les séances. Consultez des journaux de séance chiffrés. Affinez votre approche thérapeutique avec des données réelles.</p>
+        <span class="badge badge-purple">En savoir plus →</span> </a> <a href="/research.html" class="card glow-border fade-up fade-up-delay-3" style="text-decoration:none;">
+        <div class="card-icon amber"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='M9 3h6'/><path d='M10 3v6.5L4.6 18.9A1.5 1.5 0 0 0 6 21.2h12a1.5 1.5 0 0 0 1.4-2.3L14 9.5V3'/><line x1='7' y1='16' x2='17' y2='16'/></svg></div>
+        <h3 class="h3" style="margin-bottom:10px;color:var(--text);">Chercheur·ses &amp; étudiant·es</h3>
+        <p style="color:var(--text2);font-size:15px;margin-bottom:20px;">Utilisez Surfacing comme outil d'EMA (évaluation écologique momentanée) structuré. Adapté aux exigences des comités d'éthique (IRB), aucune donnée personnelle (PII) transmise, données exportables en JSON.</p>
+        <span class="badge badge-amber">En savoir plus →</span> </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── Conditions ────────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Problèmes de santé pris en charge</div>
+      <h2 class="h2">Une profondeur clinique sur tout le spectre</h2>
+      <p class="lead">Surfacing propose des champs spécifiques pour plus de 30 diagnostics, et un créateur de problèmes de santé personnalisés pour tout le reste.</p>
+    </div>
+    <div class="condition-grid fade-up">
+      <span class="condition-pill">TSPT</span><span class="condition-pill">Anxiété généralisée</span> <span class="condition-pill">Dépression majeure</span><span class="condition-pill">Trouble bipolaire</span> <span class="condition-pill">Personnalité limite</span><span class="condition-pill">Anxiété sociale</span> <span class="condition-pill">Phobie spécifique</span><span class="condition-pill">Agoraphobie</span> <span class="condition-pill">Trouble panique</span><span class="condition-pill">TOC</span> <span class="condition-pill">TDAH</span><span class="condition-pill">Spectre de l'autisme</span> <span class="condition-pill">Dysthymie</span><span class="condition-pill">Cyclothymie</span> <span class="condition-pill">TDPM</span><span class="condition-pill">Dépression saisonnière</span> <span class="condition-pill">Schizophrénie</span><span class="condition-pill">Troubles dissociatifs</span> <span class="condition-pill">Trichotillomanie</span><span class="condition-pill">Dermatillomanie</span> <span class="condition-pill">Dysmorphie corporelle</span><span class="condition-pill">TOP</span> <span class="condition-pill">Trouble explosif épisodique</span><span class="condition-pill">Trouble de l'adaptation</span> <span class="condition-pill">Douleur chronique</span><span class="condition-pill">Migraine</span> <span class="condition-pill">Insomnie</span><span class="condition-pill">Anxiété liée à la santé</span> <span class="condition-pill">Usage de substances</span><span class="condition-pill">Jeu pathologique</span> <span class="condition-pill">Anorexie</span><span class="condition-pill">Boulimie</span> <span class="condition-pill">ARFID</span><span class="condition-pill">Tourette</span> <span class="condition-pill">Dysphorie liée au rejet</span><span class="condition-pill">+ Personnalisé</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA ────────────────────────────────────────────────────────────────────── -->
+<section class="tight">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Disponible maintenant</div>
+      <h2 class="h2" style="margin-bottom:16px;">Envie de faire remonter ce qui compte ?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Télécharge Surfacing dès aujourd'hui dans l'App Store ou sur Google Play.</p>
+      <div class="store-badges" style="margin-bottom:20px;">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Télécharger dans</span><span class="badge-name">l'App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Disponible sur</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ────────────────────────────────────────────────────────────────── -->
+<section id="contact" style="background:var(--surface);border-top:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Contact</div>
+      <h2 class="h2">Nous contacter</h2>
+      <p class="lead">Questions, partenariats, intégrations cliniques ou collaborations de recherche : écris-nous.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Tu préfères l'e-mail ? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+    </div>
+    <div style="max-width:600px;margin:0 auto;" class="fade-up">
+      <div id="form-success" class="form-success">
+        ✓ Message bien reçu ! Nous répondrons sous 48 heures.
+      </div>
+      <form class="form" id="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">Prénom</label>
+            <input type="text" id="fname" name="first_name" placeholder="Jeanne" required>
+          </div>
+          <div class="form-group">
+            <label for="lname">Nom</label>
+            <input type="text" id="lname" name="last_name" placeholder="Martin" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="jeanne@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="role">Je suis…</label>
+          <select id="role" name="role">
+            <option value="">Choisir un rôle</option>
+            <option value="patient">Patient·e / particulier</option>
+            <option value="clinician">Soignant·e / thérapeute</option>
+            <option value="researcher">Chercheur·se / étudiant·e</option>
+            <option value="other">Autre</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Comment pouvons-nous aider ?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Envoyer le message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ─────────────────────────────────────────────────────────────────── -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/fr/" class="nav-logo" style="font-size:18px;">
+          <img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">
+          Sur<span>facing</span> </a>
+        <p>Un outil privé de suivi des symptômes et des épisodes de santé mentale, pensé d'abord pour le hors ligne. Toutes les données restent sur l'appareil.</p><div class="footer-social" aria-label="Surfacing sur les réseaux sociaux"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing sur Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing sur X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing sur Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col">
+        <h5>App</h5>
+        <ul>
+          <li><a href="/fr/patients.html">Pour les patient·es</a></li>
+          <li><a href="/fr/clinicians.html">Pour les soignant·es</a></li>
+          <li><a href="/research.html">Pour la recherche</a></li>
+          <li><a href="/feelings.html">Ressentis</a></li>
+          <li><a href="/mcp.html">Pour les assistants IA</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Conformité</h5>
+        <ul>
+          <li><a href="/hipaa.html">Aperçu HIPAA</a></li>
+          <li><a href="/hipaa.html#architecture">Architecture</a></li>
+          <li><a href="/hipaa.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li>
+          <li><a href="#contact">Questions générales</a></li>
+          <li><a href="/fr/clinicians.html#contact">Partenaires cliniques</a></li>
+          <li><a href="/research.html#contact">Collaborations de recherche</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Maintenant disponible sur</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Télécharger dans</span><span class="badge-name">l'App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Disponible sur</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Tous droits réservés.</span> <span>La confidentialité dès la conception · Aucune donnée collectée · Jamais.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/languages.js?v=2" defer></script>
+<script src="/js/main.js?v=7" defer></script>
+</body>
+</html>
