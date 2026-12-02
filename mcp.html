@@ -77,7 +77,7 @@
   <h1 class="h1">Surfacing Feelings for your AI assistant</h1>
   <p class="lead">A free MCP server that gives Claude, ChatGPT, and other AI assistants the <a href="feelings.html">Surfacing feelings list</a>: 796 feeling words in 22 categories and a body map of 243 physical sensations. When someone can't find the word for what they feel, the assistant can look it up instead of guessing.</p>
 
-  <div class="endpoint"><code id="ep">https://surfacing-mcp.knightcorrick.workers.dev/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Copy URL</button></div>
+  <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Copy URL</button></div>
   <p style="font-size:14px">Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>.</p>
 
   <h2>Add it to Claude</h2>
@@ -92,7 +92,7 @@
   <h2>Add it to other assistants</h2>
   <ul>
     <li><strong>ChatGPT:</strong> with developer mode on, add a connector with the URL above and no authentication.</li>
-    <li><strong>Claude Code, Cursor, VS Code, and other MCP clients:</strong> add a remote (HTTP) MCP server with the URL above. For Claude Code: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightcorrick.workers.dev/mcp</code></li>
+    <li><strong>Claude Code, Cursor, VS Code, and other MCP clients:</strong> add a remote (HTTP) MCP server with the URL above. For Claude Code: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
   <h2>Tools</h2>
