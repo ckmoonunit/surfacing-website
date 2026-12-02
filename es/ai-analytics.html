@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Análisis con IA de patrones de salud mental - Surfacing</title>
+<meta name="description" content="Exporta tus datos de Surfacing como JSON y pídele a ChatGPT, Claude o Gemini que saque a flote patrones. Tus datos, tu pregunta, tu dispositivo. Nada se envía automáticamente.">
+<link rel="canonical" href="https://surfacingapp.com/es/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/es/ai-analytics.html">
+<meta property="og:title" content="Análisis con IA de patrones de salud mental - Análisis con IA de Surfacing">
+<meta property="og:description" content="Sube tu exportación JSON a ChatGPT, Claude o Gemini y recibe observaciones en lenguaje sencillo que tus gráficos no pueden mostrar. Opcional, controlado por el paciente.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Observaciones de salud mental con IA - Surfacing">
+<meta name="twitter:description" content="Pídele a ChatGPT o Claude que interprete tus datos de salud mental en lenguaje sencillo. Patrones que tus gráficos nunca mostrarán.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=14">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/es/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/es/patients.html">Pacientes</a></li>
+      <li><a href="/es/clinicians.html">Profesionales</a></li>
+      <li><a href="/research.html">Investigación</a></li>
+      <li><a href="/es/reporting.html">Informes</a></li>
+      <li><a href="/es/ai-analytics.html" class="active">Análisis con IA</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Emociones</a></li>
+      <li><a href="/es/download.html">Descargar</a></li>
+      <li><a href="#contact" class="nav-cta">Contacto</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Apoya al desarrollador</span><span class="ns-short">Apoyar</span></button>
+    <button class="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/es/">Inicio</a><a href="/es/patients.html">Pacientes</a><a href="/es/clinicians.html">Profesionales</a> <a href="/research.html">Investigación</a><a href="/es/reporting.html">Informes</a><a href="/es/ai-analytics.html">Análisis con IA</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Emociones</a><a href="/es/download.html">Descargar</a><a href="#contact">Contacto</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 Análisis con IA</span>
+    <h1 class="h1">Tus datos son números. <br>La IA los convierte en historia.</h1>
+    <p class="lead" style="margin-top:16px;">Si te sientes a gusto compartiendo tus datos personales de salud mental con un asistente de IA para entenderlos mejor, puedes exportar tu JSON y pedirle a cualquier asistente de IA que traduzca tus episodios, calificaciones y puntajes de habilidades a un lenguaje sencillo - patrones, correlaciones y observaciones que los gráficos y los números por sí solos nunca mostrarán.</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>Esto NO es una transferencia de datos alineada con HIPAA.</strong> Subir datos de salud a cualquier servicio de IA de terceros queda fuera del marco de HIPAA. Esta función es totalmente opcional y la controla el paciente. Surfacing no envía tus datos a ninguna parte - tú decides si la usas y cuándo.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>Exporta tu JSON</h4>
+          <p>En la app Surfacing, toca Exportar → elige JSON. Se descarga en tu dispositivo un archivo de texto simple con todos tus registros.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>Súbelo a cualquier IA</h4>
+          <p>Abre ChatGPT, Claude o Gemini. Adjunta el archivo JSON o pega el contenido, y haz tu pregunta en lenguaje sencillo.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>Lee el relato</h4>
+          <p>La IA traduce tus números a patrones, resúmenes en lenguaje sencillo y observaciones que una tabla simplemente no puede mostrar.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Herramientas compatibles</div>
+      <h2 class="h2">Funciona con cualquier asistente de IA importante</h2>
+      <p class="lead">Sube el JSON como archivo adjunto o pega el contenido directamente. No requiere configuración especial.</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>Adjunta el JSON como archivo - excelente para analizar datos y generar relatos. Usa el modo de análisis de datos para los gráficos.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>Pega el JSON directamente o súbelo como archivo. Destaca en el reconocimiento matizado de patrones y en resúmenes claros y empáticos.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>Sube el JSON como archivo adjunto. Bueno para analizar patrones temporales en conjuntos grandes de registros.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>Pega o adjunta. Funciona bien para resúmenes estructurados que puedes llevar directamente a un documento o a notas de sesión.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Conversaciones de ejemplo</div>
+      <h2 class="h2">Lo que la IA puede ver y tus gráficos no</h2>
+      <p class="lead">Estos son ejemplos reales del tipo de observación que la IA genera a partir de datos JSON de Surfacing. Los patrones de abajo son justo lo que una tabla de números vuelve invisible.</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">TAG - 6 semanas de datos</div>
+        <div style="font-size:13px;color:var(--text3);">42 registros · worry_topic, intensidad, registros de habilidades</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Tú</div>
+          Aquí están mis datos de la app Surfacing de las últimas 6 semanas. ¿Qué patrones ves en mis episodios de ansiedad? ¿Qué debería contarle a mi terapeuta?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Respuesta de la IA</div>
+          <p>Al ver tus datos, tu ansiedad no es aleatoria - está <span class="highlight-warn">muy ligada a las tardes y noches de domingo y a la transición hacia la semana laboral.</span> De tus 42 episodios registrados, 28 ocurrieron entre semana, y <span class="highlight-warn">9 de tus 12 registros de mayor intensidad (calificados con 8 o más) ocurrieron en domingo entre las 4 y las 8 p. m.</span> Tus sábados por la mañana muestran tu intensidad promedio más baja (3.1), incluso cuando dormiste mal la noche anterior.</p>
+          <br>
+          <p>Tus temas de preocupación cuentan una historia coherente: <span class="highlight-phrase">«desempeño laboral»</span> apareció en el 67% de tus registros de alta intensidad, y <span class="highlight-phrase">«finanzas»</span> se concentró específicamente en la última semana de cada mes. La coincidencia es notable - tus peores registros suelen combinar ambos temas en la misma sesión.</p>
+          <br>
+          <p>En cuanto a las habilidades, <span class="highlight-insight">la respiración pausada es claramente tu herramienta más fuerte (8.1 de eficacia promedio, 11 usos).</span> Pero hay un patrón de tiempo: funciona bastante mejor cuando la registras dentro de los 10 minutos posteriores al inicio de un episodio. Tres de tus cuatro puntajes de eficacia más bajos vienen de registros en los que anotaste que el episodio ya llevaba activo más de 30 minutos. <span class="highlight-insight">Detectarlo antes parece importar mucho en tu caso.</span></p>
+          <br>
+          <p>Un patrón que ningún gráfico señalaría: <span class="highlight-insight">en 5 de los 6 días en que registraste interacción social significativa con amistades cercanas o familia, la intensidad promedio de tus episodios ese día fue de 3.6 - frente a 7.1 en días comparables en soledad o con colegas.</span> Tres de tus registros de sábado de menor intensidad mencionaban tiempo con personas que describiste como tranquilizadoras o que te dan estabilidad. Puede que tus datos te estén diciendo en silencio que ciertas relaciones no solo son agradables - parecen regular de forma medible tu sistema nervioso, de una manera que los números por sí solos vuelven invisible.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Este es el tipo de observación que no se ve en un gráfico de barras - vive en la relación entre contexto social, hora del día e intensidad a lo largo de decenas de registros. Hizo falta que la IA cruzara los tres campos para sacarla a flote.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">TLP - Seguimiento de habilidades DBT</div>
+        <div style="font-size:13px;color:var(--text3);">31 registros · registros de habilidades, tipos de desencadenante, niveles de arrepentimiento</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Tú</div>
+          Llevo dos meses haciendo seguimiento de mis habilidades DBT con Surfacing. ¿Qué me funciona de verdad y qué no? Siento que nada funciona, pero quizá los datos cuenten otra historia.
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Respuesta de la IA</div>
+          <p>Tus datos de habilidades cuentan una historia con más matices que «nada funciona» - y vale la pena mirar de cerca el contexto, no solo los promedios.</p>
+          <br>
+          <p><span class="highlight-insight">TIPP tiene una tasa de «algo de alivio» del 100% en sus 3 usos</span> - y los tres fueron episodios de alta intensidad (calificados con 8 o más) registrados por la noche. Es tu habilidad menos usada, pero puede ser especialmente adecuada para tus momentos de mayor desregulación.</p>
+          <br>
+          <p>La respiración pausada, tu habilidad más usada (11 veces), muestra <span class="highlight-warn">la mayor variación de todas las habilidades en tus datos:</span> una eficacia de 9 cuando la usas por la mañana o al mediodía, que baja a un promedio de 5 después de las 7 p. m. Los registros de la noche en los que rindió menos tienen un hilo común - <span class="highlight-warn">8 de esos 11 registros anotaron «señal de abandono» como tipo de desencadenante.</span> Ese es un estado fisiológica y emocionalmente distinto del estrés general, y las técnicas de respiración quizá no sean tan eficaces una vez que esa desregulación ya está activada.</p>
+          <br>
+          <p>Los registros en los que actuaste según una emoción (7 de 31) también merecen atención. Seis de esos siete mostraron un arrepentimiento alto registrado de 20 a 40 minutos después. Pero el que no lo mostró - un registro de un martes por la noche - usó Aceptación radical y calificó la eficacia con 7/10. <span class="highlight-insight">Es una muestra pequeña, pero es el único registro en el que actuaste según la emoción sin un arrepentimiento alto posterior.</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Algo para explorar con tu terapeuta de DBT: TIPP para los estados de alta desregulación por la noche, y una mirada más cercana a qué cambia en los episodios con señal de abandono frente a otros desencadenantes.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">TEPT + dolor crónico - Seguimiento comórbido</div>
+        <div style="font-size:13px;color:var(--text3);">58 registros en 2 afecciones · 9 semanas</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Tú</div>
+          Hago seguimiento de mis episodios de TEPT y de mis brotes de dolor crónico en Surfacing. ¿Hay alguna conexión entre ellos en mis datos?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Respuesta de la IA</div>
+          <p>Sí - y es clara. <span class="highlight-warn">En 7 de las 9 semanas en que registraste datos, tus episodios de TEPT de mayor intensidad ocurrieron dentro de las 48 horas de un brote de dolor crónico calificado con 7 o más.</span> La dirección parece ir en ambos sentidos: los brotes de dolor parecen preceder a los picos de TEPT, pero tres de tus registros de dolor de mayor intensidad también llegaron dentro de las 24 horas siguientes a un episodio de TEPT de alta intensidad.</p>
+          <br>
+          <p>En concreto: tus peores brotes de dolor (rango de 8 a 10) tienen una intensidad promedio de 4.1 en días sin actividad de TEPT registrada. En días dentro de las 24 horas de un episodio de TEPT, ese promedio sube a <span class="highlight-warn">7.8.</span> Eso no es variación aleatoria - es un patrón bidireccional constante en todo tu conjunto de datos.</p>
+          <br>
+          <p>También hay un hilo con el sueño: <span class="highlight-phrase">cada vez que registraste menos de 4 horas de sueño, dentro de las 36 horas siguientes hubo al menos un registro en ambas afecciones.</span> Dormir mal parece ser el factor previo común que precede de forma constante a los días de alta intensidad en varias afecciones.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Este es justo el tipo de patrón entre afecciones que no se ve con apps de síntomas separadas. Considera compartirlo con tu terapeuta y con tu especialista en dolor - puede cambiar la forma en que coordinan tu atención.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>Estas respuestas son ilustrativas.</strong> Se usaron datos de muestra para generar estos ejemplos. Las respuestas que te dé tu IA reflejarán tus datos registrados. Los resultados de la IA no son evaluaciones clínicas y no deben usarse para tomar decisiones médicas ni de tratamiento. Habla siempre de los patrones con un profesional con licencia.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Ideas de preguntas</div>
+      <h2 class="h2">Qué preguntar exactamente</h2>
+      <p class="lead">Copia estas instrucciones directamente en cualquier asistente de IA después de subir tu archivo JSON.</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">Preparar la sesión</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«Escribe un resumen de 3 párrafos en lenguaje sencillo de mis datos de salud mental de las últimas 4 semanas - qué patrones están surgiendo, qué habilidades funcionan y qué parece estar detrás de mis peores episodios.»</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">Encontrar patrones</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«¿Hay patrones en mis peores episodios que se me puedan estar escapando? Mira la hora del día, el día de la semana, el tipo de desencadenante y lo que estaba haciendo antes.»</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">Análisis de habilidades</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«Según mis datos, ¿qué habilidades de afrontamiento me funcionan mejor? ¿Cuándo funcionan - y cuándo no? ¿Qué debería usar más?»</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">Progreso en el tiempo</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«Compara mis primeras 3 semanas de datos con las últimas 3. ¿Estoy mejor, peor o igual? ¿Qué está cambiando?»</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">Mapa de desencadenantes</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«¿Cuáles son mis 5 desencadenantes principales según la frecuencia y la intensidad de los episodios? ¿Alguno se puede evitar o modificar?»</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">Logros y fortalezas</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«Al ver mis datos, ¿qué va bien? ¿Qué tienen en común mis días buenos? ¿Qué debería hacer más?»</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Avisos importantes</div>
+      <h2 class="h2">Lo que debes saber antes de usar esto</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>NO está alineado con HIPAA.</strong> Subir datos de salud mental a ChatGPT, Claude, Gemini o cualquier otro servicio de IA de terceros no es una transferencia de datos alineada con HIPAA. Estos servicios operan según sus propias políticas de privacidad y términos de servicio - no según un acuerdo de asociado comercial (Business Associate Agreement). No uses esta función si tus datos incluyen información sobre otras personas, o si eres una entidad cubierta que comparte datos de pacientes.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>No es una evaluación clínica.</strong> El análisis generado por IA de tus datos de Surfacing no es un diagnóstico, una evaluación de riesgo ni una recomendación clínica. Los modelos de IA pueden identificar patrones en los datos, pero no pueden evaluar el contexto clínico, las ideas suicidas, la descompensación ni el panorama completo de tu salud mental. Comparte los resúmenes de IA con tu profesional de salud - no actúes solo con base en ellos.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>Surfacing no toca tus datos de IA.</strong> La exportación JSON es un archivo en tu dispositivo. Surfacing no participa en los datos que subas a una IA de terceros, no los ve ni tiene acceso a ellos. Lo que compartes con un servicio de IA se rige por completo por los términos de ese servicio - léelos antes de subir información de salud.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>Tu decisión, por completo.</strong> Esta función es opcional. Muchos usuarios encuentran un valor importante en los resúmenes generados por IA para entenderse y preparar las sesiones. Muchos otros prefieren mantener sus datos totalmente privados. Ambas opciones son válidas. El informe clínico HTML sigue siendo la vía alineada con HIPAA y que protege tu privacidad para compartir con tu profesional de salud. Consulta <a href="/es/reporting.html">cómo funcionan los informes</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Escríbenos</div>
+      <h2 class="h2" style="margin-bottom:16px;">¿Preguntas sobre Surfacing?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing está disponible en App Store y Google Play. ¿Tienes alguna pregunta? Escríbenos.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">¿Prefieres el correo? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ ¡Gracias! Te responderemos pronto.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Nombre</label>
+              <input type="text" id="fname" name="first_name" placeholder="Ana" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Correo electrónico</label>
+              <input type="email" id="email" name="email" placeholder="ana@ejemplo.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">¿Preguntas sobre la función de exportación para IA?</label>
+            <textarea id="message" name="message" placeholder="Opcional…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Enviar mensaje</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/es/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Una app privada, pensada para usarse sin conexión, para hacer seguimiento de síntomas y episodios de salud mental. Todos los datos se quedan en el dispositivo.</p><div class="footer-social" aria-label="Surfacing en redes sociales"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing en Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing en X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing en Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>App</h5><ul><li><a href="/es/patients.html">Para pacientes</a></li><li><a href="/es/clinicians.html">Para profesionales</a></li><li><a href="/research.html">Para investigación</a></li>
+          <li><a href="/feelings.html">Emociones</a></li>
+          <li><a href="/mcp.html">Para asistentes de IA</a></li></ul></div>
+      <div class="footer-col"><h5>Análisis</h5><ul><li><a href="/es/reporting.html">Informes clínicos</a></li><li><a href="/es/ai-analytics.html">Análisis con IA</a></li><li><a href="/hipaa.html">Resumen de HIPAA</a></li></ul></div>
+      <div class="footer-col"><h5>Contacto</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/#contact">Consultas generales</a></li><li><a href="/es/clinicians.html#contact">Alianzas clínicas</a></li><li><a href="/research.html#contact">Colaboración en investigación</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Ya disponible en</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Descárgalo en el</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Disponible en</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Todos los derechos reservados.</span> <span>Surfacing no es un dispositivo médico · No sustituye la atención profesional</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js" defer></script>
+<script src="/js/main.js?v=7" defer></script>
+</body>
+</html>

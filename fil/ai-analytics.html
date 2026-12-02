@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pagsusuri ng Pattern sa Mental Health gamit ang AI - Surfacing</title>
+<meta name="description" content="I-export ang Surfacing data mo bilang JSON at hilingin sa ChatGPT, Claude, o Gemini na ilabas ang mga pattern. Data mo, prompt mo, device mo. Walang awtomatikong ipinapadala.">
+<link rel="canonical" href="https://surfacingapp.com/fil/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/fil/ai-analytics.html">
+<meta property="og:title" content="Pagsusuri ng Pattern sa Mental Health gamit ang AI - Surfacing AI Analytics">
+<meta property="og:description" content="I-upload ang JSON export mo sa ChatGPT, Claude, o Gemini at kumuha ng mga insight sa simpleng salita na hindi mailalabas ng mga tsart mo. Opsyonal, hawak ng pasyente.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mga AI Insight sa Mental Health - Surfacing">
+<meta name="twitter:description" content="Hilingin sa ChatGPT o Claude na bigyang-kahulugan ang data mo sa mental health sa simpleng salita. Mga pattern na hindi kailanman ipapakita ng mga tsart mo.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=14">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/fil/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/fil/patients.html">Pasyente</a></li>
+      <li><a href="/fil/clinicians.html">Clinician</a></li>
+      <li><a href="/research.html">Research</a></li>
+      <li><a href="/fil/reporting.html">Ulat</a></li>
+      <li><a href="/fil/ai-analytics.html" class="active">AI Analytics</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Damdamin</a></li>
+      <li><a href="/fil/download.html">I-download</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Suportahan ang dev</span><span class="ns-short">Suporta</span></button>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/fil/">Home</a><a href="/fil/patients.html">Pasyente</a><a href="/fil/clinicians.html">Clinician</a> <a href="/research.html">Research</a><a href="/fil/reporting.html">Ulat</a><a href="/fil/ai-analytics.html">AI Analytics</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Damdamin</a><a href="/fil/download.html">I-download</a><a href="#contact">Contact</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 AI Analytics</span>
+    <h1 class="h1">Numero ang data mo. <br>Ginagawa itong kuwento ng AI.</h1>
+    <p class="lead" style="margin-top:16px;">Kung komportable kang ibahagi ang personal na data mo sa mental health sa isang AI assistant para makakuha ng insight, puwede mong piliing i-export ang JSON mo at hilingin sa kahit anong AI assistant na isalin ang mga episode, marka, at marka ng kasanayan mo sa simpleng salita - mga pattern, correlation, at obserbasyong hindi kailanman mailalabas ng mga tsart at numero lang.</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>HINDI ito HIPAA-aligned na paglilipat ng data.</strong> Nasa labas ng HIPAA framework ang pag-upload ng data sa kalusugan sa kahit anong third-party AI service. Ganap na opsyonal at hawak ng pasyente ang feature na ito. Hindi ipinapadala ng Surfacing ang data mo kahit saan - ikaw ang magpapasya kung gagamitin ito at kailan.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>I-export ang JSON mo</h4>
+          <p>Sa Surfacing app, pindutin ang Ulat → piliin ang JSON. Mada-download sa device mo ang plain-text file ng lahat ng tala mo.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>I-upload sa kahit anong AI</h4>
+          <p>Buksan ang ChatGPT, Claude, o Gemini. Ilakip ang JSON file o i-paste ang laman, saka itanong ang gusto mo sa simpleng salita.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>Basahin ang salaysay</h4>
+          <p>Isinasalin ng AI ang mga numero mo sa mga pattern, buod sa simpleng salita, at obserbasyong hindi talaga mailalabas ng talahanayan.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Mga Tugmang Tool</div>
+      <h2 class="h2">Gumagana sa kahit anong pangunahing AI assistant</h2>
+      <p class="lead">I-upload ang JSON bilang file attachment, o i-paste nang diretso ang laman. Walang espesyal na setup na kailangan.</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>Ilakip ang JSON bilang file - napakahusay sa pagsusuri ng data at paggawa ng salaysay. Gamitin ang data analyst mode para sa mga tsart.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>I-paste nang diretso ang JSON o i-upload bilang file. Malakas sa pinong pagkilala ng pattern at sa mga buod na malinaw at may malasakit.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>I-upload ang JSON sa file attachment. Mahusay sa pagsusuri ng pattern sa paglipas ng panahon sa malalaking hanay ng tala.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>I-paste o ilakip. Gumagana nang maayos para sa mga structured na buod na madadala mo nang diretso sa dokumento o session notes.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Mga Halimbawang Usapan</div>
+      <h2 class="h2">Ang nakikita ng AI na hindi kaya ng mga tsart mo</h2>
+      <p class="lead">Mga totoong halimbawa ito ng uri ng insight na nagagawa ng AI mula sa Surfacing JSON data. Ang mga pattern sa ibaba ang mismong hindi nakikita sa talahanayan ng mga numero.</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">GAD - 6 na linggo ng data</div>
+        <div style="font-size:13px;color:var(--text3);">42 tala · worry_topic, tindi, mga tala ng kasanayan</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Ikaw</div>
+          Ito ang data ko sa Surfacing app mula sa nakaraang 6 na linggo. Anong mga pattern ang nakikita mo sa mga anxiety episode ko? Ano ang dapat kong sabihin sa therapist ko?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Sagot ng AI</div>
+          <p>Sa pagtingin sa data mo, hindi basta-basta ang anxiety mo - <span class="highlight-warn">malalim itong nakaugnay sa mga Linggo ng gabi at sa paglipat sa linggo ng trabaho.</span> Sa 42 naitala mong episode, 28 ang nangyari sa mga weekday, at <span class="highlight-warn">9 sa 12 talang may pinakamataas na tindi (markang 8 pataas) ang nangyari noong Linggo sa pagitan ng 4 at 8 PM.</span> Ipinapakita ng mga Sabado ng umaga mo ang pinakamababa mong karaniwang tindi (3.1), kahit hindi maganda ang tulog mo noong gabing sinundan.</p>
+          <br>
+          <p>Iisa ang kuwento ng mga paksa ng alalahanin mo: lumabas ang <span class="highlight-phrase">"pagganap sa trabaho"</span> sa 67% ng mga tala mong mataas ang tindi, at nagkumpol ang <span class="highlight-phrase">"pera"</span> sa huling linggo mismo ng bawat buwan. Kapansin-pansin ang pagsasabay - madalas pinagsasama ng pinakamasasama mong tala ang dalawang paksa sa iisang session.</p>
+          <br>
+          <p>Sa panig ng kasanayan, <span class="highlight-insight">malinaw na paced breathing ang pinakamalakas mong gamit (8.1 karaniwang bisa, 11 gamit).</span> Pero may pattern sa oras: mas gumagana ito nang malaki kapag itinala mo sa loob ng 10 minuto mula sa simula ng episode. Tatlo sa apat na pinakamababa mong marka ng bisa ay galing sa mga talang binanggit mong 30+ minuto nang aktibo ang episode. <span class="highlight-insight">Mukhang malaking bagay para sa iyo ang maagang pagpansin nito.</span></p>
+          <br>
+          <p>Isang pattern na hindi kailanman mapapansin ng tsart: <span class="highlight-insight">sa 5 sa 6 na araw na nagtala ka ng makabuluhang pakikisalamuha sa malalapit na kaibigan o pamilya, 3.6 ang karaniwang tindi ng episode mo sa araw na iyon - kumpara sa 7.1 sa mga katulad na araw na mag-isa ka o kasama ang mga katrabaho.</span> Tatlo sa mga tala mong may pinakamababang tindi tuwing Sabado ang bumanggit ng oras kasama ang mga taong inilarawan mong nakapagpapakalma o nakapagpapatatag. Maaaring tahimik na sinasabi ng data mo na hindi lang masaya ang ilang tiyak na relasyon - mukhang nasusukat ang pag-regulate ng mga ito sa nervous system mo sa paraang hindi nakikita sa mga numero lang.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Ito ang uri ng insight na hindi nakikita sa bar chart - nasa ugnayan ito ng sosyal na konteksto, oras ng araw, at tindi sa dose-dosenang tala. Kinailangan ang AI na pinagtugma-tugma ang tatlong field para lumitaw ito.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">BPD - Pagsubaybay ng Kasanayang DBT</div>
+        <div style="font-size:13px;color:var(--text3);">31 tala · mga tala ng kasanayan, uri ng nag-udyok, antas ng pagsisisi</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Ikaw</div>
+          Dalawang buwan ko nang sinusubaybayan ang mga kasanayan kong DBT gamit ang Surfacing. Ano ba talaga ang gumagana sa akin at ano ang hindi? Pakiramdam ko walang gumagana pero baka iba ang sabihin ng data.
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Sagot ng AI</div>
+          <p>Mas masalimuot ang sinasabi ng data ng kasanayan mo kaysa "walang gumagana" - at sulit tingnan nang mabuti ang konteksto, hindi lang ang mga average.</p>
+          <br>
+          <p><span class="highlight-insight">May 100% na "kaunting ginhawa" ang TIPP sa lahat ng 3 gamit</span> - at ang tatlong iyon ay mga episode na mataas ang tindi (markang 8 pataas) na itinala sa gabi. Ito ang pinakabihira mong gamiting kasanayan, pero maaaring bagay na bagay ito sa mga sandaling pinakamataas ang dysregulation mo.</p>
+          <br>
+          <p>Ang paced breathing, ang pinakamadalas mong gamiting kasanayan (11 beses), ay may <span class="highlight-warn">pinakamalawak na pagkakaiba-iba sa lahat ng kasanayan sa data mo:</span> bisa na 9 kapag ginamit sa umaga o tanghali, na bumababa sa average na 5 pagkalipas ng 7 PM. May iisang sinulid ang mga tala sa malalim na gabi kung saan mahina ito - <span class="highlight-warn">8 sa 11 talang iyon ang nagtala ng "senyales ng pag-iwan" bilang uri ng nag-udyok.</span> Ibang kalagayan iyon ng katawan at emosyon kumpara sa pangkalahatang stress, at maaaring hindi kasing-bisa ang mga teknik sa paghinga kapag aktibo na ang dysregulation na iyon.</p>
+          <br>
+          <p>Sulit ding tingnan ang mga talang kumilos ka ayon sa emosyon (7 sa 31). Anim sa pitong iyon ang may mataas na pagsisisi na itinala pagkalipas ng 20 hanggang 40 minuto. Pero ang isang wala - tala noong Martes ng gabi - ay gumamit ng Radical Acceptance at minarkahan ng 7/10 na bisa. <span class="highlight-insight">Maliit ang sample, pero iyon lang ang talang kumilos ka na walang mataas na pagsisisi pagkatapos.</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Bagay na puwedeng tuklasin kasama ang DBT therapist mo: TIPP para sa mga kalagayang mataas ang dysregulation sa malalim na gabi, at mas malapit na pagtingin sa kung ano ang naiiba sa mga episode na may senyales ng pag-iwan kumpara sa ibang nag-uudyok.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">PTSD + Chronic Pain - Comorbid na pagsubaybay</div>
+        <div style="font-size:13px;color:var(--text3);">58 tala sa 2 kondisyon · 9 na linggo</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Ikaw</div>
+          Sinusubaybayan ko sa Surfacing ang mga PTSD episode ko at ang mga chronic pain flare ko. May koneksyon ba ang mga ito sa data ko?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Sagot ng AI</div>
+          <p>Oo - at malinaw ito. <span class="highlight-warn">Sa 7 sa 9 na linggong nagtala ka ng data, nangyari ang mga PTSD episode mong may pinakamataas na tindi sa loob ng 48 oras mula sa chronic pain flare na minarkahan ng 7 pataas.</span> Mukhang dalawang direksyon ito: parang nauuna ang mga pain flare sa pagtaas ng PTSD, pero tatlo sa mga tala mong may pinakamatinding sakit ay sumunod din sa loob ng 24 oras mula sa PTSD episode na mataas ang tindi.</p>
+          <br>
+          <p>Sa partikular: 4.1 ang karaniwang tindi ng pinakamasasama mong pain flare (saklaw na 8 hanggang 10) sa mga araw na walang naitalang PTSD. Sa mga araw na nasa loob ng 24 oras mula sa PTSD episode, tumatalon ang average na iyon sa <span class="highlight-warn">7.8.</span> Hindi iyon basta pagkakaiba-iba - iyon ay tuloy-tuloy na dalawang-direksyong pattern sa buong dataset mo.</p>
+          <br>
+          <p>May kaugnayan din sa tulog: <span class="highlight-phrase">bawat pagkakataong nagtala ka ng tulog na wala pang 4 na oras ay sinundan sa loob ng 36 oras ng kahit isang tala sa parehong kondisyon.</span> Mukhang ang kulang na tulog ang karaniwang pinagmumulan na palagiang nauuna sa mga araw na mataas ang tindi sa maraming kondisyon.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Ito mismo ang uri ng pattern sa pagitan ng mga kondisyon na hindi nakikita sa magkakahiwalay na pansubaybay ng sintomas. Pag-isipang ibahagi ito sa therapist mo at sa pain specialist mo - maaaring mabago nito kung paano nila pinag-uugnay ang pangangalaga sa iyo.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>Mga halimbawa lang ang mga sagot na ito.</strong> Sample data ang ginamit sa paggawa ng mga halimbawang ito. Ang mga sagot ng AI sa iyo ay batay sa aktuwal mong naitalang data. Hindi klinikal na pagtatasa ang mga output ng AI at hindi dapat gamitin sa paggawa ng mga pasyang medikal o sa paggamot. Laging pag-usapan ang mga pattern kasama ang lisensyadong propesyonal.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Mga Ideya sa Prompt</div>
+      <h2 class="h2">Ano ba talaga ang itatanong</h2>
+      <p class="lead">Kopyahin nang diretso ang mga prompt na ito sa kahit anong AI assistant matapos i-upload ang JSON file mo.</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">Paghahanda sa session</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Sumulat ng buod na 3 talata sa simpleng salita ng data ko sa mental health mula sa nakaraang 4 na linggo - anong mga pattern ang lumilitaw, aling mga kasanayan ang gumagana, at ano ang tila nagtutulak sa pinakamasasama kong episode."</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">Paghahanap ng pattern</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"May mga pattern ba sa pinakamasasama kong episode na baka hindi ko napapansin? Tingnan ang oras ng araw, araw ng linggo, uri ng nag-udyok, at kung ano ang ginagawa ko bago nito."</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">Pagsusuri ng kasanayan</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Aling mga coping skill ang pinakagumagana sa akin batay sa data ko? Kailan gumagana ang mga ito - at kailan hindi? Ano ang dapat kong gamitin nang mas madalas?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">Progreso sa paglipas ng panahon</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Ikumpara ang unang 3 linggo ng data ko sa huling 3 linggo. Bumubuti ba ako, lumalala, o ganoon pa rin? Ano ang nagbabago?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">Pagmamapa ng nag-uudyok</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Ano ang nangungunang 5 nag-uudyok sa akin batay sa dalas at tindi ng episode? May naiiwasan o nababago ba sa mga ito?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">Mga tagumpay at kalakasan</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Sa pagtingin sa data ko, ano ang maganda ang takbo? Ano ang pagkakapareho ng magaganda kong araw? Ano ang dapat kong gawin nang mas madalas?"</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Mahahalagang Paalala</div>
+      <h2 class="h2">Ang dapat mong malaman bago gamitin ito</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>HINDI HIPAA aligned.</strong> Hindi HIPAA-aligned na paglilipat ng data ang pag-upload ng data sa mental health sa ChatGPT, Claude, Gemini, o kahit anong ibang third-party AI service. Gumagana ang mga serbisyong ito ayon sa sarili nilang privacy policy at tuntunin ng serbisyo - hindi sa Business Associate Agreement. Huwag gamitin ang feature na ito kung may impormasyon tungkol sa ibang tao ang data mo, o kung covered entity ka na nagbabahagi ng data ng pasyente.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>Hindi klinikal na pagtatasa.</strong> Hindi diagnosis, risk assessment, o klinikal na rekomendasyon ang pagsusuri ng AI sa Surfacing data mo. Kayang tukuyin ng mga AI model ang mga pattern sa data pero hindi nila masusuri ang klinikal na konteksto, suicidality, decompensation, o ang buong larawan ng mental health mo. Ibahagi ang mga buod ng AI sa clinician mo - huwag kumilos batay lang sa mga ito.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>Hindi ginagalaw ng Surfacing ang AI data mo.</strong> File sa device mo ang JSON export. Walang kinalaman, walang nakikita, at walang access ang Surfacing sa anumang data na ina-upload mo sa third-party AI. Ang ibinabahagi mo sa AI service ay saklaw lang ng mga tuntunin ng serbisyong iyon - basahin ang mga ito bago mag-upload ng impormasyon sa kalusugan.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>Ikaw lang ang magpapasya.</strong> Opsyonal ang feature na ito. Maraming user ang nakakahanap ng malaking halaga sa mga buod na gawa ng AI para sa pag-unawa sa sarili at paghahanda sa session. Marami rin ang mas gustong panatilihing ganap na pribado ang data nila. Parehong tama. Ang klinikal na HTML na ulat pa rin ang paraang ligtas sa privacy at HIPAA-aligned para magbahagi sa clinician mo. Tingnan <a href="/fil/reporting.html">kung paano gumagana ang ulat</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Makipag-ugnayan</div>
+      <h2 class="h2" style="margin-bottom:16px;">May tanong tungkol sa Surfacing?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Nasa App Store at Google Play na ang Surfacing. May tanong ka? Sumulat sa amin.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Mas gusto mo ba ang email? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Salamat! Makikipag-ugnayan kami.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Pangalan</label>
+              <input type="text" id="fname" name="first_name" placeholder="Maria" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="maria@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">May tanong tungkol sa AI export feature?</label>
+            <textarea id="message" name="message" placeholder="Opsyonal…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Ipadala ang mensahe</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/fil/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Pribado at offline-first na pansubaybay ng mga sintomas at episode sa mental health. Nananatili sa device ang lahat ng data.</p><div class="footer-social" aria-label="Surfacing sa social media"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing sa Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing sa X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing sa Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>App</h5><ul><li><a href="/fil/patients.html">Para sa Pasyente</a></li><li><a href="/fil/clinicians.html">Para sa Clinician</a></li><li><a href="/research.html">Para sa Research</a></li>
+          <li><a href="/feelings.html">Damdamin</a></li>
+          <li><a href="/mcp.html">Para sa AI Assistants</a></li></ul></div>
+      <div class="footer-col"><h5>Analytics</h5><ul><li><a href="/fil/reporting.html">Mga Klinikal na Ulat</a></li><li><a href="/fil/ai-analytics.html">AI Analytics</a></li><li><a href="/hipaa.html">Tungkol sa HIPAA</a></li></ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/#contact">Pangkalahatang tanong</a></li><li><a href="/fil/clinicians.html#contact">Clinical Partners</a></li><li><a href="/research.html#contact">Research Collab</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Available na sa</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">I-download sa</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Kunin sa</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Lahat ng karapatan ay nakalaan.</span> <span>Hindi medical device ang Surfacing · Hindi kapalit ng propesyonal na pangangalaga</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js" defer></script>
+<script src="/js/main.js?v=7" defer></script>
+</body>
+</html>

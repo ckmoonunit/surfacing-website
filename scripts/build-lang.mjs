@@ -12,6 +12,8 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), SITE = 'https:
 const LANGS = JSON.parse(readFileSync(join(ROOT, 'i18n/languages.json'), 'utf8')); // code -> own name
 // Legal text stays English (house rule); the sample report has its own generator; feelings pages come from the app's data.
 const PAGES = ['index.html', 'patients.html', 'clinicians.html', 'research.html', 'reporting.html', 'ai-analytics.html', 'download.html', 'mcp.html'];
+// Held in English until the operator settles their English: research (claims, HIPAA conduit line), mcp (server address shows a name).
+const HOLD = new Set(['research.html', 'mcp.html']);
 const INLINE = new Set(['a', 'span', 'strong', 'em', 'b', 'i', 'u', 'br', 'code', 'sup', 'sub', 'small', 'kbd', 'abbr']);
 const ATTRS = /\b(alt|aria-label|placeholder|title)="([^"]*\p{L}{2}[^"]*)"/gu;
 const META = /<meta (?:name|property)="(?:description|og:title|og:description|twitter:title|twitter:description)" content="([^"]*)"/g;
@@ -58,7 +60,7 @@ const cats = Object.fromEntries(Object.keys(LANGS).filter(l => l !== 'en').map(l
 const tagsOf = s => (s.match(/<\/?\d+\/?>/g) || []).sort().join('');
 const have = {}; // page -> languages
 for (const p of PAGES) {
-  const segs = segments(p); have[p] = ['en'];
+  const segs = segments(p); have[p] = ['en']; if (HOLD.has(p)) continue;
   for (const [l, c] of Object.entries(cats)) {
     const miss = segs.filter(k => !c[k]), bad = segs.filter(k => c[k] && tagsOf(c[k]) !== tagsOf(k));
     if (bad.length) { console.error(`${l} ${p}: ${bad.length} segment(s) lost a tag, e.g. ${bad[0].slice(0, 80)}`); process.exit(1); }
