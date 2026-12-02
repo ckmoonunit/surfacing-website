@@ -236,3 +236,42 @@ document.querySelectorAll('.filter-pill').forEach(pill => {
   new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => n.nodeType === 1 && run(n))))
     .observe(document.body, { childList: true });
 })();
+
+// ── Language globe (upper right, desktop nav only) ─────────────────────────────
+// Lists the languages this page exists in (js/languages.js, written by scripts/build-lang.mjs). A page that exists only in
+// English offers the home page in the others. Nothing redirects: the visitor chooses, and the browser's language is listed first.
+(() => {
+  const L = window.SURFACING_LANGS, bar = document.querySelector('.nav-inner');
+  if (!L || !bar) return;
+  const parts = location.pathname.split('/').filter(Boolean);
+  const here = L.names[parts[0]] && parts[0] !== 'en' ? parts.shift() : 'en';
+  const page = parts.join('/') || 'index.html';
+  const url = (l, p) => `/${l === 'en' ? '' : l + '/'}${p === 'index.html' ? '' : p}`;
+  const own = L.pages[page] || ['en'], home = L.pages['index.html'] || ['en'];
+  const codes = Object.keys(L.names).filter(l => own.includes(l) || home.includes(l));
+  const wants = (navigator.languages || []).map(x => x.toLowerCase());
+  const rank = l => { const i = wants.findIndex(w => w === l.toLowerCase() || w.split('-')[0] === l.toLowerCase()); return i < 0 ? 99 : i; };
+  codes.sort((a, b) => (b === here) - (a === here) || rank(a) - rank(b) || L.names[a].localeCompare(L.names[b]));
+
+  const wrap = document.createElement('div');
+  wrap.className = 'lang-globe';
+  const btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'lang-btn';
+  btn.setAttribute('aria-haspopup', 'true'); btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'lang-menu');
+  btn.setAttribute('aria-label', `Language: ${L.names[here]}`); btn.title = L.names[here];
+  btn.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.8 2.7 4 5.9 4 9.5s-1.2 6.8-4 9.5c-2.8-2.7-4-5.9-4-9.5s1.2-6.8 4-9.5z"/></svg>';
+  const menu = document.createElement('ul');
+  menu.id = 'lang-menu'; menu.className = 'lang-menu'; menu.hidden = true;
+  for (const l of codes) {
+    const a = document.createElement('a');
+    a.href = url(l, own.includes(l) ? page : 'index.html'); a.lang = l; a.hreflang = l; a.textContent = L.names[l];
+    if (l === here) a.setAttribute('aria-current', 'true');
+    const li = document.createElement('li'); li.append(a); menu.append(li);
+  }
+  const set = open => { menu.hidden = !open; btn.setAttribute('aria-expanded', String(open)); };
+  btn.addEventListener('click', () => set(menu.hidden));
+  document.addEventListener('click', e => { if (!wrap.contains(e.target)) set(false); });
+  wrap.addEventListener('focusout', e => { if (e.relatedTarget && !wrap.contains(e.relatedTarget)) set(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { set(false); btn.focus(); } });
+  wrap.append(btn, menu); bar.append(wrap);
+})();

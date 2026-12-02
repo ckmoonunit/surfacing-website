@@ -206,4 +206,12 @@
     <priority>0.6</priority>
   </url>
   <!-- feelings-families:end -->
+  <!-- lang -->
+  <url>
+    <loc>https://surfacingapp.com/es/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/fil/</loc>
+  </url>
+  <!-- /lang -->
 </urlset>

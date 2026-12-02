@@ -243,7 +243,7 @@ const head = ({ title, desc, url, depth = '', ld }) => `<!DOCTYPE html>
 <link rel="icon" href="${depth}assets/favicon.ico?v=4" sizes="any">
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="${depth}assets/icon-180.png?v=4">
-<link rel="stylesheet" href="${depth}css/style.css?v=13">
+<link rel="stylesheet" href="${depth}css/style.css?v=14">
 <link rel="stylesheet" href="${depth}css/feelings.css?v=__CSSVER__">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>`;
@@ -539,7 +539,8 @@ ${footer}
   </div>
 </div>
 ${toast}
-<script src="js/main.js?v=6" defer></script>
+<script src="js/languages.js" defer></script>
+<script src="js/main.js?v=7" defer></script>
 <script>
 (function () {
   var root = document.documentElement;
@@ -777,7 +778,8 @@ ${famPrintHtml(c)}
 ${up(footer)}
 
 ${toast}
-<script src="../js/main.js?v=6" defer></script>
+<script src="../js/languages.js" defer></script>
+<script src="../js/main.js?v=7" defer></script>
 <script>
 (function () {
   var toastEl = document.getElementById('toast'), toastT;
@@ -830,7 +832,8 @@ ${markActive(navHtml)}
 </main>
 
 ${footer}
-<script src="js/main.js?v=6" defer></script>
+<script src="js/languages.js" defer></script>
+<script src="js/main.js?v=7" defer></script>
 <script>document.getElementById('wp-print').addEventListener('click', function () { window.print(); });</script>
 </body>
 </html>

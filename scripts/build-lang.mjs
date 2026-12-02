@@ -1,0 +1,88 @@
+#!/usr/bin/env node
+// Translated pages: /<lang>/<page> from the English page plus i18n/<lang>.json (English segment -> translation).
+//   node scripts/build-lang.mjs --extract index.html   prints the page's segments as JSON (what a translator fills in)
+//   node scripts/build-lang.mjs                        writes every page a language fully covers, the hreflang tags on both
+//                                                      sides, js/languages.js (what the globe lists) and the sitemap block
+// A page is published in a language only when EVERY segment is translated: no half-English pages. English pages stay
+// hand-written; only their <!-- lang --> block is generated. Never edit /<lang>/ by hand. Zero dependencies.
+import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), SITE = 'https://surfacingapp.com';
+const LANGS = JSON.parse(readFileSync(join(ROOT, 'i18n/languages.json'), 'utf8')); // code -> own name
+// Legal text stays English (house rule); the sample report has its own generator; feelings pages come from the app's data.
+const PAGES = ['index.html', 'patients.html', 'clinicians.html', 'research.html', 'reporting.html', 'ai-analytics.html', 'download.html', 'mcp.html'];
+const INLINE = new Set(['a', 'span', 'strong', 'em', 'b', 'i', 'u', 'br', 'code', 'sup', 'sub', 'small', 'kbd', 'abbr']);
+const ATTRS = /\b(alt|aria-label|placeholder|title)="([^"]*\p{L}{2}[^"]*)"/gu;
+const META = /<meta (?:name|property)="(?:description|og:title|og:description|twitter:title|twitter:description)" content="([^"]*)"/g;
+const ws = s => s.replace(/\s+/g, ' ').trim();
+const words = s => /\p{L}{2,}/u.test(s.replace(/<[^>]*>/g, '').replace(/&[a-z#0-9]+;/gi, ''));
+
+/** Walks the page; calls tr(segment) for each piece of visible text and puts back what it returns. */
+function mapPage(html, tr) {
+  const tok = html.split(/(<!--[\s\S]*?-->|<script\b[\s\S]*?<\/script>|<style\b[\s\S]*?<\/style>|<svg\b[\s\S]*?<\/svg>|<[^>]+>)/);
+  const out = []; let run = [];
+  const flush = () => {
+    if (!run.length) return;
+    const raw = run.join(''); run = [];
+    // inline tags become <1>, </1>, <2/>: the translator sees order, never attributes
+    const tags = [], stack = []; let n = 0;
+    const key = ws(raw.replace(/<[^>]+>|<svg\b[\s\S]*?<\/svg>/g, t => {
+      if (/^<svg|^<br|\/>$/.test(t)) { const id = ++n; tags.push([`<${id}/>`, t]); return `<${id}/>`; }
+      if (t.startsWith('</')) { const id = stack.pop(); if (!id) { const k = ++n; tags.push([`<${k}/>`, t]); return `<${k}/>`; } tags.push([`</${id}>`, t]); return `</${id}>`; }
+      const id = ++n; stack.push(id); tags.push([`<${id}>`, t]); return `<${id}>`;
+    }));
+    if (!words(key)) { out.push(raw); return; }
+    const lead = raw.match(/^\s*/)[0], trail = raw.match(/\s*$/)[0];
+    let v = tr(key);
+    for (const [p, t] of tags) v = v.replace(p, () => t);
+    out.push(lead + v + trail);
+  };
+  for (const t of tok) {
+    if (!t) continue;
+    const m = t.match(/^<\/?([a-z0-9]+)/i);
+    if (t.startsWith('<') && !(m && (INLINE.has(m[1].toLowerCase()) || (/^<svg/.test(t) && run.length)))) { flush(); out.push(t); }
+    else run.push(t);
+  }
+  flush();
+  return out.join('').replace(ATTRS, (s, a, v) => `${a}="${tr(v)}"`).replace(META, (s, v) => s.replace(`content="${v}"`, () => `content="${tr(v)}"`));
+}
+const strip = h => h.replace(/<!-- lang -->[\s\S]*?<!-- \/lang -->\n?/g, '');
+const segments = page => { const s = new Set(); mapPage(strip(readFileSync(join(ROOT, page), 'utf8')), k => (s.add(k), k)); return [...s]; };
+
+const ex = process.argv.indexOf('--extract');
+if (ex > 0) { console.log(JSON.stringify(Object.fromEntries(segments(process.argv[ex + 1]).map(k => [k, ''])), null, 1)); process.exit(0); }
+
+const url = (l, p) => `${SITE}/${l === 'en' ? '' : l + '/'}${p === 'index.html' ? '' : p}`;
+const cats = Object.fromEntries(Object.keys(LANGS).filter(l => l !== 'en').map(l => [l, existsSync(join(ROOT, `i18n/${l}.json`)) ? JSON.parse(readFileSync(join(ROOT, `i18n/${l}.json`), 'utf8')) : {}]));
+const tagsOf = s => (s.match(/<\/?\d+\/?>/g) || []).sort().join('');
+const have = {}; // page -> languages
+for (const p of PAGES) {
+  const segs = segments(p); have[p] = ['en'];
+  for (const [l, c] of Object.entries(cats)) {
+    const miss = segs.filter(k => !c[k]), bad = segs.filter(k => c[k] && tagsOf(c[k]) !== tagsOf(k));
+    if (bad.length) { console.error(`${l} ${p}: ${bad.length} segment(s) lost a tag, e.g. ${bad[0].slice(0, 80)}`); process.exit(1); }
+    if (!miss.length) have[p].push(l); else if (miss.length < segs.length) console.log(`${l} ${p}: ${miss.length} of ${segs.length} segments missing, not published`);
+  }
+}
+const block = p => `<!-- lang -->\n${have[p].map(l => `<link rel="alternate" hreflang="${l}" href="${url(l, p)}">`).join('\n')}\n<link rel="alternate" hreflang="x-default" href="${url('en', p)}">\n<!-- /lang -->\n`;
+const withBlock = (h, p) => (have[p].length > 1 ? h.replace(/(<link rel="canonical"[^>]*>\n)/, (m) => m + block(p)) : h);
+for (const l of Object.keys(cats)) rmSync(join(ROOT, l), { recursive: true, force: true });
+for (const p of PAGES) {
+  const en = strip(readFileSync(join(ROOT, p), 'utf8'));
+  const next = withBlock(en, p); if (next !== readFileSync(join(ROOT, p), 'utf8')) writeFileSync(join(ROOT, p), next);
+  for (const l of have[p].slice(1)) {
+    let h = mapPage(en, k => cats[l][k]);
+    h = h.replace('<html lang="en">', `<html lang="${l}">`).replace(/(<link rel="canonical" href=")[^"]*/, (m, a) => a + url(l, p)).replace(/(<meta property="og:url" content=")[^"]*/, (m, a) => a + url(l, p));
+    // /es/ pages: files come from the root, links go to the same language when that page exists in it
+    h = h.replace(/\b(href|src)="(?!https?:|\/|#|mailto:|data:)([^"]+)"/g, (m, a, v) => { const f = v.split(/[#?]/)[0]; return `${a}="/${have[f]?.includes(l) ? l + '/' : ''}${v}"`; })
+      .replace(/href="\/"/g, have['index.html'].includes(l) ? `href="/${l}/"` : 'href="/"').replace(/\b(srcset)="(?!https?:|\/)([^"]+)"/g, (m, a, v) => `${a}="${v.replace(/(^|,\s*)(?=[a-z])/g, '$1/')}"`);
+    const f = join(ROOT, l, p); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, withBlock(h, p));
+  }
+}
+writeFileSync(join(ROOT, 'js/languages.js'), `// Written by scripts/build-lang.mjs: the languages each page exists in (the globe in js/main.js lists these).\nwindow.SURFACING_LANGS = ${JSON.stringify({ names: LANGS, pages: have })};\n`);
+let sm = readFileSync(join(ROOT, 'sitemap.xml'), 'utf8').replace(/\s*<!-- lang -->[\s\S]*?<!-- \/lang -->/g, '');
+const extra = PAGES.flatMap(p => have[p].slice(1).map(l => `  <url>\n    <loc>${url(l, p)}</loc>\n  </url>`));
+if (extra.length) sm = sm.replace('</urlset>', `  <!-- lang -->\n${extra.join('\n')}\n  <!-- /lang -->\n</urlset>`);
+writeFileSync(join(ROOT, 'sitemap.xml'), sm);
+console.log(Object.entries(have).map(([p, l]) => `${p}: ${l.join(' ')}`).join('\n'));

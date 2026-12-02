@@ -903,3 +903,42 @@ footer {
 @media (max-width: 480px) {
   .hero-title.display { font-size: clamp(1.6rem, 7.6vw, 2.1rem); letter-spacing: -1px; }
 }
+
+/* ─── Language globe: upper right, desktop nav only (the operator's call: not on phones) ─── */
+.lang-globe { position: relative; flex-shrink: 0; margin-left: 10px; }
+.lang-btn {
+  display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px;
+  border: 0; border-radius: 999px; background: transparent; color: var(--text2); cursor: pointer;
+  transition: color var(--transition), background var(--transition);
+}
+.lang-btn:hover, .lang-btn[aria-expanded="true"] { color: var(--text); background: var(--surface2); }
+.lang-btn:focus-visible, .lang-menu a:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+.lang-menu {
+  position: absolute; right: 0; top: calc(100% + 8px); min-width: 170px; max-height: 70vh; overflow-y: auto;
+  margin: 0; padding: 6px; list-style: none; background: #0b1730; border: 1px solid var(--border);
+  border-radius: 12px; box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+}
+.lang-menu[hidden] { display: none; }
+.lang-menu a { display: block; padding: 9px 12px; border-radius: 8px; color: var(--text2); font-size: 14.5px; text-decoration: none; }
+.lang-menu a:hover { color: var(--text); background: var(--surface2); }
+.lang-menu a[aria-current] { color: var(--teal); font-weight: 600; }
+@media (max-width: 1080px) { .lang-globe { display: none; } }
+/* Room for the globe: the logo never shrinks, the bar is a little wider, the long Support label needs a wide screen. */
+.nav-logo { flex-shrink: 0; }
+@media (min-width: 1081px) { .nav-inner { max-width: 1280px; } }
+@media (min-width: 1081px) and (max-width: 1340px) {
+  .nav-support { margin-left: 8px; padding: 7px 12px; }
+  .nav-support .ns-long { display: none; }
+  .nav-support .ns-short { display: inline; }
+}
+/* Translated menus run longer: short Support label, tighter links, and the hamburger takes over sooner (the globe stays). */
+@media (min-width: 1081px) {
+  html:not([lang="en"]) .nav-support .ns-long { display: none; }
+  html:not([lang="en"]) .nav-support .ns-short { display: inline; }
+  html:not([lang="en"]) .nav-links a { padding: 7px 8px; font-size: 13.5px; }
+}
+@media (min-width: 1081px) and (max-width: 1260px) {
+  html:not([lang="en"]) .nav-links { display: none; }
+  html:not([lang="en"]) .hamburger { display: flex; order: 3; }
+  html:not([lang="en"]) .nav-support { margin-left: auto; }
+}
