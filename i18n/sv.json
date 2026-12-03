@@ -819,5 +819,12 @@
  "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "EMA-studier visar genomgående 40 till 60% avvikelse mellan självrapportering i realtid och i efterhand vid tillstånd med stark affekt. Surfacing är byggt för att minska det glappet.",
  "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "Nej. Surfacing har inget kontosystem, ingen inloggning och ingen server. Den enda nätverksförfrågan frågar appbutiken om det finns en nyare version. Det samlar inte in några data för utvecklarens räkning. Alla data lagras lokalt på deltagarens enhet i en AES-256-krypterad databas. Inlägg lämnar telefonen bara när deltagaren delar en export. I en IRB-ansökan beskriver du hur deltagarna ska skicka sina exporter till dig.",
  "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "Regulatoriska krav varierar beroende på finansiering, deltagargrupp, institution och land. Använd kontaktformuläret nedan för att beskriva din studie så hjälper vi dig att hitta relevanta ramverk och hur Surfacing kan konfigureras för att uppfylla dem.",
- "No names in the export": "Inga namn i exporten"
+ "No names in the export": "Inga namn i exporten",
+ "What are you using?": "Vad använder du?",
+ "Choose one (optional)": "Välj ett alternativ (valfritt)",
+ "iPhone": "iPhone",
+ "Android phone": "Android-telefon",
+ "Computer or tablet": "Dator eller surfplatta",
+ "Opening a report someone sent me": "Jag öppnar en rapport som någon har skickat till mig",
+ "App version (optional)": "Appversion (valfritt)"
 }

@@ -819,5 +819,12 @@
  "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "EMA-studier viser gjennomgående 40-60 % avvik mellom selvrapportering i sanntid og i ettertid ved sterke affekttilstander. Surfacing er laget for å minske det gapet.",
  "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "Nei. Surfacing har ikke noe kontosystem, ingen innlogging og ingen server. Den eneste nettverksforespørselen spør appbutikken om det finnes en nyere versjon. Den samler ikke inn data på vegne av utvikleren. Alle data lagres lokalt på deltakerens enhet i en AES-256-kryptert database. Oppføringer forlater telefonen bare når deltakeren deler en eksport. I en IRB-søknad beskriver du hvordan deltakerne skal sende deg eksportene sine.",
  "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "Regulatoriske krav varierer med finansieringskilde, deltakergruppe, institusjon og land. Bruk kontaktskjemaet nedenfor til å beskrive studien, så hjelper vi deg å finne de aktuelle rammeverkene og hvordan Surfacing kan settes opp for å møte dem.",
- "No names in the export": "Ingen navn i eksporten"
+ "No names in the export": "Ingen navn i eksporten",
+ "What are you using?": "Hva bruker du?",
+ "Choose one (optional)": "Velg et alternativ (valgfritt)",
+ "iPhone": "iPhone",
+ "Android phone": "Android-telefon",
+ "Computer or tablet": "Datamaskin eller nettbrett",
+ "Opening a report someone sent me": "Jeg åpner en rapport som noen har sendt meg",
+ "App version (optional)": "Appversjon (valgfritt)"
 }

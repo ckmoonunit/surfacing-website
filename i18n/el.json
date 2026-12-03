@@ -819,5 +819,12 @@
 "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "Οι μελέτες EMA δείχνουν σταθερά απόκλιση 40 έως 60% ανάμεσα στην αυτοαναφορά σε πραγματικό χρόνο και την αναδρομική αυτοαναφορά για καταστάσεις έντονου συναισθήματος. Το Surfacing είναι φτιαγμένο για να μικραίνει αυτό το χάσμα.",
 "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "Όχι. Το Surfacing δεν έχει σύστημα λογαριασμών, σύνδεση χρήστη ή διακομιστή. Το μοναδικό του αίτημα δικτύου ρωτά το κατάστημα εφαρμογών αν έχει κυκλοφορήσει νεότερη έκδοση. Δεν συλλέγει κανένα δεδομένο για λογαριασμό του προγραμματιστή. Όλα τα δεδομένα αποθηκεύονται τοπικά στη συσκευή του συμμετέχοντα, σε βάση δεδομένων με κρυπτογράφηση AES-256. Οι καταγραφές φεύγουν από το τηλέφωνο μόνο όταν ο συμμετέχων κοινοποιεί μια εξαγωγή. Σε υποβολή προς IRB, περιγράψτε πώς θα σας στέλνουν οι συμμετέχοντες τις εξαγωγές τους.",
 "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "Οι κανονιστικές απαιτήσεις διαφέρουν ανάλογα με την πηγή χρηματοδότησης, τον πληθυσμό συμμετεχόντων, το ίδρυμα και τη χώρα διεξαγωγής. Χρησιμοποιήστε την παρακάτω φόρμα επικοινωνίας για να περιγράψετε τη μελέτη σας και θα σας βοηθήσουμε να εντοπίσετε τα σχετικά πλαίσια και πώς μπορεί να ρυθμιστεί το Surfacing ώστε να τα πληροί.",
-"No names in the export": "Χωρίς ονόματα στην εξαγωγή"
+"No names in the export": "Χωρίς ονόματα στην εξαγωγή",
+ "What are you using?": "Συσκευή που χρησιμοποιείται",
+ "Choose one (optional)": "Μία επιλογή (προαιρετικό)",
+ "iPhone": "iPhone",
+ "Android phone": "Κινητό Android",
+ "Computer or tablet": "Υπολογιστής ή τάμπλετ",
+ "Opening a report someone sent me": "Ανοίγω μια αναφορά που μου έστειλαν",
+ "App version (optional)": "Έκδοση εφαρμογής (προαιρετικό)"
 }

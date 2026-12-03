@@ -839,5 +839,12 @@
  "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "EMA-studies laten consequent een afwijking van 40 tot 60% zien tussen zelfrapportage in realtime en achteraf bij toestanden met veel affect. Surfacing is gemaakt om dat gat te verkleinen.",
  "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "Nee. Surfacing heeft geen accountsysteem, geen login en geen server. Het enige netwerkverzoek vraagt de appwinkel of er een nieuwere versie uit is. Het verzamelt geen enkel gegeven voor de ontwikkelaar. Alle gegevens staan lokaal op het apparaat van de deelnemer in een met AES-256 versleutelde database. Notities verlaten de telefoon alleen als de deelnemer een export deelt. Beschrijf in een IRB-aanvraag hoe deelnemers u hun exports sturen.",
  "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "Wettelijke eisen verschillen per financieringsbron, deelnemerspopulatie, instelling en land. Beschrijf uw studie in het contactformulier hieronder. Dan helpen we u bepalen welke kaders relevant zijn en hoe Surfacing daarvoor kan worden ingesteld.",
- "No names in the export": "Geen namen in de export"
+ "No names in the export": "Geen namen in de export",
+ "What are you using?": "Gebruikt apparaat",
+ "Choose one (optional)": "Kies een optie (optioneel)",
+ "iPhone": "iPhone",
+ "Android phone": "Android-telefoon",
+ "Computer or tablet": "Computer of tablet",
+ "Opening a report someone sent me": "Ik open een rapport dat ik heb gekregen",
+ "App version (optional)": "App-versie (optioneel)"
 }

@@ -843,5 +843,12 @@
  "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "Palagiang ipinapakita ng mga EMA study ang 40 hanggang 60% na pagkakaiba ng real-time at retrospective na self-report para sa mga kalagayang matindi ang emosyon. Ginawa ang Surfacing para paliitin ang puwang na iyon.",
  "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "Hindi. Walang account system, walang login, at walang server ang Surfacing. Ang tanging network request nito ay nagtatanong sa app store kung may mas bagong bersyon. Wala itong kinokolektang data para sa developer. Lahat ng data ay nakaimbak sa device ng kalahok sa database na naka-encrypt gamit ang AES-256. Umaalis lang sa telepono ang mga tala kapag nagbahagi ang kalahok ng export. Sa IRB submission, ilarawan kung paano ipapadala sa iyo ng mga kalahok ang mga export nila.",
  "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "Nag-iiba ang mga hinihinging regulasyon depende sa pinagmumulan ng pondo, populasyon ng kalahok, institusyon, at bansang pinagsasagawaan. Gamitin ang contact form sa ibaba para ilarawan ang pag-aaral mo at tutulungan ka naming tukuyin ang mga kaugnay na framework at kung paano maisasaayos ang Surfacing para matugunan ang mga ito.",
- "No names in the export": "Walang pangalan sa export"
+ "No names in the export": "Walang pangalan sa export",
+ "What are you using?": "Ano ang ginagamit mo?",
+ "Choose one (optional)": "Pumili ng isa (opsyonal)",
+ "iPhone": "iPhone",
+ "Android phone": "Android phone",
+ "Computer or tablet": "Computer o tablet",
+ "Opening a report someone sent me": "Binubuksan ang ulat na ipinadala sa akin",
+ "App version (optional)": "Bersyon ng app (opsyonal)"
 }

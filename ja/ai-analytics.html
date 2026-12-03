@@ -415,6 +415,22 @@
             <label for="message">AI用エクスポート機能についてご質問がありますか?</label>
             <textarea id="message" name="message" placeholder="任意…" style="min-height:80px;"></textarea>
           </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">お使いの機器</label>
+              <select id="device" name="device">
+                <option value="Not said">1つ選択(任意)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Androidスマートフォン</option>
+                <option value="Computer or tablet">パソコンまたはタブレット</option>
+                <option value="Opening a report someone sent me">送られてきたレポートを開いている</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">アプリのバージョン(任意)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
           <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">メッセージを送信</button>
         </form>
       </div>
@@ -446,7 +462,7 @@
     </div>
   </div>
 </footer>
-<script src="/js/languages.js?v=3" defer></script>
-<script src="/js/main.js?v=8" defer></script>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=9" defer></script>
 </body>
 </html>

@@ -839,5 +839,12 @@
  "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "EMA研究では、感情の強い状態において、リアルタイムの自己報告とあとから振り返る自己報告の間に40〜60%の乖離があることが一貫して示されています。Surfacingはその差を縮めるために作られています。",
  "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "いいえ。Surfacingにはアカウントの仕組みも、ログインも、サーバーもありません。唯一のネットワーク通信は、新しいバージョンが出ているかをアプリストアに問い合わせるものです。開発者のために収集されるデータは一切ありません。すべてのデータは、参加者の端末の中のAES-256で暗号化されたデータベースに保存されます。記録がスマートフォンの外に出るのは、参加者がエクスポートを共有したときだけです。IRB申請では、参加者がどのようにエクスポートをあなたに送るかを記載してください。",
  "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "規制上の要件は、資金源、参加者集団、所属機関、実施国によって異なります。下のお問い合わせフォームで研究内容をお知らせください。関連する枠組みと、それを満たすためのSurfacingの設定方法を一緒に確認します。",
- "No names in the export": "エクスポートに氏名は含まれない"
+ "No names in the export": "エクスポートに氏名は含まれない",
+ "What are you using?": "お使いの機器",
+ "Choose one (optional)": "1つ選択(任意)",
+ "iPhone": "iPhone",
+ "Android phone": "Androidスマートフォン",
+ "Computer or tablet": "パソコンまたはタブレット",
+ "Opening a report someone sent me": "送られてきたレポートを開いている",
+ "App version (optional)": "アプリのバージョン(任意)"
 }

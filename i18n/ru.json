@@ -819,5 +819,12 @@
 "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "Исследования EMA стабильно показывают расхождение от 40 до 60% между самоотчётами в реальном времени и ретроспективными самоотчётами для состояний сильного аффекта. Surfacing создан, чтобы сокращать этот разрыв.",
 "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "Нет. В Surfacing нет системы аккаунтов, входа и сервера. Единственный сетевой запрос спрашивает у магазина приложений, вышла ли более новая версия. Приложение не собирает никаких данных для разработчика. Все данные хранятся локально на устройстве участника в базе данных с шифрованием AES-256. Записи покидают телефон, только когда участник делится экспортом. В заявке в IRB опишите, как участники будут отправлять вам свои экспорты.",
 "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "Нормативные требования зависят от источника финансирования, популяции участников, учреждения и страны проведения. Опишите своё исследование в форме обратной связи ниже, и мы поможем определить подходящие нормативные рамки и то, как настроить Surfacing, чтобы им соответствовать.",
-"No names in the export": "В экспорте нет имён"
+"No names in the export": "В экспорте нет имён",
+ "What are you using?": "Чем вы пользуетесь?",
+ "Choose one (optional)": "Выберите вариант (необязательно)",
+ "iPhone": "iPhone",
+ "Android phone": "Телефон Android",
+ "Computer or tablet": "Компьютер или планшет",
+ "Opening a report someone sent me": "Открываю отчёт, который мне прислали",
+ "App version (optional)": "Версия приложения (необязательно)"
 }

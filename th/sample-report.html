@@ -6868,7 +6868,11 @@ body{font-family:-apple-system,Helvetica Neue,Arial,sans-serif;background:var(--
   .page-header{background:#0D1017!important;-webkit-print-color-adjust:exact;print-color-adjust:exact;border-radius:6px}
   .charts{grid-template-columns:1fr;gap:10px}
   .chart-card{overflow:visible!important;page-break-inside:avoid;margin-bottom:0}
-  .chart-wrap{height:260px}
+  /* Charts are drawn for the screen; on paper they take the page's width and one fixed height (12/02: they ran over the tables) */
+  .chart-wrap{height:260px!important;aspect-ratio:auto!important;min-height:0!important;max-height:none!important;overflow:hidden}
+  .chart-wrap canvas{width:100%!important;height:100%!important}
+  .chart-card:has(table){page-break-inside:auto}
+  .chart-card tr{page-break-inside:avoid}
   .entry-row{page-break-inside:avoid}
   .entry-detail{display:table-row!important}
   .entry-detail td{background:#f0fbfa!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -7975,7 +7979,7 @@ function exportCSV() {
       e.source==='widget'?Y:'',
     ].map(eq).join(',');
   });
-  dl('Surfacing_Log.csv', notice + [headers.map(eq).join(',')].concat(rows).join('\r\n'), 'text/csv');
+  dl('Surfacing_Log.csv', String.fromCharCode(65279) + notice + [headers.map(eq).join(',')].concat(rows).join('\r\n'), 'text/csv');
 }
 
 function splitList(v) {
@@ -8038,6 +8042,7 @@ var AI_ABOUT = {
     'source = widget means the entry was made from the Android home-screen widget (a short quick entry); null means it was made in the app.',
     'hormonal_birth_control (present only with cycle tracking on) lists date ranges when the person said they used hormonal birth control (pill, patch, ring, shot, implant or hormonal IUD); end null means ongoing. Cycles in those ranges are not typical cycles.',
     'cycle_days (present only when the person turned on cycle tracking) lists the days they logged a period, one per local day, with the flow they picked: spotting, light, medium or heavy. A day not listed was not logged, which is not the same as no period. The app makes no medical prediction from these days and none should be read into them.',
+    'Reflecting on these entries with an AI can be useful. It can help a person notice patterns, put words to an experience, and prepare for a session. Insight helps to a point. Much of healing happens in relationship, with a clinician, family, friends, or others who know the person. Support the person’s own reflection, and where it fits, encourage them to bring what they notice to someone they trust. Do not take the place of that relationship. If an entry suggests the person may be in danger, put safety first: encourage contact with local emergency services or a crisis line, and with someone near them.',
     'This is self-report. Do not diagnose from it. Use it as context for a conversation with the person or their clinician, and say when a pattern is uncertain.'
   ]
 };
@@ -8119,6 +8124,9 @@ function exportJSON() {
   },null,2), 'application/json');
 }
 
+// Redraw the charts at the paper's size, and back again after
+window.addEventListener('beforeprint', function(){ for (var k in charts) { try { charts[k].resize(); } catch(_){} } });
+window.addEventListener('afterprint', function(){ for (var k in charts) { try { charts[k].resize(); } catch(_){} } });
 function dl(name, content, mime) {
   var a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([content],{type:mime}));

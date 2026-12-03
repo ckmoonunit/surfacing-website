@@ -819,5 +819,12 @@
  "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "Az EMA-vizsgálatok erős érzelmi állapotok esetén következetesen 40-60%-os eltérést mutatnak a valós idejű és az utólagos önbeszámoló között. A Surfacing arra készült, hogy szűkítse ezt a rést.",
  "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "Nem. A Surfacingben nincs fiókrendszer, nincs bejelentkezés és nincs szerver. Egyetlen hálózati kérése azt kérdezi meg az alkalmazás-áruháztól, hogy megjelent-e újabb verzió. A fejlesztő számára semmilyen adatot nem gyűjt. Minden adat helyben, a résztvevő eszközén, AES-256 titkosítású adatbázisban tárolódik. A bejegyzések csak akkor hagyják el a telefont, amikor a résztvevő megoszt egy exportot. Az IRB-kérelemben írja le, hogyan küldik el Önnek a résztvevők az exportjaikat.",
  "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "A szabályozási követelmények a finanszírozási forrástól, a résztvevői populációtól, az intézménytől és a működés országától függően eltérnek. Mutassa be a vizsgálatát az alábbi űrlapon, és segítünk azonosítani a vonatkozó keretrendszereket, és azt, hogyan állítható be a Surfacing azok teljesítéséhez.",
- "No names in the export": "Nincsenek nevek az exportban"
+ "No names in the export": "Nincsenek nevek az exportban",
+ "What are you using?": "Használt eszköz",
+ "Choose one (optional)": "Választási lehetőségek (nem kötelező)",
+ "iPhone": "iPhone",
+ "Android phone": "Androidos telefon",
+ "Computer or tablet": "Számítógép vagy táblagép",
+ "Opening a report someone sent me": "Egy nekem küldött jelentést nyitok meg",
+ "App version (optional)": "Alkalmazás verziója (nem kötelező)"
 }

@@ -423,6 +423,22 @@
           <label for="message">訊息</label>
           <textarea id="message" name="message" placeholder="告訴我們可以怎麼幫你⋯⋯" required></textarea>
         </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">使用的裝置</label>
+              <select id="device" name="device">
+                <option value="Not said">請選擇一項（選填）</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Android 手機</option>
+                <option value="Computer or tablet">電腦或平板</option>
+                <option value="Opening a report someone sent me">開啟別人傳給我的報告</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">App 版本（選填）</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
         <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">傳送訊息</button>
       </form>
     </div>
@@ -479,7 +495,7 @@
   </div>
 </footer>
 
-<script src="/js/languages.js?v=3" defer></script>
-<script src="/js/main.js?v=8" defer></script>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=9" defer></script>
 </body>
 </html>

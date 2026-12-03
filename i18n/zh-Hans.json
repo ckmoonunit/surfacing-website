@@ -839,5 +839,12 @@
  "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "EMA 研究一致显示，在高情绪状态下，实时自我报告与回顾式自我报告之间存在 40% 至 60% 的差异。Surfacing 的设计目的就是缩小这一差距。",
  "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "不会。Surfacing 没有账号系统、没有登录、没有服务器。它唯一的网络请求是向应用商店查询是否有新版本。它不为开发者收集任何数据。所有数据都以 AES-256 加密数据库的形式存储在参与者的设备本地。只有当参与者分享导出内容时，记录才会离开手机。在 IRB 申请中，请说明参与者将如何把导出内容发送给您。",
  "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "监管要求因资金来源、参与者群体、所在机构和开展国家而异。请使用下方联系表单描述您的研究，我们会帮您确定相关框架，以及如何配置 Surfacing 来满足这些要求。",
- "No names in the export": "导出内容中没有姓名"
+ "No names in the export": "导出内容中没有姓名",
+ "What are you using?": "使用的设备",
+ "Choose one (optional)": "请选择一项（选填）",
+ "iPhone": "iPhone",
+ "Android phone": "Android 手机",
+ "Computer or tablet": "电脑或平板",
+ "Opening a report someone sent me": "打开别人发给我的报告",
+ "App version (optional)": "App 版本（选填）"
 }

@@ -707,6 +707,22 @@
         </div>
         <div class="form-group"><label>Hoe kunnen we helpen?</label><textarea name="message" placeholder="Vertel over uw praktijk en hoe u Surfacing wilt gebruiken…" required></textarea></div>
         <input type="hidden" name="role" value="clinician">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">Gebruikt apparaat</label>
+              <select id="device" name="device">
+                <option value="Not said">Kies een optie (optioneel)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Android-telefoon</option>
+                <option value="Computer or tablet">Computer of tablet</option>
+                <option value="Opening a report someone sent me">Ik open een rapport dat ik heb gekregen</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">App-versie (optioneel)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
         <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Naar het klinische team versturen</button>
       </form>
     </div>
@@ -732,7 +748,7 @@
     <div class="footer-bottom"><span>© 2026 Surfacing. Alle rechten voorbehouden.</span><span>Gemaakt met privacy als uitgangspunt · Geen gegevens verzameld · Nooit.</span></div>
   </div>
 </footer>
-<script src="/js/languages.js?v=3" defer></script>
-<script src="/js/main.js?v=8" defer></script>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=9" defer></script>
 </body>
 </html>

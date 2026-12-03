@@ -260,6 +260,22 @@
             <label for="message">더 알려 주고 싶은 것이 있나요?</label>
             <textarea id="message" name="message" placeholder="선택 사항…" style="min-height:80px;"></textarea>
           </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">무엇을 사용하고 계신가요?</label>
+              <select id="device" name="device">
+                <option value="Not said">하나 선택 (선택 사항)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Android 휴대폰</option>
+                <option value="Computer or tablet">컴퓨터 또는 태블릿</option>
+                <option value="Opening a report someone sent me">다른 사람이 보낸 보고서를 여는 중</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">앱 버전 (선택 사항)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
           <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">메시지 보내기</button>
         </form>
       </div>
@@ -291,7 +307,7 @@
     </div>
   </div>
 </footer>
-<script src="/js/languages.js?v=3" defer></script>
-<script src="/js/main.js?v=8" defer></script>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=9" defer></script>
 </body>
 </html>

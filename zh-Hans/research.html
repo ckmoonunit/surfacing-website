@@ -434,6 +434,22 @@
         </div>
         <div class="form-group"><label>介绍一下您的研究</label><textarea name="message" placeholder="研究设计、目标人群、关注的健康状况、时间安排、是否已获 IRB 批准…" required></textarea></div>
         <input type="hidden" name="source" value="research_page">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">使用的设备</label>
+              <select id="device" name="device">
+                <option value="Not said">请选择一项（选填）</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Android 手机</option>
+                <option value="Computer or tablet">电脑或平板</option>
+                <option value="Opening a report someone sent me">打开别人发给我的报告</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">App 版本（选填）</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
         <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">联系研究团队</button>
       </form>
     </div>
@@ -459,7 +475,7 @@
     <div class="footer-bottom"><span>© 2026 Surfacing。保留所有权利。</span><span>隐私融入设计 · 不收集数据 · 永远如此。</span></div>
   </div>
 </footer>
-<script src="/js/languages.js?v=3" defer></script>
-<script src="/js/main.js?v=8" defer></script>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=9" defer></script>
 </body>
 </html>

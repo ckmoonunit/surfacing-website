@@ -54,6 +54,11 @@ document.querySelectorAll('.accordion-header').forEach(header => {
 
 // ── Formspree contact form ─────────────────────────────────────────────────────
 const contactForm = document.getElementById('contact-form');
+// Preselects the phone type in the visible field (operator 12/02): the person sees it and can change it. Nothing hidden is sent.
+(() => {
+  const d = document.getElementById('device'), ua = navigator.userAgent;
+  if (d && d.value === 'Not said') d.value = /iPhone/.test(ua) ? 'iPhone' : /Android.*Mobile/.test(ua) ? 'Android phone' : 'Not said';
+})();
 contactForm?.addEventListener('submit', async (e) => {
   e.preventDefault();
   const btn = contactForm.querySelector('button[type=submit]');

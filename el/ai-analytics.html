@@ -415,6 +415,22 @@
             <label for="message">Ερωτήσεις για την εξαγωγή για AI;</label>
             <textarea id="message" name="message" placeholder="Προαιρετικό…" style="min-height:80px;"></textarea>
           </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">Συσκευή που χρησιμοποιείται</label>
+              <select id="device" name="device">
+                <option value="Not said">Μία επιλογή (προαιρετικό)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Κινητό Android</option>
+                <option value="Computer or tablet">Υπολογιστής ή τάμπλετ</option>
+                <option value="Opening a report someone sent me">Ανοίγω μια αναφορά που μου έστειλαν</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">Έκδοση εφαρμογής (προαιρετικό)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
           <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Αποστολή μηνύματος</button>
         </form>
       </div>
@@ -446,7 +462,7 @@
     </div>
   </div>
 </footer>
-<script src="/js/languages.js?v=3" defer></script>
-<script src="/js/main.js?v=8" defer></script>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=9" defer></script>
 </body>
 </html>

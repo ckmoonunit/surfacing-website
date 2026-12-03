@@ -819,5 +819,12 @@
 "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "Studi EMA secara konsisten menunjukkan perbedaan 40 hingga 60% antara laporan diri waktu nyata dan laporan diri retrospektif untuk keadaan afek tinggi. Surfacing dibuat untuk mempersempit kesenjangan itu.",
 "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "Tidak. Surfacing tidak memiliki sistem akun, login, maupun server. Satu-satunya permintaan jaringannya menanyakan kepada toko aplikasi apakah ada versi yang lebih baru. Aplikasi ini tidak mengumpulkan data apa pun untuk pengembang. Semua data disimpan secara lokal di perangkat peserta dalam basis data terenkripsi AES-256. Entri keluar dari ponsel hanya ketika peserta membagikan ekspor. Dalam pengajuan IRB, jelaskan bagaimana peserta akan mengirimkan ekspor mereka kepada Anda.",
 "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "Persyaratan regulasi berbeda-beda tergantung sumber pendanaan, populasi peserta, institusi, dan negara pelaksanaan. Gunakan formulir kontak di bawah untuk menjelaskan studi Anda, dan kami akan membantu mengidentifikasi kerangka yang relevan serta cara Surfacing dapat dikonfigurasi untuk memenuhinya.",
-"No names in the export": "Tanpa nama dalam ekspor"
+"No names in the export": "Tanpa nama dalam ekspor",
+ "What are you using?": "Perangkat yang digunakan",
+ "Choose one (optional)": "Pilih satu (opsional)",
+ "iPhone": "iPhone",
+ "Android phone": "Ponsel Android",
+ "Computer or tablet": "Komputer atau tablet",
+ "Opening a report someone sent me": "Membuka laporan yang dikirim seseorang",
+ "App version (optional)": "Versi aplikasi (opsional)"
 }

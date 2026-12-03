@@ -839,5 +839,12 @@
  "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "Les études EMA montrent régulièrement une divergence de 40 à 60 % entre l'auto-évaluation en temps réel et l'auto-évaluation rétrospective pour les états de forte intensité affective. Surfacing est conçu pour réduire cet écart.",
  "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "Non. Surfacing n'a ni système de comptes, ni identifiants, ni serveur. Sa seule requête réseau demande à la boutique d'applications si une version plus récente est disponible. Il ne collecte aucune donnée pour le compte du développeur. Toutes les données sont stockées localement sur l'appareil du ou de la participant·e, dans une base de données chiffrée AES-256. Les entrées ne quittent le téléphone que lorsque la personne participante partage un export. Dans un dossier IRB, décrivez comment les participant·es vous enverront leurs exports.",
  "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "Les exigences réglementaires varient selon votre source de financement, votre population de participant·es, votre établissement et votre pays. Utilisez le formulaire de contact ci-dessous pour décrire votre étude : nous vous aiderons à identifier les cadres pertinents et la façon de configurer Surfacing pour y répondre.",
- "No names in the export": "Aucun nom dans l'export"
+ "No names in the export": "Aucun nom dans l'export",
+ "What are you using?": "Appareil utilisé",
+ "Choose one (optional)": "Choisir une option (facultatif)",
+ "iPhone": "iPhone",
+ "Android phone": "Téléphone Android",
+ "Computer or tablet": "Ordinateur ou tablette",
+ "Opening a report someone sent me": "J’ouvre un rapport qu’on m’a envoyé",
+ "App version (optional)": "Version de l’app (facultatif)"
 }

@@ -260,6 +260,22 @@
             <label for="message">Хочешь сообщить нам что-то ещё?</label>
             <textarea id="message" name="message" placeholder="Необязательно…" style="min-height:80px;"></textarea>
           </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">Чем вы пользуетесь?</label>
+              <select id="device" name="device">
+                <option value="Not said">Выберите вариант (необязательно)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Телефон Android</option>
+                <option value="Computer or tablet">Компьютер или планшет</option>
+                <option value="Opening a report someone sent me">Открываю отчёт, который мне прислали</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">Версия приложения (необязательно)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
           <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Отправить сообщение</button>
         </form>
       </div>
@@ -291,7 +307,7 @@
     </div>
   </div>
 </footer>
-<script src="/js/languages.js?v=3" defer></script>
-<script src="/js/main.js?v=8" defer></script>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=9" defer></script>
 </body>
 </html>

@@ -707,6 +707,22 @@
         </div>
         <div class="form-group"><label>เราช่วยอะไรได้บ้าง</label><textarea name="message" placeholder="เล่าเรื่องคลินิกของคุณและวิธีที่คุณอยากใช้ Surfacing…" required></textarea></div>
         <input type="hidden" name="role" value="clinician">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">คุณใช้อุปกรณ์ใด</label>
+              <select id="device" name="device">
+                <option value="Not said">เลือกหนึ่งข้อ (ไม่บังคับ)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">โทรศัพท์ Android</option>
+                <option value="Computer or tablet">คอมพิวเตอร์หรือแท็บเล็ต</option>
+                <option value="Opening a report someone sent me">เปิดรายงานที่มีคนส่งมาให้</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">เวอร์ชันแอป (ไม่บังคับ)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
         <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">ส่งถึงทีมคลินิก</button>
       </form>
     </div>
@@ -732,7 +748,7 @@
     <div class="footer-bottom"><span>© 2026 Surfacing สงวนลิขสิทธิ์</span><span>ออกแบบให้เป็นส่วนตัว · ไม่เก็บข้อมูล · ตลอดไป</span></div>
   </div>
 </footer>
-<script src="/js/languages.js?v=3" defer></script>
-<script src="/js/main.js?v=8" defer></script>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=9" defer></script>
 </body>
 </html>

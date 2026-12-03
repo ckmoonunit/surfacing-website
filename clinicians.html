@@ -710,6 +710,22 @@
         </div>
         <div class="form-group"><label>How can we help?</label><textarea name="message" placeholder="Tell us about your practice and how you'd like to use Surfacing…" required></textarea></div>
         <input type="hidden" name="role" value="clinician">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">What are you using?</label>
+              <select id="device" name="device">
+                <option value="Not said">Choose one (optional)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Android phone</option>
+                <option value="Computer or tablet">Computer or tablet</option>
+                <option value="Opening a report someone sent me">Opening a report someone sent me</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">App version (optional)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
         <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send to Clinical Team</button>
       </form>
     </div>
@@ -742,7 +758,7 @@
     <div class="footer-bottom"><span>© 2026 Surfacing. All rights reserved.</span><span>Built with privacy by design · No data collected · Ever.</span></div>
   </div>
 </footer>
-<script src="js/languages.js?v=3" defer></script>
-<script src="js/main.js?v=8" defer></script>
+<script src="js/languages.js?v=5" defer></script>
+<script src="js/main.js?v=9" defer></script>
 </body>
 </html>

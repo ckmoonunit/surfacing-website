@@ -819,5 +819,12 @@
 "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "Дослідження EMA стабільно показують розбіжність від 40 до 60% між самозвітами в реальному часі та ретроспективними самозвітами для станів сильного афекту. Surfacing створено, щоб зменшувати цей розрив.",
 "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "Ні. Surfacing не має системи облікових записів, входу й сервера. Єдиний мережевий запит питає в магазину застосунків, чи вийшла новіша версія. Застосунок не збирає жодних даних для розробника. Усі дані зберігаються локально на пристрої учасника в базі даних із шифруванням AES-256. Записи залишають телефон, лише коли учасник ділиться експортом. У заявці до IRB опишіть, як учасники надсилатимуть вам свої експорти.",
 "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "Регуляторні вимоги залежать від джерела фінансування, популяції учасників, установи та країни проведення. Опишіть своє дослідження в контактній формі нижче, і ми допоможемо визначити відповідні нормативні рамки та те, як налаштувати Surfacing, щоб їм відповідати.",
-"No names in the export": "В експорті немає імен"
+"No names in the export": "В експорті немає імен",
+ "What are you using?": "Чим ви користуєтеся?",
+ "Choose one (optional)": "Оберіть варіант (необов’язково)",
+ "iPhone": "iPhone",
+ "Android phone": "Телефон Android",
+ "Computer or tablet": "Комп’ютер або планшет",
+ "Opening a report someone sent me": "Відкриваю звіт, який мені надіслали",
+ "App version (optional)": "Версія застосунку (необов’язково)"
 }

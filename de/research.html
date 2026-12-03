@@ -434,6 +434,22 @@
         </div>
         <div class="form-group"><label>Erzählen Sie uns von Ihrer Studie</label><textarea name="message" placeholder="Studiendesign, Zielpopulation, relevante Erkrankungen, Zeitplan, ob schon eine IRB-Genehmigung vorliegt…" required></textarea></div>
         <input type="hidden" name="source" value="research_page">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">Verwendetes Gerät</label>
+              <select id="device" name="device">
+                <option value="Not said">Bitte auswählen (optional)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Android-Handy</option>
+                <option value="Computer or tablet">Computer oder Tablet</option>
+                <option value="Opening a report someone sent me">Ich öffne einen Bericht, der mir geschickt wurde</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">App-Version (optional)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
         <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Forschungsteam kontaktieren</button>
       </form>
     </div>
@@ -459,7 +475,7 @@
     <div class="footer-bottom"><span>© 2026 Surfacing. Alle Rechte vorbehalten.</span><span>Datenschutz von Grund auf · Keine Datenerfassung · Niemals.</span></div>
   </div>
 </footer>
-<script src="/js/languages.js?v=3" defer></script>
-<script src="/js/main.js?v=8" defer></script>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=9" defer></script>
 </body>
 </html>

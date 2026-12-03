@@ -819,5 +819,12 @@
 "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "Các nghiên cứu EMA liên tục cho thấy mức chênh lệch từ 40 đến 60% giữa tự báo cáo theo thời gian thực và tự báo cáo hồi tưởng ở những trạng thái cảm xúc mạnh. Surfacing được xây dựng để thu hẹp khoảng cách đó.",
 "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "Không. Surfacing không có hệ thống tài khoản, không có đăng nhập và không có máy chủ. Yêu cầu mạng duy nhất của ứng dụng là hỏi cửa hàng ứng dụng xem có phiên bản mới hơn hay không. Ứng dụng không thu thập bất kỳ dữ liệu nào thay cho nhà phát triển. Mọi dữ liệu được lưu cục bộ trên thiết bị của người tham gia, trong cơ sở dữ liệu mã hóa AES-256. Các ghi chép chỉ rời khỏi điện thoại khi người tham gia chia sẻ bản xuất. Trong hồ sơ nộp IRB, hãy mô tả cách người tham gia sẽ gửi bản xuất cho bạn.",
 "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "Các yêu cầu pháp lý khác nhau tùy theo nguồn tài trợ, nhóm người tham gia, tổ chức và quốc gia hoạt động của bạn. Hãy dùng biểu mẫu liên hệ bên dưới để mô tả nghiên cứu của bạn, chúng tôi sẽ giúp bạn xác định các khung quy định liên quan và cách cấu hình Surfacing để đáp ứng chúng.",
-"No names in the export": "Không có tên trong bản xuất"
+"No names in the export": "Không có tên trong bản xuất",
+ "What are you using?": "Bạn đang dùng gì?",
+ "Choose one (optional)": "Chọn một mục (không bắt buộc)",
+ "iPhone": "iPhone",
+ "Android phone": "Điện thoại Android",
+ "Computer or tablet": "Máy tính hoặc máy tính bảng",
+ "Opening a report someone sent me": "Mở báo cáo người khác gửi cho tôi",
+ "App version (optional)": "Phiên bản ứng dụng (không bắt buộc)"
 }

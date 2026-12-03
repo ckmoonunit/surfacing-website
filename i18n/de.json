@@ -839,5 +839,12 @@
  "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "EMA-Studien zeigen durchgängig 40 bis 60% Abweichung zwischen Selbstauskünften in Echtzeit und im Rückblick bei stark affektiven Zuständen. Surfacing ist dafür gebaut, diese Lücke zu verkleinern.",
  "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "Nein. Surfacing hat kein Kontosystem, keine Anmeldung und keinen Server. Die einzige Netzwerkanfrage fragt beim App-Store nach, ob eine neuere Version verfügbar ist. Es erhebt keinerlei Daten für den Entwickler. Alle Daten liegen lokal auf dem Gerät der Teilnehmenden in einer mit AES-256 verschlüsselten Datenbank. Einträge verlassen das Telefon nur, wenn die teilnehmende Person einen Export teilt. Beschreiben Sie in einem IRB-Antrag, wie die Teilnehmenden Ihnen ihre Exporte schicken.",
  "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "Regulatorische Anforderungen hängen von Finanzierung, Studienpopulation, Einrichtung und Land ab. Beschreiben Sie Ihre Studie im Kontaktformular unten. Wir helfen Ihnen, die relevanten Regelwerke zu bestimmen und zu klären, wie Surfacing dafür konfiguriert werden kann.",
- "No names in the export": "Keine Namen im Export"
+ "No names in the export": "Keine Namen im Export",
+ "What are you using?": "Verwendetes Gerät",
+ "Choose one (optional)": "Bitte auswählen (optional)",
+ "iPhone": "iPhone",
+ "Android phone": "Android-Handy",
+ "Computer or tablet": "Computer oder Tablet",
+ "Opening a report someone sent me": "Ich öffne einen Bericht, der mir geschickt wurde",
+ "App version (optional)": "App-Version (optional)"
 }

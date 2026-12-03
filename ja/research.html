@@ -434,6 +434,22 @@
         </div>
         <div class="form-group"><label>研究についてお聞かせください</label><textarea name="message" placeholder="研究デザイン、対象集団、対象とする疾患、スケジュール、IRB承認の有無など…" required></textarea></div>
         <input type="hidden" name="source" value="research_page">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">お使いの機器</label>
+              <select id="device" name="device">
+                <option value="Not said">1つ選択(任意)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Androidスマートフォン</option>
+                <option value="Computer or tablet">パソコンまたはタブレット</option>
+                <option value="Opening a report someone sent me">送られてきたレポートを開いている</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">アプリのバージョン(任意)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
         <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">研究チームに連絡</button>
       </form>
     </div>
@@ -459,7 +475,7 @@
     <div class="footer-bottom"><span>© 2026 Surfacing. All rights reserved.</span><span>プライバシーを前提に設計 · データ収集は一切なし · これからも。</span></div>
   </div>
 </footer>
-<script src="/js/languages.js?v=3" defer></script>
-<script src="/js/main.js?v=8" defer></script>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=9" defer></script>
 </body>
 </html>

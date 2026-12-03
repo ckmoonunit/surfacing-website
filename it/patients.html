@@ -260,6 +260,22 @@
             <label for="message">C'è altro che vorresti farci sapere?</label>
             <textarea id="message" name="message" placeholder="Facoltativo…" style="min-height:80px;"></textarea>
           </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">Dispositivo in uso</label>
+              <select id="device" name="device">
+                <option value="Not said">Seleziona un’opzione (facoltativo)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Telefono Android</option>
+                <option value="Computer or tablet">Computer o tablet</option>
+                <option value="Opening a report someone sent me">Apro un resoconto che mi è stato inviato</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">Versione dell’app (facoltativo)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
           <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Invia messaggio</button>
         </form>
       </div>
@@ -291,7 +307,7 @@
     </div>
   </div>
 </footer>
-<script src="/js/languages.js?v=3" defer></script>
-<script src="/js/main.js?v=8" defer></script>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=9" defer></script>
 </body>
 </html>

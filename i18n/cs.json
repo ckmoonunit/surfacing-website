@@ -819,5 +819,12 @@
  "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "Studie EMA soustavně ukazují 40 až 60% rozdíl mezi sebehodnocením v reálném čase a zpětným sebehodnocením u stavů silného afektu. Surfacing je navržen tak, aby tuto mezeru zmenšoval.",
  "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "Ne. Surfacing nemá systém účtů, přihlášení ani server. Jeho jediný síťový požadavek se ptá obchodu s aplikacemi, zda je k dispozici novější verze. Pro vývojáře nesbírá žádná data. Všechna data jsou uložena místně v zařízení účastníka v databázi šifrované pomocí AES-256. Záznamy opouštějí telefon jen tehdy, když účastník sdílí export. V žádosti IRB popište, jak vám budou účastníci své exporty posílat.",
  "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "Regulační požadavky se liší podle zdroje financování, populace účastníků, instituce a země působení. Popište svou studii v kontaktním formuláři níže a pomůžeme vám určit příslušné rámce a to, jak lze Surfacing nastavit, aby jim vyhověl.",
- "No names in the export": "Žádná jména v exportu"
+ "No names in the export": "Žádná jména v exportu",
+ "What are you using?": "Používané zařízení",
+ "Choose one (optional)": "Výběr možnosti (nepovinné)",
+ "iPhone": "iPhone",
+ "Android phone": "Telefon s Androidem",
+ "Computer or tablet": "Počítač nebo tablet",
+ "Opening a report someone sent me": "Otevírám zprávu, kterou mi někdo poslal",
+ "App version (optional)": "Verze aplikace (nepovinné)"
 }

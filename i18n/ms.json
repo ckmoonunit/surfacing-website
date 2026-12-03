@@ -819,5 +819,12 @@
 "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "Kajian EMA secara konsisten menunjukkan perbezaan 40 hingga 60% antara laporan kendiri masa nyata dengan laporan kendiri retrospektif bagi keadaan afek tinggi. Surfacing dibina untuk mengecilkan jurang itu.",
 "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "Tidak. Surfacing tiada sistem akaun, log masuk atau pelayan. Satu-satunya permintaan rangkaiannya bertanya kepada gedung aplikasi sama ada versi yang lebih baharu telah dikeluarkan. Ia tidak mengumpul sebarang data bagi pihak pembangun. Semua data disimpan secara setempat pada peranti peserta dalam pangkalan data yang disulitkan dengan AES-256. Catatan hanya keluar daripada telefon apabila peserta berkongsi eksport. Dalam permohonan IRB, terangkan cara peserta akan menghantar eksport mereka kepada anda.",
 "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "Keperluan kawal selia berbeza mengikut sumber pembiayaan, populasi peserta, institusi dan negara operasi. Gunakan borang hubungan di bawah untuk menerangkan kajian anda, dan kami akan membantu anda mengenal pasti rangka kerja yang berkaitan serta cara Surfacing boleh dikonfigurasikan untuk memenuhinya.",
-"No names in the export": "Tiada nama dalam eksport"
+"No names in the export": "Tiada nama dalam eksport",
+ "What are you using?": "Apakah yang anda gunakan?",
+ "Choose one (optional)": "Pilih satu (pilihan)",
+ "iPhone": "iPhone",
+ "Android phone": "Telefon Android",
+ "Computer or tablet": "Komputer atau tablet",
+ "Opening a report someone sent me": "Membuka laporan yang dihantar kepada saya",
+ "App version (optional)": "Versi aplikasi (pilihan)"
 }

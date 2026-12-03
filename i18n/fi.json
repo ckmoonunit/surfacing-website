@@ -819,5 +819,12 @@
  "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "EMA-tutkimukset osoittavat johdonmukaisesti 40-60 %:n eron reaaliaikaisen ja jälkikäteisen itsearvioinnin välillä voimakkaissa tunnetiloissa. Surfacing on tehty kaventamaan tätä eroa.",
  "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "Ei. Surfacingissa ei ole tilijärjestelmää, kirjautumista eikä palvelinta. Sen ainoa verkkopyyntö kysyy sovelluskaupalta, onko uudempi versio julkaistu. Se ei kerää lainkaan tietoja kehittäjälle. Kaikki tiedot tallennetaan paikallisesti osallistujan laitteelle AES-256-salattuun tietokantaan. Merkinnät lähtevät puhelimesta vain, kun osallistuja jakaa vientitiedoston. Kuvaa IRB-hakemuksessa, miten osallistujat lähettävät sinulle vientitiedostonsa.",
  "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "Sääntelyvaatimukset vaihtelevat rahoituslähteen, osallistujajoukon, laitoksen ja toimintamaan mukaan. Kuvaile tutkimuksesi alla olevalla yhteydenottolomakkeella, niin autamme tunnistamaan olennaiset kehykset ja sen, miten Surfacing voidaan määrittää täyttämään ne.",
- "No names in the export": "Viennissä ei ole nimiä"
+ "No names in the export": "Viennissä ei ole nimiä",
+ "What are you using?": "Käytössä oleva laite",
+ "Choose one (optional)": "Valitse yksi (valinnainen)",
+ "iPhone": "iPhone",
+ "Android phone": "Android-puhelin",
+ "Computer or tablet": "Tietokone tai tabletti",
+ "Opening a report someone sent me": "Avaan minulle lähetettyä raporttia",
+ "App version (optional)": "Sovelluksen versio (valinnainen)"
 }

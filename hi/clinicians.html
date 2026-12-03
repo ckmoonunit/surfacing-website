@@ -707,6 +707,22 @@
         </div>
         <div class="form-group"><label>हम कैसे मदद कर सकते हैं?</label><textarea name="message" placeholder="अपनी प्रैक्टिस के बारे में और आप Surfacing कैसे इस्तेमाल करना चाहेंगे, यह बताएँ…" required></textarea></div>
         <input type="hidden" name="role" value="clinician">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">आप क्या इस्तेमाल कर रहे हैं?</label>
+              <select id="device" name="device">
+                <option value="Not said">एक चुनें (वैकल्पिक)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Android फ़ोन</option>
+                <option value="Computer or tablet">कंप्यूटर या टैबलेट</option>
+                <option value="Opening a report someone sent me">किसी की भेजी हुई रिपोर्ट खोलना</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">ऐप का वर्शन (वैकल्पिक)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
         <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">क्लिनिकल टीम को भेजें</button>
       </form>
     </div>
@@ -732,7 +748,7 @@
     <div class="footer-bottom"><span>© 2026 Surfacing. सर्वाधिकार सुरक्षित।</span><span>बनावट से ही निजी · कोई डेटा इकट्ठा नहीं · कभी नहीं।</span></div>
   </div>
 </footer>
-<script src="/js/languages.js?v=3" defer></script>
-<script src="/js/main.js?v=8" defer></script>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=9" defer></script>
 </body>
 </html>

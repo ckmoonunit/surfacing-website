@@ -415,6 +415,22 @@
             <label for="message">Kysyttävää tekoälyviennistä?</label>
             <textarea id="message" name="message" placeholder="Valinnainen…" style="min-height:80px;"></textarea>
           </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">Käytössä oleva laite</label>
+              <select id="device" name="device">
+                <option value="Not said">Valitse yksi (valinnainen)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Android-puhelin</option>
+                <option value="Computer or tablet">Tietokone tai tabletti</option>
+                <option value="Opening a report someone sent me">Avaan minulle lähetettyä raporttia</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">Sovelluksen versio (valinnainen)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
           <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Lähetä viesti</button>
         </form>
       </div>
@@ -446,7 +462,7 @@
     </div>
   </div>
 </footer>
-<script src="/js/languages.js?v=3" defer></script>
-<script src="/js/main.js?v=8" defer></script>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=9" defer></script>
 </body>
 </html>

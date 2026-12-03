@@ -843,5 +843,12 @@
  "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "Los estudios con EMA muestran de forma constante una divergencia del 40 al 60% entre el autoinforme en tiempo real y el retrospectivo en estados de afecto intenso. Surfacing está hecho para reducir esa brecha.",
  "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "No. Surfacing no tiene sistema de cuentas, inicio de sesión ni servidor. Su única solicitud de red pregunta a la tienda de apps si hay una versión más reciente. No recopila ningún dato en nombre del desarrollador. Todos los datos se guardan localmente en el dispositivo del participante, en una base de datos cifrada con AES-256. Los registros salen del teléfono solo cuando el participante comparte una exportación. En una solicitud al IRB, describe cómo te enviarán sus exportaciones los participantes.",
  "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "Los requisitos regulatorios varían según tu fuente de financiamiento, la población participante, la institución y el país donde trabajas. Usa el formulario de contacto de abajo para describir tu estudio y te ayudaremos a identificar los marcos pertinentes y cómo puede configurarse Surfacing para cumplirlos.",
- "No names in the export": "Sin nombres en la exportación"
+ "No names in the export": "Sin nombres en la exportación",
+ "What are you using?": "Dispositivo en uso",
+ "Choose one (optional)": "Elige una opción (opcional)",
+ "iPhone": "iPhone",
+ "Android phone": "Teléfono Android",
+ "Computer or tablet": "Computadora o tableta",
+ "Opening a report someone sent me": "Abro un informe que me enviaron",
+ "App version (optional)": "Versión de la app (opcional)"
 }

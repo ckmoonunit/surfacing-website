@@ -707,6 +707,22 @@
         </div>
         <div class="form-group"><label>Jak můžeme pomoci?</label><textarea name="message" placeholder="Napište nám o své praxi a o tom, jak byste chtěli Surfacing používat…" required></textarea></div>
         <input type="hidden" name="role" value="clinician">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">Používané zařízení</label>
+              <select id="device" name="device">
+                <option value="Not said">Výběr možnosti (nepovinné)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Telefon s Androidem</option>
+                <option value="Computer or tablet">Počítač nebo tablet</option>
+                <option value="Opening a report someone sent me">Otevírám zprávu, kterou mi někdo poslal</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">Verze aplikace (nepovinné)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
         <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Odeslat klinickému týmu</button>
       </form>
     </div>
@@ -732,7 +748,7 @@
     <div class="footer-bottom"><span>© 2026 Surfacing. Všechna práva vyhrazena.</span><span>Navrženo s ohledem na soukromí · Žádný sběr dat · Nikdy.</span></div>
   </div>
 </footer>
-<script src="/js/languages.js?v=3" defer></script>
-<script src="/js/main.js?v=8" defer></script>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=9" defer></script>
 </body>
 </html>

@@ -839,5 +839,12 @@
  "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "Estudos EMA mostram de forma consistente uma divergência de 40 a 60% entre o autorrelato em tempo real e o retrospectivo em estados de afeto intenso. O Surfacing foi criado para reduzir essa lacuna.",
  "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "Não. O Surfacing não tem sistema de contas, login nem servidor. A única solicitação de rede que ele faz pergunta à loja de aplicativos se há uma versão mais nova. Ele não coleta nenhum dado em nome do desenvolvedor. Todos os dados ficam guardados localmente no aparelho do participante, em um banco de dados criptografado com AES-256. Os registros só saem do celular quando o participante compartilha uma exportação. Em uma submissão ao IRB, descreva como os participantes enviarão as exportações a você.",
  "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "Os requisitos regulatórios variam conforme a fonte de financiamento, a população participante, a instituição e o país. Use o formulário de contato abaixo para descrever seu estudo, e ajudaremos a identificar as normas pertinentes e como o Surfacing pode ser configurado para atendê-las.",
- "No names in the export": "Sem nomes na exportação"
+ "No names in the export": "Sem nomes na exportação",
+ "What are you using?": "O que você está usando?",
+ "Choose one (optional)": "Escolha uma opção (opcional)",
+ "iPhone": "iPhone",
+ "Android phone": "Celular Android",
+ "Computer or tablet": "Computador ou tablet",
+ "Opening a report someone sent me": "Abrindo um relatório que me enviaram",
+ "App version (optional)": "Versão do app (opcional)"
 }

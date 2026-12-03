@@ -707,6 +707,22 @@
         </div>
         <div class="form-group"><label>¿Cómo podemos ayudarte?</label><textarea name="message" placeholder="Cuéntanos sobre tu práctica y cómo te gustaría usar Surfacing…" required></textarea></div>
         <input type="hidden" name="role" value="clinician">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">Dispositivo en uso</label>
+              <select id="device" name="device">
+                <option value="Not said">Elige una opción (opcional)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Teléfono Android</option>
+                <option value="Computer or tablet">Computadora o tableta</option>
+                <option value="Opening a report someone sent me">Abro un informe que me enviaron</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">Versión de la app (opcional)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
         <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Enviar al equipo clínico</button>
       </form>
     </div>
@@ -732,7 +748,7 @@
     <div class="footer-bottom"><span>© 2026 Surfacing. Todos los derechos reservados.</span><span>Privacidad desde el diseño · No se recopilan datos · Nunca.</span></div>
   </div>
 </footer>
-<script src="/js/languages.js?v=3" defer></script>
-<script src="/js/main.js?v=8" defer></script>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=9" defer></script>
 </body>
 </html>

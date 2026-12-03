@@ -819,5 +819,12 @@
 "EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.": "งานวิจัย EMA แสดงอย่างสม่ำเสมอว่ามีความแตกต่าง 40 ถึง 60% ระหว่างการรายงานตนเองแบบเรียลไทม์กับแบบย้อนหลังในสภาวะที่อารมณ์รุนแรง Surfacing สร้างขึ้นเพื่อลดช่องว่างนั้น",
 "No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.": "ไม่ Surfacing ไม่มีระบบบัญชี ไม่มีการเข้าสู่ระบบ และไม่มีเซิร์ฟเวอร์ คำขอผ่านเครือข่ายเพียงอย่างเดียวคือการถามแอปสโตร์ว่ามีเวอร์ชันใหม่กว่าหรือไม่ แอปไม่เก็บข้อมูลใด ๆ แทนผู้พัฒนา ข้อมูลทั้งหมดเก็บไว้ในอุปกรณ์ของผู้เข้าร่วมในฐานข้อมูลที่เข้ารหัสแบบ AES-256 รายการบันทึกจะออกจากโทรศัพท์ก็ต่อเมื่อผู้เข้าร่วมแชร์ไฟล์ส่งออกเท่านั้น ในเอกสารที่ยื่นต่อ IRB ให้อธิบายว่าผู้เข้าร่วมจะส่งไฟล์ส่งออกให้คุณอย่างไร",
 "Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them.": "ข้อกำหนดด้านกฎระเบียบแตกต่างกันไปตามแหล่งทุน กลุ่มผู้เข้าร่วม สถาบัน และประเทศที่ดำเนินการ ใช้แบบฟอร์มติดต่อด้านล่างเพื่ออธิบายงานวิจัยของคุณ แล้วเราจะช่วยระบุกรอบข้อกำหนดที่เกี่ยวข้องและวิธีตั้งค่า Surfacing ให้เป็นไปตามกรอบเหล่านั้น",
-"No names in the export": "ไม่มีชื่อในไฟล์ส่งออก"
+"No names in the export": "ไม่มีชื่อในไฟล์ส่งออก",
+ "What are you using?": "คุณใช้อุปกรณ์ใด",
+ "Choose one (optional)": "เลือกหนึ่งข้อ (ไม่บังคับ)",
+ "iPhone": "iPhone",
+ "Android phone": "โทรศัพท์ Android",
+ "Computer or tablet": "คอมพิวเตอร์หรือแท็บเล็ต",
+ "Opening a report someone sent me": "เปิดรายงานที่มีคนส่งมาให้",
+ "App version (optional)": "เวอร์ชันแอป (ไม่บังคับ)"
 }
