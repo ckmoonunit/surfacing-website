@@ -232,13 +232,64 @@
     <loc>https://surfacingapp.com/ko/</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/nl/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/pl/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sv/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/da/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/nb/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/fi/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/cs/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/hu/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ro/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/el/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/tr/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ru/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/uk/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/id/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ms/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/vi/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/th/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/hi/</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/zh-Hans/</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/</loc>
-  </url>
-  <url>
-    <loc>https://surfacingapp.com/nl/</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/patients.html</loc>
@@ -265,13 +316,64 @@
     <loc>https://surfacingapp.com/ko/patients.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/nl/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/pl/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sv/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/da/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/nb/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/fi/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/cs/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/hu/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ro/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/el/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/tr/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ru/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/uk/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/id/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ms/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/vi/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/th/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/hi/patients.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/zh-Hans/patients.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/patients.html</loc>
-  </url>
-  <url>
-    <loc>https://surfacingapp.com/nl/patients.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/clinicians.html</loc>
@@ -298,13 +400,148 @@
     <loc>https://surfacingapp.com/ko/clinicians.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/nl/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/pl/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sv/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/da/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/nb/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/fi/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/cs/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/hu/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ro/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/el/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/tr/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ru/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/uk/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/id/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ms/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/vi/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/th/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/hi/clinicians.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/zh-Hans/clinicians.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/clinicians.html</loc>
   </url>
   <url>
-    <loc>https://surfacingapp.com/nl/clinicians.html</loc>
+    <loc>https://surfacingapp.com/es/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/fil/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/fr/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/de/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/pt/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ja/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/it/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ko/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/nl/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/pl/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sv/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/da/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/nb/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/fi/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/cs/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/hu/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ro/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/el/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/tr/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ru/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/uk/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/id/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ms/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/vi/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/th/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/hi/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/zh-Hans/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/zh-Hant/research.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/reporting.html</loc>
@@ -331,13 +568,64 @@
     <loc>https://surfacingapp.com/ko/reporting.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/nl/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/pl/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sv/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/da/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/nb/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/fi/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/cs/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/hu/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ro/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/el/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/tr/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ru/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/uk/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/id/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ms/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/vi/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/th/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/hi/reporting.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/zh-Hans/reporting.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/reporting.html</loc>
-  </url>
-  <url>
-    <loc>https://surfacingapp.com/nl/reporting.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/ai-analytics.html</loc>
@@ -364,13 +652,64 @@
     <loc>https://surfacingapp.com/ko/ai-analytics.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/nl/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/pl/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sv/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/da/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/nb/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/fi/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/cs/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/hu/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ro/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/el/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/tr/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ru/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/uk/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/id/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ms/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/vi/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/th/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/hi/ai-analytics.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/zh-Hans/ai-analytics.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/ai-analytics.html</loc>
-  </url>
-  <url>
-    <loc>https://surfacingapp.com/nl/ai-analytics.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/download.html</loc>
@@ -397,19 +736,148 @@
     <loc>https://surfacingapp.com/ko/download.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/nl/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/pl/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sv/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/da/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/nb/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/fi/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/cs/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/hu/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ro/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/el/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/tr/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ru/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/uk/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/id/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ms/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/vi/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/th/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/hi/download.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/zh-Hans/download.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/download.html</loc>
   </url>
   <url>
-    <loc>https://surfacingapp.com/nl/download.html</loc>
-  </url>
-  <url>
     <loc>https://surfacingapp.com/es/mcp.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/fil/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/fr/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/de/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/pt/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ja/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/it/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ko/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/nl/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/pl/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sv/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/da/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/nb/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/fi/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/cs/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/hu/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ro/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/el/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/tr/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ru/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/uk/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/id/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ms/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/vi/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/th/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/hi/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/zh-Hans/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/zh-Hant/mcp.html</loc>
   </url>
   <!-- /lang -->
 </urlset>

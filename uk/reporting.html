@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Зашифровані звіти про психічне здоров’я - Surfacing</title>
+<meta name="description" content="Surfacing створює для твого психотерапевта самодостатні клінічні звіти HTML із шифруванням AES-256. Графіки, фільтри й повна історія, лише коли ти вирішиш поділитися.">
+<link rel="canonical" href="https://surfacingapp.com/uk/reporting.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/reporting.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/reporting.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/reporting.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/reporting.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/reporting.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/reporting.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/reporting.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/reporting.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/reporting.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/reporting.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/reporting.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/reporting.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/reporting.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/reporting.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/reporting.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/reporting.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/reporting.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/reporting.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/reporting.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/reporting.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/reporting.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/reporting.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/reporting.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/reporting.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/reporting.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/reporting.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/reporting.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/reporting.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/reporting.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/reporting.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/uk/reporting.html">
+<meta property="og:title" content="Зашифровані клінічні звіти про психічне здоров’я - Surfacing">
+<meta property="og:description" content="Самодостатні звіти HTML із шифруванням AES-256. Жодної мережевої активності. Працює офлайн. Дизайн з орієнтацією на HIPAA. Ділися просто з психотерапевтом.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Зашифровані клінічні звіти - Surfacing">
+<meta name="twitter:description" content="Самодостатні зашифровані звіти HTML для твого психотерапевта. Відкриваються офлайн. Без акаунта, без завантаження на сервер, без хмари.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.step-pill {
+  display: flex; align-items: center; gap: 20px;
+  padding: 24px 28px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-pill-num {
+  width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 16px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-pill h4 { font-weight: 700; margin-bottom: 4px; }
+.step-pill p  { color: var(--text2); font-size: 14px; }
+
+.report-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.report-card-header {
+  display: flex; align-items: center; gap: 14px;
+  padding: 18px 24px; border-bottom: 1px solid var(--border);
+  background: var(--surface2);
+}
+.report-card-header .icon { font-size: 20px; }
+.report-card-header h4 { font-weight: 700; font-size: 15px; margin-bottom: 2px; }
+.report-card-header p { font-size: 12px; color: var(--text3); }
+.report-card-body { padding: 16px 24px; }
+.rf { display: flex; justify-content: space-between; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--border2); font-size: 14px; }
+.rf:last-child { border-bottom: none; }
+.rf .k { color: var(--text2); }
+.rf .v { font-weight: 600; }
+.rf .v.g { color: #4ade80; }
+.rf .v.w { color: var(--amber); }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box .icon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; }
+.disclaimer-box strong { color: var(--amber); }
+
+.ai-highlight {
+  background: linear-gradient(135deg, rgba(139,92,246,0.08) 0%, rgba(59,142,240,0.06) 100%);
+  border: 1px solid rgba(139,92,246,0.2); border-radius: var(--radius-lg);
+  padding: 28px 32px;
+}
+
+/* ── Isometric report graphic ─────────────────────────── */
+.iso-wrapper { perspective: 1200px; display: flex; justify-content: center; margin: 48px 0 16px; }
+.iso-box {
+  width: 580px; max-width: 100%;
+  background: #0C1F36; border: 1px solid rgba(59,142,240,0.25);
+  border-radius: 10px; overflow: hidden;
+  transform: rotateX(18deg) rotateY(-16deg);
+  box-shadow: -52px 52px 110px rgba(0,0,0,0.75);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 9px; line-height: 1.4; color: #cdd6e0;
+}
+.iso-chrome {
+  background: #0A1628; padding: 9px 14px;
+  display: flex; align-items: center; gap: 10px;
+  border-bottom: 1px solid rgba(59,142,240,0.2);
+}
+.iso-dot { width: 8px; height: 8px; border-radius: 50%; }
+.iso-url {
+  background: #0D1F35; border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 4px; padding: 3px 10px; font-size: 8px;
+  color: #6b7a8d; flex: 1;
+}
+.iso-filters {
+  display: flex; gap: 6px; padding: 8px 14px;
+  background: rgba(59,142,240,0.06);
+  border-bottom: 1px solid rgba(59,142,240,0.12);
+  flex-wrap: wrap;
+}
+.iso-chip {
+  background: rgba(59,142,240,0.18); border: 1px solid rgba(59,142,240,0.35);
+  border-radius: 20px; padding: 2px 8px; font-size: 8px; color: #3B8EF0;
+}
+.iso-chip.active { background: #3B8EF0; color: #fff; }
+.iso-stats { display: flex; border-bottom: 1px solid rgba(59,142,240,0.12); }
+.iso-stat {
+  flex: 1; padding: 8px 12px;
+  border-right: 1px solid rgba(59,142,240,0.12);
+}
+.iso-stat:last-child { border-right: none; }
+.iso-stat-num { font-size: 14px; font-weight: 700; color: #3B8EF0; }
+.iso-stat-lbl { font-size: 7px; color: #6b7a8d; margin-top: 1px; }
+.iso-chart { padding: 10px 14px; border-bottom: 1px solid rgba(59,142,240,0.12); }
+.iso-chart-lbl { font-size: 7px; color: #6b7a8d; margin-bottom: 6px; text-transform: uppercase; letter-spacing: .5px; }
+.iso-bars { display: flex; align-items: flex-end; gap: 3px; height: 44px; }
+.iso-bar { flex: 1; background: rgba(59,142,240,0.22); border-radius: 2px 2px 0 0; }
+.iso-bar.hi { background: rgba(59,142,240,0.6); }
+.iso-bar.peak { background: #3B8EF0; }
+.iso-entries { padding: 4px 0; }
+.iso-entry {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 14px; border-bottom: 1px solid rgba(255,255,255,0.04);
+  font-size: 8px;
+}
+.iso-entry:last-child { border-bottom: none; }
+.iso-badge {
+  width: 20px; height: 20px; border-radius: 4px; flex-shrink: 0;
+  font-size: 9px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+}
+.iso-badge.red   { background: rgba(239,68,68,0.2);  color: #f87171; }
+.iso-badge.amber { background: rgba(245,158,11,0.2); color: #fbbf24; }
+.iso-badge.green { background: rgba(74,222,128,0.15);color: #4ade80; }
+.iso-entry-detail { flex: 1; color: #8a99a8; }
+.iso-entry-skill { color: #4ECDC4; font-size: 7px; flex-shrink: 0; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Encrypted Mental Health Clinical Reports - How Surfacing Reporting Works",
+  "description": "AES-256 encrypted, self-contained HTML clinical reports for your therapist. Zero network activity, HIPAA-aligned design.",
+  "url": "https://surfacingapp.com/reporting.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/uk/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/uk/patients.html">Пацієнтам</a></li>
+      <li><a href="/uk/clinicians.html">Фахівцям</a></li>
+      <li><a href="/uk/research.html">Дослідження</a></li>
+      <li><a href="/uk/reporting.html" class="active">Звіти</a></li>
+      <li><a href="/uk/ai-analytics.html">ШІ-аналіз</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Почуття</a></li>
+      <li><a href="/uk/download.html">Завантажити</a></li>
+      <li><a href="#contact" class="nav-cta">Контакти</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Підтримати розробника</span><span class="ns-short">Підтримати</span></button>
+    <button class="hamburger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/uk/">Головна</a><a href="/uk/patients.html">Пацієнтам</a><a href="/uk/clinicians.html">Фахівцям</a> <a href="/uk/research.html">Дослідження</a><a href="/uk/reporting.html">Звіти</a><a href="/uk/ai-analytics.html">ШІ-аналіз</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Почуття</a><a href="/uk/download.html">Завантажити</a><a href="#contact">Контакти</a>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     TOP - BRIEF SUMMARY
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-blue" style="margin-bottom:20px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:5px"><line x1="3" y1="20" x2="21" y2="20"/><line x1="6" y1="20" x2="6" y2="13"/><line x1="12" y1="20" x2="12" y2="7"/><line x1="18" y1="20" x2="18" y2="10"/></svg>Звіти</span>
+    <h1 class="h1">Твої дані в зрозумілому вигляді. <br>Так, як потрібно тобі.</h1>
+    <p class="lead" style="margin-top:16px;">Surfacing перетворює твої записи на повністю зашифрований клінічний звіт - один файл, відкривається локально, будь-який фахівець прочитає його в будь-якому браузері. За бажання можна експортувати вихідний JSON і досліджувати свої закономірності за допомогою ШІ на власних умовах.</p>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px;">
+      <span class="free-badge"><span class="check">✓</span> Для перегляду інтернет не потрібен</span> <span class="free-badge"><span class="check">✓</span> Працює в будь-якому браузері</span> <span class="free-badge"><span class="check">✓</span> Розроблено з урахуванням вимог HIPAA</span>
+    </div>
+    <div style="margin-top:30px;">
+      <a href="/uk/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Відкрити живий приклад звіту →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:12px;">Відкриється в новій вкладці &middot; дані для ілюстрації, не реальна людина</p>
+    </div>
+  </div>
+</div>
+
+<!-- Quick 3-step -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-pill fade-up fade-up-delay-1">
+        <div class="step-pill-num">1</div>
+        <div>
+          <h4>Записуй у реальному часі</h4>
+          <p>Записи за 30 секунд у ту саму мить, у зашифрованому вигляді на твоєму пристрої.</p>
+        </div>
+      </div>
+      <div class="step-pill fade-up fade-up-delay-2">
+        <div class="step-pill-num">2</div>
+        <div>
+          <h4>Експорт &amp; захист паролем</h4>
+          <p>Створи самодостатній зашифрований файл HTML англійською або мовою застосунку. Кожен звіт отримує свій новий пароль із 21 символу, який створюється на твоєму телефоні й надсилається окремим повідомленням. Surfacing його ніколи не бачить.</p>
+        </div>
+      </div>
+      <div class="step-pill fade-up fade-up-delay-3">
+        <div class="step-pill-num">3</div>
+        <div>
+          <h4>Відкривається в середовищі з орієнтацією на HIPAA</h4>
+          <p>Зашифрований файл відкривається локально - жодної мережевої активності, жодного завантаження на сервер. Варіанти: передавання через систему повідомлень з орієнтацією на HIPAA просто в клінічну скриньку, зашифрована пошта всередині системи EHR або захищене передавання файлів - кожен крок зберігає конфіденційність і безпеку в середовищі фахівця з орієнтацією на HIPAA. <em style="color:var(--text3);font-size:12px;">Примітка: Surfacing не контролює канал передавання. Пацієнтам і фахівцям слід використовувати безпечний спосіб з орієнтацією на HIPAA, який відповідає правилам їхньої організації.</em></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     MIDDLE - IN DEPTH
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<!-- What's in the report -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Клінічний звіт</div>
+      <h2 class="h2">Що насправді бачить твій фахівець</h2>
+      <p class="lead">Інтерактивний огляд, а не статичний PDF. Фахівець може фільтрувати за датою, інтенсивністю, часом доби й сегментом, змінювати крок часу на всіх графіках одним повзунком і натиснути будь-який рядок, щоб прочитати запис повністю. Усе з одного локального файлу.</p>
+    </div>
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="report-card fade-up fade-up-delay-1">
+        <div class="report-card-header">
+          <div class="icon">📈</div>
+          <div><h4>Огляд</h4><p>Підсумок звітного періоду з першого погляду</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Усього записано епізодів</span><span class="v">42</span></div>
+          <div class="rf"><span class="k">Звітний період</span><span class="v">6 тижнів</span></div>
+          <div class="rf"><span class="k">Піковий день епізодів</span><span class="v w">Неділя</span></div>
+          <div class="rf"><span class="k">Піковий час епізодів</span><span class="v w">16:00 - 19:00</span></div>
+          <div class="rf"><span class="k">Застосовані навички</span><span class="v">Записів: 18</span></div>
+          <div class="rf"><span class="k">Середня ефективність навичок</span><span class="v g">7.2 / 10</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-2">
+        <div class="report-card-header">
+          <div class="icon">🧠</div>
+          <div><h4>Дані за станом</h4><p>Кожне поле в тому вигляді, у якому його записано</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Стан</span><span class="v">ГТР</span></div>
+          <div class="rf"><span class="k">Інтенсивність (середня)</span><span class="v w">6.8 / 10</span></div>
+          <div class="rf"><span class="k">Головна тема тривоги</span><span class="v">Робота / результати</span></div>
+          <div class="rf"><span class="k">Соціальний контекст</span><span class="v">На самоті: 61%</span></div>
+          <div class="rf"><span class="k">Тривалість</span><span class="v">15 - 90 хв</span></div>
+          <div class="rf"><span class="k">Полегшення</span><span class="v g">Частково: 48%</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-3">
+        <div class="report-card-header">
+          <div class="icon">🧰</div>
+          <div><h4>Таблиця ефективності навичок</h4><p>Що пробував пацієнт і наскільки це спрацювало</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Розмірене дихання</span><span class="v g">8.1 / 10 · 11 разів</span></div>
+          <div class="rf"><span class="k">Заземлення (5-4-3-2-1)</span><span class="v g">7.4 / 10 · 6 разів</span></div>
+          <div class="rf"><span class="k">Когнітивна реструктуризація</span><span class="v w">5.2 / 10 · 4 рази</span></div>
+          <div class="rf"><span class="k">TIPP</span><span class="v">6.8 / 10 · 3 рази</span></div>
+          <div class="rf"><span class="k">Самозаспокоєння</span><span class="v w">4.0 / 10 · 2 рази</span></div>
+          <div class="rf"><span class="k">Радикальне прийняття</span><span class="v">7.0 / 10 · 1 раз</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-4">
+        <div class="report-card-header">
+          <div class="icon">📅</div>
+          <div><h4>Повна стрічка записів</h4><p>Усі записи в хронологічному порядку</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">3 лист. · 17:12</span><span class="v w">Інтенсивність 8 - тригер на роботі</span></div>
+          <div class="rf"><span class="k">4 лист. · 14:30</span><span class="v">Інтенсивність 4 - застосовано дихання</span></div>
+          <div class="rf"><span class="k">6 лист. · 18:00</span><span class="v w">Інтенсивність 9 - почалося ввечері</span></div>
+          <div class="rf"><span class="k">8 лист. · 10:15</span><span class="v g">Інтенсивність 3 - навичка допомогла</span></div>
+          <div class="rf"><span class="k">9 лист. · 16:45</span><span class="v w">Інтенсивність 7 - тригер на зустрічі</span></div>
+          <div class="rf" style="justify-content:center;color:var(--text3);font-size:13px;border-bottom:none;">+ ще 37 записів</div>
+        </div>
+      </div>
+
+    </div>
+    <div class="callout" style="margin-top:28px;" class="fade-up">
+      <h4>📊 Графіки, які підходять станам</h4>
+      <p>Середня та найвища інтенсивність у часі, календар на весь рік, почуття й почуття, названі разом, ділянки тіла, тригери, навички (з можливістю позначити їх застосування на графіках у часі) і графік для кожного запитання відстежуваних станів. Графіки з конструктора графіків застосунку теж потрапляють у звіт, і в самому звіті є свій конструктор графіків. Будь-який графік відкривається на весь екран або простою таблицею. Під час першого відкриття жовті стрілки показують елементи керування, один дотик їх ховає.</p>
+    </div>
+    <div class="disclaimer-box" style="margin-top:16px;">
+      <div class="icon">ℹ️</div>
+      <p><strong>Лише для інформації.</strong> Звіти Surfacing слугують клінічним довідковим матеріалом і покликані підтримувати професійну оцінку - а не замінювати її. Дані звіту відображають самозвіт пацієнта, і тлумачити їх слід у контексті терапевтичних стосунків. Surfacing не є медичним виробом, не ставить діагнозів і не дає рекомендацій щодо лікування.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Isometric Report Visual -->
+<section style="background:var(--bg);border-top:1px solid var(--border);overflow:hidden;">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Подивися в дії</div>
+      <h2 class="h2">Який насправді має вигляд звіт</h2>
+      <p class="lead">Інтерактивний огляд із фільтрами, а не плаский PDF. Кожен графік живий і має вигляд таблиці, а дані експортуються в CSV або JSON із того самого самодостатнього файлу.</p>
+    </div>
+    <div class="iso-wrapper fade-up">
+      <div class="iso-box">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#f87171;"></div>
+          <div class="iso-dot" style="background:#fbbf24;"></div>
+          <div class="iso-dot" style="background:#4ade80;"></div>
+          <div class="iso-url">surfacing-report_nov2026.html - 🔓 Розшифровано · Локально · Без мережі</div>
+        </div>
+        <div class="iso-filters">
+          <span class="iso-chip active">Останні 6 тижнів</span> <span class="iso-chip">ГТР</span> <span class="iso-chip">Усі навички</span> <span class="iso-chip">Інтенсивність ≥ 5</span> <span class="iso-chip">Сортування: дата ↓</span>
+        </div>
+        <div class="iso-stats">
+          <div class="iso-stat">
+            <div class="iso-stat-num">42</div>
+            <div class="iso-stat-lbl">Епізоди</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#fbbf24;">6.8</div>
+            <div class="iso-stat-lbl">Середня інтенсивність</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#4ade80;">8.1</div>
+            <div class="iso-stat-lbl">Найкраща оцінка навички</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#4ECDC4;">18</div>
+            <div class="iso-stat-lbl">Застосовано навичок</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#f87171;">Нд</div>
+            <div class="iso-stat-lbl">Піковий день</div>
+          </div>
+        </div>
+        <div class="iso-chart">
+          <div class="iso-chart-lbl">Частота епізодів - останні 6 тижнів за днями</div>
+          <div class="iso-bars">
+            <div class="iso-bar" style="height:28%;"></div>
+            <div class="iso-bar" style="height:42%;"></div>
+            <div class="iso-bar hi" style="height:58%;"></div>
+            <div class="iso-bar" style="height:32%;"></div>
+            <div class="iso-bar" style="height:48%;"></div>
+            <div class="iso-bar hi" style="height:72%;"></div>
+            <div class="iso-bar peak" style="height:100%;"></div>
+            <div class="iso-bar" style="height:38%;"></div>
+            <div class="iso-bar hi" style="height:64%;"></div>
+            <div class="iso-bar" style="height:30%;"></div>
+            <div class="iso-bar" style="height:52%;"></div>
+            <div class="iso-bar peak" style="height:88%;"></div>
+            <div class="iso-bar" style="height:44%;"></div>
+            <div class="iso-bar hi" style="height:76%;"></div>
+          </div>
+        </div>
+        <div class="iso-entries">
+          <div class="iso-entry">
+            <div class="iso-badge red">8</div>
+            <div class="iso-entry-detail">6 лист. · 18:00 · ГТР · Думки про роботу по колу · Удома на самоті · 90 хв · Спроба розміреного дихання</div>
+            <div class="iso-entry-skill">Розмірене дихання ✓ 8.5</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge amber">6</div>
+            <div class="iso-entry-detail">8 лист. · 14:15 · ГТР · Тривога за результати · Офіс · Поруч колеги · 45 хв</div>
+            <div class="iso-entry-skill">Заземлення ✓ 7.0</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge red">9</div>
+            <div class="iso-entry-detail">10 лист. · 17:45 · ГТР · Почалося ввечері · Фінанси + робота · Удома на самоті · 120 хв</div>
+            <div class="iso-entry-skill">TIPP ✓ 6.8</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge green">3</div>
+            <div class="iso-entry-detail">12 лист. · 10:00 · ГТР · Легка фонова тривога · Дім · 15 хв · Помічено рано</div>
+            <div class="iso-entry-skill">Радик. прийняття ✓ 7.0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center;color:var(--text3);font-size:12px;margin-top:20px;" class="fade-up">Приклад звіту - дані лише для ілюстрації. Відкрито локально без інтернету. Дизайн з орієнтацією на HIPAA.</p>
+  </div>
+</section>
+
+<!-- AI Section -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Необов’язково - лише для пацієнта</div>
+      <h2 class="h2">Тлумачення за допомогою ШІ</h2>
+      <p class="lead">Числа кажуть, що сталося. ШІ може розповісти, який це має вигляд - простими словами. Surfacing дає змогу експортувати вихідний файл JSON із твоїми даними, і ти вирішуєш, як його використати.</p>
+    </div>
+
+    <div class="grid-2" style="gap:32px;align-items:start;">
+      <div class="fade-up fade-up-delay-1">
+        <div class="ai-highlight" style="margin-bottom:24px;">
+          <div class="label" style="margin-bottom:12px;">Що ШІ може зробити з твоїми даними</div>
+          <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:16px;">Завантаж експорт JSON у будь-який ШІ-асистент - ChatGPT, Claude, Gemini - і попроси пояснити твої записи простими словами. Наприклад:</p>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--purple);">
+              «Опиши закономірності моєї тривоги за останні шість тижнів»
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--blue);">
+              «Які навички подолання допомагали мені найкраще й коли?»
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--teal);">
+              «Напиши короткий підсумок, який я візьму на наступну сесію терапії»
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--amber);">
+              «Чи є в моїх найгірших епізодах закономірності, яких я не помічаю?»
+            </div>
+          </div>
+        </div>
+
+        <div class="callout teal">
+          <h4>Від чисел до розповіді</h4>
+          <p>Твої дані - оцінки інтенсивності, тригери, час, оцінки навичок - можуть стати зрозумілою історією. «За шість тижнів у тебе записано 9 епізодів високої інтенсивності, 7 із них недільними вечорами й майже завжди через роботу. Найкращі результати дало розмірене дихання: 11 застосувань із середньою ефективністю 8.1». Таку думку простими словами важко побачити в самій лише таблиці чисел.</p>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+
+          <div class="disclaimer-box">
+            <div class="icon">⚠️</div>
+            <p><strong>Це НЕ передавання даних з орієнтацією на HIPAA.</strong> Коли ти завантажуєш JSON у сторонній ШІ-сервіс (ChatGPT, Claude, Gemini тощо), дані передаються на сервери цієї компанії й обробляються там за її власною політикою приватності - не за політикою Surfacing і не за угодою HIPAA твого фахівця. Це повністю твій вибір.</p>
+          </div>
+
+          <div class="disclaimer-box">
+            <div class="icon">ℹ️</div>
+            <p><strong>Це особистий інструмент, а не клінічний.</strong> Підсумки, створені ШІ, не є клінічною оцінкою. Їх не перевіряє ліцензований фахівець, і ухвалювати на їх основі клінічні рішення не слід. Використовуй їх, щоб розуміти свої дані й готуватися до сесій - а не як заміну клінічному судженню.</p>
+          </div>
+
+          <div class="card" style="border-color:var(--border);">
+            <h4 style="margin-bottom:16px;font-size:15px;">Що містить експорт JSON</h4>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div class="rf" style="padding:6px 0;"><span class="k">Записи за станами</span><span class="v g">✓ Включено</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Час &amp; тривалість</span><span class="v g">✓ Включено</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Оцінки інтенсивності</span><span class="v g">✓ Включено</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Записи навичок &amp; оцінки</span><span class="v g">✓ Включено</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Поля тригерів &amp; контексту</span><span class="v g">✓ Включено</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Ім’я чи особисті ідентифікатори</span><span class="v g">✗ Не збирається</span></div>
+              <div class="rf" style="padding:6px 0;border-bottom:none;"><span class="k">Акаунт / пошта</span><span class="v g">✗ Не збирається</span></div>
+            </div>
+          </div>
+
+          <div class="card" style="border-color:var(--border);">
+            <h4 style="margin-bottom:10px;font-size:15px;">Повністю твій вибір</h4>
+            <p style="color:var(--text2);font-size:14px;line-height:1.75;">Surfacing не надсилає твої дані в жоден ШІ-сервіс. Експорт JSON - це файл на твоєму пристрої, і що з ним робити, вирішуєш ти. Якщо тобі некомфортно ділитися даними про психічне здоров’я зі стороннім ШІ, не роби цього. Клінічний звіт у форматі HTML лишається безпечним для приватності шляхом.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     BOTTOM - TECHNICAL / COMPLIANCE (BRIEF)
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Приватність &amp; нормативи</div>
+      <h2 class="h2">Нормативи враховано з першого дня</h2>
+      <p class="lead">Клінічний звіт створено так, щоб він вписувався в наявні робочі процеси, орієнтовані на вимоги HIPAA. Без нової інфраструктури.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="card-icon">🔐</div>
+        <h3 class="h3" style="margin-bottom:10px;">Шифрування AES-256</h3>
+        <p style="color:var(--text2);font-size:15px;">Вміст звіту шифрується до запису файлу. Без пароля файл є нечитабельним шифротекстом.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="card-icon" style="background:rgba(34,197,94,0.12);">📵</div>
+        <h3 class="h3" style="margin-bottom:10px;">Жодної мережевої активності</h3>
+        <p style="color:var(--text2);font-size:15px;">Після відкриття файл звіту не робить мережевих запитів. Усі бібліотеки вбудовано. Повністю працює на ізольованих від мережі клінічних системах.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="card-icon" style="background:rgba(139,92,246,0.15);">🏥</div>
+        <h3 class="h3" style="margin-bottom:10px;">Вписується у звичний процес</h3>
+        <p style="color:var(--text2);font-size:15px;">Прикріпи його до EHR, надішли захищеним повідомленням або передай особисто. Він працює всюди в середовищі фахівця з орієнтацією на HIPAA.</p>
+      </div>
+    </div>
+    <div class="callout amber" style="margin-top:32px;">
+      <h4>Примітка про нормативи</h4>
+      <p>Surfacing не є суб’єктом HIPAA (covered entity), і сам застосунок не передає PHI. Клінічний звіт у форматі HTML призначено для використання у твоїх наявних каналах зв’язку з орієнтацією на HIPAA. Необов’язковий експорт JSON для ШІ до цих рамок не входить - див. попередження вище. Докладні технічні відомості про нормативи є в нашому <a href="/hipaa.html" style="color:var(--amber);">огляді HIPAA</a>. Ця сторінка не є юридичною консультацією чи консультацією з нормативів. Щодо вимог конкретної юрисдикції звертайся до відповідального за приватність або юриста.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Запитання й відповіді</div>
+      <h2 class="h2">Поширені запитання</h2>
+    </div>
+    <div class="accordion fade-up">
+      <div class="accordion-item">
+        <div class="accordion-header">У якому форматі клінічний звіт?<span class="icon">+</span></div>
+        <div class="accordion-body">Звичайний файл .html - той самий формат, що в будь-якої вебсторінки. Фахівець відкриває його подвійним клацанням або перетягує у вікно браузера. Без спеціальної програми перегляду, без закритого формату, без встановлення.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Що, як фахівець забуде пароль?<span class="icon">+</span></div>
+        <div class="accordion-body">Відновити пароль не можна - немає сервера, який його зберігає, немає скидання і немає чорного ходу. Якщо пароль втрачено, експортуй новий звіт. Кожен експорт створює новий пароль. Так задумано: безпека тримається на тому, що Surfacing нічого не знає про ключ розшифрування.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Чи можна прикріпити звіт до EHR?<span class="icon">+</span></div>
+        <div class="accordion-body">Так. Файл .html прикріплюється одним вкладенням, як PDF. Його може зберігати будь-яка EHR, що підтримує вкладення. Під час відкриття фахівець вставляє пароль (або все повідомлення, у якому він надійшов), і завантажується повний інтерактивний звіт, інтернет не потрібен. Звіт перестає відкриватися через 30 днів після експорту, тому для довшого зберігання потрібен свіжий експорт.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Чи безпечно використовувати експорт JSON для ШІ?<span class="icon">+</span></div>
+        <div class="accordion-body">Це залежить від того, що для тебе «безпечно». Самі дані JSON не містять особистих ідентифікаторів - Surfacing ніколи не збирає твоє ім’я, пошту чи демографічні відомості. Однак завантаження даних про психічне здоров’я в будь-який сторонній ШІ-сервіс за своєю природою перебуває поза захистом HIPAA й підпадає під умови цього сервісу. Чи прийнятний такий компроміс, вирішуєш лише ти. Твій фахівець не має брати участі в цьому процесі.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Чи можна поділитися звітом лише за певний період?<span class="icon">+</span></div>
+        <div class="accordion-body">Так. Під час експорту ти обираєш період. Включаються лише записи з цього періоду. Так можна поділитися даними лише з останньої сесії, а не всією історією.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Якого розміру файл звіту?<span class="icon">+</span></div>
+        <div class="accordion-body">Зазвичай 450-700 КБ незалежно від кількості записів, бо найбільша частина припадає на вбудований JavaScript (сталий обсяг). Самі записи займають мало. Звіт за 6 місяців зі щоденними записами за розміром приблизно як фотографія високої роздільності.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Зв’язатися з нами</div>
+      <h2 class="h2" style="margin-bottom:16px;">Є запитання про Surfacing?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing доступний в App Store і Google Play. Маєш запитання? Напиши нам.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Зручніше поштою? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Дякуємо! Ми зв’яжемося з тобою.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Ім’я</label>
+              <input type="text" id="fname" name="first_name" placeholder="Олена" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Ел. пошта</label>
+              <input type="email" id="email" name="email" placeholder="olena@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="reporting-interest">
+          <div class="form-group">
+            <label for="message">Є запитання про формат звіту?</label>
+            <textarea id="message" name="message" placeholder="Необов’язково…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Надіслати повідомлення</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/uk/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Приватний щоденник симптомів і епізодів психічного здоров’я, що працює передусім офлайн. Усі дані залишаються на пристрої.</p><div class="footer-social" aria-label="Surfacing у соцмережах"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing в Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing в X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing на Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>Застосунок</h5><ul><li><a href="/uk/patients.html">Пацієнтам</a></li><li><a href="/uk/clinicians.html">Фахівцям</a></li><li><a href="/uk/research.html">Дослідникам</a></li>
+          <li><a href="/feelings.html">Почуття</a></li>
+          <li><a href="/uk/mcp.html">Для ШІ-асистентів</a></li></ul></div>
+      <div class="footer-col"><h5>Звіти</h5><ul><li><a href="/uk/reporting.html">Як це працює</a></li><li><a href="/uk/reporting.html#contact">Отримувати сповіщення</a></li><li><a href="/hipaa.html">Огляд HIPAA</a></li></ul></div>
+      <div class="footer-col"><h5>Контакти</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/uk/#contact">Загальні запитання</a></li><li><a href="/uk/clinicians.html#contact">Клінічним партнерам</a></li><li><a href="/uk/research.html#contact">Спільні дослідження</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Уже доступно в</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Завантажте в</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Доступно в</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Усі права захищено.</span> <span>Surfacing не є медичним виробом · Не замінює професійну допомогу</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ανάλυση μοτίβων ψυχικής υγείας με AI - Surfacing</title>
+<meta name="description" content="Κάνε εξαγωγή των δεδομένων σου από το Surfacing ως JSON και ζήτα από το ChatGPT, το Claude ή το Gemini να φέρει μοτίβα στην επιφάνεια. Δικά σου δεδομένα, δική σου ερώτηση, δική σου συσκευή. Τίποτα δεν στέλνεται αυτόματα.">
+<link rel="canonical" href="https://surfacingapp.com/el/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/ai-analytics.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/ai-analytics.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/ai-analytics.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/ai-analytics.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/ai-analytics.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/ai-analytics.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/ai-analytics.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/ai-analytics.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/ai-analytics.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/ai-analytics.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/ai-analytics.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/ai-analytics.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/ai-analytics.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/ai-analytics.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/ai-analytics.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/ai-analytics.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/el/ai-analytics.html">
+<meta property="og:title" content="Ανάλυση μοτίβων ψυχικής υγείας με AI - Ανάλυση AI του Surfacing">
+<meta property="og:description" content="Ανέβασε την εξαγωγή JSON στο ChatGPT, το Claude ή το Gemini και πάρε διαπιστώσεις με απλά λόγια που τα γραφήματά σου δεν μπορούν να φέρουν στην επιφάνεια. Προαιρετικό, με έλεγχο από τον ασθενή.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Διαπιστώσεις ψυχικής υγείας με AI - Surfacing">
+<meta name="twitter:description" content="Ζήτα από το ChatGPT ή το Claude να ερμηνεύσει τα δεδομένα ψυχικής υγείας σου με απλά λόγια. Μοτίβα που τα γραφήματά σου δεν θα δείξουν ποτέ.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/el/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/el/patients.html">Ασθενείς</a></li>
+      <li><a href="/el/clinicians.html">Ειδικοί</a></li>
+      <li><a href="/el/research.html">Έρευνα</a></li>
+      <li><a href="/el/reporting.html">Αναφορές</a></li>
+      <li><a href="/el/ai-analytics.html" class="active">Ανάλυση AI</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Συναισθήματα</a></li>
+      <li><a href="/el/download.html">Λήψη</a></li>
+      <li><a href="#contact" class="nav-cta">Επικοινωνία</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Στήριξε τον δημιουργό</span><span class="ns-short">Στήριξη</span></button>
+    <button class="hamburger" aria-label="Μενού"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/el/">Αρχική</a><a href="/el/patients.html">Ασθενείς</a><a href="/el/clinicians.html">Ειδικοί</a> <a href="/el/research.html">Έρευνα</a><a href="/el/reporting.html">Αναφορές</a><a href="/el/ai-analytics.html">Ανάλυση AI</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Συναισθήματα</a><a href="/el/download.html">Λήψη</a><a href="#contact">Επικοινωνία</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 Ανάλυση AI</span>
+    <h1 class="h1">Τα δεδομένα σου είναι αριθμοί. <br>Η AI τα κάνει ιστορία.</h1>
+    <p class="lead" style="margin-top:16px;">Αν νιώθεις άνετα να μοιραστείς τα προσωπικά σου δεδομένα ψυχικής υγείας με έναν βοηθό AI για να καταλάβεις περισσότερα, μπορείς να εξαγάγεις το JSON σου και να ζητήσεις από οποιονδήποτε βοηθό AI να μεταφράσει τα επεισόδια, τις βαθμολογίες και τους βαθμούς δεξιοτήτων σου σε απλά λόγια: μοτίβα, συσχετίσεις και παρατηρήσεις που τα γραφήματα και οι αριθμοί μόνα τους δεν θα φέρουν ποτέ στην επιφάνεια.</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>Αυτή ΔΕΝ είναι μεταφορά δεδομένων ευθυγραμμισμένη με τον HIPAA.</strong> Το ανέβασμα δεδομένων υγείας σε υπηρεσία AI τρίτου είναι εκτός του πλαισίου του HIPAA. Η λειτουργία είναι εντελώς προαιρετική και την ελέγχει ο ασθενής. Το Surfacing δεν στέλνει τα δεδομένα σου πουθενά. Εσύ αποφασίζεις αν και πότε θα τη χρησιμοποιήσεις.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>Κάνε εξαγωγή του JSON</h4>
+          <p>Στην εφαρμογή Surfacing, πάτα Εξαγωγή → επίλεξε JSON. Ένα απλό αρχείο κειμένου με όλες τις καταγραφές σου κατεβαίνει στη συσκευή σου.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>Ανέβασέ το σε όποια AI θέλεις</h4>
+          <p>Άνοιξε το ChatGPT, το Claude ή το Gemini. Επισύναψε το αρχείο JSON ή επικόλλησε το περιεχόμενο και κάνε την ερώτησή σου με απλά λόγια.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>Διάβασε την αφήγηση</h4>
+          <p>Η AI μεταφράζει τους αριθμούς σου σε μοτίβα, συνόψεις με απλά λόγια και παρατηρήσεις που ένας πίνακας απλώς δεν μπορεί να φέρει στην επιφάνεια.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Συμβατά εργαλεία</div>
+      <h2 class="h2">Λειτουργεί με κάθε μεγάλο βοηθό AI</h2>
+      <p class="lead">Ανέβασε το JSON ως συνημμένο ή επικόλλησε απευθείας το περιεχόμενο. Δεν χρειάζεται ειδική ρύθμιση.</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>Επισύναψε το JSON ως αρχείο. Εξαιρετικό στην ανάλυση δεδομένων και στη δημιουργία αφήγησης. Χρησιμοποίησε τη λειτουργία αναλυτή δεδομένων για γραφήματα.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>Επικόλλησε απευθείας το JSON ή ανέβασέ το ως αρχείο. Δυνατό στην αναγνώριση μοτίβων με αποχρώσεις και σε σαφείς συνόψεις με ενσυναίσθηση.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>Ανέβασε το JSON ως συνημμένο. Καλό στην ανάλυση χρονικών μοτίβων σε μεγάλα σύνολα καταγραφών.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>Επικόλλησε ή επισύναψε. Λειτουργεί καλά για δομημένες συνόψεις που μπορείς να βάλεις απευθείας σε έγγραφο ή σε σημειώσεις συνεδρίας.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Δείγματα συνομιλιών</div>
+      <h2 class="h2">Τι μπορεί να δει η AI που τα γραφήματά σου δεν μπορούν</h2>
+      <p class="lead">Αυτές είναι ενδεικτικές απαντήσεις, για να φανεί το είδος των διαπιστώσεων που μπορεί να δώσει η AI από τα δεδομένα JSON του Surfacing. Τέτοια μοτίβα δύσκολα φαίνονται σε έναν πίνακα αριθμών.</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">Γενικευμένο άγχος - 6 εβδομάδες δεδομένων</div>
+        <div style="font-size:13px;color:var(--text3);">42 καταγραφές · worry_topic, ένταση, καταγραφές δεξιοτήτων</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Εσύ</div>
+          Αυτά είναι τα δεδομένα μου από την εφαρμογή Surfacing για τις τελευταίες 6 εβδομάδες. Τι μοτίβα βλέπεις στα επεισόδια άγχους μου; Τι να πω στον θεραπευτή μου;
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Απάντηση AI</div>
+          <p>Κοιτώντας τα δεδομένα σου, το άγχος σου δεν είναι τυχαίο: είναι <span class="highlight-warn">βαθιά δεμένο με τα βράδια της Κυριακής και τη μετάβαση στην εργάσιμη εβδομάδα.</span> Από τα 42 επεισόδια που κατέγραψες, τα 28 έγιναν καθημερινές, και <span class="highlight-warn">9 από τις 12 καταγραφές με την υψηλότερη ένταση (βαθμός 8 ή πάνω) έγιναν Κυριακή, μεταξύ 4 και 8 μ.μ.</span> Τα πρωινά του Σαββάτου έχουν τη χαμηλότερη μέση ένταση (3,1), ακόμα και όταν κοιμήθηκες άσχημα το προηγούμενο βράδυ.</p>
+          <br>
+          <p>Τα θέματα ανησυχίας σου λένε μια σταθερή ιστορία: <span class="highlight-phrase">«απόδοση στη δουλειά»</span> εμφανίστηκε στο 67% των καταγραφών υψηλής έντασης, και <span class="highlight-phrase">«οικονομικά»</span> συγκεντρώθηκε ειδικά στην τελευταία εβδομάδα κάθε μήνα. Η συνύπαρξη αξίζει προσοχή: οι χειρότερες καταγραφές σου τείνουν να συνδυάζουν και τα δύο θέματα στην ίδια συνεδρία.</p>
+          <br>
+          <p>Όσο για τις δεξιότητες, <span class="highlight-insight">η ρυθμική αναπνοή είναι σαφώς το πιο δυνατό σου εργαλείο (μέση αποτελεσματικότητα 8,1, 11 χρήσεις).</span> Υπάρχει όμως ένα μοτίβο χρόνου: λειτουργεί σημαντικά καλύτερα όταν την καταγράφεις μέσα σε 10 λεπτά από την αρχή ενός επεισοδίου. Τρεις από τους τέσσερις χαμηλότερους βαθμούς αποτελεσματικότητας ήρθαν από καταγραφές όπου σημείωσες ότι το επεισόδιο ήταν ήδη ενεργό για 30+ λεπτά. <span class="highlight-insight">Το να το πιάνεις νωρίτερα φαίνεται να έχει μεγάλη σημασία για εσένα.</span></p>
+          <br>
+          <p>Ένα μοτίβο που κανένα γράφημα δεν θα επισήμαινε: <span class="highlight-insight">σε 5 από τις 6 μέρες όπου κατέγραψες ουσιαστική κοινωνική επαφή με στενούς φίλους ή οικογένεια, η μέση ένταση των επεισοδίων εκείνης της μέρας ήταν 3,6, σε σύγκριση με 7,1 σε αντίστοιχες μέρες που πέρασες μόνος/η ή με συναδέλφους.</span> Τρεις από τις καταγραφές Σαββάτου με τη χαμηλότερη ένταση ανέφεραν χρόνο με ανθρώπους που περιέγραψες ως καθησυχαστικούς ή που σε γειώνουν. Τα δεδομένα σου ίσως σου λένε σιωπηλά ότι συγκεκριμένες σχέσεις δεν είναι απλώς ευχάριστες, αλλά μπορεί να είναι μέρος αυτού που σε βοηθά να νιώθεις πιο ήρεμα.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Αυτό είναι το είδος διαπίστωσης που μένει αόρατο σε ένα ραβδόγραμμα: ζει στη σχέση ανάμεσα στο κοινωνικό πλαίσιο, την ώρα της ημέρας και την ένταση, μέσα σε δεκάδες καταγραφές. Χρειάστηκε η AI να διασταυρώσει και τα τρία πεδία για να τη φέρει στην επιφάνεια.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">Μεταιχμιακή διαταραχή - Καταγραφή δεξιοτήτων DBT</div>
+        <div style="font-size:13px;color:var(--text3);">31 καταγραφές · καταγραφές δεξιοτήτων, είδη ερεθίσματος, επίπεδα μεταμέλειας</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Εσύ</div>
+          Καταγράφω τις δεξιότητες DBT μου στο Surfacing εδώ και δύο μήνες. Τι λειτουργεί πραγματικά για εμένα και τι όχι; Νιώθω ότι τίποτα δεν λειτουργεί, αλλά τα δεδομένα μπορεί να λένε άλλη ιστορία.
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Απάντηση AI</div>
+          <p>Τα δεδομένα δεξιοτήτων σου λένε μια πιο σύνθετη ιστορία από το «τίποτα δεν λειτουργεί» και αξίζει να δεις προσεκτικά το πλαίσιο, όχι μόνο τους μέσους όρους.</p>
+          <br>
+          <p><span class="highlight-insight">Το TIPP έχει ποσοστό 100% «κάποια ανακούφιση» και στις 3 χρήσεις,</span> και ήταν και οι τρεις σε επεισόδια υψηλής έντασης (βαθμός 8 ή πάνω), καταγεγραμμένα το βράδυ. Είναι η δεξιότητα που χρησιμοποιείς λιγότερο, αλλά ίσως ταιριάζει ειδικά στις στιγμές της μεγαλύτερης απορρύθμισης.</p>
+          <br>
+          <p>Η ρυθμική αναπνοή, η δεξιότητα που χρησιμοποιείς περισσότερο (11 φορές), δείχνει <span class="highlight-warn">τη μεγαλύτερη διακύμανση από κάθε δεξιότητα στα δεδομένα σου:</span> αποτελεσματικότητα 9 όταν γίνεται πρωί ή μεσημέρι, με πτώση σε μέσο όρο 5 μετά τις 7 μ.μ. Οι βραδινές καταγραφές όπου απέδωσε λιγότερο έχουν κάτι κοινό: <span class="highlight-warn">στις περισσότερες καταγράφηκε ως είδος ερεθίσματος το «σημάδι εγκατάλειψης».</span> Είναι μια κατάσταση διαφορετική, σωματικά και συναισθηματικά, από το γενικό στρες, και οι τεχνικές αναπνοής μπορεί να μην είναι το ίδιο αποτελεσματικές όταν αυτή η απορρύθμιση έχει ήδη ενεργοποιηθεί.</p>
+          <br>
+          <p>Αξίζει να δεις και τις καταγραφές όπου ενέδωσες σε ένα συναίσθημα (7 από τις 31). Έξι από τις επτά δείχνουν υψηλή μεταμέλεια που καταγράφηκε 20-40 λεπτά αργότερα. Εκείνη όμως που δεν δείχνει, μια καταγραφή Τρίτης βράδυ, χρησιμοποίησε Ριζική αποδοχή με αποτελεσματικότητα 7/10. <span class="highlight-insight">Μικρό δείγμα, αλλά είναι η μόνη τέτοια καταγραφή χωρίς υψηλή μεταμέλεια στη συνέχεια.</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Κάτι να εξερευνήσεις με τον θεραπευτή DBT σου: το TIPP για βραδινές καταστάσεις έντονης απορρύθμισης, και μια πιο προσεκτική ματιά στο τι διαφέρει στα επεισόδια με σημάδι εγκατάλειψης σε σχέση με άλλα ερεθίσματα.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">PTSD + χρόνιος πόνος - Καταγραφή συννοσηρότητας</div>
+        <div style="font-size:13px;color:var(--text3);">58 καταγραφές σε 2 παθήσεις · 9 εβδομάδες</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Εσύ</div>
+          Καταγράφω στο Surfacing και τα επεισόδια PTSD και τις εξάρσεις χρόνιου πόνου μου. Υπάρχει κάποια σχέση μεταξύ τους στα δεδομένα μου;
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Απάντηση AI</div>
+          <p>Ναι, και είναι ξεκάθαρη. <span class="highlight-warn">Σε 7 από τις 9 εβδομάδες που κατέγραψες δεδομένα, τα επεισόδια PTSD με την υψηλότερη ένταση έγιναν μέσα σε 48 ώρες από μια έξαρση χρόνιου πόνου με βαθμό 7 ή πάνω.</span> Η κατεύθυνση φαίνεται να είναι διπλή: οι εξάρσεις πόνου φαίνεται να προηγούνται των κορυφώσεων PTSD, αλλά και τρεις από τις καταγραφές πόνου με την υψηλότερη ένταση ακολούθησαν μέσα σε 24 ώρες από επεισόδιο PTSD υψηλής έντασης.</p>
+          <br>
+          <p>Συγκεκριμένα: οι χειρότερες εξάρσεις πόνου (εύρος 8-10) έχουν μέση ένταση 4,1 σε μέρες χωρίς καταγεγραμμένη δραστηριότητα PTSD. Σε μέρες μέσα σε 24 ώρες από επεισόδιο PTSD, ο μέσος όρος ανεβαίνει στο <span class="highlight-warn">7,8.</span> Δεν είναι τυχαία διακύμανση, είναι ένα σταθερό αμφίδρομο μοτίβο σε όλα τα δεδομένα σου.</p>
+          <br>
+          <p>Υπάρχει και ένα νήμα με τον ύπνο: <span class="highlight-phrase">κάθε φορά που κατέγραψες ύπνο κάτω από 4 ώρες, ακολούθησε μέσα σε 36 ώρες τουλάχιστον μία καταγραφή και στις δύο παθήσεις.</span> Ο κακός ύπνος φαίνεται να είναι ο κοινός παράγοντας που προηγείται σταθερά των ημερών υψηλής έντασης σε πολλές παθήσεις.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Αυτό ακριβώς είναι το μοτίβο μεταξύ παθήσεων που μένει αόρατο σε χωριστά ημερολόγια συμπτωμάτων. Σκέψου να το μοιραστείς και με τον θεραπευτή σου και με τον ειδικό πόνου σου. Μπορεί να αλλάξει τον τρόπο που συντονίζουν τη φροντίδα σου.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>Οι απαντήσεις αυτές είναι ενδεικτικές.</strong> Τα παραδείγματα δημιουργήθηκαν με δείγματα δεδομένων. Οι δικές σου απαντήσεις AI θα αντανακλούν τα δεδομένα που κατέγραψες πραγματικά. Τα αποτελέσματα της AI δεν είναι κλινικές αξιολογήσεις και δεν πρέπει να χρησιμοποιούνται για ιατρικές ή θεραπευτικές αποφάσεις. Συζήτα πάντα τα μοτίβα με αδειούχο επαγγελματία.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Ιδέες για ερωτήσεις</div>
+      <h2 class="h2">Τι να ρωτήσεις στην πράξη</h2>
+      <p class="lead">Αντίγραψε αυτές τις ερωτήσεις απευθείας σε οποιονδήποτε βοηθό AI αφού ανεβάσεις το αρχείο JSON.</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">Προετοιμασία συνεδρίας</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«Γράψε μια σύνοψη 3 παραγράφων με απλά λόγια για τα δεδομένα ψυχικής υγείας μου τις τελευταίες 4 εβδομάδες: ποια μοτίβα εμφανίζονται, ποιες δεξιότητες λειτουργούν και τι φαίνεται να βρίσκεται πίσω από τα χειρότερα επεισόδιά μου.»</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">Εύρεση μοτίβων</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«Υπάρχουν μοτίβα στα χειρότερα επεισόδιά μου που ίσως μου διαφεύγουν; Δες την ώρα της ημέρας, την ημέρα της εβδομάδας, το είδος ερεθίσματος και τι έκανα πριν.»</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">Ανάλυση δεξιοτήτων</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«Ποιες δεξιότητες διαχείρισης λειτουργούν καλύτερα για εμένα με βάση τα δεδομένα μου; Πότε λειτουργούν και πότε όχι; Τι να χρησιμοποιώ περισσότερο;»</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">Πρόοδος στον χρόνο</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«Σύγκρινε τις πρώτες 3 εβδομάδες των δεδομένων μου με τις τελευταίες 3 εβδομάδες. Είμαι καλύτερα, χειρότερα ή το ίδιο; Τι αλλάζει;»</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">Χάρτης ερεθισμάτων</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«Ποια είναι τα 5 κυριότερα ερεθίσματά μου με βάση τη συχνότητα και την ένταση των επεισοδίων; Μπορώ να αποφύγω ή να αλλάξω κάποιο από αυτά;»</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">Επιτυχίες και δυνατά σημεία</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«Κοιτώντας τα δεδομένα μου, τι πάει καλά; Τι κοινό έχουν οι καλές μου μέρες; Τι να κάνω περισσότερο;»</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Σημαντικές διευκρινίσεις</div>
+      <h2 class="h2">Τι πρέπει να ξέρεις πριν το χρησιμοποιήσεις</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>ΔΕΝ είναι ευθυγραμμισμένο με τον HIPAA.</strong> Το ανέβασμα δεδομένων ψυχικής υγείας στο ChatGPT, το Claude, το Gemini ή οποιαδήποτε άλλη υπηρεσία AI τρίτου δεν είναι μεταφορά δεδομένων ευθυγραμμισμένη με τον HIPAA. Οι υπηρεσίες αυτές λειτουργούν με τις δικές τους πολιτικές απορρήτου και όρους, όχι με συμφωνία επιχειρηματικού συνεργάτη (Business Associate Agreement). Μη χρησιμοποιείς αυτή τη λειτουργία αν τα δεδομένα σου περιλαμβάνουν πληροφορίες για άλλους ανθρώπους ή αν είσαι καλυπτόμενη οντότητα που κοινοποιεί δεδομένα ασθενών.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>Δεν είναι κλινική αξιολόγηση.</strong> Η ανάλυση των δεδομένων σου στο Surfacing από AI δεν είναι διάγνωση, εκτίμηση κινδύνου ή κλινική σύσταση. Τα μοντέλα AI μπορούν να εντοπίσουν μοτίβα στα δεδομένα, αλλά δεν μπορούν να αξιολογήσουν το κλινικό πλαίσιο, την αυτοκτονικότητα, την αποσταθεροποίηση ή τη συνολική εικόνα της ψυχικής σου υγείας. Μοιράσου τις συνόψεις AI με τον ειδικό σου και μην ενεργείς μόνο με βάση αυτές.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>Το Surfacing δεν αγγίζει τα δεδομένα σου για την AI.</strong> Η εξαγωγή JSON είναι ένα αρχείο στη συσκευή σου. Το Surfacing δεν εμπλέκεται, δεν βλέπει και δεν έχει πρόσβαση σε δεδομένα που ανεβάζεις σε AI τρίτου. Ό,τι μοιράζεσαι με μια υπηρεσία AI διέπεται εξ ολοκλήρου από τους όρους εκείνης της υπηρεσίας. Διάβασέ τους πριν ανεβάσεις πληροφορίες υγείας.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>Δική σου επιλογή, πλήρως.</strong> Η λειτουργία είναι προαιρετική. Πολλοί χρήστες βρίσκουν μεγάλη αξία στις συνόψεις AI για προσωπική κατανόηση και προετοιμασία συνεδριών. Πολλοί άλλοι προτιμούν να κρατούν τα δεδομένα τους εντελώς ιδιωτικά. Και τα δύο είναι σωστά. Η κλινική αναφορά HTML παραμένει ο δρόμος που προστατεύει την ιδιωτικότητα, ευθυγραμμισμένος με τον HIPAA, για να μοιραστείς δεδομένα με τον ειδικό σου. Δες <a href="/el/reporting.html">πώς λειτουργούν οι αναφορές</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Επικοινώνησε μαζί μας</div>
+      <h2 class="h2" style="margin-bottom:16px;">Ερωτήσεις για το Surfacing;</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Το Surfacing είναι διαθέσιμο στο App Store και το Google Play. Έχεις κάποια ερώτηση; Γράψε μας.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Προτιμάς email; <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Ευχαριστούμε! Θα επικοινωνήσουμε σύντομα.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Όνομα</label>
+              <input type="text" id="fname" name="first_name" placeholder="Μαρία" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="maria@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">Ερωτήσεις για την εξαγωγή για AI;</label>
+            <textarea id="message" name="message" placeholder="Προαιρετικό…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Αποστολή μηνύματος</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/el/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Ένα ιδιωτικό ημερολόγιο συμπτωμάτων και επεισοδίων ψυχικής υγείας, σχεδιασμένο πρώτα για χρήση εκτός σύνδεσης. Όλα τα δεδομένα μένουν στη συσκευή.</p><div class="footer-social" aria-label="Το Surfacing στα μέσα κοινωνικής δικτύωσης"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Το Surfacing στο Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Το Surfacing στο X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Το Surfacing στο Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>Εφαρμογή</h5><ul><li><a href="/el/patients.html">Για ασθενείς</a></li><li><a href="/el/clinicians.html">Για ειδικούς</a></li><li><a href="/el/research.html">Για έρευνα</a></li>
+          <li><a href="/feelings.html">Συναισθήματα</a></li>
+          <li><a href="/el/mcp.html">Για βοηθούς AI</a></li></ul></div>
+      <div class="footer-col"><h5>Ανάλυση</h5><ul><li><a href="/el/reporting.html">Κλινικές αναφορές</a></li><li><a href="/el/ai-analytics.html">Ανάλυση AI</a></li><li><a href="/hipaa.html">Σχετικά με τον HIPAA</a></li></ul></div>
+      <div class="footer-col"><h5>Επικοινωνία</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/el/#contact">Γενικές ερωτήσεις</a></li><li><a href="/el/clinicians.html#contact">Κλινικοί συνεργάτες</a></li><li><a href="/el/research.html#contact">Ερευνητικές συνεργασίες</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Διαθέσιμο τώρα στο</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Λήψη από το</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Διαθέσιμο στο</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Με επιφύλαξη παντός δικαιώματος.</span> <span>Το Surfacing δεν είναι ιατροτεχνολογικό προϊόν · Δεν υποκαθιστά την επαγγελματική φροντίδα</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

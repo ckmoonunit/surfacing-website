@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phân tích quy luật sức khỏe tâm thần bằng AI - Surfacing</title>
+<meta name="description" content="Xuất dữ liệu Surfacing dạng JSON và nhờ ChatGPT, Claude hoặc Gemini làm lộ ra các quy luật. Dữ liệu của bạn, câu lệnh của bạn, thiết bị của bạn. Không gì được gửi tự động.">
+<link rel="canonical" href="https://surfacingapp.com/vi/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/ai-analytics.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/ai-analytics.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/ai-analytics.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/ai-analytics.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/ai-analytics.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/ai-analytics.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/ai-analytics.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/ai-analytics.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/ai-analytics.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/ai-analytics.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/ai-analytics.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/ai-analytics.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/ai-analytics.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/ai-analytics.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/ai-analytics.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/ai-analytics.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/vi/ai-analytics.html">
+<meta property="og:title" content="Phân tích quy luật sức khỏe tâm thần bằng AI - Phân tích AI của Surfacing">
+<meta property="og:description" content="Tải tệp JSON của bạn lên ChatGPT, Claude hoặc Gemini và nhận góc nhìn bằng ngôn ngữ đơn giản mà biểu đồ không làm lộ ra được. Tùy chọn, do bệnh nhân kiểm soát.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Góc nhìn sức khỏe tâm thần bằng AI - Surfacing">
+<meta name="twitter:description" content="Nhờ ChatGPT hoặc Claude diễn giải dữ liệu sức khỏe tâm thần của bạn bằng ngôn ngữ đơn giản. Những quy luật mà biểu đồ sẽ không bao giờ cho thấy.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/vi/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/vi/patients.html">Bệnh nhân</a></li>
+      <li><a href="/vi/clinicians.html">Chuyên gia</a></li>
+      <li><a href="/vi/research.html">Nghiên cứu</a></li>
+      <li><a href="/vi/reporting.html">Báo cáo</a></li>
+      <li><a href="/vi/ai-analytics.html" class="active">Phân tích AI</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Cảm xúc</a></li>
+      <li><a href="/vi/download.html">Tải xuống</a></li>
+      <li><a href="#contact" class="nav-cta">Liên hệ</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Ủng hộ nhà phát triển</span><span class="ns-short">Ủng hộ</span></button>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/vi/">Trang chủ</a><a href="/vi/patients.html">Bệnh nhân</a><a href="/vi/clinicians.html">Chuyên gia</a> <a href="/vi/research.html">Nghiên cứu</a><a href="/vi/reporting.html">Báo cáo</a><a href="/vi/ai-analytics.html">Phân tích AI</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Cảm xúc</a><a href="/vi/download.html">Tải xuống</a><a href="#contact">Liên hệ</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 Phân tích AI</span>
+    <h1 class="h1">Dữ liệu của bạn là con số. <br>AI biến nó thành câu chuyện.</h1>
+    <p class="lead" style="margin-top:16px;">Nếu bạn thoải mái chia sẻ dữ liệu sức khỏe tâm thần cá nhân với trợ lý AI để hiểu thêm, bạn có thể chọn xuất JSON và nhờ bất kỳ trợ lý AI nào chuyển các đợt, mức đánh giá và điểm kỹ năng của bạn thành ngôn ngữ đơn giản - những quy luật, mối tương quan và nhận xét mà riêng biểu đồ và con số sẽ không bao giờ làm lộ ra.</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>Đây KHÔNG phải là hình thức truyền dữ liệu theo định hướng HIPAA.</strong> Tải dữ liệu sức khỏe lên bất kỳ dịch vụ AI bên thứ ba nào đều nằm ngoài khuôn khổ HIPAA. Tính năng này hoàn toàn là tùy chọn và do bệnh nhân kiểm soát. Surfacing không gửi dữ liệu của bạn đi đâu - bạn quyết định có dùng hay không và khi nào.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>Xuất JSON của bạn</h4>
+          <p>Trong ứng dụng Surfacing, chạm Báo cáo → chọn JSON. Một tệp văn bản thuần chứa mọi ghi chép của bạn được tải về thiết bị.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>Tải lên AI bất kỳ</h4>
+          <p>Mở ChatGPT, Claude hoặc Gemini. Đính kèm tệp JSON hoặc dán nội dung, rồi đặt câu hỏi bằng ngôn ngữ đơn giản.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>Đọc câu chuyện</h4>
+          <p>AI chuyển các con số của bạn thành quy luật, bản tóm tắt dễ hiểu và những nhận xét mà một bảng số đơn giản không thể làm lộ ra.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Công cụ tương thích</div>
+      <h2 class="h2">Dùng được với mọi trợ lý AI lớn</h2>
+      <p class="lead">Tải JSON lên dưới dạng tệp đính kèm, hoặc dán trực tiếp nội dung. Không cần thiết lập đặc biệt.</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>Đính kèm JSON dưới dạng tệp - rất giỏi phân tích dữ liệu và viết diễn giải. Dùng chế độ phân tích dữ liệu để có biểu đồ.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>Dán JSON trực tiếp hoặc tải lên dưới dạng tệp. Mạnh về nhận ra quy luật tinh tế và tóm tắt rõ ràng, đồng cảm.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>Tải JSON lên qua tệp đính kèm. Giỏi phân tích quy luật theo thời gian trên lượng ghi chép lớn.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>Dán hoặc đính kèm. Phù hợp để tạo tóm tắt có cấu trúc mà bạn đưa thẳng vào tài liệu hoặc ghi chú buổi hẹn.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Hội thoại mẫu</div>
+      <h2 class="h2">Điều AI thấy mà biểu đồ của bạn không thấy</h2>
+      <p class="lead">Đây là các câu trả lời mẫu, để cho thấy kiểu góc nhìn AI có thể đưa ra từ dữ liệu JSON của Surfacing. Những quy luật như vậy khó thấy trong một bảng số.</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">GAD - 6 tuần dữ liệu</div>
+        <div style="font-size:13px;color:var(--text3);">42 ghi chép · worry_topic, mức độ, nhật ký kỹ năng</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Bạn</div>
+          Đây là dữ liệu ứng dụng Surfacing của tôi trong 6 tuần qua. Bạn thấy quy luật nào trong các đợt lo âu của tôi? Tôi nên nói gì với nhà trị liệu?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI trả lời</div>
+          <p>Nhìn vào dữ liệu, nỗi lo âu của bạn không ngẫu nhiên - nó <span class="highlight-warn">gắn rất chặt với tối Chủ nhật và lúc chuyển sang tuần làm việc.</span> Trong 42 đợt bạn đã ghi, 28 đợt xảy ra vào ngày trong tuần, và <span class="highlight-warn">9 trong 12 ghi chép mức độ cao nhất (từ 8 trở lên) xảy ra vào Chủ nhật, từ 4 giờ chiều đến 8 giờ tối.</span> Sáng thứ Bảy có mức độ trung bình thấp nhất (3.1), kể cả khi đêm trước bạn ngủ kém.</p>
+          <br>
+          <p>Các chủ đề lo lắng của bạn kể một câu chuyện nhất quán: <span class="highlight-phrase">“hiệu suất công việc”</span> xuất hiện trong 67% ghi chép mức độ cao, còn <span class="highlight-phrase">“tài chính”</span> dồn hẳn vào tuần cuối mỗi tháng. Việc chúng xuất hiện cùng nhau rất đáng chú ý - những ghi chép tồi tệ nhất thường gộp cả hai chủ đề trong cùng một lần.</p>
+          <br>
+          <p>Về kỹ năng, <span class="highlight-insight">thở theo nhịp rõ ràng là công cụ mạnh nhất của bạn (hiệu quả trung bình 8.1, 11 lần dùng).</span> Nhưng có một quy luật về thời điểm: nó hiệu quả hơn đáng kể khi bạn ghi trong vòng 10 phút kể từ lúc đợt bắt đầu. Ba trong bốn điểm hiệu quả thấp nhất đến từ những ghi chép mà bạn lưu ý đợt đó đã diễn ra 30+ phút. <span class="highlight-insight">Nhận ra sớm hơn dường như rất quan trọng với bạn.</span></p>
+          <br>
+          <p>Một quy luật mà không biểu đồ nào chỉ ra: <span class="highlight-insight">trong 5 trên 6 ngày bạn ghi có giao tiếp ý nghĩa với bạn thân hoặc gia đình, mức độ trung bình của các đợt hôm đó là 3.6 - so với 7.1 vào những ngày tương tự ở một mình hoặc với đồng nghiệp.</span> Ba ghi chép thứ Bảy có mức độ thấp nhất đều nhắc đến thời gian ở bên những người bạn mô tả là giúp bình tâm hay vững lòng. Dữ liệu có thể đang lặng lẽ cho bạn biết rằng một số mối quan hệ không chỉ dễ chịu - chúng có thể là một phần của điều giúp bạn thấy bình tĩnh hơn.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Đây là kiểu góc nhìn vô hình trên biểu đồ cột - nó nằm trong mối quan hệ giữa bối cảnh xã hội, giờ trong ngày và mức độ qua hàng chục ghi chép. Cần AI đối chiếu cả ba trường mới làm nó lộ ra.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">BPD - Theo dõi kỹ năng DBT</div>
+        <div style="font-size:13px;color:var(--text3);">31 ghi chép · nhật ký kỹ năng, loại kích hoạt, mức độ hối hận</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Bạn</div>
+          Tôi đã theo dõi các kỹ năng DBT của mình bằng Surfacing được hai tháng. Điều gì thật sự hiệu quả với tôi và điều gì không? Tôi cảm thấy chẳng gì hiệu quả nhưng có thể dữ liệu kể một câu chuyện khác.
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI trả lời</div>
+          <p>Dữ liệu kỹ năng của bạn kể một câu chuyện nhiều sắc thái hơn “chẳng gì hiệu quả” - và đáng để nhìn kỹ bối cảnh, không chỉ các con số trung bình.</p>
+          <br>
+          <p><span class="highlight-insight">TIPP có tỷ lệ “nhẹ nhõm phần nào” 100% trong cả 3 lần dùng</span> - và cả ba đều là các đợt mức độ cao (từ 8 trở lên) được ghi vào buổi tối. Đó là kỹ năng bạn ít dùng nhất, nhưng có thể đặc biệt hợp với những lúc rối loạn điều hòa cảm xúc cao nhất của bạn.</p>
+          <br>
+          <p>Thở theo nhịp, kỹ năng bạn dùng nhiều nhất (11 lần), cho thấy <span class="highlight-warn">độ dao động rộng nhất trong mọi kỹ năng trong dữ liệu của bạn:</span> hiệu quả 9 khi dùng buổi sáng hoặc giữa ngày, giảm xuống trung bình 5 sau 7 giờ tối. Những ghi chép tối muộn mà nó kém hiệu quả có một điểm chung - <span class="highlight-warn">phần lớn ghi “dấu hiệu bị bỏ rơi” là loại yếu tố kích hoạt.</span> Đó là một trạng thái khác về sinh lý và cảm xúc so với căng thẳng chung, và các kỹ thuật thở có thể kém hiệu quả hơn khi sự rối loạn điều hòa đó đã khởi động.</p>
+          <br>
+          <p>Những ghi chép mà bạn đã hành động theo cảm xúc (7 trên 31) cũng đáng xem. Sáu trong bảy ghi mức hối hận cao sau đó 20-40 phút. Nhưng ghi chép còn lại - một tối thứ Ba - đã dùng Chấp nhận triệt để và đánh giá hiệu quả 7/10. <span class="highlight-insight">Mẫu nhỏ, nhưng đó là ghi chép có hành động duy nhất mà sau đó không hối hận nhiều.</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Điều có thể tìm hiểu cùng nhà trị liệu DBT của bạn: TIPP cho những trạng thái rối loạn điều hòa cao vào tối muộn, và nhìn kỹ hơn xem các đợt do dấu hiệu bị bỏ rơi khác gì với các yếu tố kích hoạt khác.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">PTSD + Đau mãn tính - Theo dõi bệnh đồng mắc</div>
+        <div style="font-size:13px;color:var(--text3);">58 ghi chép trên 2 tình trạng · 9 tuần</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Bạn</div>
+          Tôi theo dõi cả các đợt PTSD và các cơn đau mãn tính bùng lên trong Surfacing. Trong dữ liệu của tôi có mối liên hệ nào giữa chúng không?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI trả lời</div>
+          <p>Có - và khá rõ. <span class="highlight-warn">Trong 7 trên 9 tuần bạn ghi dữ liệu, các đợt PTSD mức độ cao nhất xảy ra trong vòng 48 giờ kể từ một cơn đau mãn tính bùng lên ở mức từ 7 trở lên.</span> Chiều hướng dường như đi cả hai phía: các cơn đau bùng lên có vẻ đến trước các đỉnh PTSD, nhưng ba ghi chép đau mức độ cao nhất cũng theo sau một đợt PTSD mức độ cao trong vòng 24 giờ.</p>
+          <br>
+          <p>Cụ thể: các cơn đau tồi tệ nhất (khoảng 8-10) có mức độ trung bình 4.1 vào những ngày không ghi hoạt động PTSD. Vào những ngày trong vòng 24 giờ của một đợt PTSD, mức trung bình đó nhảy lên <span class="highlight-warn">7.8.</span> Đó không phải dao động ngẫu nhiên - đó là một quy luật hai chiều nhất quán trong toàn bộ dữ liệu của bạn.</p>
+          <br>
+          <p>Còn có mạch về giấc ngủ: <span class="highlight-phrase">mọi lần bạn ghi ngủ dưới 4 giờ đều có ít nhất một ghi chép ở cả hai tình trạng theo sau trong vòng 36 giờ.</span> Ngủ kém dường như là yếu tố chung ở phía trước, đều đặn đến trước những ngày nhiều tình trạng có mức độ cao.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Đây chính là kiểu quy luật xuyên tình trạng vô hình trong các ứng dụng theo dõi triệu chứng tách rời. Hãy cân nhắc chia sẻ với cả nhà trị liệu và bác sĩ chuyên về đau của bạn - điều đó có thể thay đổi cách họ phối hợp chăm sóc.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>Các câu trả lời này chỉ để minh họa.</strong> Dữ liệu mẫu đã được dùng để tạo các ví dụ. Câu trả lời AI của bạn sẽ phản ánh dữ liệu bạn thật sự ghi. Kết quả của AI không phải là đánh giá lâm sàng và không nên dùng để đưa ra quyết định y tế hay điều trị. Luôn trao đổi các quy luật với chuyên gia có giấy phép.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Gợi ý câu lệnh</div>
+      <h2 class="h2">Thực tế nên hỏi gì</h2>
+      <p class="lead">Sao chép thẳng các câu lệnh này vào bất kỳ trợ lý AI nào sau khi tải tệp JSON lên.</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">Chuẩn bị buổi hẹn</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">“Viết một bản tóm tắt 3 đoạn bằng ngôn ngữ đơn giản về dữ liệu sức khỏe tâm thần của tôi trong 4 tuần qua - những quy luật nào đang xuất hiện, kỹ năng nào hiệu quả và điều gì dường như đang gây ra những đợt tồi tệ nhất.”</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">Tìm quy luật</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">“Có quy luật nào trong những đợt tồi tệ nhất mà tôi có thể đang bỏ sót không? Hãy xem giờ trong ngày, ngày trong tuần, loại yếu tố kích hoạt và tôi đang làm gì trước đó.”</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">Phân tích kỹ năng</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">“Dựa trên dữ liệu, những kỹ năng ứng phó nào hiệu quả nhất với tôi? Khi nào chúng có tác dụng - và khi nào không? Tôi nên dùng gì nhiều hơn?”</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">Tiến triển theo thời gian</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">“So sánh 3 tuần dữ liệu đầu tiên với 3 tuần gần nhất của tôi. Tôi đang tốt lên, tệ đi hay vẫn vậy? Điều gì đang thay đổi?”</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">Lập bản đồ yếu tố kích hoạt</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">“5 yếu tố kích hoạt hàng đầu của tôi là gì, dựa trên tần suất và mức độ của các đợt? Có yếu tố nào tránh được hay thay đổi được không?”</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">Thành công và điểm mạnh</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">“Nhìn vào dữ liệu của tôi, điều gì đang tốt? Những ngày tốt của tôi có điểm gì chung? Tôi nên làm gì nhiều hơn?”</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Lưu ý quan trọng</div>
+      <h2 class="h2">Điều bạn nên biết trước khi dùng</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>KHÔNG theo định hướng HIPAA.</strong> Tải dữ liệu sức khỏe tâm thần lên ChatGPT, Claude, Gemini hay bất kỳ dịch vụ AI bên thứ ba nào không phải là hình thức truyền dữ liệu theo định hướng HIPAA. Các dịch vụ này hoạt động theo chính sách quyền riêng tư và điều khoản dịch vụ của riêng họ - không phải theo Thỏa thuận đối tác kinh doanh (Business Associate Agreement). Đừng dùng tính năng này nếu dữ liệu của bạn có thông tin về người khác, hoặc nếu bạn là đơn vị thuộc phạm vi điều chỉnh (covered entity) đang chia sẻ dữ liệu bệnh nhân.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>Không phải đánh giá lâm sàng.</strong> Phân tích do AI tạo từ dữ liệu Surfacing của bạn không phải là chẩn đoán, đánh giá nguy cơ hay khuyến nghị lâm sàng. Mô hình AI có thể nhận ra quy luật trong dữ liệu nhưng không thể đánh giá bối cảnh lâm sàng, nguy cơ tự sát, tình trạng mất bù hay bức tranh đầy đủ về sức khỏe tâm thần của bạn. Hãy chia sẻ bản tóm tắt của AI với người điều trị - đừng hành động chỉ dựa vào chúng.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>Surfacing không chạm vào dữ liệu AI của bạn.</strong> Tệp xuất JSON là một tệp trên thiết bị của bạn. Surfacing không tham gia, không nhìn thấy và không truy cập bất kỳ dữ liệu nào bạn tải lên AI bên thứ ba. Những gì bạn chia sẻ với một dịch vụ AI hoàn toàn chịu điều khoản của dịch vụ đó - hãy đọc trước khi tải thông tin sức khỏe lên.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>Hoàn toàn là lựa chọn của bạn.</strong> Tính năng này là tùy chọn. Nhiều người dùng thấy bản tóm tắt do AI tạo rất có giá trị để hiểu bản thân và chuẩn bị cho buổi hẹn. Nhiều người khác muốn giữ dữ liệu hoàn toàn riêng tư. Cả hai đều hợp lý. Báo cáo HTML lâm sàng vẫn là con đường an toàn cho quyền riêng tư, theo định hướng HIPAA, để chia sẻ với người điều trị. Xem <a href="/vi/reporting.html">cách báo cáo hoạt động</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Liên lạc với chúng tôi</div>
+      <h2 class="h2" style="margin-bottom:16px;">Có câu hỏi về Surfacing?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing đã có trên App Store và Google Play. Bạn có câu hỏi? Hãy nhắn cho chúng tôi.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Bạn thích dùng email hơn? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Cảm ơn bạn! Chúng tôi sẽ liên lạc.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Tên</label>
+              <input type="text" id="fname" name="first_name" placeholder="Linh" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="linh@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">Có câu hỏi về tính năng xuất cho AI?</label>
+            <textarea id="message" name="message" placeholder="Không bắt buộc…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Gửi tin nhắn</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/vi/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Ứng dụng riêng tư, ưu tiên ngoại tuyến, để theo dõi triệu chứng và các đợt sức khỏe tâm thần. Mọi dữ liệu đều nằm lại trên thiết bị.</p><div class="footer-social" aria-label="Surfacing trên mạng xã hội"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing trên Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing trên X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing trên Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>Ứng dụng</h5><ul><li><a href="/vi/patients.html">Cho bệnh nhân</a></li><li><a href="/vi/clinicians.html">Cho chuyên gia</a></li><li><a href="/vi/research.html">Cho nghiên cứu</a></li>
+          <li><a href="/feelings.html">Cảm xúc</a></li>
+          <li><a href="/vi/mcp.html">Cho trợ lý AI</a></li></ul></div>
+      <div class="footer-col"><h5>Phân tích</h5><ul><li><a href="/vi/reporting.html">Báo cáo lâm sàng</a></li><li><a href="/vi/ai-analytics.html">Phân tích AI</a></li><li><a href="/hipaa.html">Tổng quan HIPAA</a></li></ul></div>
+      <div class="footer-col"><h5>Liên hệ</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/vi/#contact">Câu hỏi chung</a></li><li><a href="/vi/clinicians.html#contact">Đối tác lâm sàng</a></li><li><a href="/vi/research.html#contact">Cộng tác nghiên cứu</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Hiện có trên</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Tải xuống trên</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Tải trên</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Bảo lưu mọi quyền.</span> <span>Surfacing không phải là thiết bị y tế · Không thay thế cho chăm sóc chuyên môn</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

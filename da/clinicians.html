@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gratis symptomregistrering mellem sessioner - Surfacing</title>
+<meta name="description" content="Et redskab til klienters selvregistrering mellem sessioner: en struktureret status i øjeblikket og en krypteret rapport, du kan læse. HIPAA-tilpasset, gratis.">
+<link rel="canonical" href="https://surfacingapp.com/da/clinicians.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/clinicians.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/clinicians.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/clinicians.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/clinicians.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/clinicians.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/clinicians.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/clinicians.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/clinicians.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/clinicians.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/clinicians.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/clinicians.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/clinicians.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/clinicians.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/clinicians.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/clinicians.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/clinicians.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/clinicians.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/clinicians.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/clinicians.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/clinicians.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/clinicians.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/clinicians.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/clinicians.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/clinicians.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/clinicians.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/clinicians.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/clinicians.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/clinicians.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/clinicians.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/clinicians.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/da/clinicians.html">
+<meta property="og:title" content="Gratis HIPAA-tilpasset patientregistrering for terapeuter - Surfacing">
+<meta property="og:description" content="Anbefal Surfacing til klienter. Gratis, HIPAA-tilpasset, ingen server. Gennemgå krypterede data om DBT/CBT/ACT-færdigheder og kliniske rapporter mellem sessioner.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HIPAA-tilpasset patientregistrering for terapeuter - Surfacing">
+<meta name="twitter:description" content="Gratis. HIPAA-tilpasset. Ingen server eller konto nødvendig. Registreringsredskabet mellem sessioner, som dine klienter faktisk vil bruge.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.filter-pill {
+  padding: 7px 18px; border-radius: 100px; font-size: 13px; font-weight: 600;
+  background: var(--surface2); border: 1.5px solid var(--border); color: var(--text2);
+  cursor: pointer; transition: all 0.18s;
+}
+.filter-pill.active, .filter-pill:hover {
+  background: var(--teal-dim); border-color: var(--teal); color: var(--teal);
+}
+.condition-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 24px; transition: all 0.18s;
+}
+.condition-card:hover { border-color: rgba(78,205,196,0.3); transform: translateY(-2px); }
+.condition-card h4 { font-weight: 700; margin-bottom: 8px; }
+.condition-card p { color: var(--text2); font-size: 14px; line-height: 1.6; }
+.field-tag {
+  display: inline-block; padding: 3px 10px; border-radius: 100px; font-size: 11px;
+  font-weight: 600; background: var(--surface3); color: var(--text3); margin: 2px;
+}
+.free-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 18px; border-radius: 100px; font-size: 14px; font-weight: 600;
+  background: rgba(78,205,196,0.1); border: 1.5px solid rgba(78,205,196,0.3); color: var(--teal);
+}
+.free-badge .check { font-style: normal; }
+.iso-wrapper { perspective:1400px; display:flex; justify-content:center; padding:48px 24px 64px; overflow:hidden; }
+.iso-frame { width:min(700px,100%); background:#091929; border-radius:10px; border:1px solid rgba(255,255,255,0.1); transform:rotateX(18deg) rotateY(-16deg); transform-style:preserve-3d; box-shadow:-52px 52px 110px rgba(0,0,0,0.75),0 0 0 1px rgba(255,255,255,0.04),inset 0 1px 0 rgba(255,255,255,0.07); }
+.iso-chrome { background:#0C1F3A; padding:8px 14px; display:flex; align-items:center; gap:6px; border-bottom:1px solid rgba(255,255,255,0.06); }
+.iso-dot { width:9px; height:9px; border-radius:50%; }
+.iso-url-bar { flex:1; background:rgba(255,255,255,0.05); border-radius:4px; height:20px; margin:0 8px; display:flex; align-items:center; padding:0 10px; font-size:10px; color:rgba(255,255,255,0.3); font-family:monospace; }
+.iso-rpt-header { padding:10px 16px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,0.06); }
+.iso-filters { padding:8px 16px; display:flex; gap:6px; flex-wrap:wrap; background:rgba(255,255,255,0.02); border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-filter-chip { padding:3px 10px; border-radius:100px; font-size:9px; font-weight:600; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); color:rgba(255,255,255,0.4); }
+.iso-filter-chip.active { background:rgba(59,142,240,0.2); border-color:rgba(59,142,240,0.5); color:#7AAED5; }
+.iso-stats { display:flex; border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-stat { flex:1; padding:10px; text-align:center; border-right:1px solid rgba(255,255,255,0.05); }
+.iso-stat:last-child { border-right:none; }
+.iso-stat-num { font-size:18px; font-weight:900; color:#3B8EF0; line-height:1; }
+.iso-stat-label { font-size:8px; color:rgba(255,255,255,0.3); margin-top:3px; letter-spacing:.5px; text-transform:uppercase; }
+.iso-chart { padding:10px 16px; border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-chart-bars { display:flex; align-items:flex-end; gap:3px; height:56px; margin-top:6px; }
+.iso-bar { flex:1; border-radius:2px 2px 0 0; background:linear-gradient(to top,#1A5CC0,#3B8EF0); min-height:4px; }
+.iso-entry { display:flex; align-items:center; gap:8px; padding:8px 16px; border-bottom:1px solid rgba(255,255,255,0.04); font-size:10px; }
+.iso-entry-dot { width:6px; height:6px; border-radius:50%; flex-shrink:0; }
+.iso-entry-time { color:rgba(255,255,255,0.3); width:80px; flex-shrink:0; }
+.iso-entry-text { flex:1; color:rgba(255,255,255,0.7); }
+.iso-entry-score { font-weight:700; color:#3B8EF0; }
+/* extra iso graph panels (same isometric format) */
+.iso-grid { display:grid; grid-template-columns:1fr 1fr; gap:56px; perspective:1700px; max-width:1040px; margin:0 auto; }
+.iso-grid .iso-frame { width:100%; transform:rotateX(15deg) rotateY(-13deg); }
+.iso-chart-title { font-size:9px; color:rgba(255,255,255,0.35); font-weight:700; letter-spacing:.6px; }
+.iso-hbar { display:flex; align-items:center; gap:8px; padding:6px 16px; font-size:10px; }
+.iso-hbar-label { width:78px; flex-shrink:0; color:rgba(255,255,255,0.6); }
+.iso-hbar-track { flex:1; height:9px; background:rgba(255,255,255,0.06); border-radius:100px; overflow:hidden; }
+.iso-hbar-fill { height:100%; border-radius:100px; }
+.iso-hbar-val { width:22px; flex-shrink:0; text-align:right; font-weight:700; color:rgba(255,255,255,0.85); }
+@media (max-width:820px){ .iso-grid{ grid-template-columns:1fr; gap:72px; } .iso-grid .iso-frame{ width:min(440px,100%); margin:0 auto; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Surfacing - Free HIPAA-Aligned Patient Symptom Tracking for Therapists",
+  "description": "Recommend Surfacing to clients as a free, HIPAA-aligned between-session tracker. DBT, CBT & ACT skill data and clinical reports.",
+  "url": "https://surfacingapp.com/clinicians.html",
+  "audience": { "@type": "MedicalAudience", "audienceType": "Clinician" }
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/da/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/da/patients.html">Patienter</a></li>
+      <li><a href="/da/clinicians.html" class="active">Behandlere</a></li>
+      <li><a href="/da/research.html">Forskning</a></li>
+      <li><a href="/da/reporting.html">Rapporter</a></li>
+      <li><a href="/da/ai-analytics.html">AI-analyse</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Følelser</a></li>
+      <li><a href="/da/download.html">Hent</a></li>
+      <li><a href="#contact" class="nav-cta">Kontakt</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Støt udvikleren</span><span class="ns-short">Støt</span></button>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/da/">Hjem</a><a href="/da/patients.html">Patienter</a><a href="/da/clinicians.html">Behandlere</a> <a href="/da/research.html">Forskning</a><a href="/da/reporting.html">Rapporter</a><a href="/da/ai-analytics.html">AI-analyse</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Følelser</a><a href="/da/download.html">Hent</a><a href="#contact">Kontakt</a>
+</div>
+
+<!-- ── Hero ──────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:5px"><path d="M4 3v6a5 5 0 0 0 10 0V3"/><path d="M9 18a4 4 0 0 0 8 0v-1"/><circle cx="19" cy="14" r="2"/></svg>Til behandlere &amp; terapeuter</span>
+    <h1 class="h1">Data mellem sessionerne, <br>der faktisk betyder noget.</h1>
+    <p class="lead" style="margin-top:16px;">Klienter registrerer episoder i det øjeblik, de sker, med en kort, struktureret status. Det er den samme selvregistrering, som et dagbogskort beder om, og den giver dem samtidig et øjeblik mellem trigger og reaktion. Når sessionen kommer, ved I begge allerede, hvordan ugen så ud.</p>
+    <div style="margin-top:28px;display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center;">
+      <span class="free-badge"><span class="check">✓</span> Helt gratis</span> <span class="free-badge"><span class="check">✓</span> HIPAA-tilpasset design</span> <span class="free-badge"><span class="check">✓</span> Ingen konto eller app nødvendig i din ende</span>
+    </div>
+    <div style="margin-top:30px;">
+      <a href="/da/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Åbn en live eksempelrapport →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:12px;">Åbner i en ny fane &middot; illustrative data, ikke en virkelig person</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── No app required (self-contained) ──────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Ingen installation &middot; Ingen konto</div>
+      <h2 class="h2">Du behøver ikke appen. Dataene kommer til dig.</h2>
+      <p class="lead">Din klient står for registreringen. Det, der når dig, er én enkelt fil, der indeholder alt: en krypteret HTML-rapport, som åbner i enhver browser, du allerede bruger, og aldrig går på nettet. Intet at installere, intet login, ingen portal, intet nyt system at lære.</p>
+    </div>
+    <div class="grid-3 fade-up" style="gap:24px;">
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon teal" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20"/><circle cx="5" cy="6.5" r="0.5" fill="#4ECDC4"/><circle cx="7.5" cy="6.5" r="0.5" fill="#4ECDC4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Åbner i enhver browser</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Chrome, Safari, Firefox, Edge. Dobbeltklik på filen, indsæt adgangskoden (eller hele den besked, den kom i), så åbner hele oversigten på den HIPAA-tilpassede arbejdsstation, du allerede har.</p>
+      </div>
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3B8EF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Alt i én fil</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Diagrammer, filtre og hele registreringsloggen ligger i den ene fil. Internet hverken kræves eller bruges, nogensinde. Intet hentes fra en server, intet sendes nogen steder hen.</p>
+      </div>
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon purple" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="17" y1="8" x2="22" y2="13"/><line x1="22" y1="8" x2="17" y2="13"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Intet i din ende</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Ingen app at installere, ingen konto at oprette, intet abonnement. Din klient installerer Surfacing. Du åbner blot det, du får.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Export workflow ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Sådan virker det</div>
+      <h2 class="h2">Fra episode til session i 3 trin</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/><path d="M9 6h6"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">Trin 1</div>
+        <h3 class="h3" style="margin-bottom:12px;">Klienten registrerer i realtid</h3>
+        <p style="color:var(--text2);font-size:15px;">Episoder registreres få sekunder efter, at de opstår, med felter til den enkelte tilstand. Alle data bliver krypteret på klientens enhed.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">Trin 2</div>
+        <h3 class="h3" style="margin-bottom:12px;">Klienten eksporterer en sessionsfil</h3>
+        <p style="color:var(--text2);font-size:15px;">Før aftalen eksporterer klienten en HTML-fil med adgangskode for den periode, de selv vælger. De deler den på den måde, de foretrækker, og adgangskoden kommer i en separat besked.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">Trin 3</div>
+        <h3 class="h3" style="margin-bottom:12px;">Du gennemgår den i enhver browser</h3>
+        <p style="color:var(--text2);font-size:15px;">Åbn filen i enhver browser på din HIPAA-tilpassede arbejdsstation, og indtast rapportens adgangskode. Den afkrypteres udelukkende på din maskine til en fuld historik, der kan filtreres og vises i diagrammer. Intet internet, ingen app, ingen helbredsoplysninger (PHI) på eksterne servere.</p>
+      </div>
+    </div>
+    <div class="callout" style="margin-top:32px;" class="fade-up">
+      <h4>⚠️ Vigtigt: ingen tredjepart rører nogensinde dataene</h4>
+      <p>Rapporten går direkte fra din klient til dig, fra person til person, ligesom ethvert dokument en patient giver dig i en session. Den er PHI, og du håndterer den efter de HIPAA-forpligtelser, du allerede arbejder under. Men ingen Surfacing-server og ingen cloududbyder modtager den nogensinde, så der er ingen ny business associate og ingen ekstra angrebsflade, og du bestemmer, om du vil beholde filen. Læs <a href="/hipaa.html">vores fulde compliance-dokumentation.</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ── The report: mockup + charts + live sample ────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Rapporten</div>
+      <h2 class="h2">Det er det, du åbner i din browser</h2>
+      <p class="lead">Interaktiv, kan filtreres og er helt offline. Den afkrypteres med rapportens adgangskode og åbner med det samme, uden internet, app eller konto. Gennemsnitlig og højeste intensitet over tid, en årskalender, følelser og følelsespar, triggere, færdigheder og et diagram for hvert spørgsmål til tilstanden er klar, når den åbner. Et diagramværktøj med peg og klik dækker resten.</p>
+    </div>
+    <div class="iso-wrapper fade-up">
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div>
+          <div class="iso-dot" style="background:#ffbd2e"></div>
+          <div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">surfacing-report-dec2026.html &nbsp;·&nbsp; <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2.5" style="vertical-align:-1px"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Afkrypteret lokalt</div>
+        </div>
+        <div class="iso-rpt-header">
+          <div>
+            <div style="font-size:11px;font-weight:800;color:rgba(255,255,255,0.9);">Surfacing klinisk rapport</div>
+            <div style="font-size:9px;color:rgba(255,255,255,0.3);margin-top:2px;">1. nov. til 15. dec. 2026 &nbsp;·&nbsp; GAD + PTSD &nbsp;·&nbsp; 42 registreringer</div>
+          </div>
+          <div style="font-size:9px;color:#3B8EF0;font-weight:600;">Filter ▾</div>
+        </div>
+        <div class="iso-filters">
+          <div class="iso-filter-chip active">Alle tilstande</div>
+          <div class="iso-filter-chip">GAD</div>
+          <div class="iso-filter-chip">PTSD</div>
+          <div class="iso-filter-chip">Kun færdigheder</div>
+          <div class="iso-filter-chip" style="margin-left:auto;">1. nov. til 15. dec. ▾</div>
+        </div>
+        <div class="iso-stats">
+          <div class="iso-stat"><div class="iso-stat-num">42</div><div class="iso-stat-label">Episoder</div></div>
+          <div class="iso-stat"><div class="iso-stat-num" style="color:#f59e0b;">7.4</div><div class="iso-stat-label">Gns. intensitet</div></div>
+          <div class="iso-stat"><div class="iso-stat-num" style="color:#4ade80;">7.2</div><div class="iso-stat-label">Færdighedsscore</div></div>
+          <div class="iso-stat"><div class="iso-stat-num">18</div><div class="iso-stat-label">Noterede færdigheder</div></div>
+        </div>
+        <div class="iso-chart">
+          <div style="font-size:9px;color:rgba(255,255,255,0.3);font-weight:600;letter-spacing:.5px;">EPISODER PR. UGE</div>
+          <div class="iso-chart-bars">
+            <div class="iso-bar" style="height:30%"></div><div class="iso-bar" style="height:65%"></div>
+            <div class="iso-bar" style="height:42%"></div><div class="iso-bar" style="height:88%"></div>
+            <div class="iso-bar" style="height:55%"></div><div class="iso-bar" style="height:72%"></div>
+            <div class="iso-bar" style="height:38%"></div><div class="iso-bar" style="height:95%"></div>
+            <div class="iso-bar" style="height:60%"></div><div class="iso-bar" style="height:78%"></div>
+            <div class="iso-bar" style="height:48%"></div><div class="iso-bar" style="height:85%"></div>
+            <div class="iso-bar" style="height:66%"></div><div class="iso-bar" style="height:52%"></div>
+          </div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#e05555"></div>
+          <div class="iso-entry-time">Søn. 8. nov. · 17.12</div>
+          <div class="iso-entry-text">PTSD · Påtrængende erindring · Motorvej · Grounding brugt</div>
+          <div class="iso-entry-score">8/10</div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#f59e0b"></div>
+          <div class="iso-entry-time">Man. 9. nov. · 14.30</div>
+          <div class="iso-entry-text">GAD · Arbejde/økonomi · Hjemmekontor · Vejrtrækning i takt</div>
+          <div class="iso-entry-score">5/10</div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#4ade80"></div>
+          <div class="iso-entry-time">Ons. 11. nov. · 10.15</div>
+          <div class="iso-entry-text">GAD · Intensitet 3 · Færdighedens effekt 9/10 · Fuld lettelse</div>
+          <div class="iso-entry-score">3/10</div>
+        </div>
+        <div class="iso-entry" style="opacity:0.45">
+          <div class="iso-entry-dot" style="background:rgba(255,255,255,0.2)"></div>
+          <div class="iso-entry-time">+ 39 mere</div>
+          <div class="iso-entry-text" style="color:rgba(255,255,255,0.3);">Rul for at se hele tidslinjen ···</div>
+          <div class="iso-entry-score" style="color:rgba(255,255,255,0.2);">···</div>
+        </div>
+      </div>
+    </div>
+    <div class="iso-grid fade-up">
+
+      <!-- Panel: intensity over time -->
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div><div class="iso-dot" style="background:#ffbd2e"></div><div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">Intensitet over tid</div>
+        </div>
+        <div class="iso-chart" style="border-bottom:none;padding:14px 16px 16px;">
+          <div class="iso-chart-title">SYMPTOMINTENSITET · 12 UGER</div>
+          <svg viewBox="0 0 280 96" width="100%" style="margin-top:8px;display:block;height:auto;" role="img" aria-label="Kurvediagram over symptomintensitet, der falder over tolv uger">
+            <defs><linearGradient id="isoLine" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#e05555"/><stop offset="0.55" stop-color="#f59e0b"/><stop offset="1" stop-color="#facc15"/>
+            </linearGradient></defs>
+            <line x1="0" y1="22" x2="280" y2="22" stroke="rgba(255,255,255,0.05)"/>
+            <line x1="0" y1="59" x2="280" y2="59" stroke="rgba(255,255,255,0.05)"/>
+            <polyline fill="none" stroke="url(#isoLine)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+              points="6,20 30,12 54,28 78,18 102,40 126,33 150,52 174,45 198,66 222,57 246,76 270,70"/>
+            <g fill="#0C1F3A" stroke="#facc15" stroke-width="2">
+              <circle cx="6" cy="20" r="2.6"/><circle cx="30" cy="12" r="2.6"/><circle cx="54" cy="28" r="2.6"/><circle cx="78" cy="18" r="2.6"/>
+              <circle cx="102" cy="40" r="2.6"/><circle cx="126" cy="33" r="2.6"/><circle cx="150" cy="52" r="2.6"/><circle cx="174" cy="45" r="2.6"/>
+              <circle cx="198" cy="66" r="2.6"/><circle cx="222" cy="57" r="2.6"/><circle cx="246" cy="76" r="2.6"/><circle cx="270" cy="70" r="2.6"/>
+            </g>
+          </svg>
+          <div style="display:flex;justify-content:space-between;font-size:7px;color:rgba(255,255,255,0.25);margin-top:5px;"><span>Uge 1</span><span>Uge 6</span><span>Uge 12</span></div>
+        </div>
+      </div>
+
+      <!-- Panel: skill effectiveness -->
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div><div class="iso-dot" style="background:#ffbd2e"></div><div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">Færdighedernes effekt</div>
+        </div>
+        <div class="iso-chart" style="border-bottom:none;padding:14px 0 16px;">
+          <div class="iso-chart-title" style="padding:0 16px 6px;">FÆRDIGHEDERNES EFFEKT · GNS. /10</div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Firkantvejrtrækning</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:70%;background:linear-gradient(90deg,#1A5CC0,#4ade80)"></div></div><div class="iso-hbar-val">7.0</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Grounding</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:68%;background:linear-gradient(90deg,#1A5CC0,#4ade80)"></div></div><div class="iso-hbar-val">6.8</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Koldt vand</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:57%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">5.7</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">5-4-3-2-1</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:50%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">5.0</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Kropsscanning</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:48%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">4.8</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Orientering</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:47%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">4.7</div></div>
+        </div>
+      </div>
+
+    </div>
+    <p style="text-align:center;font-size:13px;color:var(--text3);margin-top:44px;">
+      <em>Illustrative modeller. Den rigtige rapport viser alt ud fra klientens faktiske registreringer.</em>
+    </p>
+    <div class="fade-up" style="text-align:center;margin-top:36px;">
+      <a href="/da/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Åbn en live eksempelrapport →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:14px;">Åbner i en ny fane &middot; illustrative data, ikke en virkelig person</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Clinical value prop ────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;">
+      <div class="fade-up">
+        <div class="label" style="margin-bottom:14px;">Det kliniske hul</div>
+        <h2 class="h2" style="margin-bottom:20px;">Dine klienter gætter. Du arbejder ud fra en skitse.</h2>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:24px;">
+          Selvrapportering i bakspejlet er normen i ambulant behandling. Men hukommelse rekonstrueres, traumer presser tidsforløb sammen, og stærkt følelsesladede tilstande dominerer det, man husker. Du træffer beslutninger om behandling på ufuldstændige data.
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          Surfacing ændrer grundlaget. Klienter registrerer i realtid (intensitet, trigger, sted, færdighed, udfald), så hver registrering i praksis er en lille kædeanalyse: forudgående hændelse, reaktion, færdighed, resultat. Sessionen starter med strukturerede noter om det, der faktisk skete.
+        </p>
+        <div class="callout">
+          <h4>Data på EMA-niveau uden forskningsopsætningen</h4>
+          <p>Ecological Momentary Assessment er guldstandarden for data om mental sundhed. Surfacing leverer det i en app til almindelige brugere: ingen IRB, ingen studieomkostninger, ingen tekniske barrierer.</p>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-2">
+        <div class="card">
+          <div class="label" style="margin-bottom:16px;">Det, du får til din kliniske gennemgang</div>
+          <div class="ep-entries" style="display:flex;flex-direction:column;gap:12px;">
+
+            <!-- Entry 1: PTSD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">MAN. · 11.34 · Intensitet 8/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">PTSD-episode - Kørte på arbejde, motorvej (alene)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Form for genoplevelse: Påtrængende erindring · Kendt trigger: Ja · Følelser: Frygt, skam, overårvågenhed</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Fysiske symptomer: Galoperende hjerte, sved, dissociation · Varighed: ca. 25 min.</div>
+              <div style="font-size:13px;color:var(--teal);">Færdighed: Grounding (5-4-3-2-1) · Effekt: 6/10 · Forlod situationen: Ja</div>
+            </div>
+
+            <!-- Entry 2: GAD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">ONS. · 19.12 · Intensitet 5/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">GAD-episode - Hjemmekontor (med andre i nærheden)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Bekymringsemner: Arbejdspræstation, økonomi · Undgåelse: Nej · Fysisk: Anspændthed, rastløshed</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Social kontekst: Sammen med andre · Varighed: ca. 40 min. · Følelser: Gru, hjælpeløshed</div>
+              <div style="font-size:13px;color:var(--teal);">Færdighed: Vejrtrækning i takt · Effekt: 9/10 · Lettelse: Fuld</div>
+            </div>
+
+            <!-- Entry 3: MDD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">FRE. · 03.48 · Intensitet 9/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">Depressiv episode - Soveværelse (alene, vågen siden kl. 01)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Energi: 2/10 · Søvn: 3 t. · Egenomsorg udført: Nej · Isolerer sig: Ja</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Følelser: Håbløshed, tomhed, skam · Fysisk: Træthed, tyngde i kroppen</div>
+              <div style="font-size:13px;color:#f59e0b;">Ingen færdighed forsøgt · Dårlige dage i træk: 4</div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Low-friction capture ───────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;">
+
+      <div class="fade-up">
+        <div class="label" style="margin-bottom:14px;">Designet til de sværeste øjeblikke</div>
+        <h2 class="h2" style="margin-bottom:20px;">Surfacing giver klienter et klinisk funderet registreringsredskab, der fungerer - også når de ikke selv gør.</h2>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:20px;">
+          De fleste dagbogsværktøjer svigter først de klienter, der har størst behov. Loginskærme og tomme tekstfelter er barrierer midt i panik eller nedlukning. Surfacings udgangspunkt: en episode skal kunne fanges på under 30 sekunder med næsten ingen kognitiv belastning.
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          En klient med ADHD glemmer, fordi eksekutivfunktionerne bryder sammen under belastning, ikke fordi vedkommende er ligeglad. Et struktureret forløb af tryk kræver mindre end en sms og fanger mere end nogen åben dagbog.
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          At svare på, hvad der udløste det, hvor intenst det er, og hvilken færdighed man greb til, er en lille, struktureret selvregistrering i øjeblikket, og den registrering, der bliver tilbage, er det, I gennemgår i sessionen.
+        </p>
+        <div class="callout teal">
+          <h4>De data, du ikke får, er dem fra de værste øjeblikke</h4>
+          <p>Almindelige dagbøger fanger de episoder, klienter husker at skrive om bagefter. Surfacing fanger episoderne, mens klienten stadig er i dem - og det er de detaljer, der som regel går tabt før næste session.</p>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Under 30 sekunder at registrere en episode</h4>
+              <p>Tryk, skydere og hurtigvalg til den enkelte tilstand. Bygget til hurtig registrering i stærkt følelsesladede tilstande.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Ubesværet for klienter med ADHD, autisme og eksekutive vanskeligheder</h4>
+              <p>Ingen tom side, intet "hvor starter jeg?". Hvert felt er et konkret spørgsmål, der kan besvares, uden den eksekutive belastning ved en åben dagbog.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><line x1="2" y1="2" x2="22" y2="22"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Helt offline - registrerer overalt, med det samme</h4>
+              <p>Intet wi-fi, intet signal, ingen konto. Episoder sker i bilen eller på en parkeringsplads klokken 23, og Surfacing er der til dem alle.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Ét biometrisk tryk mellem svære følelser og data</h4>
+              <p>Face ID eller fingeraftryk åbner appen med det samme. Intet login står mellem de svære følelser og registreringen, så øjeblikket noteres, mens det stadig er virkeligt.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Ubesværede, strukturerede rapporter - ingen manuel opsummering</h4>
+              <p>Hver episode bliver automatisk en del af en formateret rapport, der kan filtreres. Klienten skal ikke skrive en beretning, og du skal ikke sammenfatte.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Condition scenarios ─────────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Kliniske anvendelser</div>
+      <h2 class="h2">Registrering til den enkelte tilstand, indbygget</h2>
+      <p class="lead">Surfacing har evidensinformerede felter til over 40 tilstande. Hvert sæt tilpasser sig det, der er diagnostisk meningsfuldt - ikke bare generel registrering af "humør".</p>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px;justify-content:center;" class="fade-up">
+      <button class="filter-pill active" data-filter="all">Alle tilstande</button>
+      <button class="filter-pill" data-filter="anxiety">Angst &amp; traumer</button>
+      <button class="filter-pill" data-filter="mood">Affektive lidelser</button>
+      <button class="filter-pill" data-filter="neuro">Neuroudvikling</button>
+      <button class="filter-pill" data-filter="ocd">OCD-spektret</button>
+      <button class="filter-pill" data-filter="other">Andet</button>
+    </div>
+    <div class="grid-3 fade-up" style="gap:16px;" id="condition-grid">
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">PTSD</div>
+        <h4>Posttraumatisk stress</h4>
+        <p>Fanger kendt trigger (ja/nej), form for genoplevelse og kontekst. Hjælper med at følge, om episoder samler sig om bestemte triggere eller tidspunkter.</p>
+        <div style="margin-top:12px;"><span class="field-tag">known_trigger</span><span class="field-tag">flashback_type</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">GAD</div>
+        <h4>Generaliseret angst</h4>
+        <p>Registrerer bekymringsemner med kategorier, der kan tilpasses, undgåelsesadfærd og udfald af færdigheder. Viser indholdsmæssige mønstre i ængstelige tanker.</p>
+        <div style="margin-top:12px;"><span class="field-tag">worry_topic</span><span class="field-tag">did_avoid</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Social angst</div>
+        <h4>Social angst</h4>
+        <p>Skelner mellem forventningsangst og reaktiv angst, registrerer situationstype, og om klienten helt undgik situationen - afgørende for arbejdet med eksponeringshierarkier.</p>
+        <div style="margin-top:12px;"><span class="field-tag">anticipatory_reactive</span><span class="field-tag">situation_type</span><span class="field-tag">avoided_entirely</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Specifik fobi</div>
+        <h4>Specifik fobi</h4>
+        <p>Registrerer fobitype, om der var eksponering, og undgåelsesadfærd. Støtter opfølgning på eksponeringsopgaver mellem sessionerne.</p>
+        <div style="margin-top:12px;"><span class="field-tag">phobia_type</span><span class="field-tag">exposure_occurred</span><span class="field-tag">avoided</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Panikangst</div>
+        <h4>Panikangst</h4>
+        <p>Registrerer episodens varighed, om klienten forlod situationen, og konteksttype. Støtter registrering af både interoceptiv og situationsbestemt eksponering.</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_duration</span><span class="field-tag">left_situation</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Agorafobi</div>
+        <h4>Agorafobi</h4>
+        <p>Registrerer specifikke frygtede situationer (transport, menneskemængder, åbne pladser), undgåelse og brug af sikkerhedsadfærd - væsentligt for planlægning af gradvis eksponering.</p>
+        <div style="margin-top:12px;"><span class="field-tag">situation_type</span><span class="field-tag">avoided_entirely</span><span class="field-tag">safety_behavior</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">Depression</div>
+        <h4>Depressiv lidelse</h4>
+        <p>Registrerer energiniveau (omvendt skala: høj = grøn), timers søvn, udført egenomsorg og social isolation - de adfærdsmæssige tegn på depressive episoder.</p>
+        <div style="margin-top:12px;"><span class="field-tag">energy_level</span><span class="field-tag">sleep_hours</span><span class="field-tag">self_care</span><span class="field-tag">isolated</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">Bipolar lidelse</div>
+        <h4>Bipolar I &amp; II</h4>
+        <p>Registrerer humørtilstand over hele spektret (depressiv → manisk), energiniveau, tankemylder og impulsiv adfærd - afgørende for at følge faser.</p>
+        <div style="margin-top:12px;"><span class="field-tag">mood_state</span><span class="field-tag">energy_level</span><span class="field-tag">racing_thoughts</span><span class="field-tag">impulsive_behavior</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">Borderline</div>
+        <h4>Emotionelt ustabil (borderline)</h4>
+        <p>Fanger triggertype (tegn på at blive forladt, afvisning, invalidering), om klienten handlede på følelsen, og grad af fortrydelse - ideelt til kædeanalyse i DBT.</p>
+        <div style="margin-top:12px;"><span class="field-tag">trigger_type</span><span class="field-tag">acted_on_emotion</span><span class="field-tag">action_taken</span><span class="field-tag">regret_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">PMDD</div>
+        <h4>Præmenstruel dysforisk lidelse</h4>
+        <p>Registrerer cyklusfase, symptomtype (irritabilitet, depression, angst, træthed) og påvirkning af funktionsevnen. Viser mønstre i lutealfasen over flere måneder.</p>
+        <div style="margin-top:12px;"><span class="field-tag">cycle_phase</span><span class="field-tag">symptom_type</span><span class="field-tag">functioning_impact</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">ADHD</div>
+        <h4>ADHD</h4>
+        <p>Registrerer episodetype (hyperfokus, nedlukning, RSD, impulsivitet) og medicin. Støtter sammenligning af mønstre på dage med og uden medicin.</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_type</span><span class="field-tag">medication_taken</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">Autismespektret</div>
+        <h4>Autismespektrumforstyrrelse</h4>
+        <p>Registrerer episodetype (nedsmeltning eller nedlukning), sensorisk trigger og anslået restitutionstid - nyttigt til at forstå kapacitet og behov for hensyn.</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_type</span><span class="field-tag">sensory_trigger</span><span class="field-tag">recovery_time</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">RSD</div>
+        <h4>Afvisningsfølsom dysfori</h4>
+        <p>Registrerer oplevet kilde til triggeren, episodens varighed, og om klienten handlede på følelsen - støtter identifikation af RSD som adskilt fra reaktivitet ved borderline.</p>
+        <div style="margin-top:12px;"><span class="field-tag">trigger_source</span><span class="field-tag">episode_duration</span><span class="field-tag">acted_on_it</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">Trikotillomani</div>
+        <h4>Trikotillomani</h4>
+        <p>Fanger, om der blev handlet på trangen, varighed, sted på kroppen og grad af bevidsthed (automatisk eller fokuseret). Støtter opfølgning på fremskridt i HRT/ACT.</p>
+        <div style="margin-top:12px;"><span class="field-tag">acted_on_urge</span><span class="field-tag">duration</span><span class="field-tag">awareness_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">Ekskoriation</div>
+        <h4>Ekskoriation (hudplukning)</h4>
+        <p>Registrerer trang, varighed, sted på kroppen, bevidsthed og trigger (spejl, stress, kedsomhed) - muliggør analyse af adfærdsmønstre til ERP og HRT.</p>
+        <div style="margin-top:12px;"><span class="field-tag">acted_on_urge</span><span class="field-tag">trigger</span><span class="field-tag">awareness_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">BDD</div>
+        <h4>Dysmorfofobi (BDD)</h4>
+        <p>Registrerer type af tjekkeadfærd (spejl, foto, sammenligning), undgåelsesadfærd og tid brugt på bekymringer om udseendet - centrale mål for ERP.</p>
+        <div style="margin-top:12px;"><span class="field-tag">checking_behavior</span><span class="field-tag">avoidance_behavior</span><span class="field-tag">appearance_time</span></div>
+      </div>
+
+      <div class="condition-card" data-category="other">
+        <div class="badge" style="margin-bottom:12px;background:rgba(224,85,85,0.1);color:var(--danger);border:1px solid rgba(224,85,85,0.25);">Kroniske smerter</div>
+        <h4>Kroniske smerter</h4>
+        <p>Registrerer timer med betydelige smerter og påvirkning af daglige gøremål. Støtter integration af smertepsykologi og fælles behandling med læger.</p>
+        <div style="margin-top:12px;"><span class="field-tag">duration</span><span class="field-tag">affected_function</span></div>
+      </div>
+
+      <div class="condition-card" data-category="other">
+        <div class="badge badge-teal" style="margin-bottom:12px;">+ Egen</div>
+        <h4>Opret egne tilstande</h4>
+        <p>Står tilstanden ikke på listen? Lav din egen med valgfrie felttyper: vurderinger, talhjul, enkeltvalg, flervalg og fritekst. Ideelt til mindre almindelige sygdomsbilleder.</p>
+        <div style="margin-top:12px;"><span class="field-tag">enhver felttype</span><span class="field-tag">designet af behandleren</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Patient Safety & Data Integrity ───────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Patientsikkerhed &amp; dataintegritet</div>
+      <h2 class="h2">Symptomer leveret sikkert inden for dit HIPAA-tilpassede miljø</h2>
+      <p class="lead">Data bliver på klientens enhed, indtil klienten deler dem. Når det sker, kommer de som en AES-256-krypteret fil med adgangskode, der åbner i dine eksisterende sikre værktøjer. Ingen tredjepart rører den. Ingen Surfacing-server modtager den.</p>
+    </div>
+
+    <div class="grid-3 fade-up" style="gap:24px;margin-bottom:40px;">
+      <div class="card" style="padding:28px;">
+        <div class="card-icon" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3B8EF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Krypteret i hvert trin</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Data er AES-256-krypteret på klientens enhed, krypteret i eksportfilen og afkrypteres kun lokalt på din maskine, når du indtaster rapportens adgangskode. De passerer aldrig en server.</p>
+      </div>
+      <div class="card" style="padding:28px;">
+        <div class="card-icon teal" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Fungerer i din eksisterende HIPAA-arbejdsgang</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Åbn rapporten i enhver browser på din eksisterende HIPAA-tilpassede arbejdsstation. Den passer ind i din nuværende opsætning - ingen ny software, ingen ny compliance-flade, ingen undtagelser at indberette.</p>
+      </div>
+      <div class="card" style="padding:28px;">
+        <div class="card-icon purple" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Gennemgang hos behandleren, ikke opbevaring</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Du modtager en fil direkte fra din klient, ligesom ethvert dokument de tager med til sessionen. Den er PHI, som du håndterer efter dine eksisterende HIPAA-forpligtelser, men den går ikke ind i noget nyt system: gemmer du den ikke efter gennemgangen, bliver den ikke føjet til dine journaler. Spørg altid din databeskyttelsesansvarlige om opbevaringspligt i din jurisdiktion.</p>
+      </div>
+    </div>
+
+    <div class="fade-up" style="max-width:820px;margin:0 auto;background:rgba(245,158,11,0.08);border:1.5px solid rgba(245,158,11,0.35);border-radius:var(--radius);padding:24px 28px;">
+      <p style="color:#f59e0b;font-size:13px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;margin:0 0 12px;">⚠️ Sådan bruges det ansvarligt</p>
+      <ul style="color:var(--text2);font-size:14px;line-height:1.8;margin:0;padding-left:20px;">
+        <li><strong style="color:var(--text);">Det supplerer validerede instrumenter,</strong> det erstatter dem ikke. Surfacing tilføjer økologiske data fra øjeblikket ved siden af PHQ-9, GAD-7, PCL-5 og klinisk vurdering. Det er ikke en normeret vurderingsskala.</li>
+        <li><strong style="color:var(--text);">Det er til gennemgang i sessionen, ikke til overvågning i realtid eller krisehjælp.</strong> Du ser dataene, når klienten tager dem med. En klient i krise skal kontakte 988 (USA) eller alarmcentralen, ikke lave en registrering.</li>
+        <li><strong style="color:var(--text);">Det er selvrapportering.</strong> Registrerede data afspejler patientens oplevelse. Kliniske beslutninger bør aldrig hvile på app-data alene. Surfacing er ikke medicinsk udstyr og fremsætter ingen påstande om diagnose eller behandling.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ────────────────────────────────────────────────────────────────── -->
+<section id="contact" style="background:var(--surface);border-top:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Bliv partner</div>
+      <h2 class="h2">Integrér Surfacing i din praksis</h2>
+      <p class="lead">Vi samarbejder med privatpraktiserende, gruppepraksisser og ambulante programmer. Kontakt os for at drøfte din opsætning.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Foretrækker du mail? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+    </div>
+    <div style="max-width:600px;margin:0 auto;" class="fade-up">
+      <div id="form-success" class="form-success">✓ Beskeden er modtaget! Vi vender tilbage inden for 48 timer.</div>
+      <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+        <div class="form-row">
+          <div class="form-group"><label>Fornavn</label><input type="text" name="first_name" placeholder="Dr. Jane" required></div>
+          <div class="form-group"><label>Efternavn</label><input type="text" name="last_name" placeholder="Jensen" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Mail</label><input type="email" name="email" placeholder="jane@example.com" required></div>
+          <div class="form-group"><label>Praksis / organisation</label><input type="text" name="organization" placeholder="Jensens Terapipraksis"></div>
+        </div>
+        <div class="form-group">
+          <label>Primært klinisk område</label>
+          <select name="specialty">
+            <option value="">Vælg speciale</option>
+            <option>Traumer &amp; PTSD</option><option>Angstlidelser</option>
+            <option>Affektive lidelser</option><option>DBT-program</option>
+            <option>Spiseforstyrrelser</option><option>Brug af rusmidler</option>
+            <option>Neuroudvikling</option><option>Almen ambulant behandling</option>
+            <option>Andet</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Hvordan kan vi hjælpe?</label><textarea name="message" placeholder="Fortæl os om din praksis, og hvordan du gerne vil bruge Surfacing…" required></textarea></div>
+        <input type="hidden" name="role" value="clinician">
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send til det kliniske team</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/da/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a><p>En privat dagbog for symptomer og episoder inden for mental sundhed, offline først. Alle data bliver på enheden.</p><div class="footer-social" aria-label="Surfacing på sociale medier"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing på Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing på X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing på Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div></div>
+      <div class="footer-col"><h5>App</h5><ul><li><a href="/da/patients.html">Til patienter</a></li><li><a href="/da/clinicians.html">Til behandlere</a></li><li><a href="/da/research.html">Til forskning</a></li>
+          <li><a href="/feelings.html">Følelser</a></li>
+          <li><a href="/da/mcp.html">Til AI-assistenter</a></li></ul></div>
+      <div class="footer-col"><h5>Compliance</h5><ul><li><a href="/hipaa.html">HIPAA-overblik</a></li><li><a href="/hipaa.html#architecture">Arkitektur</a></li><li><a href="/hipaa.html#faq">Spørgsmål og svar</a></li></ul></div>
+      <div class="footer-col"><h5>Kontakt</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/da/#contact">Generel henvendelse</a></li><li><a href="/da/clinicians.html#contact">Kliniske partnere</a></li><li><a href="/da/research.html#contact">Forskningssamarbejde</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Kan nu hentes i</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Hent i</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Hent på</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Surfacing. Alle rettigheder forbeholdes.</span><span>Privat fra grunden · Ingen data indsamles · Nogensinde.</span></div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

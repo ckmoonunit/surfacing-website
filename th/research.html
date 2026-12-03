@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>เครื่องมือวิจัยสุขภาพจิตแบบ EMA - Surfacing</title>
+<meta name="description" content="ใช้ Surfacing สำหรับงานวิจัยสุขภาพจิตแบบ EMA ที่มีโครงสร้าง เอื้อต่อการพิจารณาของ IRB ไม่เก็บ PII ส่งออก JSON ไม่มีค่าใช้จ่ายโครงสร้างพื้นฐาน อยู่ในอุปกรณ์ทั้งหมด">
+<link rel="canonical" href="https://surfacingapp.com/th/research.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/research.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/research.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/research.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/research.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/research.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/research.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/research.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/research.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/research.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/research.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/research.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/research.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/research.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/research.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/research.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/research.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/research.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/research.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/research.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/research.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/research.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/research.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/research.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/research.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/research.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/research.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/research.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/research.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/research.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/research.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/th/research.html">
+<meta property="og:title" content="เครื่องมือวิจัยสุขภาพจิตแบบ EMA - Surfacing">
+<meta property="og:description" content="การประเมินชั่วขณะในสภาพแวดล้อมจริงที่เอื้อต่อการพิจารณาของ IRB ไม่เก็บ PII ส่งออก JSON สร้างภาวะสุขภาพที่กำหนดเอง ไม่มีค่าใช้จ่ายโครงสร้างพื้นฐาน">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="งานวิจัยสุขภาพจิตแบบ EMA - Surfacing">
+<meta name="twitter:description" content="การประเมินชั่วขณะในสภาพแวดล้อมจริงที่มีโครงสร้าง ไม่มีเซิร์ฟเวอร์ เอื้อต่อการพิจารณาของ IRB ส่งออก JSON สำหรับทุกกระบวนการวิเคราะห์">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "EMA Mental Health Research Tool - Ecological Momentary Assessment App",
+  "description": "Use Surfacing for structured EMA mental health research. IRB-friendly, no PII collected, JSON export, custom condition builder.",
+  "url": "https://surfacingapp.com/research.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/th/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/th/patients.html">ผู้ป่วย</a></li>
+      <li><a href="/th/clinicians.html">ผู้รักษา</a></li>
+      <li><a href="/th/research.html" class="active">งานวิจัย</a></li>
+      <li><a href="/th/reporting.html">รายงาน</a></li>
+      <li><a href="/th/ai-analytics.html">วิเคราะห์ด้วยเอไอ</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">ความรู้สึก</a></li>
+      <li><a href="/th/download.html">ดาวน์โหลด</a></li>
+      <li><a href="#contact" class="nav-cta">ติดต่อเรา</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">สนับสนุนผู้พัฒนา</span><span class="ns-short">สนับสนุน</span></button>
+    <button class="hamburger" aria-label="เมนู"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/th/">หน้าแรก</a><a href="/th/patients.html">ผู้ป่วย</a><a href="/th/clinicians.html">ผู้รักษา</a> <a href="/th/research.html">งานวิจัย</a><a href="/th/reporting.html">รายงาน</a><a href="/th/ai-analytics.html">วิเคราะห์ด้วยเอไอ</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">ความรู้สึก</a><a href="/th/download.html">ดาวน์โหลด</a><a href="#contact">ติดต่อเรา</a>
+</div>
+
+<!-- ── Hero ──────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-amber" style="margin-bottom:20px;">🔬 สำหรับนักวิจัย &amp; นักศึกษา</span>
+    <h1 class="h1">ข้อมูลระดับ EMA <br>ไม่มีค่าใช้จ่ายโครงสร้างพื้นฐาน</h1>
+    <p class="lead" style="margin-top:16px;">Surfacing นำการประเมินชั่วขณะในสภาพแวดล้อมจริงมาไว้ในแอปมือถือที่ผู้เข้าร่วมใช้จริง ไม่ต้องพัฒนาเอง ไม่มีค่าเซิร์ฟเวอร์ ไม่มีการเปิดเผย PII มีเพียงข้อมูลพฤติกรรมเฉพาะภาวะที่มีโครงสร้างและส่งออกได้</p>
+  </div>
+</div>
+
+<!-- ── Research value props ───────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">ทำไมต้องใช้ Surfacing ในงานวิจัย</div>
+      <h2 class="h2">เครื่องมือ EMA ที่นักวิจัยรอคอย</h2>
+    </div>
+    <div class="grid-2" style="gap:32px;">
+      <div class="fade-up fade-up-delay-1">
+        <div class="card" style="height:100%;">
+          <div class="card-icon">📱</div>
+          <h3 class="h3" style="margin-bottom:12px;">เก็บข้อมูลตามเวลาจริงในสภาพแวดล้อมจริง</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">EMA เป็นมาตรฐานทองคำของการเก็บข้อมูลพฤติกรรม เพราะช่วยลดอคติจากการนึกย้อนหลัง ผู้เข้าร่วมบันทึกเหตุการณ์เมื่อเกิดขึ้น - ในสภาพแวดล้อมตามธรรมชาติ ณ ขณะที่เกิด</p>
+          <div style="margin-top:20px;" class="callout">
+            <h4>เทียบกับไดอารีรายวันแบบย้อนหลัง</h4>
+            <p>งานวิจัย EMA แสดงอย่างสม่ำเสมอว่ามีความแตกต่าง 40 ถึง 60% ระหว่างการรายงานตนเองแบบเรียลไทม์กับแบบย้อนหลังในสภาวะที่อารมณ์รุนแรง Surfacing สร้างขึ้นเพื่อลดช่องว่างนั้น</p>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-2">
+        <div class="card" style="height:100%;">
+          <div class="card-icon" style="background:rgba(245,158,11,0.15);">🔒</div>
+          <h3 class="h3" style="margin-bottom:12px;">สถาปัตยกรรมความเป็นส่วนตัวที่ IRB ชื่นชอบ</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">ไม่มีเซิร์ฟเวอร์รับข้อมูลผู้เข้าร่วม ไม่มีบัญชีเก็บ PII แอปไม่เก็บสิ่งใดที่ Surfacing เข้าถึงได้ ข้อมูลอยู่ในอุปกรณ์ของผู้เข้าร่วม และส่งออกเมื่อพวกเขาเลือกเท่านั้น ให้กับผู้ที่พวกเขาเลือก</p>
+          <div style="margin-top:20px;" class="callout amber">
+            <h4>คำชี้แจงด้านความปลอดภัยของข้อมูลสำหรับ IRB</h4>
+            <p>ข้อมูลผู้เข้าร่วมเข้ารหัสขณะจัดเก็บ (AES-256) ในอุปกรณ์ส่วนตัวของผู้เข้าร่วม ไม่มีการส่งข้อมูลไปยังเซิร์ฟเวอร์ใด ทีมวิจัยได้รับไฟล์ส่งออกโดยตรงจากผู้เข้าร่วม โดยไม่มีบุคคลที่สามเป็นตัวกลาง</p>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-3">
+        <div class="card" style="height:100%;">
+          <div class="card-icon" style="background:rgba(139,92,246,0.15);">⚙️</div>
+          <h3 class="h3" style="margin-bottom:12px;">สร้างภาวะสุขภาพ &amp; ช่องข้อมูลที่กำหนดเอง</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">กำหนดช่องข้อมูลที่งานศึกษาของคุณต้องการได้ตรงจุด มาตรให้คะแนน ตัวเลือกแบบจัดหมวด วงล้อตัวเลข ข้อความอิสระ - ผสมได้ทุกแบบ สร้างภาวะที่ตรงกับโครงร่างวิจัยของคุณ ไม่ใช่ชุดทางคลินิกเริ่มต้น</p>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;margin-top:12px;">ภาวะสุขภาพที่กำหนดเองปรากฏคู่กับภาวะทางคลินิกมาตรฐาน ผู้เข้าร่วมติดตามหลายภาวะพร้อมกันได้ - มีประโยชน์ต่อการวิจัยภาวะร่วม</p>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-4">
+        <div class="card" style="height:100%;">
+          <div class="card-icon" style="background:rgba(34,197,94,0.12);">📊</div>
+          <h3 class="h3" style="margin-bottom:12px;">ส่งออก JSON ที่มีโครงสร้าง</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">ทุกไฟล์ส่งออกมี JSON ที่มีโครงสร้าง - ไม่ต้องแยกตาราง HTML หรือดึงข้อมูลจาก PDF แต่ละบันทึกมีเวลา ประเภทของภาวะ ค่าทุกช่อง ข้อมูลทักษะ และบริบทแวดล้อม พร้อมใช้กับ R, Python, SPSS หรือกระบวนการวิเคราะห์ใดก็ได้</p>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;margin-top:12px;">เนื้อหาของไฟล์ HTML เข้ารหัสที่ส่งออกคือ JSON มาตรฐานที่ฝังในไฟล์ - ดึงออกมาได้ด้วยการเรียกถอดรหัสครั้งเดียวหากคุณมีรหัสผ่านของผู้เข้าร่วม</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Data schema ────────────────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">โครงสร้างข้อมูล</div>
+      <h2 class="h2">สิ่งที่คุณได้ในไฟล์ส่งออก</h2>
+      <p class="lead">ไฟล์ส่งออกของผู้เข้าร่วมแต่ละคนเป็นไฟล์ HTML เข้ารหัสที่ครบในตัว เนื้อหาภายในเป็น JSON ที่มีโครงสร้าง - ทำซ้ำได้ มีเวอร์ชัน และพร้อมวิเคราะห์</p>
+    </div>
+    <div class="fade-up">
+      <div class="code-block">
+<span class="c-comment">// ออบเจ็กต์บันทึก - หนึ่งรายการต่อช่วงอาการที่บันทึก</span> { <span class="c-teal">"id"</span>: <span class="c-amber">1</span>, <span class="c-teal">"created_at"</span>: <span class="c-green">"2026-04-14T14:32:07.000Z"</span>, <span class="c-teal">"condition_type"</span>: <span class="c-green">"ptsd"</span>, <span class="c-teal">"intensity_rating"</span>: <span class="c-amber">8</span>, <span class="c-teal">"urge_intensity"</span>: <span class="c-amber">6</span>, <span class="c-teal">"environment"</span>: <span class="c-green">"Car"</span>, <span class="c-teal">"description"</span>: <span class="c-green">"Triggered by news radio. Left the situation."</span>, <span class="c-teal">"feelings"</span>: <span class="c-green">"Fear, Shame, Anger"</span>, <span class="c-teal">"skill_attempted"</span>: <span class="c-amber">true</span>, <span class="c-teal">"skill_name"</span>: <span class="c-green">"Grounding 5-4-3-2-1"</span>, <span class="c-teal">"skill_success"</span>: <span class="c-amber">6</span>, <span class="c-teal">"condition_data"</span>: { <span class="c-teal">"known_trigger"</span>: <span class="c-amber">true</span>, <span class="c-teal">"flashback_type"</span>: <span class="c-green">"Intrusive memory"</span> } }
+      </div>
+    </div>
+    <div class="grid-3" style="margin-top:32px;">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="label" style="margin-bottom:10px;">ช่องข้อมูลมาตรฐาน</div>
+        <ul class="checklist" style="font-size:14px;">
+          <li>เวลาแบบ ISO</li>
+          <li>ประเภทของภาวะ</li>
+          <li>คะแนนระดับความรุนแรง (1-10)</li>
+          <li>ระดับความอยาก (1-10)</li>
+          <li>ตำแหน่ง / สภาพแวดล้อม</li>
+          <li>คำบรรยายเชิงคุณภาพ</li>
+          <li>ความรู้สึก (เลือกหลายข้อ)</li>
+          <li>อาการทางกาย</li>
+          <li>ชื่อทักษะ &amp; คะแนนความสำเร็จ</li>
+        </ul>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="label" style="margin-bottom:10px;">ช่องข้อมูลเฉพาะแต่ละภาวะ</div>
+        <ul class="checklist" style="font-size:14px;">
+          <li>ทุกช่องใน <span class="mono" style="font-size:12px;">condition_data</span></li>
+          <li>ช่องให้คะแนน (1-10)</li>
+          <li>ช่องตัวเลข (เช่น ชั่วโมง)</li>
+          <li>ช่องจริง/เท็จ (boolean)</li>
+          <li>แบบจัดหมวดเลือกหนึ่งข้อ</li>
+          <li>อาร์เรย์เลือกหลายข้อ</li>
+          <li>ช่องข้อความอิสระ</li>
+          <li>ช่องที่นักวิจัยกำหนดเอง</li>
+        </ul>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="label" style="margin-bottom:10px;">เมทาดาทาของไฟล์ส่งออก</div>
+        <ul class="checklist" style="font-size:14px;">
+          <li>เวลาที่ส่งออก</li>
+          <li>รายการภาวะสุขภาพที่เลือก</li>
+          <li>นิยามภาวะสุขภาพที่กำหนดเอง</li>
+          <li>การตั้งค่าแผนภูมิที่กำหนดเอง</li>
+          <li>อาร์เรย์บันทึกทั้งหมด</li>
+          <li>ส่วนห่อหุ้มที่เข้ารหัสด้วย AES-256</li>
+          <li>เนื้อหาที่ป้องกันด้วยรหัสผ่าน</li>
+          <li>ไฟล์ HTML ที่ครบในตัว</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Use cases ──────────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">การประยุกต์ใช้ในงานวิจัย</div>
+      <h2 class="h2">สิ่งที่คุณศึกษาได้ด้วย Surfacing</h2>
+    </div>
+    <div class="grid-2" style="gap:24px;">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">วิจัยผลลัพธ์การรักษา</div>
+        <h3 class="h3" style="margin-bottom:10px;">ติดตามก่อน/หลังการแทรกแซง</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ใช้ Surfacing เป็นเครื่องมือวัดรายวันตลอดระยะของการแทรกแซง ข้อมูลความถี่ ระดับความรุนแรง และความสำเร็จของทักษะให้ตัวชี้วัดผลลัพธ์ต่อเนื่องที่มากกว่าการประเมิน ณ จุดเดียวอย่าง PHQ-9 หรือ GAD-7</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-purple" style="margin-bottom:14px;">การศึกษาประสิทธิผลของ DBT</div>
+        <h3 class="h3" style="margin-bottom:10px;">ประโยชน์ของทักษะในสภาพแวดล้อมธรรมชาติ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">การบันทึกทักษะของ Surfacing เก็บว่าผู้เข้าร่วมใช้ทักษะ DBT, CBT และ ACT ใดจริง ในบริบทใด และให้คะแนนความสำเร็จตนเองเท่าไร สนับสนุนการวิจัยการนำทักษะไปใช้ทั่วไประหว่างนัดโดยตรง</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-amber" style="margin-bottom:14px;">วิจัยภาวะร่วม</div>
+        <h3 class="h3" style="margin-bottom:10px;">รูปแบบตามเวลาของหลายภาวะ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ผู้เข้าร่วมติดตามหลายภาวะพร้อมกันได้ ศึกษาว่าช่วงอาการ PTSD และ BPD เกิดร่วมกันอย่างไร หรืออาการ ADHD มีปฏิสัมพันธ์กับความวิตกกังวลอย่างไร - ด้วยความแม่นยำระดับเวลาที่บันทึกตลอดหลายสัปดาห์และหลายเดือน</p>
+      </div>
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">ฟีโนไทป์ดิจิทัล</div>
+        <h3 class="h3" style="margin-bottom:10px;">เก็บข้อมูลเชิงรับ + เชิงรุก</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Surfacing เก็บบริบทแวดล้อม (ประเภทสถานที่ บริบททางสังคม เวลาของวัน) ควบคู่กับข้อมูลอาการ - ทำให้วิเคราะห์ความสัมพันธ์ระหว่างปัจจัยด้านสถานการณ์กับความรุนแรงของอาการได้โดยไม่ต้องเข้าถึงเซนเซอร์ของอุปกรณ์</p>
+      </div>
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">การศึกษาระยะยาว</div>
+        <h3 class="h3" style="margin-bottom:10px;">ข้อมูลละเอียดหลายเดือนต่อผู้เข้าร่วม</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ผู้เข้าร่วมสะสมข้อมูลอาการที่มีโครงสร้างเมื่อเวลาผ่านไปโดยไม่มีค่าสมาชิกแอป แอปจัดเก็บในอุปกรณ์อย่างไม่มีกำหนด เก็บรวบรวมไฟล์ส่งออกได้ทุกช่วงเวลา - รายสัปดาห์ รายเดือน เมื่อจบการศึกษา</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-amber" style="margin-bottom:14px;">วิจัยวิทยานิพนธ์ &amp; ดุษฎีนิพนธ์</div>
+        <h3 class="h3" style="margin-bottom:10px;">EMA ไร้ค่าใช้จ่ายสำหรับนักวิจัยที่เป็นนักศึกษา</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">แพลตฟอร์ม EMA เชิงพาณิชย์อาจมีค่าใช้จ่ายหลายพันดอลลาร์ต่อการศึกษา Surfacing ฟรีสำหรับผู้เข้าร่วมและสร้างข้อมูลที่มีโครงสร้างซึ่งส่งออกได้ โดยฝั่งนักวิจัยไม่ต้องมีโครงสร้างเซิร์ฟเวอร์ใด - เหมาะกับงบวิจัยระดับวิทยานิพนธ์</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── IRB / Ethics section ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">ข้อพิจารณาด้าน IRB &amp; จริยธรรม</div>
+      <h2 class="h2">สิ่งที่ควรรู้ก่อนยื่น IRB</h2>
+    </div>
+    <div class="accordion fade-up">
+      <div class="accordion-item open">
+        <div class="accordion-header">Surfacing เก็บข้อมูลที่ระบุตัวตนได้ไหม <span class="icon">+</span></div>
+        <div class="accordion-body">ไม่ Surfacing ไม่มีระบบบัญชี ไม่มีการเข้าสู่ระบบ และไม่มีเซิร์ฟเวอร์ คำขอผ่านเครือข่ายเพียงอย่างเดียวคือการถามแอปสโตร์ว่ามีเวอร์ชันใหม่กว่าหรือไม่ แอปไม่เก็บข้อมูลใด ๆ แทนผู้พัฒนา ข้อมูลทั้งหมดเก็บไว้ในอุปกรณ์ของผู้เข้าร่วมในฐานข้อมูลที่เข้ารหัสแบบ AES-256 รายการบันทึกจะออกจากโทรศัพท์ก็ต่อเมื่อผู้เข้าร่วมแชร์ไฟล์ส่งออกเท่านั้น ในเอกสารที่ยื่นต่อ IRB ให้อธิบายว่าผู้เข้าร่วมจะส่งไฟล์ส่งออกให้คุณอย่างไร</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">ผู้เข้าร่วมแบ่งปันข้อมูลกับทีมวิจัยอย่างไร <span class="icon">+</span></div>
+        <div class="accordion-body">ผู้เข้าร่วมส่งออกไฟล์ HTML ที่ป้องกันด้วยรหัสผ่านจากแอป ไฟล์นี้มีข้อมูลที่บันทึกในช่วงวันที่ที่เลือก เข้ารหัสด้วยรหัสผ่านใช้ครั้งเดียวที่แอปสร้างสำหรับไฟล์นั้น พวกเขาแบ่งปันไฟล์กับทีมวิจัยโดยตรง - ผ่านอีเมล การโอนไฟล์อย่างปลอดภัย หรือช่องทางใดที่ IRB ของคุณอนุมัติ ผู้เข้าร่วมส่งรหัสผ่านแยกต่างหาก รายงานจะเปิดไม่ได้หลังส่งออกไปแล้ว 30 วัน จึงควรเก็บข้อมูลภายในช่วงนั้น ไม่มี Surfacing เป็นตัวกลางในการส่งนี้</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">ใช้ภาวะสุขภาพที่กำหนดเองสำหรับโครงร่างวิจัยของเราได้ไหม <span class="icon">+</span></div>
+        <div class="accordion-body">ได้ Surfacing มีเครื่องมือสร้างภาวะสุขภาพที่กำหนดเอง ให้คุณกำหนดชุดช่องข้อมูลของตัวเอง สร้างมาตรให้คะแนน วงล้อตัวเลข ตัวเลือกแบบจัดหมวด ช่องติ๊กจริง/เท็จ และช่องข้อความอิสระได้ ติดต่อเราเพื่อคุยเรื่องการสร้างการตั้งค่าภาวะเฉพาะโครงร่างวิจัยที่ผู้เข้าร่วมเปิดใช้ในแอปได้</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">ตรวจสอบความร่วมมือของผู้เข้าร่วมอย่างไร <span class="icon">+</span></div>
+        <div class="accordion-body">เนื้อหา JSON ที่ส่งออกมีเวลาแบบ ISO สำหรับทุกบันทึก คุณตรวจสอบจำนวนบันทึก การกระจายตามเวลา และดูว่าจำนวนบันทึกถึงเกณฑ์ขั้นต่ำหรือไม่ได้ และยังใช้ช่วงวันที่ของไฟล์ส่งออกยืนยันว่าผู้เข้าร่วมบันทึกครอบคลุมช่วงเวลาศึกษา</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">มีวิธีป้องกันไม่ให้ผู้เข้าร่วมแก้ไขบันทึกเก่าไหม <span class="icon">+</span></div>
+        <div class="accordion-body">Surfacing ให้แก้ไขบันทึกเก่าได้ สำหรับงานวิจัย เราแนะนำให้ระบุในโครงร่างวิจัยให้ผู้เข้าร่วมเข้าใจว่าการแก้ไขบั่นทอนคุณภาพข้อมูล และคุณอาจใช้เวลาในไฟล์ส่งออกเพื่อระบุการแก้ไขเทียบกับเวลาบันทึกเดิม (แอปเก็บค่า created_at เดิมไว้) หากต้องการให้บันทึกแก้ไขไม่ได้โดยเด็ดขาด ติดต่อเราเพื่อคุยเรื่องรุ่นเฉพาะสำหรับงานวิจัย</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">เราขอความช่วยเหลือสำหรับใบสมัคร IRB ได้ไหม <span class="icon">+</span></div>
+        <div class="accordion-body">ได้ ติดต่อเราด้วยแบบฟอร์มด้านล่างและอธิบายงานศึกษาของคุณ เราจัดทำสรุปทางเทคนิคของสถาปัตยกรรมข้อมูล แบบจำลองความเป็นส่วนตัว และข้อกำหนดการเข้ารหัสของ Surfacing ที่เหมาะจะใส่ในใบสมัคร IRB ได้</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Researcher compliance standards ───────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">การปฏิบัติตามข้อกำหนดที่ปรับได้</div>
+      <h2 class="h2">เราปรับตามมาตรฐานวิจัยของคุณ - ไม่ใช่ให้คุณปรับตามเรา</h2>
+      <p class="lead">งานวิจัยแต่ละบริบทมีข้อกำหนดด้านกฎระเบียบและจริยธรรมของตัวเอง เรามีแนวทางทำงานกับนักวิจัยที่ปรับได้ เพื่อให้สอดคล้องและใช้ได้กับมาตรฐานเฉพาะที่กำกับงานศึกษาของคุณ ด้านล่างคือกรอบที่เราช่วยคุณปรับให้สอดคล้องได้</p>
+    </div>
+
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-amber" style="margin-bottom:14px;">45 CFR § 46 - Common Rule (สหรัฐฯ)</div>
+        <h3 class="h3" style="margin-bottom:10px;">การคุ้มครองอาสาสมัครวิจัยในมนุษย์ระดับรัฐบาลกลาง (สหรัฐฯ)</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Common Rule (สหรัฐฯ) กำกับงานวิจัยในมนุษย์ที่ได้รับทุนจากรัฐบาลกลาง เนื่องจาก Surfacing ไม่เก็บ PII และจัดเก็บข้อมูลในอุปกรณ์ของผู้เข้าร่วมเท่านั้น ใบสมัคร IRB จึงระบุได้อย่างถูกต้องว่าไม่มีข้อมูลผ่านเซิร์ฟเวอร์ของบุคคลที่สาม เราจัดทำเอกสารสรุปทางเทคนิคที่เหมาะจะใส่ในเอกสารยื่น IRB ของคุณได้</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-teal" style="margin-bottom:14px;">HIPAA § 164.512(i) - ข้อยกเว้นเพื่อการวิจัย</div>
+        <h3 class="h3" style="margin-bottom:10px;">การใช้ PHI โดยไม่มีการอนุญาตรายบุคคล</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ข้อยกเว้นเพื่อการวิจัยของ HIPAA อนุญาตให้หน่วยงานที่อยู่ภายใต้บังคับใช้หรือเปิดเผย PHI เพื่อการวิจัยภายใต้เงื่อนไขเฉพาะ รวมถึงการยกเว้นโดย IRB หรือเอกสารการเตรียมการ เนื่องจากไฟล์ส่งออกของ Surfacing ผู้เข้าร่วมเป็นผู้ควบคุมและส่งระหว่างบุคคลต่อบุคคล กรอบมาตรฐานเรื่องหน่วยงานที่อยู่ภายใต้บังคับ / คู่ค้าทางธุรกิจจึงง่ายขึ้น - เราช่วยคุณจัดทำเอกสารเรื่องนี้ให้ถูกต้องได้</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-purple" style="margin-bottom:14px;">FDA 21 CFR Part 11 - บันทึกอิเล็กทรอนิกส์</div>
+        <h3 class="h3" style="margin-bottom:10px;">ข้อกำหนดความสมบูรณ์ของข้อมูลการทดลองทางคลินิก</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">การศึกษาที่ FDA กำกับต้องมีบันทึกอิเล็กทรอนิกส์ที่น่าเชื่อถือ ไว้วางใจได้ และมีร่องรอยการตรวจสอบ บันทึกการตรวจสอบในอุปกรณ์ของ Surfacing เก็บทุกเหตุการณ์ของการสร้าง แก้ไข และส่งออกบันทึกพร้อมเวลาแบบ ISO สำหรับการศึกษาที่ต้องเป็นไปตาม Part 11 อย่างเคร่งครัด เรามีรุ่นเฉพาะสำหรับงานวิจัยที่เพิ่มคุณสมบัติด้านการแก้ไขไม่ได้และการตรวจสอบ</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">นโยบายการแบ่งปันข้อมูลของ NIH</div>
+        <h3 class="h3" style="margin-bottom:10px;">ข้อมูลที่มีโครงสร้างสำหรับส่งเข้าคลังข้อมูล</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">นโยบายการจัดการและแบ่งปันข้อมูลปี 2023 ของ NIH กำหนดให้ข้อมูลวิทยาศาสตร์จากงานวิจัยที่ได้รับทุน NIH ต้องเปิดให้เข้าถึงได้ Surfacing ส่งออก JSON ที่มีโครงสร้างซึ่งเข้ากันได้กับเอกสารพจนานุกรมข้อมูล และเราช่วยคุณเตรียมชุดข้อมูลที่ลบข้อมูลระบุตัวตนแล้วตามข้อกำหนดของ NIMH Data Archive หรือคลังข้อมูลที่คล้ายกันได้</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">GDPR - กฎคุ้มครองข้อมูลทั่วไปของ EU</div>
+        <h3 class="h3" style="margin-bottom:10px;">การคุ้มครองผู้เข้าร่วมวิจัยระหว่างประเทศ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">สำหรับการศึกษาที่มีผู้เข้าร่วมจาก EU ข้อยกเว้นเพื่อการวิจัยของ GDPR (มาตรา 89) ใช้กับการประมวลผลข้อมูลส่วนบุคคลเพื่อการวิจัยทางวิทยาศาสตร์ภายใต้มาตรการคุ้มครองที่เหมาะสม สถาปัตยกรรมของ Surfacing - ไม่มีเซิร์ฟเวอร์ ไม่มีการเก็บรวบรวม ข้อมูลทั้งหมดอยู่ในอุปกรณ์ของผู้เข้าร่วม - เหมาะกับการออกแบบงานวิจัยที่ปฏิบัติตาม GDPR เราให้คำปรึกษาเรื่องการเก็บข้อมูลเท่าที่จำเป็นและเอกสารสิทธิของผู้เข้าร่วมได้</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-amber" style="margin-bottom:14px;">ICH E6(R2) - การปฏิบัติการวิจัยทางคลินิกที่ดี</div>
+        <h3 class="h3" style="margin-bottom:10px;">มาตรฐานสากลสำหรับการทดลองทางคลินิก</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ICH GCP กำหนดมาตรฐานการออกแบบ ดำเนินการ บันทึก และรายงานการทดลองทางคลินิก เพื่อความสมบูรณ์ของข้อมูลและการคุ้มครองผู้เข้าร่วม สำหรับการทดลองทางคลินิก เรามีไฟล์ส่งออกร่องรอยการตรวจสอบที่เพิ่มความสามารถ เอกสารประจำสถานที่วิจัย และทำงานร่วมกับผู้สนับสนุนหรือ CRO ของคุณเพื่อตรวจสอบความใช้ได้ของเครื่องมือเก็บข้อมูล Surfacing สำหรับการทดลองได้</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-purple" style="margin-bottom:14px;">APA Ethics Code § 8 - การวิจัย &amp; การตีพิมพ์</div>
+        <h3 class="h3" style="margin-bottom:10px;">มาตรฐานจริยธรรมสำหรับการวิจัยทางจิตวิทยา</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">มาตรฐานจริยธรรมการวิจัยของ APA กำหนดให้มีความยินยอมโดยได้รับข้อมูล การคุ้มครองข้อมูล และมาตรการดูแลสวัสดิภาพผู้เข้าร่วมที่เหมาะสม Surfacing สนับสนุนมาตรฐานเหล่านี้โดยไม่เก็บข้อมูลที่ระบุตัวตนได้หากผู้เข้าร่วมไม่ได้เริ่มเอง ให้ผู้เข้าร่วมควบคุมข้อมูลของตนได้ทั้งหมด และไม่ส่งข้อมูลทางจิตวิทยาให้บุคคลที่สามหากผู้ใช้ไม่ได้กระทำโดยชัดแจ้ง</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">มาตรฐานระเบียบวิธีของ PCORI</div>
+        <h3 class="h3" style="margin-bottom:10px;">การวิจัยผลลัพธ์ที่ยึดผู้ป่วยเป็นศูนย์กลาง</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">การวิจัยเปรียบเทียบประสิทธิผลที่ได้รับทุน PCORI ต้องมีการมีส่วนร่วมของผู้ป่วยและระเบียบวิธีที่เข้มงวด แนวทาง EMA ของ Surfacing สอดคล้องกับมาตรฐาน PCORI ในการเก็บผลลัพธ์ที่ผู้ป่วยรายงานในสภาพแวดล้อมธรรมชาติ เราช่วยปรับชุดช่องข้อมูลเฉพาะภาวะให้ตรงกับตัวชี้วัดผลลัพธ์ที่งานศึกษาของคุณใช้ และสนับสนุนการออกแบบการศึกษาที่ผู้ป่วยมีส่วนร่วมได้</p>
+      </div>
+
+    </div>
+
+    <div class="callout teal" style="margin-top:32px;" class="fade-up">
+      <h4>ไม่แน่ใจว่ามาตรฐานใดใช้กับงานศึกษาของคุณ</h4>
+      <p>ข้อกำหนดด้านกฎระเบียบแตกต่างกันไปตามแหล่งทุน กลุ่มผู้เข้าร่วม สถาบัน และประเทศที่ดำเนินการ ใช้แบบฟอร์มติดต่อด้านล่างเพื่ออธิบายงานวิจัยของคุณ แล้วเราจะช่วยระบุกรอบข้อกำหนดที่เกี่ยวข้องและวิธีตั้งค่า Surfacing ให้เป็นไปตามกรอบเหล่านั้น </p>
+    </div>
+    <div style="text-align:center;margin-top:24px;" class="fade-up">
+      <p style="color:var(--text3);font-size:13px;"><em>เนื้อหาในหน้านี้ไม่ใช่คำแนะนำทางกฎหมาย การปฏิบัติตามข้อกำหนด หรือ IRB การวินิจฉัยด้านกฎระเบียบเป็นความรับผิดชอบของนักวิจัย สถาบัน และที่ปรึกษาที่มีคุณสมบัติ ติดต่อเราเพื่อคุยเรื่องข้อกำหนดเฉพาะของโครงร่างวิจัยของคุณ</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Custom research tooling ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">เครื่องมือวิจัยที่ปรับแต่งเฉพาะ</div>
+      <h2 class="h2">สร้างรอบโครงร่างวิจัยของคุณ ไม่ใช่กลับกัน</h2>
+      <p class="lead">แอปสำหรับผู้ใช้ทั่วไปรองรับการติดตามตนเองรายบุคคลได้ทันที สำหรับการศึกษาที่เป็นทางการซึ่งต้องมีการเตือนตามโครงร่างวิจัย การลงทะเบียนแบบใช้รหัสแทนตัวตน หรือกระบวนการข้อมูลเฉพาะสถาบัน เราสร้างเครื่องมือเฉพาะบนแกนของ Surfacing ฟรีสำหรับการศึกษาของนักศึกษาและการศึกษาทางวิชาการขนาดเล็ก มีค่าบริการสำหรับงานขนาดใหญ่ งานที่ภาคอุตสาหกรรมสนับสนุน หรืองานระยะยาว โดยกำหนดขอบเขตตามโครงการ</p>
+    </div>
+
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">รหัสผู้เข้าร่วมแทนตัวตน</div>
+        <h3 class="h3" style="margin-bottom:10px;">ไม่มีชื่อในไฟล์ส่งออก</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ผู้เข้าร่วมลงทะเบียนด้วยรหัสการศึกษา (PARTICIPANT_56465 ไม่ใช่ชื่อหรืออีเมล) ตารางเชื่อมรหัสการศึกษากับตัวตนจริงอยู่ในบันทึกการลงทะเบียนของนักวิจัยตามระเบียบของ IRB เท่านั้น ทุกบันทึกที่ Surfacing ส่งออกมีเพียงรหัสการศึกษา การลบข้อมูลระบุตัวตนจึงอยู่ในโครงสร้าง ไม่ใช่ขั้นตอนทำความสะอาดภายหลัง</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-amber" style="margin-bottom:14px;">การตั้งค่าโครงร่างวิจัยแบบโฮสต์</div>
+        <h3 class="h3" style="margin-bottom:10px;">นิยามการศึกษาของคุณ โฮสต์ของคุณ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">เผยแพร่การตั้งค่าการศึกษาแบบ JSON บน URL แบบคงที่ใดก็ได้ที่คุณควบคุม (GitHub Pages พื้นที่เว็บของมหาวิทยาลัย S3) ผู้เข้าร่วมวาง URL หรือสแกน QR code แล้ว Surfacing ดึงการตั้งค่า และแอปตั้งค่าตัวเอง: ตารางการเตือน ชุดคำถาม มาตรที่ผ่านการตรวจสอบความตรงแล้ว ระยะเวลาศึกษา ข้อความยินยอม ไม่มี Surfacing เป็นตัวกลาง และฝั่งเราไม่คิดค่าตั้งค่าต่อการศึกษา</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-purple" style="margin-bottom:14px;">ข้อมูลส่งตรงถึงนักวิจัย</div>
+        <h3 class="h3" style="margin-bottom:10px;">ข้อมูลของคุณไปถึงคุณโดยตรง</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ไฟล์ส่งออกที่เข้ารหัสไปจากอุปกรณ์ของผู้เข้าร่วมถึงปลายทางของสถาบันคุณโดยตรงผ่าน HTTPS โดยมีความยินยอมชัดแจ้งทุกครั้งที่อัปโหลด โครงสร้างพื้นฐานของ Surfacing ไม่เคยรับ จัดเก็บ หรือประมวลผลข้อมูลผู้เข้าร่วม สถาบันของคุณเป็นผู้ตัดสินความรับผิดชอบด้าน HIPAA ของตน รวมถึงต้องมีข้อตกลงคู่ค้าทางธุรกิจ (Business Associate Agreement) หรือไม่</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">รุ่นเฉพาะตามความต้องการของโครงร่างวิจัย</div>
+        <h3 class="h3" style="margin-bottom:10px;">มาตรที่ผ่านการตรวจสอบความตรง บันทึกที่แก้ไขไม่ได้ การเชื่อมต่อกระบวนการข้อมูล</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">หากโครงร่างวิจัยของคุณต้องการมาตรมาตรฐาน (PANAS, PHQ-9, GAD-7, Brief Pain Inventory) บันทึกที่แก้ไขไม่ได้เพื่อให้เป็นไปตาม Part 11 การสุ่มเก็บ EMA แบบเตือนหลายครั้งตามตาราง หรือการเชื่อมต่อโดยตรงกับ REDCap และกระบวนการข้อมูลที่คล้ายกันของสถาบัน เราสร้างแอปรุ่นเฉพาะสำหรับงานวิจัย ราคาขึ้นอยู่กับขอบเขต ขนาดของการศึกษา และงานนั้นเป็นงานวิชาการ ได้รับทุนรัฐบาล หรือภาคอุตสาหกรรมสนับสนุน</p>
+      </div>
+
+    </div>
+
+    <div class="callout teal" style="margin-top:32px;" class="fade-up">
+      <h4>ฟรีสำหรับการศึกษาของนักศึกษาและการศึกษาทางวิชาการขนาดเล็ก</h4>
+      <p>หากคุณเป็นนักศึกษาบัณฑิตศึกษา ผู้ทำดุษฎีนิพนธ์ หรืออาจารย์นักวิจัยที่ทำการศึกษาขนาดเล็กที่ไม่มีทุนหรือใช้ทุนวิทยานิพนธ์ เราสร้างการตั้งค่าโครงร่างวิจัยและการปรับแต่งเล็กน้อยให้โดยไม่มีค่าใช้จ่าย เราขอให้กล่าวขอบคุณในผลงานตีพิมพ์ที่เกิดขึ้น และหากเหมาะสม ขอดูผลลัพธ์ที่อาจช่วยพัฒนาผลิตภัณฑ์ก่อน สำหรับการศึกษาขนาดใหญ่ งานหลายสถานที่ งานวิจัยที่ภาคอุตสาหกรรมสนับสนุน หรือการทดลองหลักเพื่อขึ้นทะเบียน ติดต่อเราพร้อมขอบเขตงานแล้วเราจะส่งราคาให้</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ────────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">ความร่วมมือด้านวิจัย</div>
+      <h2 class="h2">มาออกแบบงานศึกษาของคุณด้วยกัน</h2>
+      <p class="lead">ไม่ว่าคุณจะเป็นนักศึกษาบัณฑิตศึกษาที่เขียนโครงร่างวิจัยครั้งแรก หรืออาจารย์หัวหน้าโครงการ (PI) ที่มีทุนอยู่ เราอยากช่วยให้คุณใช้ Surfacing ได้อย่างมีประสิทธิผล</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">สะดวกใช้อีเมลมากกว่าไหม <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+    </div>
+    <div style="max-width:600px;margin:0 auto;" class="fade-up">
+      <div id="form-success" class="form-success">✓ ได้รับข้อความแล้ว ทีมวิจัยของเราจะติดต่อกลับ</div>
+      <form class="form" id="contact-form">
+        <div class="form-row">
+          <div class="form-group"><label>ชื่อ</label><input type="text" name="first_name" placeholder="สมหญิง" required></div>
+          <div class="form-group"><label>นามสกุล</label><input type="text" name="last_name" placeholder="ใจดี" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>อีเมล</label><input type="email" name="email" placeholder="s.jaidee@example.com" required></div>
+          <div class="form-group"><label>สถาบัน</label><input type="text" name="institution" placeholder="มหาวิทยาลัยของรัฐ"></div>
+        </div>
+        <div class="form-group">
+          <label>บทบาท</label>
+          <select name="role">
+            <option value="">เลือก…</option>
+            <option>นักศึกษาปริญญาตรี</option>
+            <option>นักศึกษาบัณฑิตศึกษา (MS/MA)</option>
+            <option>นักศึกษาปริญญาเอก</option>
+            <option>นักวิจัยหลังปริญญาเอก</option>
+            <option>อาจารย์ / PI</option>
+            <option>นักวิจัยภาคอุตสาหกรรม</option>
+          </select>
+        </div>
+        <div class="form-group"><label>เล่าเรื่องงานศึกษาของคุณ</label><textarea name="message" placeholder="การออกแบบการศึกษา ประชากรเป้าหมาย ภาวะที่สนใจ กรอบเวลา ได้รับอนุมัติ IRB แล้วหรือยัง…" required></textarea></div>
+        <input type="hidden" name="source" value="research_page">
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">ติดต่อทีมวิจัย</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/th/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a><p>แอปติดตามอาการและช่วงอาการด้านสุขภาพจิตแบบส่วนตัวที่เน้นการใช้งานออฟไลน์ ข้อมูลทั้งหมดอยู่ในอุปกรณ์</p><div class="footer-social" aria-label="Surfacing บนโซเชียลมีเดีย"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing บน Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing บน X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing บน Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div></div>
+      <div class="footer-col"><h5>แอป</h5><ul><li><a href="/th/patients.html">สำหรับผู้ป่วย</a></li><li><a href="/th/clinicians.html">สำหรับผู้รักษา</a></li><li><a href="/th/research.html">สำหรับงานวิจัย</a></li>
+          <li><a href="/feelings.html">ความรู้สึก</a></li>
+          <li><a href="/th/mcp.html">สำหรับผู้ช่วยเอไอ</a></li></ul></div>
+      <div class="footer-col"><h5>การปฏิบัติตามข้อกำหนด</h5><ul><li><a href="/hipaa.html">ภาพรวม HIPAA</a></li><li><a href="/hipaa.html#architecture">สถาปัตยกรรม</a></li><li><a href="/hipaa.html#faq">คำถามที่พบบ่อย</a></li></ul></div>
+      <div class="footer-col"><h5>ติดต่อ</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/th/#contact">สอบถามทั่วไป</a></li><li><a href="/th/clinicians.html#contact">พันธมิตรทางคลินิก</a></li><li><a href="/th/research.html#contact">ร่วมมือวิจัย</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">ใช้งานได้แล้วที่</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">ดาวน์โหลดได้ที่</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">ดาวน์โหลดได้ที่</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Surfacing สงวนลิขสิทธิ์</span><span>ออกแบบให้เป็นส่วนตัว · ไม่เก็บข้อมูล · ตลอดไป</span></div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

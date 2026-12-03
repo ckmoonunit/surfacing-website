@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Báo cáo sức khỏe tâm thần được mã hóa - Surfacing</title>
+<meta name="description" content="Surfacing tạo báo cáo lâm sàng HTML độc lập, mã hóa AES-256 cho nhà trị liệu của bạn. Biểu đồ, bộ lọc và toàn bộ lịch sử, chỉ chia sẻ khi bạn chọn.">
+<link rel="canonical" href="https://surfacingapp.com/vi/reporting.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/reporting.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/reporting.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/reporting.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/reporting.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/reporting.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/reporting.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/reporting.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/reporting.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/reporting.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/reporting.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/reporting.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/reporting.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/reporting.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/reporting.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/reporting.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/reporting.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/reporting.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/reporting.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/reporting.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/reporting.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/reporting.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/reporting.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/reporting.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/reporting.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/reporting.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/reporting.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/reporting.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/reporting.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/reporting.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/reporting.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/vi/reporting.html">
+<meta property="og:title" content="Báo cáo lâm sàng sức khỏe tâm thần được mã hóa - Surfacing">
+<meta property="og:description" content="Báo cáo HTML độc lập, mã hóa AES-256. Không hoạt động mạng. Dùng ngoại tuyến. Thiết kế theo định hướng HIPAA. Chia sẻ trực tiếp với nhà trị liệu.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Báo cáo lâm sàng được mã hóa - Surfacing">
+<meta name="twitter:description" content="Báo cáo HTML độc lập được mã hóa cho nhà trị liệu của bạn. Mở ngoại tuyến. Không tài khoản, không tải lên, không đám mây.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.step-pill {
+  display: flex; align-items: center; gap: 20px;
+  padding: 24px 28px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-pill-num {
+  width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 16px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-pill h4 { font-weight: 700; margin-bottom: 4px; }
+.step-pill p  { color: var(--text2); font-size: 14px; }
+
+.report-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.report-card-header {
+  display: flex; align-items: center; gap: 14px;
+  padding: 18px 24px; border-bottom: 1px solid var(--border);
+  background: var(--surface2);
+}
+.report-card-header .icon { font-size: 20px; }
+.report-card-header h4 { font-weight: 700; font-size: 15px; margin-bottom: 2px; }
+.report-card-header p { font-size: 12px; color: var(--text3); }
+.report-card-body { padding: 16px 24px; }
+.rf { display: flex; justify-content: space-between; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--border2); font-size: 14px; }
+.rf:last-child { border-bottom: none; }
+.rf .k { color: var(--text2); }
+.rf .v { font-weight: 600; }
+.rf .v.g { color: #4ade80; }
+.rf .v.w { color: var(--amber); }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box .icon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; }
+.disclaimer-box strong { color: var(--amber); }
+
+.ai-highlight {
+  background: linear-gradient(135deg, rgba(139,92,246,0.08) 0%, rgba(59,142,240,0.06) 100%);
+  border: 1px solid rgba(139,92,246,0.2); border-radius: var(--radius-lg);
+  padding: 28px 32px;
+}
+
+/* ── Isometric report graphic ─────────────────────────── */
+.iso-wrapper { perspective: 1200px; display: flex; justify-content: center; margin: 48px 0 16px; }
+.iso-box {
+  width: 580px; max-width: 100%;
+  background: #0C1F36; border: 1px solid rgba(59,142,240,0.25);
+  border-radius: 10px; overflow: hidden;
+  transform: rotateX(18deg) rotateY(-16deg);
+  box-shadow: -52px 52px 110px rgba(0,0,0,0.75);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 9px; line-height: 1.4; color: #cdd6e0;
+}
+.iso-chrome {
+  background: #0A1628; padding: 9px 14px;
+  display: flex; align-items: center; gap: 10px;
+  border-bottom: 1px solid rgba(59,142,240,0.2);
+}
+.iso-dot { width: 8px; height: 8px; border-radius: 50%; }
+.iso-url {
+  background: #0D1F35; border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 4px; padding: 3px 10px; font-size: 8px;
+  color: #6b7a8d; flex: 1;
+}
+.iso-filters {
+  display: flex; gap: 6px; padding: 8px 14px;
+  background: rgba(59,142,240,0.06);
+  border-bottom: 1px solid rgba(59,142,240,0.12);
+  flex-wrap: wrap;
+}
+.iso-chip {
+  background: rgba(59,142,240,0.18); border: 1px solid rgba(59,142,240,0.35);
+  border-radius: 20px; padding: 2px 8px; font-size: 8px; color: #3B8EF0;
+}
+.iso-chip.active { background: #3B8EF0; color: #fff; }
+.iso-stats { display: flex; border-bottom: 1px solid rgba(59,142,240,0.12); }
+.iso-stat {
+  flex: 1; padding: 8px 12px;
+  border-right: 1px solid rgba(59,142,240,0.12);
+}
+.iso-stat:last-child { border-right: none; }
+.iso-stat-num { font-size: 14px; font-weight: 700; color: #3B8EF0; }
+.iso-stat-lbl { font-size: 7px; color: #6b7a8d; margin-top: 1px; }
+.iso-chart { padding: 10px 14px; border-bottom: 1px solid rgba(59,142,240,0.12); }
+.iso-chart-lbl { font-size: 7px; color: #6b7a8d; margin-bottom: 6px; text-transform: uppercase; letter-spacing: .5px; }
+.iso-bars { display: flex; align-items: flex-end; gap: 3px; height: 44px; }
+.iso-bar { flex: 1; background: rgba(59,142,240,0.22); border-radius: 2px 2px 0 0; }
+.iso-bar.hi { background: rgba(59,142,240,0.6); }
+.iso-bar.peak { background: #3B8EF0; }
+.iso-entries { padding: 4px 0; }
+.iso-entry {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 14px; border-bottom: 1px solid rgba(255,255,255,0.04);
+  font-size: 8px;
+}
+.iso-entry:last-child { border-bottom: none; }
+.iso-badge {
+  width: 20px; height: 20px; border-radius: 4px; flex-shrink: 0;
+  font-size: 9px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+}
+.iso-badge.red   { background: rgba(239,68,68,0.2);  color: #f87171; }
+.iso-badge.amber { background: rgba(245,158,11,0.2); color: #fbbf24; }
+.iso-badge.green { background: rgba(74,222,128,0.15);color: #4ade80; }
+.iso-entry-detail { flex: 1; color: #8a99a8; }
+.iso-entry-skill { color: #4ECDC4; font-size: 7px; flex-shrink: 0; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Encrypted Mental Health Clinical Reports - How Surfacing Reporting Works",
+  "description": "AES-256 encrypted, self-contained HTML clinical reports for your therapist. Zero network activity, HIPAA-aligned design.",
+  "url": "https://surfacingapp.com/reporting.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/vi/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/vi/patients.html">Bệnh nhân</a></li>
+      <li><a href="/vi/clinicians.html">Chuyên gia</a></li>
+      <li><a href="/vi/research.html">Nghiên cứu</a></li>
+      <li><a href="/vi/reporting.html" class="active">Báo cáo</a></li>
+      <li><a href="/vi/ai-analytics.html">Phân tích AI</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Cảm xúc</a></li>
+      <li><a href="/vi/download.html">Tải xuống</a></li>
+      <li><a href="#contact" class="nav-cta">Liên hệ</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Ủng hộ nhà phát triển</span><span class="ns-short">Ủng hộ</span></button>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/vi/">Trang chủ</a><a href="/vi/patients.html">Bệnh nhân</a><a href="/vi/clinicians.html">Chuyên gia</a> <a href="/vi/research.html">Nghiên cứu</a><a href="/vi/reporting.html">Báo cáo</a><a href="/vi/ai-analytics.html">Phân tích AI</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Cảm xúc</a><a href="/vi/download.html">Tải xuống</a><a href="#contact">Liên hệ</a>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     TOP - BRIEF SUMMARY
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-blue" style="margin-bottom:20px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:5px"><line x1="3" y1="20" x2="21" y2="20"/><line x1="6" y1="20" x2="6" y2="13"/><line x1="12" y1="20" x2="12" y2="7"/><line x1="18" y1="20" x2="18" y2="10"/></svg>Báo cáo</span>
+    <h1 class="h1">Dữ liệu của bạn, trở nên dễ đọc. <br>Theo cách của bạn.</h1>
+    <p class="lead" style="margin-top:16px;">Surfacing biến các ghi chép của bạn thành một báo cáo lâm sàng được mã hóa hoàn toàn - một tệp, mở tại chỗ, mọi người điều trị đều đọc được trong mọi trình duyệt. Nếu muốn, bạn có thể xuất JSON thô để khám phá các quy luật của mình bằng công cụ AI theo cách của bạn.</p>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px;">
+      <span class="free-badge"><span class="check">✓</span> Không cần internet để xem</span> <span class="free-badge"><span class="check">✓</span> Dùng được trong mọi trình duyệt</span> <span class="free-badge"><span class="check">✓</span> Thiết kế có tính đến việc tuân thủ HIPAA</span>
+    </div>
+    <div style="margin-top:30px;">
+      <a href="/vi/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Mở báo cáo mẫu trực tiếp →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:12px;">Mở trong thẻ mới &middot; dữ liệu minh họa, không phải người thật</p>
+    </div>
+  </div>
+</div>
+
+<!-- Quick 3-step -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-pill fade-up fade-up-delay-1">
+        <div class="step-pill-num">1</div>
+        <div>
+          <h4>Ghi theo thời gian thực</h4>
+          <p>Ghi chép 30 giây, viết ngay lúc sự việc xảy ra, lưu mã hóa trên thiết bị của bạn.</p>
+        </div>
+      </div>
+      <div class="step-pill fade-up fade-up-delay-2">
+        <div class="step-pill-num">2</div>
+        <div>
+          <h4>Xuất &amp; bảo vệ bằng mật khẩu</h4>
+          <p>Tạo một tệp HTML độc lập được mã hóa, bằng tiếng Anh hoặc bằng ngôn ngữ ứng dụng của bạn. Mỗi báo cáo có mật khẩu mới riêng gồm 21 ký tự, tạo trên điện thoại của bạn và gửi trong một tin nhắn riêng. Surfacing không bao giờ thấy mật khẩu đó.</p>
+        </div>
+      </div>
+      <div class="step-pill fade-up fade-up-delay-3">
+        <div class="step-pill-num">3</div>
+        <div>
+          <h4>Mở trong môi trường theo định hướng HIPAA</h4>
+          <p>Tệp mã hóa được mở tại chỗ - không hoạt động mạng, không tải lên. Các lựa chọn gồm chuyển qua hệ thống nhắn tin theo định hướng HIPAA thẳng vào hộp thư lâm sàng, email mã hóa trong hệ thống EHR, hoặc truyền tệp an toàn - mỗi bước đều giữ tính bảo mật và an toàn trong hệ thống theo định hướng HIPAA của người điều trị. <em style="color:var(--text3);font-size:12px;">Lưu ý: Surfacing không kiểm soát kênh truyền. Bệnh nhân và người điều trị nên dùng một phương thức an toàn, theo định hướng HIPAA, phù hợp với chính sách của tổ chức mình.</em></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     MIDDLE - IN DEPTH
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<!-- What's in the report -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Báo cáo lâm sàng</div>
+      <h2 class="h2">Người điều trị của bạn thật sự thấy gì</h2>
+      <p class="lead">Một trang tổng quan tương tác, không phải PDF tĩnh. Người điều trị có thể lọc theo ngày, mức độ, giờ trong ngày và đoạn, đổi bước thời gian của mọi biểu đồ bằng một thanh trượt, và nhấp vào bất kỳ dòng nào để đọc toàn bộ ghi chép. Tất cả từ một tệp cục bộ duy nhất.</p>
+    </div>
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="report-card fade-up fade-up-delay-1">
+        <div class="report-card-header">
+          <div class="icon">📈</div>
+          <div><h4>Trang tổng quan</h4><p>Tóm tắt nhanh về kỳ báo cáo</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Tổng số đợt đã ghi</span><span class="v">42</span></div>
+          <div class="rf"><span class="k">Kỳ báo cáo</span><span class="v">6 tuần</span></div>
+          <div class="rf"><span class="k">Ngày cao điểm</span><span class="v w">Chủ nhật</span></div>
+          <div class="rf"><span class="k">Giờ cao điểm</span><span class="v w">4 - 7 giờ chiều</span></div>
+          <div class="rf"><span class="k">Kỹ năng đã dùng</span><span class="v">18 ghi chép</span></div>
+          <div class="rf"><span class="k">Hiệu quả kỹ năng TB</span><span class="v g">7.2 / 10</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-2">
+        <div class="report-card-header">
+          <div class="icon">🧠</div>
+          <div><h4>Dữ liệu theo từng tình trạng</h4><p>Mọi trường đã ghi, đúng như đã nhập</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Tình trạng</span><span class="v">GAD</span></div>
+          <div class="rf"><span class="k">Mức độ (trung bình)</span><span class="v w">6.8 / 10</span></div>
+          <div class="rf"><span class="k">Chủ đề lo lắng hàng đầu</span><span class="v">Công việc / hiệu suất</span></div>
+          <div class="rf"><span class="k">Bối cảnh xã hội</span><span class="v">Một mình: 61%</span></div>
+          <div class="rf"><span class="k">Khoảng thời lượng</span><span class="v">15 - 90 phút</span></div>
+          <div class="rf"><span class="k">Nhẹ nhõm đạt được</span><span class="v g">Một phần: 48%</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-3">
+        <div class="report-card-header">
+          <div class="icon">🧰</div>
+          <div><h4>Bảng hiệu quả kỹ năng</h4><p>Bệnh nhân đã thử gì và hiệu quả đến đâu</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Thở theo nhịp</span><span class="v g">8.1 / 10 · 11 lần</span></div>
+          <div class="rf"><span class="k">Định thần (5-4-3-2-1)</span><span class="v g">7.4 / 10 · 6 lần</span></div>
+          <div class="rf"><span class="k">Tái cấu trúc nhận thức</span><span class="v w">5.2 / 10 · 4 lần</span></div>
+          <div class="rf"><span class="k">TIPP</span><span class="v">6.8 / 10 · 3 lần</span></div>
+          <div class="rf"><span class="k">Tự xoa dịu</span><span class="v w">4.0 / 10 · 2 lần</span></div>
+          <div class="rf"><span class="k">Chấp nhận triệt để</span><span class="v">7.0 / 10 · 1 lần</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-4">
+        <div class="report-card-header">
+          <div class="icon">📅</div>
+          <div><h4>Toàn bộ dòng thời gian ghi chép</h4><p>Mọi ghi chép, theo thứ tự thời gian</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">3/11 · 5:12 chiều</span><span class="v w">Mức độ 8 - kích hoạt từ công việc</span></div>
+          <div class="rf"><span class="k">4/11 · 2:30 chiều</span><span class="v">Mức độ 4 - đã tập thở</span></div>
+          <div class="rf"><span class="k">6/11 · 6:00 tối</span><span class="v w">Mức độ 9 - khởi phát buổi tối</span></div>
+          <div class="rf"><span class="k">8/11 · 10:15 sáng</span><span class="v g">Mức độ 3 - kỹ năng hiệu quả</span></div>
+          <div class="rf"><span class="k">9/11 · 4:45 chiều</span><span class="v w">Mức độ 7 - kích hoạt từ cuộc họp</span></div>
+          <div class="rf" style="justify-content:center;color:var(--text3);font-size:13px;border-bottom:none;">+ 37 ghi chép nữa</div>
+        </div>
+      </div>
+
+    </div>
+    <div class="callout" style="margin-top:28px;" class="fade-up">
+      <h4>📊 Những biểu đồ phù hợp với tình trạng</h4>
+      <p>Mức độ trung bình và mức độ cao nhất theo thời gian, lịch của cả năm, cảm xúc và các cảm xúc được nhắc cùng nhau, vùng cơ thể, yếu tố kích hoạt, kỹ năng (có tùy chọn đánh dấu lúc dùng kỹ năng trên các biểu đồ thời gian), và một biểu đồ cho từng câu hỏi của các tình trạng đang theo dõi. Các biểu đồ dựng trong mục Tạo biểu đồ của ứng dụng được mang theo, và báo cáo có mục Tạo biểu đồ riêng. Mọi biểu đồ đều mở được toàn màn hình hoặc dạng bảng đơn giản. Các mũi tên vàng chỉ ra các nút điều khiển ở lần đầu, và một lần chạm sẽ ẩn chúng.</p>
+    </div>
+    <div class="disclaimer-box" style="margin-top:16px;">
+      <div class="icon">ℹ️</div>
+      <p><strong>Chỉ nhằm mục đích thông tin.</strong> Báo cáo Surfacing là công cụ tham khảo lâm sàng nhằm hỗ trợ - không thay thế - đánh giá chuyên môn. Dữ liệu trong báo cáo phản ánh lời tự thuật của bệnh nhân và nên được diễn giải trong bối cảnh quan hệ trị liệu. Surfacing không phải là thiết bị y tế và không đưa ra chẩn đoán hay khuyến nghị điều trị.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Isometric Report Visual -->
+<section style="background:var(--bg);border-top:1px solid var(--border);overflow:hidden;">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Xem thực tế</div>
+      <h2 class="h2">Báo cáo thật sự trông như thế nào</h2>
+      <p class="lead">Một trang tổng quan tương tác, lọc được, không phải PDF phẳng. Mọi biểu đồ đều hoạt động và có dạng bảng, và dữ liệu xuất được ra CSV hoặc JSON từ chính tệp độc lập đó.</p>
+    </div>
+    <div class="iso-wrapper fade-up">
+      <div class="iso-box">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#f87171;"></div>
+          <div class="iso-dot" style="background:#fbbf24;"></div>
+          <div class="iso-dot" style="background:#4ade80;"></div>
+          <div class="iso-url">surfacing-report_nov2026.html - 🔓 Đã giải mã · Cục bộ · Không mạng</div>
+        </div>
+        <div class="iso-filters">
+          <span class="iso-chip active">6 tuần qua</span> <span class="iso-chip">GAD</span> <span class="iso-chip">Mọi kỹ năng</span> <span class="iso-chip">Mức độ ≥ 5</span> <span class="iso-chip">Sắp xếp: Ngày ↓</span>
+        </div>
+        <div class="iso-stats">
+          <div class="iso-stat">
+            <div class="iso-stat-num">42</div>
+            <div class="iso-stat-lbl">Số đợt</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#fbbf24;">6.8</div>
+            <div class="iso-stat-lbl">Mức độ TB</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#4ade80;">8.1</div>
+            <div class="iso-stat-lbl">Điểm kỹ năng cao nhất</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#4ECDC4;">18</div>
+            <div class="iso-stat-lbl">Các kỹ năng đã dùng</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#f87171;">CN</div>
+            <div class="iso-stat-lbl">Ngày cao điểm</div>
+          </div>
+        </div>
+        <div class="iso-chart">
+          <div class="iso-chart-lbl">Tần suất các đợt - 6 tuần qua theo ngày</div>
+          <div class="iso-bars">
+            <div class="iso-bar" style="height:28%;"></div>
+            <div class="iso-bar" style="height:42%;"></div>
+            <div class="iso-bar hi" style="height:58%;"></div>
+            <div class="iso-bar" style="height:32%;"></div>
+            <div class="iso-bar" style="height:48%;"></div>
+            <div class="iso-bar hi" style="height:72%;"></div>
+            <div class="iso-bar peak" style="height:100%;"></div>
+            <div class="iso-bar" style="height:38%;"></div>
+            <div class="iso-bar hi" style="height:64%;"></div>
+            <div class="iso-bar" style="height:30%;"></div>
+            <div class="iso-bar" style="height:52%;"></div>
+            <div class="iso-bar peak" style="height:88%;"></div>
+            <div class="iso-bar" style="height:44%;"></div>
+            <div class="iso-bar hi" style="height:76%;"></div>
+          </div>
+        </div>
+        <div class="iso-entries">
+          <div class="iso-entry">
+            <div class="iso-badge red">8</div>
+            <div class="iso-entry-detail">6/11 · 6:00 tối · GAD · Nghĩ đi nghĩ lại về công việc · Một mình ở nhà · 90 phút · Đã thử thở theo nhịp</div>
+            <div class="iso-entry-skill">Thở theo nhịp ✓ 8.5</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge amber">6</div>
+            <div class="iso-entry-detail">8/11 · 2:15 chiều · GAD · Lo về hiệu suất · Văn phòng · Có đồng nghiệp · 45 phút</div>
+            <div class="iso-entry-skill">Định thần ✓ 7.0</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge red">9</div>
+            <div class="iso-entry-detail">10/11 · 5:45 chiều · GAD · Khởi phát buổi tối · Tài chính + công việc · Ở nhà một mình · 120 phút</div>
+            <div class="iso-entry-skill">TIPP ✓ 6.8</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge green">3</div>
+            <div class="iso-entry-detail">12/11 · 10:00 sáng · GAD · Lo âu nền nhẹ · Nhà · 15 phút · Nhận ra sớm</div>
+            <div class="iso-entry-skill">Chấp nhận triệt để ✓ 7.0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center;color:var(--text3);font-size:12px;margin-top:20px;" class="fade-up">Báo cáo mẫu - chỉ là dữ liệu minh họa. Mở tại chỗ, không có kết nối internet. Thiết kế theo định hướng HIPAA.</p>
+  </div>
+</section>
+
+<!-- AI Section -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Tùy chọn - Chỉ dành cho bệnh nhân</div>
+      <h2 class="h2">Diễn giải có AI hỗ trợ</h2>
+      <p class="lead">Con số cho biết chuyện gì đã xảy ra. AI có thể cho biết trông nó ra sao - bằng ngôn ngữ đơn giản. Surfacing cho phép bạn xuất một tệp JSON thô chứa dữ liệu của mình để dùng theo ý bạn.</p>
+    </div>
+
+    <div class="grid-2" style="gap:32px;align-items:start;">
+      <div class="fade-up fade-up-delay-1">
+        <div class="ai-highlight" style="margin-bottom:24px;">
+          <div class="label" style="margin-bottom:12px;">AI có thể làm gì với dữ liệu của bạn</div>
+          <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:16px;">Tải tệp JSON của bạn lên bất kỳ trợ lý AI nào - ChatGPT, Claude, Gemini - và nhờ nó diễn giải các ghi chép bằng ngôn ngữ đơn giản. Ví dụ:</p>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--purple);">
+              “Tóm tắt các quy luật lo âu của tôi trong sáu tuần qua”
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--blue);">
+              “Những kỹ năng ứng phó nào hiệu quả nhất với tôi và khi nào?”
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--teal);">
+              “Viết một bản tóm tắt ngắn để tôi mang đến buổi trị liệu tới”
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--amber);">
+              “Có quy luật nào trong những đợt tồi tệ nhất mà tôi có thể đang bỏ sót không?”
+            </div>
+          </div>
+        </div>
+
+        <div class="callout teal">
+          <h4>Từ con số đến câu chuyện</h4>
+          <p>Dữ liệu bạn ghi - mức độ, yếu tố kích hoạt, dấu thời gian, điểm kỹ năng - có thể trở thành một câu chuyện dễ đọc. “Bạn đã ghi 9 đợt mức độ cao trong sáu tuần, 7 trong số đó vào tối Chủ nhật, gần như luôn gắn với công việc. Kết quả tốt nhất của bạn đến từ thở theo nhịp, đã dùng 11 lần với hiệu quả trung bình 8.1.” Góc nhìn bằng ngôn ngữ đơn giản như vậy rất khó thấy nếu chỉ nhìn bảng số.</p>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+
+          <div class="disclaimer-box">
+            <div class="icon">⚠️</div>
+            <p><strong>Đây KHÔNG phải là hình thức truyền dữ liệu theo định hướng HIPAA.</strong> Khi bạn tải JSON lên một dịch vụ AI bên thứ ba (ChatGPT, Claude, Gemini, v.v.), dữ liệu của bạn được truyền đến và xử lý trên máy chủ của công ty đó theo chính sách quyền riêng tư của họ - không phải của Surfacing, cũng không phải thỏa thuận HIPAA của người điều trị. Đây hoàn toàn là lựa chọn của bạn.</p>
+          </div>
+
+          <div class="disclaimer-box">
+            <div class="icon">ℹ️</div>
+            <p><strong>Đây là công cụ cá nhân, không phải công cụ lâm sàng.</strong> Bản tóm tắt do AI tạo không phải là đánh giá lâm sàng. Chúng không được chuyên gia có giấy phép xem xét và không nên dùng để ra quyết định lâm sàng. Hãy dùng chúng để hiểu dữ liệu của chính bạn và chuẩn bị cho buổi hẹn - không thay thế cho nhận định lâm sàng.</p>
+          </div>
+
+          <div class="card" style="border-color:var(--border);">
+            <h4 style="margin-bottom:16px;font-size:15px;">Tệp xuất JSON chứa gì</h4>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div class="rf" style="padding:6px 0;"><span class="k">Ghi chép về tình trạng</span><span class="v g">✓ Có</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Dấu thời gian &amp; thời lượng</span><span class="v g">✓ Có</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Đánh giá mức độ</span><span class="v g">✓ Có</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Nhật ký kỹ năng &amp; điểm</span><span class="v g">✓ Có</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Các trường kích hoạt &amp; bối cảnh</span><span class="v g">✓ Có</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Tên hoặc thông tin nhận dạng</span><span class="v g">✗ Không thu thập</span></div>
+              <div class="rf" style="padding:6px 0;border-bottom:none;"><span class="k">Tài khoản / email</span><span class="v g">✗ Không thu thập</span></div>
+            </div>
+          </div>
+
+          <div class="card" style="border-color:var(--border);">
+            <h4 style="margin-bottom:10px;font-size:15px;">Hoàn toàn là lựa chọn của bạn</h4>
+            <p style="color:var(--text2);font-size:14px;line-height:1.75;">Surfacing không gửi dữ liệu của bạn đến bất kỳ dịch vụ AI nào. Tệp xuất JSON là một tệp trên thiết bị của bạn - làm gì với nó là tùy bạn. Nếu bạn không thoải mái chia sẻ dữ liệu sức khỏe tâm thần với AI bên thứ ba thì đừng làm. Báo cáo HTML lâm sàng là con đường an toàn cho quyền riêng tư.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     BOTTOM - TECHNICAL / COMPLIANCE (BRIEF)
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Quyền riêng tư &amp; tuân thủ</div>
+      <h2 class="h2">Xây dựng có tính đến tuân thủ ngay từ ngày đầu</h2>
+      <p class="lead">Báo cáo lâm sàng được thiết kế để phù hợp với các quy trình làm việc hiện có theo định hướng HIPAA. Không cần hạ tầng mới.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="card-icon">🔐</div>
+        <h3 class="h3" style="margin-bottom:10px;">Mã hóa AES-256</h3>
+        <p style="color:var(--text2);font-size:15px;">Nội dung báo cáo được mã hóa trước khi ghi ra tệp. Không có mật khẩu, tệp chỉ là bản mã không đọc được.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="card-icon" style="background:rgba(34,197,94,0.12);">📵</div>
+        <h3 class="h3" style="margin-bottom:10px;">Không hoạt động mạng</h3>
+        <p style="color:var(--text2);font-size:15px;">Tệp báo cáo không gửi yêu cầu mạng nào khi mở. Mọi thư viện đều nằm sẵn bên trong. Hoạt động đầy đủ trên hệ thống lâm sàng cách ly mạng.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="card-icon" style="background:rgba(139,92,246,0.15);">🏥</div>
+        <h3 class="h3" style="margin-bottom:10px;">Phù hợp với quy trình sẵn có</h3>
+        <p style="color:var(--text2);font-size:15px;">Đính kèm vào EHR, gửi qua tin nhắn an toàn hoặc trao tận tay. Dùng được ở mọi nơi trong hệ thống theo định hướng HIPAA của họ.</p>
+      </div>
+    </div>
+    <div class="callout amber" style="margin-top:32px;">
+      <h4>Ghi chú về tuân thủ</h4>
+      <p>Surfacing không phải là đơn vị thuộc phạm vi điều chỉnh (covered entity) và bản thân ứng dụng không truyền PHI. Báo cáo HTML lâm sàng được thiết kế để dùng trong các kênh liên lạc theo định hướng HIPAA sẵn có của bạn. Việc xuất JSON cho AI, là tùy chọn, nằm ngoài khuôn khổ này - xem lưu ý ở trên. Để biết thông tin kỹ thuật chi tiết về tuân thủ, xem <a href="/hipaa.html" style="color:var(--amber);">tổng quan HIPAA</a>. Trang này không phải là tư vấn pháp lý hay tuân thủ; hãy hỏi cán bộ phụ trách quyền riêng tư hoặc cố vấn pháp lý về yêu cầu riêng tại nơi bạn hoạt động.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Hỏi đáp</div>
+      <h2 class="h2">Câu hỏi thường gặp</h2>
+    </div>
+    <div class="accordion fade-up">
+      <div class="accordion-item">
+        <div class="accordion-header">Báo cáo lâm sàng có định dạng tệp gì?<span class="icon">+</span></div>
+        <div class="accordion-body">Một tệp .html tiêu chuẩn - cùng định dạng với mọi trang web. Người điều trị mở bằng cách nhấp đúp hoặc kéo vào cửa sổ trình duyệt. Không cần trình xem đặc biệt, không định dạng độc quyền, không phần mềm phải cài.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Nếu người điều trị quên mật khẩu thì sao?<span class="icon">+</span></div>
+        <div class="accordion-body">Không thể khôi phục mật khẩu - không có máy chủ nào giữ nó, không có cơ chế đặt lại và không có cửa hậu. Nếu mất mật khẩu, hãy xuất một báo cáo mới. Mỗi lần xuất tạo một mật khẩu mới. Đây là chủ ý thiết kế: tính bảo mật dựa vào việc Surfacing hoàn toàn không biết khóa giải mã.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Có thể đính kèm báo cáo vào EHR không?<span class="icon">+</span></div>
+        <div class="accordion-body">Có. Tệp .html là một tệp đính kèm duy nhất, giống như PDF. Mọi EHR hỗ trợ tệp đính kèm đều có thể lưu. Khi người điều trị mở, họ dán mật khẩu (hoặc cả tin nhắn chứa mật khẩu) và toàn bộ báo cáo tương tác hiện ra, không cần internet. Báo cáo không mở được nữa sau 30 ngày kể từ khi xuất, nên nếu cần lưu lâu hơn, hãy yêu cầu một bản xuất mới.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Xuất JSON cho AI có an toàn không?<span class="icon">+</span></div>
+        <div class="accordion-body">Điều đó tùy vào cách bạn hiểu “an toàn”. Bản thân dữ liệu JSON không chứa thông tin nhận dạng cá nhân - Surfacing không bao giờ thu thập tên, email hay thông tin nhân khẩu của bạn. Tuy nhiên, việc tải dữ liệu sức khỏe tâm thần lên bất kỳ dịch vụ AI bên thứ ba nào vốn nằm ngoài sự bảo vệ của HIPAA và chịu điều khoản của dịch vụ đó. Đánh đổi ấy có chấp nhận được hay không hoàn toàn là quyết định của bạn. Người điều trị của bạn không nên tham gia vào quá trình này.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Tôi có thể chia sẻ báo cáo chỉ cho một khoảng ngày cụ thể không?<span class="icon">+</span></div>
+        <div class="accordion-body">Có. Khi tạo bản xuất, bạn chọn một khoảng ngày. Chỉ các ghi chép trong khoảng đó được đưa vào. Nhờ vậy bạn có thể chỉ chia sẻ dữ liệu từ buổi gần nhất, thay vì toàn bộ lịch sử.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Tệp báo cáo lớn bao nhiêu?<span class="icon">+</span></div>
+        <div class="accordion-body">Thường 450-700 KB bất kể có bao nhiêu ghi chép, vì phần lớn nhất là JavaScript nhúng sẵn (dung lượng cố định). Bản thân dữ liệu ghi chép rất nhỏ. Một báo cáo 6 tháng với ghi chép hằng ngày xấp xỉ một tấm ảnh độ phân giải cao.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Liên lạc với chúng tôi</div>
+      <h2 class="h2" style="margin-bottom:16px;">Có câu hỏi về Surfacing?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing đã có trên App Store và Google Play. Bạn có câu hỏi? Hãy nhắn cho chúng tôi.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Bạn thích dùng email hơn? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Cảm ơn bạn! Chúng tôi sẽ liên lạc.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Tên</label>
+              <input type="text" id="fname" name="first_name" placeholder="Linh" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="linh@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="reporting-interest">
+          <div class="form-group">
+            <label for="message">Có câu hỏi về định dạng báo cáo?</label>
+            <textarea id="message" name="message" placeholder="Không bắt buộc…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Gửi tin nhắn</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/vi/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Ứng dụng riêng tư, ưu tiên ngoại tuyến, để theo dõi triệu chứng và các đợt sức khỏe tâm thần. Mọi dữ liệu đều nằm lại trên thiết bị.</p><div class="footer-social" aria-label="Surfacing trên mạng xã hội"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing trên Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing trên X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing trên Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>Ứng dụng</h5><ul><li><a href="/vi/patients.html">Cho bệnh nhân</a></li><li><a href="/vi/clinicians.html">Cho chuyên gia</a></li><li><a href="/vi/research.html">Cho nghiên cứu</a></li>
+          <li><a href="/feelings.html">Cảm xúc</a></li>
+          <li><a href="/vi/mcp.html">Cho trợ lý AI</a></li></ul></div>
+      <div class="footer-col"><h5>Báo cáo</h5><ul><li><a href="/vi/reporting.html">Cách hoạt động</a></li><li><a href="/vi/reporting.html#contact">Nhận thông báo</a></li><li><a href="/hipaa.html">Tổng quan HIPAA</a></li></ul></div>
+      <div class="footer-col"><h5>Liên hệ</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/vi/#contact">Câu hỏi chung</a></li><li><a href="/vi/clinicians.html#contact">Đối tác lâm sàng</a></li><li><a href="/vi/research.html#contact">Cộng tác nghiên cứu</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Hiện có trên</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Tải xuống trên</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Tải trên</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Bảo lưu mọi quyền.</span> <span>Surfacing không phải là thiết bị y tế · Không thay thế cho chăm sóc chuyên môn</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

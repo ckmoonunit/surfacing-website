@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ilmainen oireseuranta käyntien välille - Surfacing</title>
+<meta name="description" content="Asiakkaiden itsehavainnoinnin työkalu käyntien välille: jäsennelty tilannekatsaus hetkessä ja salattu raportti luettavaksesi. HIPAAn kanssa linjassa, ilmainen.">
+<link rel="canonical" href="https://surfacingapp.com/fi/clinicians.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/clinicians.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/clinicians.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/clinicians.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/clinicians.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/clinicians.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/clinicians.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/clinicians.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/clinicians.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/clinicians.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/clinicians.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/clinicians.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/clinicians.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/clinicians.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/clinicians.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/clinicians.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/clinicians.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/clinicians.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/clinicians.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/clinicians.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/clinicians.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/clinicians.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/clinicians.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/clinicians.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/clinicians.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/clinicians.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/clinicians.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/clinicians.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/clinicians.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/clinicians.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/clinicians.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/fi/clinicians.html">
+<meta property="og:title" content="Ilmainen, HIPAAn kanssa linjassa oleva potilasseuranta terapeuteille - Surfacing">
+<meta property="og:description" content="Suosittele Surfacingia asiakkaille. Ilmainen, HIPAAn kanssa linjassa, ei palvelinta. Tarkastele salattuja DBT-/CBT-/ACT-taitotietoja ja kliinisiä raportteja käyntien välillä.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HIPAAn kanssa linjassa oleva potilasseuranta terapeuteille - Surfacing">
+<meta name="twitter:description" content="Ilmainen. HIPAAn kanssa linjassa. Ei palvelinta eikä tiliä. Käyntien välinen seurantatyökalu, jota asiakkaasi todella käyttävät.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.filter-pill {
+  padding: 7px 18px; border-radius: 100px; font-size: 13px; font-weight: 600;
+  background: var(--surface2); border: 1.5px solid var(--border); color: var(--text2);
+  cursor: pointer; transition: all 0.18s;
+}
+.filter-pill.active, .filter-pill:hover {
+  background: var(--teal-dim); border-color: var(--teal); color: var(--teal);
+}
+.condition-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 24px; transition: all 0.18s;
+}
+.condition-card:hover { border-color: rgba(78,205,196,0.3); transform: translateY(-2px); }
+.condition-card h4 { font-weight: 700; margin-bottom: 8px; }
+.condition-card p { color: var(--text2); font-size: 14px; line-height: 1.6; }
+.field-tag {
+  display: inline-block; padding: 3px 10px; border-radius: 100px; font-size: 11px;
+  font-weight: 600; background: var(--surface3); color: var(--text3); margin: 2px;
+}
+.free-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 18px; border-radius: 100px; font-size: 14px; font-weight: 600;
+  background: rgba(78,205,196,0.1); border: 1.5px solid rgba(78,205,196,0.3); color: var(--teal);
+}
+.free-badge .check { font-style: normal; }
+.iso-wrapper { perspective:1400px; display:flex; justify-content:center; padding:48px 24px 64px; overflow:hidden; }
+.iso-frame { width:min(700px,100%); background:#091929; border-radius:10px; border:1px solid rgba(255,255,255,0.1); transform:rotateX(18deg) rotateY(-16deg); transform-style:preserve-3d; box-shadow:-52px 52px 110px rgba(0,0,0,0.75),0 0 0 1px rgba(255,255,255,0.04),inset 0 1px 0 rgba(255,255,255,0.07); }
+.iso-chrome { background:#0C1F3A; padding:8px 14px; display:flex; align-items:center; gap:6px; border-bottom:1px solid rgba(255,255,255,0.06); }
+.iso-dot { width:9px; height:9px; border-radius:50%; }
+.iso-url-bar { flex:1; background:rgba(255,255,255,0.05); border-radius:4px; height:20px; margin:0 8px; display:flex; align-items:center; padding:0 10px; font-size:10px; color:rgba(255,255,255,0.3); font-family:monospace; }
+.iso-rpt-header { padding:10px 16px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,0.06); }
+.iso-filters { padding:8px 16px; display:flex; gap:6px; flex-wrap:wrap; background:rgba(255,255,255,0.02); border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-filter-chip { padding:3px 10px; border-radius:100px; font-size:9px; font-weight:600; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); color:rgba(255,255,255,0.4); }
+.iso-filter-chip.active { background:rgba(59,142,240,0.2); border-color:rgba(59,142,240,0.5); color:#7AAED5; }
+.iso-stats { display:flex; border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-stat { flex:1; padding:10px; text-align:center; border-right:1px solid rgba(255,255,255,0.05); }
+.iso-stat:last-child { border-right:none; }
+.iso-stat-num { font-size:18px; font-weight:900; color:#3B8EF0; line-height:1; }
+.iso-stat-label { font-size:8px; color:rgba(255,255,255,0.3); margin-top:3px; letter-spacing:.5px; text-transform:uppercase; }
+.iso-chart { padding:10px 16px; border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-chart-bars { display:flex; align-items:flex-end; gap:3px; height:56px; margin-top:6px; }
+.iso-bar { flex:1; border-radius:2px 2px 0 0; background:linear-gradient(to top,#1A5CC0,#3B8EF0); min-height:4px; }
+.iso-entry { display:flex; align-items:center; gap:8px; padding:8px 16px; border-bottom:1px solid rgba(255,255,255,0.04); font-size:10px; }
+.iso-entry-dot { width:6px; height:6px; border-radius:50%; flex-shrink:0; }
+.iso-entry-time { color:rgba(255,255,255,0.3); width:80px; flex-shrink:0; }
+.iso-entry-text { flex:1; color:rgba(255,255,255,0.7); }
+.iso-entry-score { font-weight:700; color:#3B8EF0; }
+/* extra iso graph panels (same isometric format) */
+.iso-grid { display:grid; grid-template-columns:1fr 1fr; gap:56px; perspective:1700px; max-width:1040px; margin:0 auto; }
+.iso-grid .iso-frame { width:100%; transform:rotateX(15deg) rotateY(-13deg); }
+.iso-chart-title { font-size:9px; color:rgba(255,255,255,0.35); font-weight:700; letter-spacing:.6px; }
+.iso-hbar { display:flex; align-items:center; gap:8px; padding:6px 16px; font-size:10px; }
+.iso-hbar-label { width:78px; flex-shrink:0; color:rgba(255,255,255,0.6); }
+.iso-hbar-track { flex:1; height:9px; background:rgba(255,255,255,0.06); border-radius:100px; overflow:hidden; }
+.iso-hbar-fill { height:100%; border-radius:100px; }
+.iso-hbar-val { width:22px; flex-shrink:0; text-align:right; font-weight:700; color:rgba(255,255,255,0.85); }
+@media (max-width:820px){ .iso-grid{ grid-template-columns:1fr; gap:72px; } .iso-grid .iso-frame{ width:min(440px,100%); margin:0 auto; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Surfacing - Free HIPAA-Aligned Patient Symptom Tracking for Therapists",
+  "description": "Recommend Surfacing to clients as a free, HIPAA-aligned between-session tracker. DBT, CBT & ACT skill data and clinical reports.",
+  "url": "https://surfacingapp.com/clinicians.html",
+  "audience": { "@type": "MedicalAudience", "audienceType": "Clinician" }
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/fi/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/fi/patients.html">Potilaat</a></li>
+      <li><a href="/fi/clinicians.html" class="active">Ammattilaiset</a></li>
+      <li><a href="/fi/research.html">Tutkimus</a></li>
+      <li><a href="/fi/reporting.html">Raportit</a></li>
+      <li><a href="/fi/ai-analytics.html">Tekoäly</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Tunteet</a></li>
+      <li><a href="/fi/download.html">Lataa</a></li>
+      <li><a href="#contact" class="nav-cta">Ota yhteyttä</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Tue kehittäjää</span><span class="ns-short">Tue</span></button>
+    <button class="hamburger" aria-label="Valikko"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/fi/">Etusivu</a><a href="/fi/patients.html">Potilaat</a><a href="/fi/clinicians.html">Ammattilaiset</a> <a href="/fi/research.html">Tutkimus</a><a href="/fi/reporting.html">Raportit</a><a href="/fi/ai-analytics.html">Tekoäly</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Tunteet</a><a href="/fi/download.html">Lataa</a><a href="#contact">Ota yhteyttä</a>
+</div>
+
+<!-- ── Hero ──────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:5px"><path d="M4 3v6a5 5 0 0 0 10 0V3"/><path d="M9 18a4 4 0 0 0 8 0v-1"/><circle cx="19" cy="14" r="2"/></svg>Ammattilaisille &amp; terapeuteille</span>
+    <h1 class="h1">Käyntien välistä tietoa, <br>jolla on oikeasti merkitystä.</h1>
+    <p class="lead" style="margin-top:16px;">Asiakkaat kirjaavat kohtaukset heti niiden tapahtuessa lyhyellä, jäsennellyllä tilannekatsauksella. Kyse on samasta itsehavainnoinnista, jota päiväkirjakortti pyytää, ja se antaa samalla pienen tauon laukaisijan ja reaktion väliin. Käynnille tultaessa tiedätte jo molemmat, millainen viikko oli.</p>
+    <div style="margin-top:28px;display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center;">
+      <span class="free-badge"><span class="check">✓</span> Täysin ilmainen</span> <span class="free-badge"><span class="check">✓</span> Suunniteltu linjaan HIPAAn kanssa</span> <span class="free-badge"><span class="check">✓</span> Sinä et tarvitse tiliä etkä sovellusta</span>
+    </div>
+    <div style="margin-top:30px;">
+      <a href="/fi/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Avaa esimerkkiraportti →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:12px;">Avautuu uuteen välilehteen &middot; havainnollistavia tietoja, ei oikea henkilö</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── No app required (self-contained) ──────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Ei asennusta &middot; Ei tiliä</div>
+      <h2 class="h2">Et tarvitse sovellusta. Tiedot tulevat sinulle.</h2>
+      <p class="lead">Asiakkaasi hoitaa seurannan. Sinulle tulee yksi itsenäinen tiedosto: salattu HTML-raportti, joka avautuu missä tahansa jo käyttämässäsi selaimessa eikä koskaan ota yhteyttä verkkoon. Ei asennusta, ei kirjautumista, ei portaalia, ei uutta järjestelmää opeteltavaksi.</p>
+    </div>
+    <div class="grid-3 fade-up" style="gap:24px;">
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon teal" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20"/><circle cx="5" cy="6.5" r="0.5" fill="#4ECDC4"/><circle cx="7.5" cy="6.5" r="0.5" fill="#4ECDC4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Avautuu missä tahansa selaimessa</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Chrome, Safari, Firefox, Edge. Kaksoisnapsauta tiedostoa, liitä salasana (tai koko viesti, jossa se tuli), ja koko yleiskatsaus latautuu samalla HIPAAn kanssa linjassa olevalla työasemalla, joka sinulla jo on.</p>
+      </div>
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3B8EF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Täysin itsenäinen</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Kaaviot, suodattimet ja koko merkintäloki sisältyvät yhteen tiedostoon. Internetyhteyttä ei tarvita eikä käytetä koskaan. Mitään ei ladata palvelimelta, mitään ei lähetetä minnekään.</p>
+      </div>
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon purple" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="17" y1="8" x2="22" y2="13"/><line x1="22" y1="8" x2="17" y2="13"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Sinulta ei vaadita mitään</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Ei asennettavaa sovellusta, ei luotavaa tiliä, ei tilausta. Asiakkaasi asentaa Surfacingin, sinä vain avaat sen, minkä hän antaa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Export workflow ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Näin se toimii</div>
+      <h2 class="h2">Kohtauksesta käynnille 3 vaiheessa</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/><path d="M9 6h6"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">Vaihe 1</div>
+        <h3 class="h3" style="margin-bottom:12px;">Asiakas kirjaa reaaliajassa</h3>
+        <p style="color:var(--text2);font-size:15px;">Kohtaukset kirjataan sairauskohtaisiin kenttiin sekuntien kuluessa tapahtumasta. Kaikki tiedot pysyvät salattuina asiakkaan laitteella.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">Vaihe 2</div>
+        <h3 class="h3" style="margin-bottom:12px;">Asiakas vie tiedoston käyntiä varten</h3>
+        <p style="color:var(--text2);font-size:15px;">Ennen vastaanottoa asiakas vie salasanalla suojatun HTML-tiedoston valitsemaltaan ajanjaksolta. Hän jakaa sen haluamallaan tavalla, ja salasana tulee erillisessä viestissä.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">Vaihe 3</div>
+        <h3 class="h3" style="margin-bottom:12px;">Sinä luet sen missä tahansa selaimessa</h3>
+        <p style="color:var(--text2);font-size:15px;">Avaa tiedosto missä tahansa selaimessa HIPAAn kanssa linjassa olevalla työasemallasi ja anna raportin salasana. Salaus puretaan kokonaan omalla koneellasi, ja saat koko historian, jota voi suodattaa ja tarkastella kaavioina. Ei internetiä, ei sovellusta, ei potilastietoja (PHI) ulkoisilla palvelimilla.</p>
+      </div>
+    </div>
+    <div class="callout" style="margin-top:32px;" class="fade-up">
+      <h4>⚠️ Tärkeää: kolmannet osapuolet eivät koskaan koske tietoihin</h4>
+      <p>Raportti siirtyy suoraan asiakkaaltasi sinulle, samalla tavalla kuin mikä tahansa asiakirja, jonka potilas ojentaa sinulle käynnillä. Se on suojattua terveystietoa (PHI), ja käsittelet sitä niiden HIPAA-velvoitteiden mukaisesti, joiden alaisena jo toimit. Mikään Surfacingin palvelin tai pilvipalveluntarjoaja ei kuitenkaan koskaan vastaanota sitä, joten uutta liikekumppania (business associate) ei synny eikä tietomurtojen pinta-ala kasva, ja sinä päätät, säilytätkö tiedoston. Tutustu <a href="/hipaa.html">HIPAA-dokumentaatioomme kokonaisuudessaan.</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ── The report: mockup + charts + live sample ────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Raportti</div>
+      <h2 class="h2">Tämän avaat selaimessasi</h2>
+      <p class="lead">Interaktiivinen, suodatettava ja täysin offline. Salaus puretaan raportin salasanalla, ja raportti latautuu heti ilman internetiä, sovellusta tai tiliä. Voimakkuuden keskiarvo ja Suurin voimakkuus ajan mittaan, vuosikalenteri, tunteet ja tunneparit, laukaisijat, taidot sekä kaavio jokaisesta sairauskohtaisesta kysymyksestä ovat valmiina, kun raportti avautuu. Loput hoituvat napsauttelemalla Kaavioiden luonnissa.</p>
+    </div>
+    <div class="iso-wrapper fade-up">
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div>
+          <div class="iso-dot" style="background:#ffbd2e"></div>
+          <div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">surfacing-report-dec2026.html &nbsp;·&nbsp; <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2.5" style="vertical-align:-1px"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Salaus purettu paikallisesti</div>
+        </div>
+        <div class="iso-rpt-header">
+          <div>
+            <div style="font-size:11px;font-weight:800;color:rgba(255,255,255,0.9);">Surfacing - kliininen raportti</div>
+            <div style="font-size:9px;color:rgba(255,255,255,0.3);margin-top:2px;">1.11.-15.12.2026 &nbsp;·&nbsp; GAD + PTSD &nbsp;·&nbsp; 42 kirjattua merkintää</div>
+          </div>
+          <div style="font-size:9px;color:#3B8EF0;font-weight:600;">Suodata ▾</div>
+        </div>
+        <div class="iso-filters">
+          <div class="iso-filter-chip active">Kaikki sairaudet</div>
+          <div class="iso-filter-chip">GAD</div>
+          <div class="iso-filter-chip">PTSD</div>
+          <div class="iso-filter-chip">Vain taidot</div>
+          <div class="iso-filter-chip" style="margin-left:auto;">1.11.-15.12. ▾</div>
+        </div>
+        <div class="iso-stats">
+          <div class="iso-stat"><div class="iso-stat-num">42</div><div class="iso-stat-label">Kohtaukset</div></div>
+          <div class="iso-stat"><div class="iso-stat-num" style="color:#f59e0b;">7.4</div><div class="iso-stat-label">Voimakkuuden ka.</div></div>
+          <div class="iso-stat"><div class="iso-stat-num" style="color:#4ade80;">7.2</div><div class="iso-stat-label">Taitoarvio</div></div>
+          <div class="iso-stat"><div class="iso-stat-num">18</div><div class="iso-stat-label">Kirjatut taidot</div></div>
+        </div>
+        <div class="iso-chart">
+          <div style="font-size:9px;color:rgba(255,255,255,0.3);font-weight:600;letter-spacing:.5px;">KOHTAUKSET VIIKOITTAIN</div>
+          <div class="iso-chart-bars">
+            <div class="iso-bar" style="height:30%"></div><div class="iso-bar" style="height:65%"></div>
+            <div class="iso-bar" style="height:42%"></div><div class="iso-bar" style="height:88%"></div>
+            <div class="iso-bar" style="height:55%"></div><div class="iso-bar" style="height:72%"></div>
+            <div class="iso-bar" style="height:38%"></div><div class="iso-bar" style="height:95%"></div>
+            <div class="iso-bar" style="height:60%"></div><div class="iso-bar" style="height:78%"></div>
+            <div class="iso-bar" style="height:48%"></div><div class="iso-bar" style="height:85%"></div>
+            <div class="iso-bar" style="height:66%"></div><div class="iso-bar" style="height:52%"></div>
+          </div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#e05555"></div>
+          <div class="iso-entry-time">su 8.11. klo 17.12</div>
+          <div class="iso-entry-text">PTSD · Tunkeileva muisto · Moottoritie · Käytetty maadoittumista</div>
+          <div class="iso-entry-score">8/10</div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#f59e0b"></div>
+          <div class="iso-entry-time">ma 9.11. klo 14.30</div>
+          <div class="iso-entry-text">GAD · Työ/raha-asiat · Kotitoimisto · Tahdistettu hengitys</div>
+          <div class="iso-entry-score">5/10</div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#4ade80"></div>
+          <div class="iso-entry-time">ke 11.11. klo 10.15</div>
+          <div class="iso-entry-text">GAD · Voimakkuus 3 · Taidon tehokkuus 9/10 · Täysi helpotus</div>
+          <div class="iso-entry-score">3/10</div>
+        </div>
+        <div class="iso-entry" style="opacity:0.45">
+          <div class="iso-entry-dot" style="background:rgba(255,255,255,0.2)"></div>
+          <div class="iso-entry-time">+ 39 muuta</div>
+          <div class="iso-entry-text" style="color:rgba(255,255,255,0.3);">Vieritä nähdäksesi koko merkintäaikajanan ···</div>
+          <div class="iso-entry-score" style="color:rgba(255,255,255,0.2);">···</div>
+        </div>
+      </div>
+    </div>
+    <div class="iso-grid fade-up">
+
+      <!-- Panel: intensity over time -->
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div><div class="iso-dot" style="background:#ffbd2e"></div><div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">Voimakkuus ajan mittaan</div>
+        </div>
+        <div class="iso-chart" style="border-bottom:none;padding:14px 16px 16px;">
+          <div class="iso-chart-title">OIREIDEN VOIMAKKUUS · 12 VIIKKOA</div>
+          <svg viewBox="0 0 280 96" width="100%" style="margin-top:8px;display:block;height:auto;" role="img" aria-label="Viivakaavio oireiden voimakkuudesta, joka laskee kahdentoista viikon aikana">
+            <defs><linearGradient id="isoLine" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#e05555"/><stop offset="0.55" stop-color="#f59e0b"/><stop offset="1" stop-color="#facc15"/>
+            </linearGradient></defs>
+            <line x1="0" y1="22" x2="280" y2="22" stroke="rgba(255,255,255,0.05)"/>
+            <line x1="0" y1="59" x2="280" y2="59" stroke="rgba(255,255,255,0.05)"/>
+            <polyline fill="none" stroke="url(#isoLine)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+              points="6,20 30,12 54,28 78,18 102,40 126,33 150,52 174,45 198,66 222,57 246,76 270,70"/>
+            <g fill="#0C1F3A" stroke="#facc15" stroke-width="2">
+              <circle cx="6" cy="20" r="2.6"/><circle cx="30" cy="12" r="2.6"/><circle cx="54" cy="28" r="2.6"/><circle cx="78" cy="18" r="2.6"/>
+              <circle cx="102" cy="40" r="2.6"/><circle cx="126" cy="33" r="2.6"/><circle cx="150" cy="52" r="2.6"/><circle cx="174" cy="45" r="2.6"/>
+              <circle cx="198" cy="66" r="2.6"/><circle cx="222" cy="57" r="2.6"/><circle cx="246" cy="76" r="2.6"/><circle cx="270" cy="70" r="2.6"/>
+            </g>
+          </svg>
+          <div style="display:flex;justify-content:space-between;font-size:7px;color:rgba(255,255,255,0.25);margin-top:5px;"><span>Vko 1</span><span>Vko 6</span><span>Vko 12</span></div>
+        </div>
+      </div>
+
+      <!-- Panel: skill effectiveness -->
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div><div class="iso-dot" style="background:#ffbd2e"></div><div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">Taidon tehokkuus</div>
+        </div>
+        <div class="iso-chart" style="border-bottom:none;padding:14px 0 16px;">
+          <div class="iso-chart-title" style="padding:0 16px 6px;">TAIDON TEHOKKUUS · KESKIARVO /10</div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Neliöhengitys</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:70%;background:linear-gradient(90deg,#1A5CC0,#4ade80)"></div></div><div class="iso-hbar-val">7.0</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Maadoittuminen</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:68%;background:linear-gradient(90deg,#1A5CC0,#4ade80)"></div></div><div class="iso-hbar-val">6.8</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Kylmä vesi</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:57%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">5.7</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">5-4-3-2-1</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:50%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">5.0</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Kehoskannaus</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:48%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">4.8</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Orientoituminen</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:47%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">4.7</div></div>
+        </div>
+      </div>
+
+    </div>
+    <p style="text-align:center;font-size:13px;color:var(--text3);margin-top:44px;">
+      <em>Havainnollistavia malleja. Oikea raportti muodostaa kaiken asiakkaan omista merkinnöistä.</em>
+    </p>
+    <div class="fade-up" style="text-align:center;margin-top:36px;">
+      <a href="/fi/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Avaa esimerkkiraportti →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:14px;">Avautuu uuteen välilehteen &middot; havainnollistavia tietoja, ei oikea henkilö</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Clinical value prop ────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;">
+      <div class="fade-up">
+        <div class="label" style="margin-bottom:14px;">Kliininen aukko</div>
+        <h2 class="h2" style="margin-bottom:20px;">Asiakkaasi arvailevat. Sinä työskentelet luonnoksen varassa.</h2>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:24px;">
+          Jälkikäteen tehty itsearviointi on avohoidon lähtökohta. Muisti on kuitenkin rekonstruktio, trauma tiivistää aikajanoja ja voimakkaat tunnetilat hallitsevat muistelua. Päätät hoidosta puutteellisen tiedon varassa.
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          Surfacing muuttaa lähtötiedot. Asiakkaat kirjaavat reaaliajassa (voimakkuus, laukaisija, sijainti, taito, lopputulos), joten jokainen merkintä on käytännössä pieni ketjuanalyysi: edeltävä tekijä, reaktio, taito, tulos. Käynti alkaa jäsennellystä kuvauksesta siitä, mitä todella tapahtui.
+        </p>
+        <div class="callout">
+          <h4>EMA-tasoista tietoa ilman tutkimusjärjestelyjä</h4>
+          <p>Ekologinen hetkellinen arviointi (EMA) on mielenterveystiedon kultainen standardi. Surfacing tarjoaa sen kuluttajasovelluksessa: ei eettisen toimikunnan (IRB) käsittelyä, ei tutkimuskuluja, ei teknisiä esteitä.</p>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-2">
+        <div class="card">
+          <div class="label" style="margin-bottom:16px;">Mitä kliiniseen tarkasteluusi saapuu</div>
+          <div class="ep-entries" style="display:flex;flex-direction:column;gap:12px;">
+
+            <!-- Entry 1: PTSD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">MA · klo 11.34 · Voimakkuus 8/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">PTSD-kohtaus - Matkalla töihin, moottoritiellä (yksin)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Takaumatyyppi: Tunkeileva muisto · Tunnettu laukaisija: Kyllä · Tunteet: Pelko, Häpeä, Ylivalppaus</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Fyysiset oireet: Kiihtynyt syke, hikoilu, dissosiaatio · Kesto: noin 25 min</div>
+              <div style="font-size:13px;color:var(--teal);">Taito: Maadoittuminen (5-4-3-2-1) · Tehokkuus: 6/10 · Poistui tilanteesta: Kyllä</div>
+            </div>
+
+            <!-- Entry 2: GAD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">KE · klo 19.12 · Voimakkuus 5/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">GAD-kohtaus - Kotitoimisto (muita lähellä)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Huolenaiheet: Työsuoritus, Raha-asiat · Välttely: Ei · Fyysiset: Jännitys, levottomuus</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Sosiaalinen tilanne: Muiden kanssa · Kesto: noin 40 min · Tunteet: Kammo, Avuttomuus</div>
+              <div style="font-size:13px;color:var(--teal);">Taito: Tahdistettu hengitys · Tehokkuus: 9/10 · Helpotus: Täysi</div>
+            </div>
+
+            <!-- Entry 3: MDD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">PE · klo 3.48 · Voimakkuus 9/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">Masennuskohtaus (MDD) - Makuuhuone (yksin, hereillä klo 1 alkaen)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Energia: 2/10 · Uni: 3 h · Huolehtinut itsestään: Ei · Eristäytyminen: Kyllä</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Tunteet: Toivottomuus, Tyhjyys, Häpeä · Fyysiset: Väsymys, kehon raskaus</div>
+              <div style="font-size:13px;color:#f59e0b;">Taitoa ei kokeiltu · Peräkkäisiä huonoja päiviä: 4</div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Low-friction capture ───────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;">
+
+      <div class="fade-up">
+        <div class="label" style="margin-bottom:14px;">Suunniteltu vaikeimpiin hetkiin</div>
+        <h2 class="h2" style="margin-bottom:20px;">Surfacing antaa asiakkaille kliiniseen tietoon pohjautuvan kirjaustyökalun, joka toimii - silloinkin, kun he itse eivät jaksa.</h2>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:20px;">
+          Useimmat päiväkirjatyökalut pettävät ensimmäisinä ne asiakkaat, joiden tarve on suurin. Kirjautumisnäytöt ja tyhjät tekstikentät ovat esteitä kesken paniikin tai sulkeutumisen. Surfacingin lähtökohta: kohtaus on voitava kirjata alle 30 sekunnissa lähes ilman kognitiivista kuormaa.
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          ADHD-asiakas unohtaa, koska toiminnanohjaus pettää kuormituksessa, ei siksi, ettei hän välittäisi. Jäsennelty napautuspolku vaatii vähemmän vaivaa kuin tekstiviesti ja tallentaa enemmän kuin mikään avoin päiväkirja.
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          Vastaaminen siihen, mikä kohtauksen laukaisi, kuinka voimakas se on ja mihin taitoon asiakas turvautui, on pieni ja jäsennelty itsehavainnoinnin teko juuri siinä hetkessä. Siitä jäävä merkintä on se, jota tarkastelette käynnillä.
+        </p>
+        <div class="callout teal">
+          <h4>Tiedot, joita et saa, ovat pahimpien hetkien tietoja</h4>
+          <p>Tavallisiin päiväkirjoihin päätyvät ne kohtaukset, joista asiakas muistaa kirjoittaa myöhemmin. Surfacing tallentaa kohtaukset, kun asiakas on vielä niiden keskellä - juuri se yksityiskohta yleensä katoaa ennen seuraavaa käyntiä.</p>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Kohtauksen kirjaus alle 30 sekunnissa</h4>
+              <p>Sairauskohtaiset napautukset, liukusäätimet ja pikavalinnat. Tehty nopeaan kirjaamiseen voimakkaissa tunnetiloissa.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Vaivaton asiakkaille, joilla on ADHD, autismikirjon häiriö tai toiminnanohjauksen vaikeuksia</h4>
+              <p>Ei tyhjää sivua, ei ”mistä aloitan?” -hetkeä. Jokainen kenttä on täsmällinen kysymys, johon voi vastata, ja se ohittaa avoimen päiväkirjan vaatiman toiminnanohjauksen kuorman.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><line x1="2" y1="2" x2="22" y2="22"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Täysin offline - kirjaa missä vain, heti</h4>
+              <p>Ei Wi-Fiä, ei kenttää, ei tiliä. Kohtauksia tulee autossa tai parkkipaikalla kello 23, ja Surfacing on mukana niissä kaikissa.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Yksi biometrinen napautus ahdingon ja kirjauksen välissä</h4>
+              <p>Face ID tai sormenjälki avaa sovelluksen heti. Ahdingon ja kirjauksen välissä ei ole kirjautumista, joten hetki tulee kirjattua, kun se on vielä todellinen.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Vaivattomat, jäsennellyt raportit - ei käsin kirjoittamista</h4>
+              <p>Jokaisesta kohtauksesta tulee automaattisesti osa muotoiltua, suodatettavaa raporttia. Asiakkaan ei tarvitse kertoilla eikä sinun tiivistää.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Condition scenarios ─────────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Kliinisiä käyttötilanteita</div>
+      <h2 class="h2">Sairauskohtainen kirjaaminen valmiina</h2>
+      <p class="lead">Surfacingissa on valmiina näyttöön pohjautuvat kentät yli 40 sairaudelle. Jokainen mukautuu siihen, mikä on diagnostisesti merkityksellistä - ei pelkkää yleistä ”mielialan” seurantaa.</p>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px;justify-content:center;" class="fade-up">
+      <button class="filter-pill active" data-filter="all">Kaikki sairaudet</button>
+      <button class="filter-pill" data-filter="anxiety">Ahdistus &amp; trauma</button>
+      <button class="filter-pill" data-filter="mood">Mielialahäiriöt</button>
+      <button class="filter-pill" data-filter="neuro">Neurokehitykselliset</button>
+      <button class="filter-pill" data-filter="ocd">OCD-kirjo</button>
+      <button class="filter-pill" data-filter="other">Muu</button>
+    </div>
+    <div class="grid-3 fade-up" style="gap:16px;" id="condition-grid">
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">PTSD</div>
+        <h4>Traumaperäinen stressi</h4>
+        <p>Tallentaa tunnetun laukaisijan (kyllä/ei), takaumatyypin ja tilannetekijät. Auttaa seuraamaan kohtausten kasautumista tiettyjen laukaisijoiden tai ajankohtien ympärille.</p>
+        <div style="margin-top:12px;"><span class="field-tag">known_trigger</span><span class="field-tag">flashback_type</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">GAD</div>
+        <h4>Yleistynyt ahdistuneisuus</h4>
+        <p>Kirjaa huolenaiheet muokattavissa luokissa, välttelykäytöksen ja taidon tuloksen. Paljastaa ahdistuneen ajattelun toistuvat sisällöt.</p>
+        <div style="margin-top:12px;"><span class="field-tag">worry_topic</span><span class="field-tag">did_avoid</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Sosiaalisten tilanteiden pelko</div>
+        <h4>Sosiaalisten tilanteiden pelko</h4>
+        <p>Erottaa ennakoivan ja reaktiivisen ahdistuksen, kirjaa tilanteen tyypin ja sen, välttelikö asiakas tilannetta kokonaan - ratkaisevaa altistushierarkian työstämisessä.</p>
+        <div style="margin-top:12px;"><span class="field-tag">anticipatory_reactive</span><span class="field-tag">situation_type</span><span class="field-tag">avoided_entirely</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Spesifinen fobia</div>
+        <h4>Spesifinen fobia</h4>
+        <p>Kirjaa fobian tyypin, toteutuneen altistuksen ja välttelykäytöksen. Tukee käyntien välisten altistuskotitehtävien toteutumisen seurantaa.</p>
+        <div style="margin-top:12px;"><span class="field-tag">phobia_type</span><span class="field-tag">exposure_occurred</span><span class="field-tag">avoided</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Paniikkihäiriö</div>
+        <h4>Paniikkihäiriö</h4>
+        <p>Kirjaa kohtauksen keston, poistuiko asiakas tilanteesta sekä tilanteen tyypin. Tukee sekä interoseptiivisen että tilannealtistuksen seurantaa.</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_duration</span><span class="field-tag">left_situation</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Agorafobia</div>
+        <h4>Agorafobia</h4>
+        <p>Seuraa tiettyjä pelättyjä tilanteita (kulkuvälineet, väkijoukot, avoimet paikat), välttelyä ja turvakäyttäytymistä - olennaista asteittaisen altistuksen suunnittelussa.</p>
+        <div style="margin-top:12px;"><span class="field-tag">situation_type</span><span class="field-tag">avoided_entirely</span><span class="field-tag">safety_behavior</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">MDD</div>
+        <h4>Vakava masennushäiriö</h4>
+        <p>Seuraa energiatasoa (käännetty asteikko: korkea = vihreä), unitunteja, itsestä huolehtimista ja sosiaalista eristäytymistä - masennusjaksojen käyttäytymisen merkkejä.</p>
+        <div style="margin-top:12px;"><span class="field-tag">energy_level</span><span class="field-tag">sleep_hours</span><span class="field-tag">self_care</span><span class="field-tag">isolated</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">Kaksisuuntainen mielialahäiriö</div>
+        <h4>Kaksisuuntainen I &amp; II</h4>
+        <p>Kirjaa mielialan koko kirjolla (masentunut → maaninen), energiatason, laukkaavat ajatukset ja impulsiivisen käytöksen - ratkaisevaa vaiheiden seurannassa.</p>
+        <div style="margin-top:12px;"><span class="field-tag">mood_state</span><span class="field-tag">energy_level</span><span class="field-tag">racing_thoughts</span><span class="field-tag">impulsive_behavior</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">BPD</div>
+        <h4>Epävakaa persoonallisuus</h4>
+        <p>Tallentaa laukaisijan tyypin (hylkäämisen merkki, torjunta, mitätöinti), toimiko asiakas tunteen mukaan sekä katumuksen määrän - ihanteellista DBT-ketjuanalyysiin.</p>
+        <div style="margin-top:12px;"><span class="field-tag">trigger_type</span><span class="field-tag">acted_on_emotion</span><span class="field-tag">action_taken</span><span class="field-tag">regret_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">PMDD</div>
+        <h4>Premenstruaalinen dysforia</h4>
+        <p>Kirjaa kierron vaiheen, oiretyypin (ärtyneisyys, masennus, ahdistus, väsymys) ja vaikutuksen toimintakykyyn. Paljastaa luteaalivaiheen toistuvat kaavat kuukausien mittaan.</p>
+        <div style="margin-top:12px;"><span class="field-tag">cycle_phase</span><span class="field-tag">symptom_type</span><span class="field-tag">functioning_impact</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">ADHD</div>
+        <h4>ADHD</h4>
+        <p>Kirjaa kohtauksen tyypin (hyperfokus, sulkeutuminen, RSD, impulsiivisuus) ja lääkityksen noudattamisen. Tukee kaavojen tunnistamista lääkepäivien ja lääkkeettömien päivien välillä.</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_type</span><span class="field-tag">medication_taken</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">Autismikirjo</div>
+        <h4>Autismikirjon häiriö</h4>
+        <p>Kirjaa kohtauksen tyypin (romahdus tai sulkeutuminen), aistilaukaisijan ja arvioidun palautumisajan - hyödyllistä voimavarojen ja mukautustarpeiden ymmärtämisessä.</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_type</span><span class="field-tag">sensory_trigger</span><span class="field-tag">recovery_time</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">RSD</div>
+        <h4>Hylkäämisherkkyysdysforia</h4>
+        <p>Seuraa koettua laukaisijan lähdettä, kohtauksen kestoa ja sitä, toimiko asiakas tunteen mukaan - tukee RSD:n erottamista BPD:n reaktiivisuudesta.</p>
+        <div style="margin-top:12px;"><span class="field-tag">trigger_source</span><span class="field-tag">episode_duration</span><span class="field-tag">acted_on_it</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">Trikotillomania</div>
+        <h4>Trikotillomania</h4>
+        <p>Tallentaa, toimiko asiakas halun mukaan, keston, kehonosan ja tietoisuuden tason (automaattinen tai keskittynyt). Tukee HRT-/ACT-edistymisen seurantaa.</p>
+        <div style="margin-top:12px;"><span class="field-tag">acted_on_urge</span><span class="field-tag">duration</span><span class="field-tag">awareness_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">Ihonnyppiminen</div>
+        <h4>Ihonnyppimishäiriö</h4>
+        <p>Kirjaa halun, keston, kehonosan, tietoisuuden ja laukaisijan (peili, stressi, tylsyys) - mahdollistaa käyttäytymiskaavojen analysoinnin ERP:tä ja HRT:tä varten.</p>
+        <div style="margin-top:12px;"><span class="field-tag">acted_on_urge</span><span class="field-tag">trigger</span><span class="field-tag">awareness_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">BDD</div>
+        <h4>Dysmorfinen ruumiinkuvahäiriö</h4>
+        <p>Seuraa tarkistuskäyttäytymisen tyyppiä (peili, valokuva, vertailu), välttelykäytöstä ja ulkonäköhuoliin käytettyä aikaa - ERP:n keskeisiä kohteita.</p>
+        <div style="margin-top:12px;"><span class="field-tag">checking_behavior</span><span class="field-tag">avoidance_behavior</span><span class="field-tag">appearance_time</span></div>
+      </div>
+
+      <div class="condition-card" data-category="other">
+        <div class="badge" style="margin-bottom:12px;background:rgba(224,85,85,0.1);color:var(--danger);border:1px solid rgba(224,85,85,0.25);">Krooninen kipu</div>
+        <h4>Krooninen kipu</h4>
+        <p>Kirjaa tunnit, joina kipu oli merkittävää, ja vaikutuksen päivittäiseen toimintaan. Tukee kipupsykologian yhdistämistä hoitoon ja lääketieteellistä yhteishoitoa.</p>
+        <div style="margin-top:12px;"><span class="field-tag">duration</span><span class="field-tag">affected_function</span></div>
+      </div>
+
+      <div class="condition-card" data-category="other">
+        <div class="badge badge-teal" style="margin-bottom:12px;">+ Oma</div>
+        <h4>Omien sairauksien luonti</h4>
+        <p>Etkö löydä sairautta? Luo oma ja valitse kenttätyypit: arviot, valintapyörät, yksivalinta, monivalinta ja vapaa teksti. Sopii erinomaisesti harvinaisempiin oirekuviin.</p>
+        <div style="margin-top:12px;"><span class="field-tag">mikä tahansa kenttätyyppi</span><span class="field-tag">ammattilaisen suunnittelema</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Patient Safety & Data Integrity ───────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Potilasturvallisuus &amp; tietojen eheys</div>
+      <h2 class="h2">Oiretiedot turvallisesti HIPAAn kanssa linjassa olevaan ympäristöösi</h2>
+      <p class="lead">Tiedot pysyvät asiakkaan laitteella, kunnes hän jakaa ne. Silloin ne saapuvat salasanalla suojattuna, AES-256-salattuna tiedostona, joka avautuu nykyisissä turvallisissa työkaluissasi. Kolmannet osapuolet eivät koske siihen. Mikään Surfacingin palvelin ei vastaanota sitä.</p>
+    </div>
+
+    <div class="grid-3 fade-up" style="gap:24px;margin-bottom:40px;">
+      <div class="card" style="padding:28px;">
+        <div class="card-icon" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3B8EF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Salattu joka vaiheessa</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Tiedot salataan AES-256-salauksella asiakkaan laitteella ja vientitiedostossa, ja salaus puretaan vain paikallisesti koneellasi, kun annat raportin salasanan. Tiedot eivät koskaan kulje palvelimen kautta.</p>
+      </div>
+      <div class="card" style="padding:28px;">
+        <div class="card-icon teal" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Toimii nykyisessä HIPAA-työnkulussasi</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Avaa raportti missä tahansa selaimessa nykyisellä, HIPAAn kanssa linjassa olevalla työasemallasi. Se sopii nykyiseen ympäristöösi - ei uusia ohjelmia, ei uusia säännöskohteita, ei poikkeuksia haettavaksi.</p>
+      </div>
+      <div class="card" style="padding:28px;">
+        <div class="card-icon purple" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Ammattilaisen tarkasteltavaksi, ei säilytettäväksi</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Saat tiedoston suoraan asiakkaaltasi, samalla tavalla kuin minkä tahansa asiakirjan, jonka hän tuo käynnille. Se on suojattua terveystietoa (PHI), jota käsittelet nykyisten HIPAA-velvoitteidesi mukaisesti, mutta se ei päädy mihinkään uuteen järjestelmään: jos et tallenna sitä tarkastelun jälkeen, sitä ei lisätä potilasasiakirjoihisi. Kysy säilytysvelvoitteista omalla lainkäyttöalueellasi aina tietosuojavastaavaltasi.</p>
+      </div>
+    </div>
+
+    <div class="fade-up" style="max-width:820px;margin:0 auto;background:rgba(245,158,11,0.08);border:1.5px solid rgba(245,158,11,0.35);border-radius:var(--radius);padding:24px 28px;">
+      <p style="color:#f59e0b;font-size:13px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;margin:0 0 12px;">⚠️ Näin käytät sitä vastuullisesti</p>
+      <ul style="color:var(--text2);font-size:14px;line-height:1.8;margin:0;padding-left:20px;">
+        <li><strong style="color:var(--text);">Se täydentää validoituja mittareita,</strong> se ei korvaa niitä. Surfacing tuo arjen ja hetken tiedot PHQ-9:n, GAD-7:n, PCL-5:n ja kliinisen harkinnan rinnalle. Se ei ole normitettu arviointiasteikko.</li>
+        <li><strong style="color:var(--text);">Se on tarkoitettu käynnillä tarkasteltavaksi, ei reaaliaikaiseen valvontaan eikä kriisitilanteisiin.</strong> Näet tiedot, kun asiakas tuo ne. Kriisissä olevan asiakkaan tulee ottaa yhteyttä numeroon 988 (US) tai hätäpalveluihin, ei kirjata merkintää.</li>
+        <li><strong style="color:var(--text);">Se on itsearviointia.</strong> Kirjatut tiedot kuvaavat potilaan kokemusta. Kliinisten päätösten ei pidä koskaan perustua pelkkiin sovelluksen tietoihin. Surfacing ei ole lääkinnällinen laite eikä esitä diagnoosia tai hoitoa koskevia väitteitä.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ────────────────────────────────────────────────────────────────── -->
+<section id="contact" style="background:var(--surface);border-top:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Yhteistyö kanssamme</div>
+      <h2 class="h2">Ota Surfacing osaksi vastaanottoasi</h2>
+      <p class="lead">Teemme yhteistyötä yksityisten ammatinharjoittajien, ryhmävastaanottojen ja avohoito-ohjelmien kanssa. Ota yhteyttä, niin keskustellaan tilanteestasi.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Mieluummin sähköpostilla? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+    </div>
+    <div style="max-width:600px;margin:0 auto;" class="fade-up">
+      <div id="form-success" class="form-success">✓ Viesti vastaanotettu! Vastaamme 48 tunnin kuluessa.</div>
+      <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+        <div class="form-row">
+          <div class="form-group"><label>Etunimi</label><input type="text" name="first_name" placeholder="Tri Maija" required></div>
+          <div class="form-group"><label>Sukunimi</label><input type="text" name="last_name" placeholder="Virtanen" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Sähköposti</label><input type="email" name="email" placeholder="maija@example.com" required></div>
+          <div class="form-group"><label>Vastaanotto / Organisaatio</label><input type="text" name="organization" placeholder="Virtasen terapiaryhmä"></div>
+        </div>
+        <div class="form-group">
+          <label>Ensisijainen kliininen ala</label>
+          <select name="specialty">
+            <option value="">Valitse erikoisala</option>
+            <option>Trauma &amp; PTSD</option><option>Ahdistuneisuushäiriöt</option>
+            <option>Mielialahäiriöt</option><option>DBT-ohjelma</option>
+            <option>Syömishäiriöt</option><option>Päihteiden käyttö</option>
+            <option>Neurokehitykselliset</option><option>Yleinen avohoito</option>
+            <option>Muu</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Miten voimme auttaa?</label><textarea name="message" placeholder="Kerro vastaanotostasi ja siitä, miten haluaisit käyttää Surfacingia…" required></textarea></div>
+        <input type="hidden" name="role" value="clinician">
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Lähetä kliiniselle tiimille</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/fi/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a><p>Yksityinen, ensisijaisesti offline toimiva mielenterveyden oireiden ja kohtausten seurantasovellus. Kaikki tiedot pysyvät laitteella.</p><div class="footer-social" aria-label="Surfacing sosiaalisessa mediassa"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing Instagramissa"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing X:ssä"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing Redditissä"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div></div>
+      <div class="footer-col"><h5>Sovellus</h5><ul><li><a href="/fi/patients.html">Potilaille</a></li><li><a href="/fi/clinicians.html">Ammattilaisille</a></li><li><a href="/fi/research.html">Tutkimukseen</a></li>
+          <li><a href="/feelings.html">Tunteet</a></li>
+          <li><a href="/fi/mcp.html">Tekoälyavustajille</a></li></ul></div>
+      <div class="footer-col"><h5>Säännökset</h5><ul><li><a href="/hipaa.html">HIPAA lyhyesti</a></li><li><a href="/hipaa.html#architecture">Arkkitehtuuri</a></li><li><a href="/hipaa.html#faq">Kysymyksiä</a></li></ul></div>
+      <div class="footer-col"><h5>Yhteys</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/fi/#contact">Yleiset kysymykset</a></li><li><a href="/fi/clinicians.html#contact">Kliiniset kumppanit</a></li><li><a href="/fi/research.html#contact">Tutkimusyhteistyö</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Nyt saatavilla</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Lataa</span><span class="badge-name">App Storesta</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Hanki</span><span class="badge-name">Google Playsta</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Surfacing. Kaikki oikeudet pidätetään.</span><span>Sisäänrakennettu yksityisyys · Tietoja ei kerätä · Koskaan.</span></div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

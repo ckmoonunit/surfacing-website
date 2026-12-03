@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analiza AI a tiparelor de sănătate mintală - Surfacing</title>
+<meta name="description" content="Exportă datele Surfacing ca JSON și cere-i lui ChatGPT, Claude sau Gemini să scoată la suprafață tipare. Datele tale, întrebarea ta, dispozitivul tău. Nimic trimis automat.">
+<link rel="canonical" href="https://surfacingapp.com/ro/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/ai-analytics.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/ai-analytics.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/ai-analytics.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/ai-analytics.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/ai-analytics.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/ai-analytics.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/ai-analytics.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/ai-analytics.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/ai-analytics.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/ai-analytics.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/ai-analytics.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/ai-analytics.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/ai-analytics.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/ai-analytics.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/ai-analytics.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/ai-analytics.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/ro/ai-analytics.html">
+<meta property="og:title" content="Analiza AI a tiparelor de sănătate mintală - Analiză AI Surfacing">
+<meta property="og:description" content="Încarcă exportul JSON în ChatGPT, Claude sau Gemini și primește explicații pe înțelesul tău, pe care graficele nu le pot scoate la suprafață. Opțional, controlat de pacient.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Explicații AI despre sănătatea mintală - Surfacing">
+<meta name="twitter:description" content="Cere-i lui ChatGPT sau Claude să îți interpreteze datele de sănătate mintală pe înțelesul tău. Tipare pe care graficele nu le vor arăta niciodată.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/ro/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/ro/patients.html">Pacienți</a></li>
+      <li><a href="/ro/clinicians.html">Clinicieni</a></li>
+      <li><a href="/ro/research.html">Cercetare</a></li>
+      <li><a href="/ro/reporting.html">Rapoarte</a></li>
+      <li><a href="/ro/ai-analytics.html" class="active">Analiză AI</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Emoții</a></li>
+      <li><a href="/ro/download.html">Descarcă</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Susține dezvoltatorul</span><span class="ns-short">Susține</span></button>
+    <button class="hamburger" aria-label="Meniu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/ro/">Acasă</a><a href="/ro/patients.html">Pacienți</a><a href="/ro/clinicians.html">Clinicieni</a> <a href="/ro/research.html">Cercetare</a><a href="/ro/reporting.html">Rapoarte</a><a href="/ro/ai-analytics.html">Analiză AI</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Emoții</a><a href="/ro/download.html">Descarcă</a><a href="#contact">Contact</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 Analiză AI</span>
+    <h1 class="h1">Datele tale sunt cifre. <br>AI le transformă într-o poveste.</h1>
+    <p class="lead" style="margin-top:16px;">Dacă ești de acord să oferi datele tale personale de sănătate mintală unui asistent AI ca să înțelegi mai mult, poți alege să exporți fișierul JSON și să ceri oricărui asistent AI să îți traducă episoadele, evaluările și scorurile abilităților pe înțelesul tău: tipare, corelații și observații pe care graficele și cifrele singure nu le vor scoate niciodată la suprafață.</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>Acesta NU este un transfer de date aliniat la HIPAA.</strong> Încărcarea datelor de sănătate într-un serviciu AI terț este în afara cadrului HIPAA. Funcția este complet opțională și controlată de pacient. Surfacing nu trimite datele tale nicăieri; tu decizi dacă și când o folosești.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>Exportă fișierul JSON</h4>
+          <p>În aplicația Surfacing, atinge Exportă → alege JSON. Un fișier text simplu cu toate înregistrările tale se descarcă pe dispozitiv.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>Încarcă în orice AI</h4>
+          <p>Deschide ChatGPT, Claude sau Gemini. Atașează fișierul JSON sau lipește conținutul, apoi pune întrebarea în cuvintele tale.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>Citește povestea</h4>
+          <p>AI traduce cifrele în tipare, rezumate pe înțelesul tău și observații pe care un tabel pur și simplu nu le poate scoate la suprafață.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Instrumente compatibile</div>
+      <h2 class="h2">Funcționează cu orice asistent AI important</h2>
+      <p class="lead">Încarcă fișierul JSON ca atașament sau lipește direct conținutul. Fără configurare specială.</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>Atașează JSON ca fișier; excelent la analiza datelor și la generarea de text. Folosește modul de analist de date pentru grafice.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>Lipește JSON direct sau încarcă-l ca fișier. Puternic la recunoașterea nuanțată a tiparelor și la rezumate clare, empatice.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>Încarcă JSON ca atașament. Bun la analiza tiparelor de timp în seturi mari de înregistrări.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>Lipește sau atașează. Potrivit pentru rezumate structurate pe care le poți pune direct într-un document sau în notițele de ședință.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Conversații demonstrative</div>
+      <h2 class="h2">Ce poate vedea AI și graficele tale nu</h2>
+      <p class="lead">Acestea sunt răspunsuri demonstrative, ca să arate ce fel de observații poate oferi AI din datele JSON Surfacing. Asemenea tipare sunt greu de văzut într-un tabel de cifre.</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">TAG - 6 săptămâni de date</div>
+        <div style="font-size:13px;color:var(--text3);">42 de înregistrări · worry_topic, intensitate, abilități notate</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Tu</div>
+          Iată datele mele din aplicația Surfacing din ultimele 6 săptămâni. Ce tipare vezi în episoadele mele de anxietate? Ce ar trebui să îi spun terapeutului?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Răspunsul AI</div>
+          <p>Din datele tale reiese că anxietatea nu este întâmplătoare: este <span class="highlight-warn">strâns legată de serile de duminică și de trecerea la săptămâna de lucru.</span> Din cele 42 de episoade notate, 28 au avut loc în zile lucrătoare, iar <span class="highlight-warn">9 dintre cele 12 înregistrări cu cea mai mare intensitate (8 sau mai mult) au fost duminica, între 16 și 20.</span> Diminețile de sâmbătă au cea mai mică intensitate medie (3,1), chiar și când ai dormit prost în noaptea dinainte.</p>
+          <br>
+          <p>Subiectele tale de griji spun o poveste coerentă: <span class="highlight-phrase">„randament la serviciu”</span> a apărut în 67% din înregistrările cu intensitate mare, iar <span class="highlight-phrase">„bani”</span> s-a concentrat în mod specific în ultima săptămână a fiecărei luni. Apariția lor împreună merită remarcată: cele mai grele înregistrări tind să combine ambele subiecte în aceeași ședință.</p>
+          <br>
+          <p>În ce privește abilitățile, <span class="highlight-insight">respirația ritmată este clar cel mai puternic instrument al tău (eficiență medie 8,1, 11 utilizări).</span> Dar există un tipar de moment: funcționează semnificativ mai bine când o notezi în primele 10 minute de la începutul unui episod. Trei dintre cele patru scoruri de eficiență cele mai mici au venit din înregistrări în care ai notat că episodul era deja activ de 30+ de minute. <span class="highlight-insight">Pentru tine, pare să conteze mult să îl observi mai devreme.</span></p>
+          <br>
+          <p>Un tipar pe care niciun grafic nu l-ar semnala: <span class="highlight-insight">în 5 din cele 6 zile în care ai notat interacțiuni sociale importante cu prieteni apropiați sau familia, intensitatea medie a episoadelor din acea zi a fost 3,6, față de 7,1 în zile comparabile petrecute singur(ă) sau cu colegii.</span> Trei dintre înregistrările de sâmbătă cu cea mai mică intensitate menționau timp cu oameni pe care i-ai descris drept liniștitori sau care te ancorează. Datele tale poate îți spun discret că anumite relații nu sunt doar plăcute, ci pot face parte din ceea ce te ajută să te simți mai calm(ă).</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Acesta este genul de observație invizibilă într-un grafic cu bare: trăiește în relația dintre contextul social, momentul zilei și intensitate, de-a lungul a zeci de înregistrări. A fost nevoie ca AI să coreleze toate cele trei câmpuri ca să o scoată la suprafață.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">TPB - Evidența abilităților DBT</div>
+        <div style="font-size:13px;color:var(--text3);">31 de înregistrări · abilități notate, tipuri de declanșatori, niveluri de regret</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Tu</div>
+          Îmi notez de două luni abilitățile DBT în Surfacing. Ce funcționează de fapt pentru mine și ce nu? Am impresia că nimic nu merge, dar poate datele spun altă poveste.
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Răspunsul AI</div>
+          <p>Datele despre abilități spun o poveste mai nuanțată decât „nimic nu merge” și merită să te uiți atent la context, nu doar la medii.</p>
+          <br>
+          <p><span class="highlight-insight">TIPP are o rată de 100% de „oarecare ușurare” în toate cele 3 utilizări,</span> iar toate trei au fost episoade de intensitate mare (8 sau mai mult), notate seara. Este abilitatea pe care o folosești cel mai rar, dar s-ar putea să se potrivească tocmai momentelor tale de cea mai mare dereglare.</p>
+          <br>
+          <p>Respirația ritmată, abilitatea ta cea mai folosită (de 11 ori), arată <span class="highlight-warn">cea mai mare variație dintre toate abilitățile din datele tale:</span> eficiență 9 când e folosită dimineața sau la prânz, scăzând la o medie de 5 după ora 19. Înregistrările de seară târzie în care a mers mai slab au ceva în comun: <span class="highlight-warn">în cele mai multe dintre ele, tipul de declanșator notat este „semnal de abandon”.</span> Este o stare diferită fiziologic și emoțional de stresul general, iar tehnicile de respirație s-ar putea să nu fie la fel de eficiente odată ce dereglarea este deja activată.</p>
+          <br>
+          <p>Merită privite și înregistrările în care ai dat curs unei emoții (7 din 31). Șase dintre cele șapte arată un regret ridicat, notat după 20-40 de minute. Dar cea care nu arată asta, o înregistrare de marți seara, a folosit Acceptarea radicală, cu eficiență 7/10. <span class="highlight-insight">Eșantion mic, dar este singura înregistrare în care ai dat curs emoției fără regret ridicat ulterior.</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Ceva de explorat cu terapeutul tău DBT: TIPP pentru stările de dereglare intensă de seară târzie și o privire mai atentă la ce diferă la episoadele cu semnal de abandon față de alți declanșatori.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">PTSD + durere cronică - Urmărirea comorbidității</div>
+        <div style="font-size:13px;color:var(--text3);">58 de înregistrări la 2 afecțiuni · 9 săptămâni</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Tu</div>
+          Notez în Surfacing atât episoadele de PTSD, cât și crizele de durere cronică. Există vreo legătură între ele în datele mele?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Răspunsul AI</div>
+          <p>Da, și este una clară. <span class="highlight-warn">În 7 din cele 9 săptămâni în care ai notat date, episoadele PTSD cu cea mai mare intensitate au apărut în interval de 48 de ore de la o criză de durere cronică evaluată la 7 sau mai mult.</span> Direcția pare să fie în ambele sensuri: crizele de durere par să preceadă vârfurile de PTSD, dar și trei dintre înregistrările tale de durere cu cea mai mare intensitate au apărut în 24 de ore după un episod PTSD de intensitate mare.</p>
+          <br>
+          <p>Concret: cele mai grele crize de durere (intervalul 8-10) au o intensitate medie de 4,1 în zilele fără activitate PTSD notată. În zilele aflate la cel mult 24 de ore de un episod PTSD, media sare la <span class="highlight-warn">7,8.</span> Nu este o variație întâmplătoare, ci un tipar bidirecțional constant în tot setul tău de date.</p>
+          <br>
+          <p>Există și un fir legat de somn: <span class="highlight-phrase">de fiecare dată când ai notat somn sub 4 ore, a urmat în 36 de ore cel puțin o înregistrare la ambele afecțiuni.</span> Somnul prost pare să fie factorul comun din amonte care precedă constant zilele cu intensitate mare la mai multe afecțiuni.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Este exact genul de tipar între afecțiuni care rămâne invizibil în jurnale de simptome separate. Ia în calcul să îl arăți atât terapeutului, cât și specialistului în durere; ar putea schimba felul în care îți coordonează îngrijirea.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>Aceste răspunsuri sunt ilustrative.</strong> Exemplele au fost generate din date demonstrative. Răspunsurile AI pentru tine vor reflecta datele pe care le-ai notat efectiv. Rezultatele AI nu sunt evaluări clinice și nu ar trebui folosite pentru decizii medicale sau de tratament. Discută întotdeauna tiparele cu un profesionist autorizat.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Idei de întrebări</div>
+      <h2 class="h2">Ce să întrebi concret</h2>
+      <p class="lead">Copiază aceste întrebări direct în orice asistent AI, după ce ai încărcat fișierul JSON.</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">Pregătirea ședinței</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Scrie un rezumat în 3 paragrafe, pe înțelesul meu, al datelor mele de sănătate mintală din ultimele 4 săptămâni: ce tipare apar, ce abilități funcționează și ce pare să stea în spatele celor mai grele episoade.”</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">Găsirea tiparelor</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Există tipare în cele mai grele episoade ale mele pe care s-ar putea să nu le văd? Uită-te la momentul zilei, ziua săptămânii, tipul de declanșator și ce făceam înainte.”</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">Analiza abilităților</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Ce abilități de gestionare funcționează cel mai bine pentru mine, pe baza datelor? Când funcționează și când nu? Ce ar trebui să folosesc mai mult?”</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">Evoluția în timp</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Compară primele mele 3 săptămâni de date cu ultimele 3 săptămâni. Îmi este mai bine, mai rău sau la fel? Ce se schimbă?”</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">Harta declanșatorilor</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Care sunt primii mei 5 declanșatori după frecvență și intensitatea episoadelor? Pot evita sau schimba vreunul dintre ei?”</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">Reușite și puncte forte</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Privind datele mele, ce merge bine? Ce au în comun zilele mele bune? Ce ar trebui să fac mai mult?”</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Precizări importante</div>
+      <h2 class="h2">Ce ar trebui să știi înainte să folosești asta</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>NU este aliniat la HIPAA.</strong> Încărcarea datelor de sănătate mintală în ChatGPT, Claude, Gemini sau orice alt serviciu AI terț nu este un transfer de date aliniat la HIPAA. Aceste servicii funcționează după propriile politici de confidențialitate și condiții, nu după un acord de partener de afaceri (Business Associate Agreement). Nu folosi această funcție dacă datele tale includ informații despre alte persoane sau dacă ești o entitate vizată de HIPAA care transmite date ale pacienților.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>Nu este o evaluare clinică.</strong> Analiza generată de AI a datelor tale Surfacing nu este un diagnostic, o evaluare a riscului sau o recomandare clinică. Modelele AI pot identifica tipare în date, dar nu pot evalua contextul clinic, riscul suicidar, decompensarea sau imaginea completă a sănătății tale mintale. Arată-i clinicianului rezumatele AI; nu acționa doar pe baza lor.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>Surfacing nu atinge datele tale pentru AI.</strong> Exportul JSON este un fișier pe dispozitivul tău. Surfacing nu este implicat, nu vede și nu are acces la nicio dată pe care o încarci într-un AI terț. Ce oferi unui serviciu AI este guvernat în întregime de condițiile acelui serviciu; citește-le înainte să încarci informații de sănătate.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>Alegerea ta, în întregime.</strong> Funcția este opțională. Mulți utilizatori găsesc utile rezumatele generate de AI pentru înțelegerea personală și pregătirea ședințelor. Mulți alții preferă să își păstreze datele complet private. Ambele variante sunt valabile. Raportul clinic HTML rămâne calea sigură pentru confidențialitate, aliniată la HIPAA, de a-i trimite date clinicianului tău. Vezi <a href="/ro/reporting.html">cum funcționează rapoartele</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Scrie-ne</div>
+      <h2 class="h2" style="margin-bottom:16px;">Întrebări despre Surfacing?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing este disponibil în App Store și Google Play. Ai o întrebare? Scrie-ne.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Preferi e-mailul? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Mulțumim! Te contactăm în curând.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Prenume</label>
+              <input type="text" id="fname" name="first_name" placeholder="Ana" required>
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="ana@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">Întrebări despre exportul pentru AI?</label>
+            <textarea id="message" name="message" placeholder="Opțional…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Trimite mesajul</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/ro/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Un jurnal privat, gândit întâi pentru offline, pentru simptomele și episoadele de sănătate mintală. Toate datele rămân pe dispozitiv.</p><div class="footer-social" aria-label="Surfacing pe rețelele sociale"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing pe Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing pe X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing pe Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>Aplicație</h5><ul><li><a href="/ro/patients.html">Pentru pacienți</a></li><li><a href="/ro/clinicians.html">Pentru clinicieni</a></li><li><a href="/ro/research.html">Pentru cercetare</a></li>
+          <li><a href="/feelings.html">Emoții</a></li>
+          <li><a href="/ro/mcp.html">Pentru asistenți AI</a></li></ul></div>
+      <div class="footer-col"><h5>Analiză</h5><ul><li><a href="/ro/reporting.html">Rapoarte clinice</a></li><li><a href="/ro/ai-analytics.html">Analiză AI</a></li><li><a href="/hipaa.html">Despre HIPAA</a></li></ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/ro/#contact">Întrebări generale</a></li><li><a href="/ro/clinicians.html#contact">Parteneri clinici</a></li><li><a href="/ro/research.html#contact">Colaborări de cercetare</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Acum disponibil pe</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Descarcă din</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Disponibil pe</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Toate drepturile rezervate.</span> <span>Surfacing nu este un dispozitiv medical · Nu înlocuiește îngrijirea profesională</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

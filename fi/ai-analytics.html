@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tekoälyanalyysi mielenterveyden toistuvista kaavoista - Surfacing</title>
+<meta name="description" content="Vie Surfacing-tietosi JSON-muodossa ja pyydä ChatGPT:tä, Claudea tai Geminiä tuomaan esiin toistuvia kaavoja. Sinun tietosi, kehotteesi ja laitteesi. Mitään ei lähetetä automaattisesti.">
+<link rel="canonical" href="https://surfacingapp.com/fi/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/ai-analytics.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/ai-analytics.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/ai-analytics.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/ai-analytics.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/ai-analytics.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/ai-analytics.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/ai-analytics.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/ai-analytics.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/ai-analytics.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/ai-analytics.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/ai-analytics.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/ai-analytics.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/ai-analytics.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/ai-analytics.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/ai-analytics.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/ai-analytics.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/fi/ai-analytics.html">
+<meta property="og:title" content="Tekoälyanalyysi mielenterveyden toistuvista kaavoista - Surfacingin tekoälyanalyysi">
+<meta property="og:description" content="Lataa JSON-vientisi ChatGPT:hen, Claudeen tai Geminiin ja saa selkokielisiä havaintoja, joita kaaviosi eivät tuo esiin. Valinnainen, potilaan hallinnassa.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tekoälyhavaintoja mielenterveydestä - Surfacing">
+<meta name="twitter:description" content="Pyydä ChatGPT:tä tai Claudea tulkitsemaan mielenterveystietojasi selkeällä kielellä. Kaavoja, joita kaaviosi eivät koskaan näytä.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/fi/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/fi/patients.html">Potilaat</a></li>
+      <li><a href="/fi/clinicians.html">Ammattilaiset</a></li>
+      <li><a href="/fi/research.html">Tutkimus</a></li>
+      <li><a href="/fi/reporting.html">Raportit</a></li>
+      <li><a href="/fi/ai-analytics.html" class="active">Tekoäly</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Tunteet</a></li>
+      <li><a href="/fi/download.html">Lataa</a></li>
+      <li><a href="#contact" class="nav-cta">Ota yhteyttä</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Tue kehittäjää</span><span class="ns-short">Tue</span></button>
+    <button class="hamburger" aria-label="Valikko"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/fi/">Etusivu</a><a href="/fi/patients.html">Potilaat</a><a href="/fi/clinicians.html">Ammattilaiset</a> <a href="/fi/research.html">Tutkimus</a><a href="/fi/reporting.html">Raportit</a><a href="/fi/ai-analytics.html">Tekoäly</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Tunteet</a><a href="/fi/download.html">Lataa</a><a href="#contact">Ota yhteyttä</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 Tekoälyanalyysi</span>
+    <h1 class="h1">Tietosi ovat lukuja. <br>Tekoäly tekee niistä tarinan.</h1>
+    <p class="lead" style="margin-top:16px;">Jos olet valmis jakamaan henkilökohtaisia mielenterveystietojasi tekoälyavustajalle saadaksesi uusia havaintoja, voit viedä JSON-tiedostosi ja pyytää mitä tahansa tekoälyavustajaa kääntämään kohtauksesi, arviosi ja taitoarviosi selkeälle kielelle - kaavoja, yhteyksiä ja havaintoja, joita pelkät kaaviot ja luvut eivät koskaan tuo esiin.</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>Tämä EI ole HIPAAn kanssa linjassa oleva tiedonsiirto.</strong> Terveystietojen lataaminen mihin tahansa kolmannen osapuolen tekoälypalveluun on HIPAA-kehyksen ulkopuolella. Ominaisuus on täysin valinnainen ja potilaan hallinnassa. Surfacing ei lähetä tietojasi minnekään - sinä päätät, käytätkö sitä ja milloin.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>Vie JSON-tiedostosi</h4>
+          <p>Napauta Surfacing-sovelluksessa Vie → valitse JSON. Laitteellesi latautuu tekstitiedosto, jossa ovat kaikki merkintäsi.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>Lataa mihin tahansa tekoälyyn</h4>
+          <p>Avaa ChatGPT, Claude tai Gemini. Liitä JSON-tiedosto tai sen sisältö ja esitä kysymyksesi tavallisella kielellä.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>Lue kertomus</h4>
+          <p>Tekoäly kääntää lukusi toistuviksi kaavoiksi, selkeiksi yhteenvedoiksi ja havainnoiksi, joita taulukko ei yksinkertaisesti voi tuoda esiin.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Yhteensopivat työkalut</div>
+      <h2 class="h2">Toimii kaikkien suurten tekoälyavustajien kanssa</h2>
+      <p class="lead">Lataa JSON-tiedosto liitteenä tai liitä sen sisältö suoraan. Erityisiä asetuksia ei tarvita.</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>Liitä JSON tiedostona - erinomainen tietojen analysoinnissa ja kertomusten laatimisessa. Käytä kaavioihin data-analyytikkotilaa.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>Liitä JSON suoraan tai lataa tiedostona. Vahva vivahteikkaiden kaavojen tunnistamisessa ja empaattisissa, selkeissä yhteenvedoissa.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>Lataa JSON tiedostoliitteenä. Hyvä ajallisten kaavojen analysoinnissa suurista merkintämääristä.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>Liitä teksti tai tiedosto. Sopii hyvin jäsenneltyihin yhteenvetoihin, jotka voit siirtää suoraan asiakirjaan tai käyntimuistiinpanoihin.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Esimerkkikeskusteluja</div>
+      <h2 class="h2">Mitä tekoäly voi nähdä ja kaaviosi eivät</h2>
+      <p class="lead">Nämä ovat esimerkkivastauksia, jotka näyttävät, millaisia havaintoja tekoäly voi tehdä Surfacingin JSON-tiedoista. Tällaisia kaavoja on vaikea nähdä lukutaulukosta.</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">GAD - 6 viikon tiedot</div>
+        <div style="font-size:13px;color:var(--text3);">42 merkintää · worry_topic, voimakkuus, taitomerkinnät</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Sinä</div>
+          Tässä ovat Surfacing-sovellukseni tiedot viimeisten 6 viikon ajalta. Mitä kaavoja näet ahdistuskohtauksissani? Mitä minun pitäisi kertoa terapeutilleni?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Tekoälyn vastaus</div>
+          <p>Tietojesi perusteella ahdistuksesi ei ole satunnaista - se <span class="highlight-warn">liittyy vahvasti sunnuntai-iltoihin ja siirtymään työviikkoon.</span> 42 kirjaamastasi kohtauksesta 28 sattui arkipäivinä, ja <span class="highlight-warn">12 voimakkaimmasta merkinnästäsi (arvio 8 tai enemmän) 9 osui sunnuntaille klo 16-20.</span> Lauantaiaamuina voimakkuutesi keskiarvo on matalin (3,1), silloinkin, kun olit nukkunut edellisen yön huonosti.</p>
+          <br>
+          <p>Huolenaiheesi kertovat johdonmukaista tarinaa: <span class="highlight-phrase">”työsuoritus”</span> esiintyi 67 %:ssa voimakkaista merkinnöistäsi, ja <span class="highlight-phrase">”raha-asiat”</span> kasautui nimenomaan kunkin kuukauden viimeiselle viikolle. Yhteisesiintyminen on huomionarvoista - pahimmissa merkinnöissäsi molemmat aiheet ovat yleensä läsnä samalla kertaa.</p>
+          <br>
+          <p>Taitojen osalta <span class="highlight-insight">tahdistettu hengitys on selvästi vahvin työkalusi (tehokkuuden keskiarvo 8,1, 11 käyttökertaa).</span> Ajoituksessa on kuitenkin kaava: se toimii huomattavasti paremmin, kun kirjaat sen 10 minuutin kuluessa kohtauksen alusta. Neljästä matalimmasta tehokkuusarviostasi kolme tuli merkinnöistä, joissa kohtaus oli jatkunut jo yli 30 minuuttia. <span class="highlight-insight">Varhaisella huomaamisella näyttää olevan sinulle paljon merkitystä.</span></p>
+          <br>
+          <p>Yksi kaava, jota mikään kaavio ei nostaisi esiin: <span class="highlight-insight">viitenä niistä 6 päivästä, joina kirjasit merkityksellistä yhdessäoloa läheisten ystävien tai perheen kanssa, kohtaustesi voimakkuuden keskiarvo oli 3,6 - kun se vastaavina yksin tai työkavereiden kanssa vietettyinä päivinä oli 7,1.</span> Lauantain vähiten voimakkaista merkinnöistäsi kolmessa mainittiin aika sellaisten ihmisten kanssa, joita kuvasit rauhoittaviksi tai maadoittaviksi. Tietosi saattavat hiljaa kertoa, etteivät tietyt ihmissuhteet ole vain mukavia - ne voivat olla osa sitä, mikä auttaa sinua tuntemaan olosi rauhallisemmaksi.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Juuri tällainen havainto ei näy pylväskaaviossa - se löytyy sosiaalisen tilanteen, vuorokaudenajan ja voimakkuuden suhteesta kymmenissä merkinnöissä. Vasta kun tekoäly vertasi kaikkia kolmea kenttää keskenään, se tuli esiin.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">BPD - DBT-taitojen seuranta</div>
+        <div style="font-size:13px;color:var(--text3);">31 merkintää · taitomerkinnät, laukaisijoiden tyypit, katumuksen määrät</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Sinä</div>
+          Olen seurannut DBT-taitojani Surfacingilla kaksi kuukautta. Mikä minulla oikeasti toimii ja mikä ei? Minusta tuntuu, ettei mikään toimi, mutta tiedot saattavat kertoa muuta.
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Tekoälyn vastaus</div>
+          <p>Taitotietosi kertovat vivahteikkaampaa tarinaa kuin ”mikään ei toimi” - ja tilanteita kannattaa katsoa tarkasti, ei pelkkiä keskiarvoja.</p>
+          <br>
+          <p><span class="highlight-insight">TIPP toi ”jonkin verran helpotusta” 100 %:ssa kaikista 3 käyttökerrasta</span> - ja kaikki kolme olivat illalla kirjattuja voimakkaita kohtauksia (arvio 8 tai enemmän). Se on vähiten käyttämäsi taito, mutta se saattaa sopia erityisesti hetkiin, joina tunteiden säätely on vaikeinta.</p>
+          <br>
+          <p>Tahdistetussa hengityksessä, eniten käyttämässäsi taidossa (11 kertaa), on <span class="highlight-warn">tietojesi taidoista suurin vaihtelu:</span> tehokkuus on 9 aamulla tai keskipäivällä ja laskee keskiarvoon 5 klo 19 jälkeen. Myöhäisillan merkinnöissä, joissa se toimi heikommin, on yhteinen piirre - <span class="highlight-warn">useimmissa niistä laukaisijan tyypiksi oli kirjattu ”hylkäämisen merkki”.</span> Se on fyysisesti ja tunteellisesti eri tila kuin yleinen stressi, eivätkä hengitystekniikat välttämättä ole yhtä tehokkaita, kun säätelyn vaikeus on jo käynnistynyt.</p>
+          <br>
+          <p>Myös merkintöjä, joissa toimit tunteen mukaan (7/31), kannattaa katsoa. Kuudessa näistä seitsemästä kirjattiin suuri katumus 20-40 minuuttia myöhemmin. Mutta siinä, jossa sitä ei ollut - tiistai-illan merkintä - käytettiin radikaalia hyväksyntää ja tehokkuudeksi arvioitiin 7/10. <span class="highlight-insight">Pieni otos, mutta se on ainoa tunteen mukaan toimittu merkintä ilman suurta katumusta jälkikäteen.</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Pohdittavaksi DBT-terapeuttisi kanssa: TIPP myöhäisillan tiloihin, joissa tunteiden säätely on hyvin vaikeaa, sekä tarkempi katsaus siihen, miten hylkäämisen merkistä alkaneet kohtaukset eroavat muista laukaisijoista.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">PTSD + krooninen kipu - Samanaikaisten sairauksien seuranta</div>
+        <div style="font-size:13px;color:var(--text3);">58 merkintää 2 sairaudesta · 9 viikkoa</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Sinä</div>
+          Seuraan Surfacingissa sekä PTSD-kohtauksiani että kroonisen kipuni yltymisiä. Onko niiden välillä tiedoissani jokin yhteys?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Tekoälyn vastaus</div>
+          <p>Kyllä - ja se on selvä. <span class="highlight-warn">Seitsemällä niistä 9 viikosta, joilta kirjasit tietoja, voimakkaimmat PTSD-kohtauksesi tulivat 48 tunnin kuluessa kroonisen kivun yltymisestä, jonka arvio oli 7 tai enemmän.</span> Suunta näyttää kulkevan molempiin suuntiin: kivun yltymiset näyttävät edeltävän PTSD-piikkejä, mutta kolme voimakkainta kipumerkintääsi myös seurasi 24 tunnin kuluessa voimakasta PTSD-kohtausta.</p>
+          <br>
+          <p>Tarkemmin: pahimpien kivun yltymisten (arvio 8-10) voimakkuuden keskiarvo on 4,1 päivinä, joille ei ole kirjattu PTSD-oireita. Päivinä, jotka ovat 24 tunnin sisällä PTSD-kohtauksesta, keskiarvo nousee lukuun <span class="highlight-warn">7,8.</span> Se ei ole satunnaisvaihtelua - se on johdonmukainen, molempiin suuntiin kulkeva kaava koko aineistossasi.</p>
+          <br>
+          <p>Myös uni liittyy tähän: <span class="highlight-phrase">joka kerta, kun kirjasit alle 4 tuntia unta, seurasi 36 tunnin kuluessa vähintään yksi merkintä kummastakin sairaudesta.</span> Huono uni näyttää olevan yhteinen taustatekijä, joka luotettavasti edeltää päiviä, joina useampi sairaus on voimakkaana.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Juuri tällainen sairauksien välinen kaava ei näy erillisissä oireseurannoissa. Harkitse tämän jakamista sekä terapeutillesi että kipulääkärillesi - se saattaa muuttaa tapaa, jolla he sovittavat hoitosi yhteen.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>Nämä vastaukset ovat havainnollistavia.</strong> Esimerkit on luotu esimerkkitiedoista. Saamasi tekoälyvastaukset perustuvat omiin kirjattuihin tietoihisi. Tekoälyn tuotokset eivät ole kliinisiä arvioita, eikä niitä pidä käyttää lääketieteellisten tai hoitoa koskevien päätösten tekemiseen. Keskustele havaitsemistasi kaavoista aina laillistetun ammattilaisen kanssa.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Kehoteideoita</div>
+      <h2 class="h2">Mitä oikeasti kannattaa kysyä</h2>
+      <p class="lead">Kopioi nämä kehotteet suoraan mihin tahansa tekoälyavustajaan, kun olet ladannut JSON-tiedostosi.</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">Käyntiin valmistautuminen</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">”Kirjoita 3 kappaleen selkokielinen yhteenveto mielenterveystiedoistani viimeisten 4 viikon ajalta - mitä kaavoja on nousemassa esiin, mitkä taidot toimivat ja mikä näyttää olevan pahimpien kohtausteni taustalla.”</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">Kaavojen löytäminen</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">”Onko pahimmissa kohtauksissani kaavoja, joita en ehkä huomaa? Katso vuorokaudenaikaa, viikonpäivää, laukaisijan tyyppiä ja sitä, mitä olin tekemässä ennen kohtausta.”</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">Taitojen analyysi</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">”Mitkä selviytymistaidot toimivat minulla tietojeni perusteella parhaiten? Milloin ne toimivat - ja milloin eivät? Mitä minun kannattaisi käyttää enemmän?”</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">Edistyminen ajan mittaan</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">”Vertaa ensimmäisen 3 viikon tietojani viimeisen 3 viikon tietoihin. Meneekö minulla paremmin, huonommin vai samoin? Mikä on muuttumassa?”</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">Laukaisijoiden kartoitus</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">”Mitkä ovat 5 yleisintä laukaisijaani esiintymistiheyden ja kohtausten voimakkuuden perusteella? Voiko joitain niistä välttää tai muuttaa?”</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">Onnistumiset ja vahvuudet</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">”Mikä sujuu tietojeni perusteella hyvin? Mitä yhteistä hyvillä päivilläni on? Mitä minun kannattaisi tehdä enemmän?”</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Tärkeitä huomautuksia</div>
+      <h2 class="h2">Mitä sinun kannattaa tietää ennen käyttöä</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>EI linjassa HIPAAn kanssa.</strong> Mielenterveystietojen lataaminen ChatGPT:hen, Claudeen, Geminiin tai mihin tahansa muuhun kolmannen osapuolen tekoälypalveluun ei ole HIPAAn kanssa linjassa oleva tiedonsiirto. Nämä palvelut toimivat omien tietosuojakäytäntöjensä ja käyttöehtojensa mukaisesti - eivät HIPAAn liikekumppanisopimuksen (Business Associate Agreement) nojalla. Älä käytä tätä ominaisuutta, jos tiedoissasi on tietoja muista ihmisistä tai jos olet HIPAAn tarkoittama velvoitettu taho (covered entity), joka jakaa potilastietoja.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>Ei kliininen arvio.</strong> Tekoälyn tekemä analyysi Surfacing-tiedoistasi ei ole diagnoosi, riskinarvio eikä kliininen suositus. Tekoälymallit voivat tunnistaa tiedoista kaavoja, mutta ne eivät voi arvioida kliinistä kokonaistilannetta, itsetuhoisuutta, voinnin romahtamista tai mielenterveytesi koko kuvaa. Jaa tekoälyn yhteenvedot hoitavan ammattilaisen kanssa - älä toimi pelkästään niiden varassa.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>Surfacing ei koske tekoälytietoihisi.</strong> JSON-vienti on tiedosto laitteellasi. Surfacing ei osallistu mihinkään kolmannen osapuolen tekoälyyn lataamiesi tietojen käsittelyyn, ei näe niitä eikä pääse niihin käsiksi. Sitä, mitä jaat tekoälypalvelulle, säätelevät kokonaan kyseisen palvelun ehdot - lue ne ennen terveystietojen lataamista.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>Täysin sinun valintasi.</strong> Ominaisuus on valinnainen. Monet käyttäjät kokevat tekoälyn yhteenvedot arvokkaiksi oman ymmärryksensä ja käynteihin valmistautumisen kannalta. Monet muut pitävät tietonsa mieluummin kokonaan yksityisinä. Molemmat ovat hyviä ratkaisuja. Kliininen HTML-raportti on edelleen yksityisyyden kannalta turvallinen, HIPAAn kanssa linjassa oleva tapa jakaa tietoja hoitavalle ammattilaiselle. Katso, <a href="/fi/reporting.html">miten raportointi toimii</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Ota yhteyttä</div>
+      <h2 class="h2" style="margin-bottom:16px;">Kysyttävää Surfacingista?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing on saatavilla App Storessa ja Google Playssa. Onko kysyttävää? Kirjoita meille.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Mieluummin sähköpostilla? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Kiitos! Otamme yhteyttä.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Etunimi</label>
+              <input type="text" id="fname" name="first_name" placeholder="Maija" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Sähköposti</label>
+              <input type="email" id="email" name="email" placeholder="maija@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">Kysyttävää tekoälyviennistä?</label>
+            <textarea id="message" name="message" placeholder="Valinnainen…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Lähetä viesti</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/fi/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Yksityinen, ensisijaisesti offline toimiva mielenterveyden oireiden ja kohtausten seurantasovellus. Kaikki tiedot pysyvät laitteella.</p><div class="footer-social" aria-label="Surfacing sosiaalisessa mediassa"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing Instagramissa"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing X:ssä"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing Redditissä"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>Sovellus</h5><ul><li><a href="/fi/patients.html">Potilaille</a></li><li><a href="/fi/clinicians.html">Ammattilaisille</a></li><li><a href="/fi/research.html">Tutkimukseen</a></li>
+          <li><a href="/feelings.html">Tunteet</a></li>
+          <li><a href="/fi/mcp.html">Tekoälyavustajille</a></li></ul></div>
+      <div class="footer-col"><h5>Analyysi</h5><ul><li><a href="/fi/reporting.html">Kliiniset raportit</a></li><li><a href="/fi/ai-analytics.html">Tekoäly</a></li><li><a href="/hipaa.html">HIPAA lyhyesti</a></li></ul></div>
+      <div class="footer-col"><h5>Yhteys</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/fi/#contact">Yleiset kysymykset</a></li><li><a href="/fi/clinicians.html#contact">Kliiniset kumppanit</a></li><li><a href="/fi/research.html#contact">Tutkimusyhteistyö</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Nyt saatavilla</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Lataa</span><span class="badge-name">App Storesta</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Hanki</span><span class="badge-name">Google Playsta</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Kaikki oikeudet pidätetään.</span> <span>Surfacing ei ole lääkinnällinen laite · Ei korvaa ammattilaisen hoitoa</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

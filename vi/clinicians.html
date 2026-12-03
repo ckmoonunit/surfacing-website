@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Theo dõi triệu chứng miễn phí giữa các buổi - Surfacing</title>
+<meta name="description" content="Công cụ tự theo dõi giữa các buổi cho thân chủ: một lần ghi có cấu trúc ngay lúc đó và một báo cáo mã hóa bạn đọc được. Theo định hướng HIPAA, miễn phí.">
+<link rel="canonical" href="https://surfacingapp.com/vi/clinicians.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/clinicians.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/clinicians.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/clinicians.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/clinicians.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/clinicians.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/clinicians.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/clinicians.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/clinicians.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/clinicians.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/clinicians.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/clinicians.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/clinicians.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/clinicians.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/clinicians.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/clinicians.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/clinicians.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/clinicians.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/clinicians.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/clinicians.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/clinicians.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/clinicians.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/clinicians.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/clinicians.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/clinicians.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/clinicians.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/clinicians.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/clinicians.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/clinicians.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/clinicians.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/clinicians.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/vi/clinicians.html">
+<meta property="og:title" content="Theo dõi bệnh nhân miễn phí theo định hướng HIPAA cho nhà trị liệu - Surfacing">
+<meta property="og:description" content="Giới thiệu Surfacing cho thân chủ. Miễn phí, theo định hướng HIPAA, không máy chủ. Xem dữ liệu kỹ năng DBT/CBT/ACT và báo cáo lâm sàng được mã hóa giữa các buổi.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Theo dõi bệnh nhân theo định hướng HIPAA cho nhà trị liệu - Surfacing">
+<meta name="twitter:description" content="Miễn phí. Theo định hướng HIPAA. Không cần máy chủ hay tài khoản. Công cụ theo dõi giữa các buổi mà thân chủ của bạn sẽ thật sự dùng.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.filter-pill {
+  padding: 7px 18px; border-radius: 100px; font-size: 13px; font-weight: 600;
+  background: var(--surface2); border: 1.5px solid var(--border); color: var(--text2);
+  cursor: pointer; transition: all 0.18s;
+}
+.filter-pill.active, .filter-pill:hover {
+  background: var(--teal-dim); border-color: var(--teal); color: var(--teal);
+}
+.condition-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 24px; transition: all 0.18s;
+}
+.condition-card:hover { border-color: rgba(78,205,196,0.3); transform: translateY(-2px); }
+.condition-card h4 { font-weight: 700; margin-bottom: 8px; }
+.condition-card p { color: var(--text2); font-size: 14px; line-height: 1.6; }
+.field-tag {
+  display: inline-block; padding: 3px 10px; border-radius: 100px; font-size: 11px;
+  font-weight: 600; background: var(--surface3); color: var(--text3); margin: 2px;
+}
+.free-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 18px; border-radius: 100px; font-size: 14px; font-weight: 600;
+  background: rgba(78,205,196,0.1); border: 1.5px solid rgba(78,205,196,0.3); color: var(--teal);
+}
+.free-badge .check { font-style: normal; }
+.iso-wrapper { perspective:1400px; display:flex; justify-content:center; padding:48px 24px 64px; overflow:hidden; }
+.iso-frame { width:min(700px,100%); background:#091929; border-radius:10px; border:1px solid rgba(255,255,255,0.1); transform:rotateX(18deg) rotateY(-16deg); transform-style:preserve-3d; box-shadow:-52px 52px 110px rgba(0,0,0,0.75),0 0 0 1px rgba(255,255,255,0.04),inset 0 1px 0 rgba(255,255,255,0.07); }
+.iso-chrome { background:#0C1F3A; padding:8px 14px; display:flex; align-items:center; gap:6px; border-bottom:1px solid rgba(255,255,255,0.06); }
+.iso-dot { width:9px; height:9px; border-radius:50%; }
+.iso-url-bar { flex:1; background:rgba(255,255,255,0.05); border-radius:4px; height:20px; margin:0 8px; display:flex; align-items:center; padding:0 10px; font-size:10px; color:rgba(255,255,255,0.3); font-family:monospace; }
+.iso-rpt-header { padding:10px 16px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,0.06); }
+.iso-filters { padding:8px 16px; display:flex; gap:6px; flex-wrap:wrap; background:rgba(255,255,255,0.02); border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-filter-chip { padding:3px 10px; border-radius:100px; font-size:9px; font-weight:600; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); color:rgba(255,255,255,0.4); }
+.iso-filter-chip.active { background:rgba(59,142,240,0.2); border-color:rgba(59,142,240,0.5); color:#7AAED5; }
+.iso-stats { display:flex; border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-stat { flex:1; padding:10px; text-align:center; border-right:1px solid rgba(255,255,255,0.05); }
+.iso-stat:last-child { border-right:none; }
+.iso-stat-num { font-size:18px; font-weight:900; color:#3B8EF0; line-height:1; }
+.iso-stat-label { font-size:8px; color:rgba(255,255,255,0.3); margin-top:3px; letter-spacing:.5px; text-transform:uppercase; }
+.iso-chart { padding:10px 16px; border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-chart-bars { display:flex; align-items:flex-end; gap:3px; height:56px; margin-top:6px; }
+.iso-bar { flex:1; border-radius:2px 2px 0 0; background:linear-gradient(to top,#1A5CC0,#3B8EF0); min-height:4px; }
+.iso-entry { display:flex; align-items:center; gap:8px; padding:8px 16px; border-bottom:1px solid rgba(255,255,255,0.04); font-size:10px; }
+.iso-entry-dot { width:6px; height:6px; border-radius:50%; flex-shrink:0; }
+.iso-entry-time { color:rgba(255,255,255,0.3); width:80px; flex-shrink:0; }
+.iso-entry-text { flex:1; color:rgba(255,255,255,0.7); }
+.iso-entry-score { font-weight:700; color:#3B8EF0; }
+/* extra iso graph panels (same isometric format) */
+.iso-grid { display:grid; grid-template-columns:1fr 1fr; gap:56px; perspective:1700px; max-width:1040px; margin:0 auto; }
+.iso-grid .iso-frame { width:100%; transform:rotateX(15deg) rotateY(-13deg); }
+.iso-chart-title { font-size:9px; color:rgba(255,255,255,0.35); font-weight:700; letter-spacing:.6px; }
+.iso-hbar { display:flex; align-items:center; gap:8px; padding:6px 16px; font-size:10px; }
+.iso-hbar-label { width:78px; flex-shrink:0; color:rgba(255,255,255,0.6); }
+.iso-hbar-track { flex:1; height:9px; background:rgba(255,255,255,0.06); border-radius:100px; overflow:hidden; }
+.iso-hbar-fill { height:100%; border-radius:100px; }
+.iso-hbar-val { width:22px; flex-shrink:0; text-align:right; font-weight:700; color:rgba(255,255,255,0.85); }
+@media (max-width:820px){ .iso-grid{ grid-template-columns:1fr; gap:72px; } .iso-grid .iso-frame{ width:min(440px,100%); margin:0 auto; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Surfacing - Free HIPAA-Aligned Patient Symptom Tracking for Therapists",
+  "description": "Recommend Surfacing to clients as a free, HIPAA-aligned between-session tracker. DBT, CBT & ACT skill data and clinical reports.",
+  "url": "https://surfacingapp.com/clinicians.html",
+  "audience": { "@type": "MedicalAudience", "audienceType": "Clinician" }
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/vi/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/vi/patients.html">Bệnh nhân</a></li>
+      <li><a href="/vi/clinicians.html" class="active">Chuyên gia</a></li>
+      <li><a href="/vi/research.html">Nghiên cứu</a></li>
+      <li><a href="/vi/reporting.html">Báo cáo</a></li>
+      <li><a href="/vi/ai-analytics.html">Phân tích AI</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Cảm xúc</a></li>
+      <li><a href="/vi/download.html">Tải xuống</a></li>
+      <li><a href="#contact" class="nav-cta">Liên hệ</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Ủng hộ nhà phát triển</span><span class="ns-short">Ủng hộ</span></button>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/vi/">Trang chủ</a><a href="/vi/patients.html">Bệnh nhân</a><a href="/vi/clinicians.html">Chuyên gia</a> <a href="/vi/research.html">Nghiên cứu</a><a href="/vi/reporting.html">Báo cáo</a><a href="/vi/ai-analytics.html">Phân tích AI</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Cảm xúc</a><a href="/vi/download.html">Tải xuống</a><a href="#contact">Liên hệ</a>
+</div>
+
+<!-- ── Hero ──────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:5px"><path d="M4 3v6a5 5 0 0 0 10 0V3"/><path d="M9 18a4 4 0 0 0 8 0v-1"/><circle cx="19" cy="14" r="2"/></svg>Dành cho chuyên gia lâm sàng &amp; nhà trị liệu</span>
+    <h1 class="h1">Dữ liệu giữa các buổi <br>thật sự có giá trị.</h1>
+    <p class="lead" style="margin-top:16px;">Thân chủ ghi lại các đợt ngay lúc chúng xảy ra bằng một lần ghi ngắn, có cấu trúc, cùng kiểu tự theo dõi mà thẻ nhật ký yêu cầu, đồng thời cho họ một nhịp dừng giữa yếu tố kích hoạt và phản ứng. Đến buổi hẹn, cả hai đều đã biết tuần đó ra sao.</p>
+    <div style="margin-top:28px;display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center;">
+      <span class="free-badge"><span class="check">✓</span> Hoàn toàn miễn phí</span> <span class="free-badge"><span class="check">✓</span> Thiết kế theo định hướng HIPAA</span> <span class="free-badge"><span class="check">✓</span> Phía bạn không cần tài khoản hay ứng dụng</span>
+    </div>
+    <div style="margin-top:30px;">
+      <a href="/vi/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Mở báo cáo mẫu trực tiếp →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:12px;">Mở trong thẻ mới &middot; dữ liệu minh họa, không phải người thật</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── No app required (self-contained) ──────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Không cài đặt &middot; Không tài khoản</div>
+      <h2 class="h2">Bạn không cần ứng dụng. Dữ liệu tự đến với bạn.</h2>
+      <p class="lead">Thân chủ của bạn lo việc theo dõi. Thứ đến tay bạn là một tệp độc lập duy nhất: một báo cáo HTML được mã hóa, mở được trong mọi trình duyệt bạn đang dùng và không bao giờ kết nối mạng. Không cài đặt, không đăng nhập, không cổng thông tin, không hệ thống mới phải học.</p>
+    </div>
+    <div class="grid-3 fade-up" style="gap:24px;">
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon teal" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20"/><circle cx="5" cy="6.5" r="0.5" fill="#4ECDC4"/><circle cx="7.5" cy="6.5" r="0.5" fill="#4ECDC4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Mở trong mọi trình duyệt</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Chrome, Safari, Firefox, Edge. Nhấp đúp vào tệp, dán mật khẩu (hoặc cả tin nhắn chứa mật khẩu), và toàn bộ trang tổng quan hiện ra, trên máy làm việc theo định hướng HIPAA mà bạn đã có.</p>
+      </div>
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3B8EF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Hoàn toàn độc lập</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Biểu đồ, bộ lọc và toàn bộ nhật ký ghi chép đều nằm trong một tệp duy nhất. Không bao giờ cần hay dùng kết nối internet. Không có gì tải từ máy chủ, không có gì được gửi đi đâu.</p>
+      </div>
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon purple" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="17" y1="8" x2="22" y2="13"/><line x1="22" y1="8" x2="17" y2="13"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Phía bạn không phải làm gì</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Không ứng dụng phải cài, không tài khoản phải tạo, không phí định kỳ. Thân chủ cài Surfacing; bạn chỉ cần mở thứ họ đưa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Export workflow ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Cách hoạt động</div>
+      <h2 class="h2">Từ đợt triệu chứng đến buổi hẹn trong 3 bước</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/><path d="M9 6h6"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">Bước 1</div>
+        <h3 class="h3" style="margin-bottom:12px;">Thân chủ ghi theo thời gian thực</h3>
+        <p style="color:var(--text2);font-size:15px;">Các đợt được ghi lại trong vài giây khi xảy ra, bằng các trường theo từng tình trạng. Mọi dữ liệu nằm lại trên thiết bị của họ, được mã hóa.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">Bước 2</div>
+        <h3 class="h3" style="margin-bottom:12px;">Thân chủ xuất tệp cho buổi hẹn</h3>
+        <p style="color:var(--text2);font-size:15px;">Trước buổi hẹn, họ xuất một tệp HTML có mật khẩu bảo vệ cho khoảng ngày họ chọn. Họ chia sẻ bằng cách nào họ muốn, còn mật khẩu đến trong một tin nhắn riêng.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">Bước 3</div>
+        <h3 class="h3" style="margin-bottom:12px;">Bạn xem lại trong mọi trình duyệt</h3>
+        <p style="color:var(--text2);font-size:15px;">Mở tệp trong bất kỳ trình duyệt nào trên máy làm việc theo định hướng HIPAA của bạn và nhập mật khẩu của báo cáo. Tệp được giải mã hoàn toàn trên máy bạn thành một lịch sử đầy đủ, lọc được và vẽ biểu đồ được. Không internet, không ứng dụng, không PHI (thông tin sức khỏe được bảo vệ) trên máy chủ bên ngoài.</p>
+      </div>
+    </div>
+    <div class="callout" style="margin-top:32px;" class="fade-up">
+      <h4>⚠️ Quan trọng: không bên thứ ba nào chạm vào dữ liệu</h4>
+      <p>Báo cáo đi thẳng từ thân chủ đến bạn, trực tiếp giữa hai bên, giống như bất kỳ tài liệu nào bệnh nhân đưa cho bạn trong buổi hẹn. Đó là PHI, và bạn xử lý nó theo các nghĩa vụ HIPAA mà bạn vốn đang thực hiện. Nhưng không máy chủ nào của Surfacing và không nhà cung cấp đám mây nào nhận được nó, nên không có thêm đối tác kinh doanh (business associate) và không có thêm bề mặt rò rỉ, và bạn quyết định có lưu giữ tệp hay không. Xem <a href="/hipaa.html">toàn bộ tài liệu tuân thủ của chúng tôi.</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ── The report: mockup + charts + live sample ────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Báo cáo</div>
+      <h2 class="h2">Đây là thứ bạn sẽ mở trong trình duyệt</h2>
+      <p class="lead">Tương tác, lọc được và hoàn toàn ngoại tuyến. Báo cáo được giải mã bằng mật khẩu của nó và hiện ra ngay, không internet, không ứng dụng, không tài khoản. Mức độ trung bình và mức độ cao nhất theo thời gian, lịch cả năm, cảm xúc và các cặp cảm xúc, yếu tố kích hoạt, kỹ năng và một biểu đồ cho từng câu hỏi của tình trạng đều sẵn sàng khi mở. Công cụ tạo biểu đồ chỉ cần nhấp chuột lo phần còn lại.</p>
+    </div>
+    <div class="iso-wrapper fade-up">
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div>
+          <div class="iso-dot" style="background:#ffbd2e"></div>
+          <div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">surfacing-report-dec2026.html &nbsp;·&nbsp; <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2.5" style="vertical-align:-1px"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Đã giải mã tại chỗ</div>
+        </div>
+        <div class="iso-rpt-header">
+          <div>
+            <div style="font-size:11px;font-weight:800;color:rgba(255,255,255,0.9);">Báo cáo lâm sàng Surfacing</div>
+            <div style="font-size:9px;color:rgba(255,255,255,0.3);margin-top:2px;">1/11 đến 15/12/2026 &nbsp;·&nbsp; GAD + PTSD &nbsp;·&nbsp; 42 ghi chép</div>
+          </div>
+          <div style="font-size:9px;color:#3B8EF0;font-weight:600;">Lọc ▾</div>
+        </div>
+        <div class="iso-filters">
+          <div class="iso-filter-chip active">Mọi tình trạng</div>
+          <div class="iso-filter-chip">GAD</div>
+          <div class="iso-filter-chip">PTSD</div>
+          <div class="iso-filter-chip">Chỉ kỹ năng</div>
+          <div class="iso-filter-chip" style="margin-left:auto;">1/11 đến 15/12 ▾</div>
+        </div>
+        <div class="iso-stats">
+          <div class="iso-stat"><div class="iso-stat-num">42</div><div class="iso-stat-label">Số đợt</div></div>
+          <div class="iso-stat"><div class="iso-stat-num" style="color:#f59e0b;">7.4</div><div class="iso-stat-label">Mức độ TB</div></div>
+          <div class="iso-stat"><div class="iso-stat-num" style="color:#4ade80;">7.2</div><div class="iso-stat-label">Điểm kỹ năng</div></div>
+          <div class="iso-stat"><div class="iso-stat-num">18</div><div class="iso-stat-label">Kỹ năng đã ghi</div></div>
+        </div>
+        <div class="iso-chart">
+          <div style="font-size:9px;color:rgba(255,255,255,0.3);font-weight:600;letter-spacing:.5px;">SỐ ĐỢT THEO TUẦN</div>
+          <div class="iso-chart-bars">
+            <div class="iso-bar" style="height:30%"></div><div class="iso-bar" style="height:65%"></div>
+            <div class="iso-bar" style="height:42%"></div><div class="iso-bar" style="height:88%"></div>
+            <div class="iso-bar" style="height:55%"></div><div class="iso-bar" style="height:72%"></div>
+            <div class="iso-bar" style="height:38%"></div><div class="iso-bar" style="height:95%"></div>
+            <div class="iso-bar" style="height:60%"></div><div class="iso-bar" style="height:78%"></div>
+            <div class="iso-bar" style="height:48%"></div><div class="iso-bar" style="height:85%"></div>
+            <div class="iso-bar" style="height:66%"></div><div class="iso-bar" style="height:52%"></div>
+          </div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#e05555"></div>
+          <div class="iso-entry-time">CN 8/11 · 5:12 chiều</div>
+          <div class="iso-entry-text">PTSD · Ký ức xâm nhập · Đường cao tốc · Đã dùng định thần</div>
+          <div class="iso-entry-score">8/10</div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#f59e0b"></div>
+          <div class="iso-entry-time">T2 9/11 · 2:30 chiều</div>
+          <div class="iso-entry-text">GAD · Công việc/tài chính · Phòng làm việc ở nhà · Thở theo nhịp</div>
+          <div class="iso-entry-score">5/10</div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#4ade80"></div>
+          <div class="iso-entry-time">T4 11/11 · 10:15 sáng</div>
+          <div class="iso-entry-text">GAD · Mức độ 3 · Hiệu quả kỹ năng 9/10 · Nhẹ nhõm hoàn toàn</div>
+          <div class="iso-entry-score">3/10</div>
+        </div>
+        <div class="iso-entry" style="opacity:0.45">
+          <div class="iso-entry-dot" style="background:rgba(255,255,255,0.2)"></div>
+          <div class="iso-entry-time">+ 39 mục nữa</div>
+          <div class="iso-entry-text" style="color:rgba(255,255,255,0.3);">Cuộn để xem toàn bộ dòng thời gian ghi chép ···</div>
+          <div class="iso-entry-score" style="color:rgba(255,255,255,0.2);">···</div>
+        </div>
+      </div>
+    </div>
+    <div class="iso-grid fade-up">
+
+      <!-- Panel: intensity over time -->
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div><div class="iso-dot" style="background:#ffbd2e"></div><div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">Mức độ theo thời gian</div>
+        </div>
+        <div class="iso-chart" style="border-bottom:none;padding:14px 16px 16px;">
+          <div class="iso-chart-title">MỨC ĐỘ TRIỆU CHỨNG · 12 TUẦN</div>
+          <svg viewBox="0 0 280 96" width="100%" style="margin-top:8px;display:block;height:auto;" role="img" aria-label="Biểu đồ đường về mức độ triệu chứng giảm dần trong mười hai tuần">
+            <defs><linearGradient id="isoLine" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#e05555"/><stop offset="0.55" stop-color="#f59e0b"/><stop offset="1" stop-color="#facc15"/>
+            </linearGradient></defs>
+            <line x1="0" y1="22" x2="280" y2="22" stroke="rgba(255,255,255,0.05)"/>
+            <line x1="0" y1="59" x2="280" y2="59" stroke="rgba(255,255,255,0.05)"/>
+            <polyline fill="none" stroke="url(#isoLine)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+              points="6,20 30,12 54,28 78,18 102,40 126,33 150,52 174,45 198,66 222,57 246,76 270,70"/>
+            <g fill="#0C1F3A" stroke="#facc15" stroke-width="2">
+              <circle cx="6" cy="20" r="2.6"/><circle cx="30" cy="12" r="2.6"/><circle cx="54" cy="28" r="2.6"/><circle cx="78" cy="18" r="2.6"/>
+              <circle cx="102" cy="40" r="2.6"/><circle cx="126" cy="33" r="2.6"/><circle cx="150" cy="52" r="2.6"/><circle cx="174" cy="45" r="2.6"/>
+              <circle cx="198" cy="66" r="2.6"/><circle cx="222" cy="57" r="2.6"/><circle cx="246" cy="76" r="2.6"/><circle cx="270" cy="70" r="2.6"/>
+            </g>
+          </svg>
+          <div style="display:flex;justify-content:space-between;font-size:7px;color:rgba(255,255,255,0.25);margin-top:5px;"><span>Tuần 1</span><span>Tuần 6</span><span>Tuần 12</span></div>
+        </div>
+      </div>
+
+      <!-- Panel: skill effectiveness -->
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div><div class="iso-dot" style="background:#ffbd2e"></div><div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">Hiệu quả của kỹ năng</div>
+        </div>
+        <div class="iso-chart" style="border-bottom:none;padding:14px 0 16px;">
+          <div class="iso-chart-title" style="padding:0 16px 6px;">HIỆU QUẢ KỸ NĂNG · TB /10</div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Thở hộp</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:70%;background:linear-gradient(90deg,#1A5CC0,#4ade80)"></div></div><div class="iso-hbar-val">7.0</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Định thần</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:68%;background:linear-gradient(90deg,#1A5CC0,#4ade80)"></div></div><div class="iso-hbar-val">6.8</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Nước lạnh</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:57%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">5.7</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">5-4-3-2-1</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:50%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">5.0</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Quét cơ thể</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:48%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">4.8</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Định hướng</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:47%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">4.7</div></div>
+        </div>
+      </div>
+
+    </div>
+    <p style="text-align:center;font-size:13px;color:var(--text3);margin-top:44px;">
+      <em>Hình dựng minh họa. Báo cáo thật hiển thị mọi thứ từ các ghi chép thực tế của thân chủ.</em>
+    </p>
+    <div class="fade-up" style="text-align:center;margin-top:36px;">
+      <a href="/vi/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Mở báo cáo mẫu trực tiếp →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:14px;">Mở trong thẻ mới &middot; dữ liệu minh họa, không phải người thật</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Clinical value prop ────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;">
+      <div class="fade-up">
+        <div class="label" style="margin-bottom:14px;">Khoảng trống lâm sàng</div>
+        <h2 class="h2" style="margin-bottom:20px;">Thân chủ của bạn đang đoán. Bạn đang làm việc với một bản phác thảo.</h2>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:24px;">
+          Tự thuật hồi cứu là nền tảng của điều trị ngoại trú. Nhưng ký ức được dựng lại, sang chấn làm co rút dòng thời gian, và các trạng thái cảm xúc mạnh lấn át hồi tưởng. Bạn quyết định điều trị trên dữ liệu không đầy đủ.
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          Surfacing thay đổi đầu vào. Thân chủ ghi theo thời gian thực (mức độ, yếu tố kích hoạt, vị trí, kỹ năng, kết quả), nên mỗi ghi chép thực chất là một phân tích chuỗi thu nhỏ: tiền tố, phản ứng, kỹ năng, kết quả. Buổi hẹn bắt đầu với một bản ghi có cấu trúc về điều đã thật sự xảy ra.
+        </p>
+        <div class="callout">
+          <h4>Dữ liệu chuẩn EMA mà không cần bộ máy nghiên cứu</h4>
+          <p>Đánh giá tức thời trong bối cảnh tự nhiên (Ecological Momentary Assessment) là tiêu chuẩn vàng cho dữ liệu sức khỏe tâm thần. Surfacing đưa nó vào một ứng dụng phổ thông: không IRB, không chi phí nghiên cứu, không rào cản kỹ thuật.</p>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-2">
+        <div class="card">
+          <div class="label" style="margin-bottom:16px;">Những gì đến tay bạn khi xem xét lâm sàng</div>
+          <div class="ep-entries" style="display:flex;flex-direction:column;gap:12px;">
+
+            <!-- Entry 1: PTSD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">T2 · 11:34 sáng · Mức độ 8/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">Đợt PTSD - Lái xe đi làm, đường cao tốc (một mình)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Loại hồi tưởng: Ký ức xâm nhập · Yếu tố kích hoạt đã biết: Có · Cảm xúc: Sợ hãi, Hổ thẹn, Cảnh giác quá mức</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Triệu chứng thể chất: Tim đập nhanh, đổ mồ hôi, phân ly · Thời lượng: ~25 phút</div>
+              <div style="font-size:13px;color:var(--teal);">Kỹ năng: Định thần (5-4-3-2-1) · Hiệu quả: 6/10 · Rời khỏi tình huống: Có</div>
+            </div>
+
+            <!-- Entry 2: GAD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">T4 · 7:12 tối · Mức độ 5/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">Đợt GAD - Phòng làm việc ở nhà (có người khác ở gần)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Chủ đề lo lắng: Hiệu suất công việc, Tài chính · Né tránh: Không · Thể chất: Căng cứng, bồn chồn</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Bối cảnh xã hội: Với người khác · Thời lượng: ~40 phút · Cảm xúc: Nỗi sợ âm ỉ, Bất lực</div>
+              <div style="font-size:13px;color:var(--teal);">Kỹ năng: Thở theo nhịp · Hiệu quả: 9/10 · Nhẹ nhõm: Hoàn toàn</div>
+            </div>
+
+            <!-- Entry 3: MDD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">T6 · 3:48 sáng · Mức độ 9/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">Đợt MDD - Phòng ngủ (một mình, thức từ 1 giờ sáng)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Năng lượng: 2/10 · Ngủ: 3 giờ · Đã tự chăm sóc: Không · Thu mình: Có</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Cảm xúc: Vô vọng, Trống rỗng, Hổ thẹn · Thể chất: Mệt mỏi, cơ thể nặng nề</div>
+              <div style="font-size:13px;color:#f59e0b;">Không thử kỹ năng nào · Số ngày tệ liên tiếp: 4</div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Low-friction capture ───────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;">
+
+      <div class="fade-up">
+        <div class="label" style="margin-bottom:14px;">Thiết kế cho những khoảnh khắc khó khăn nhất</div>
+        <h2 class="h2" style="margin-bottom:20px;">Surfacing cho thân chủ một công cụ ghi nhận dựa trên hiểu biết lâm sàng, hoạt động được - cả khi họ không thể.</h2>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:20px;">
+          Hầu hết công cụ nhật ký bỏ rơi những thân chủ cần nhiều hỗ trợ nhất trước tiên. Màn hình đăng nhập và ô chữ trống là rào cản giữa cơn hoảng sợ hay lúc khép kín. Tiền đề của Surfacing: một đợt phải ghi lại được trong chưa đến 30 giây, với gánh nặng nhận thức gần như bằng không.
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          Một thân chủ có ADHD quên vì chức năng điều hành sụp đổ khi quá tải, không phải vì họ không quan tâm. Một chuỗi chạm có cấu trúc tốn ít sức hơn một tin nhắn và ghi được nhiều hơn bất kỳ nhật ký mở nào.
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          Trả lời điều gì đã kích hoạt, mức độ mạnh đến đâu và họ đã tìm đến kỹ năng nào là một hành động tự theo dõi nhỏ, có cấu trúc, ngay trong khoảnh khắc đó, và ghi chép để lại là thứ bạn xem trong buổi hẹn.
+        </p>
+        <div class="callout teal">
+          <h4>Dữ liệu bạn không có được chính là dữ liệu từ những lúc tồi tệ nhất</h4>
+          <p>Nhật ký thông thường ghi lại những đợt mà thân chủ nhớ để viết sau. Surfacing ghi lại các đợt khi họ vẫn còn ở trong đó - chính là chi tiết thường bị mất trước buổi tiếp theo.</p>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Chưa đến 30 giây để ghi một đợt</h4>
+              <p>Chạm, thanh trượt và chọn nhanh theo từng tình trạng. Làm ra để ghi nhanh trong trạng thái cảm xúc mạnh.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Nhẹ nhàng cho thân chủ có ADHD, ASD và khó khăn về chức năng điều hành</h4>
+              <p>Không trang trắng, không “bắt đầu từ đâu?”. Mỗi trường là một câu hỏi cụ thể, trả lời được, bỏ qua gánh nặng điều hành của nhật ký mở.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><line x1="2" y1="2" x2="22" y2="22"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Hoàn toàn ngoại tuyến - ghi ở bất cứ đâu, ngay lập tức</h4>
+              <p>Không WiFi, không sóng, không tài khoản. Các đợt xảy ra trong xe hay ở bãi đỗ lúc 11 giờ đêm, và Surfacing có mặt cho tất cả.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Một lần chạm sinh trắc học giữa khổ tâm và dữ liệu</h4>
+              <p>Face ID hoặc vân tay mở ứng dụng ngay. Không có bước đăng nhập giữa khổ tâm và việc ghi, nên khoảnh khắc được ghi lại khi vẫn còn thật.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Báo cáo có cấu trúc, không tốn sức - không phải viết tay</h4>
+              <p>Mỗi đợt tự động trở thành một phần của báo cáo được định dạng và lọc được. Thân chủ không phải kể lại, bạn không phải tóm tắt.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Condition scenarios ─────────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Tình huống sử dụng lâm sàng</div>
+      <h2 class="h2">Ghi chép theo từng tình trạng, có sẵn</h2>
+      <p class="lead">Surfacing có sẵn các bộ trường dựa trên bằng chứng cho hơn 40 tình trạng. Mỗi bộ thích ứng với điều có ý nghĩa chẩn đoán - không chỉ theo dõi “tâm trạng” chung chung.</p>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px;justify-content:center;" class="fade-up">
+      <button class="filter-pill active" data-filter="all">Mọi tình trạng</button>
+      <button class="filter-pill" data-filter="anxiety">Lo âu &amp; sang chấn</button>
+      <button class="filter-pill" data-filter="mood">Rối loạn khí sắc</button>
+      <button class="filter-pill" data-filter="neuro">Phát triển thần kinh</button>
+      <button class="filter-pill" data-filter="ocd">Nhóm OCD</button>
+      <button class="filter-pill" data-filter="other">Khác</button>
+    </div>
+    <div class="grid-3 fade-up" style="gap:16px;" id="condition-grid">
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">PTSD</div>
+        <h4>Rối loạn căng thẳng sau sang chấn</h4>
+        <p>Ghi yếu tố kích hoạt đã biết (có/không), loại hồi tưởng và các yếu tố bối cảnh. Giúp theo dõi việc các đợt dồn lại quanh những yếu tố kích hoạt hoặc thời điểm cụ thể.</p>
+        <div style="margin-top:12px;"><span class="field-tag">known_trigger</span><span class="field-tag">flashback_type</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">GAD</div>
+        <h4>Rối loạn lo âu lan tỏa</h4>
+        <p>Ghi chủ đề lo lắng với danh mục tùy chỉnh được, hành vi né tránh và kết quả của kỹ năng. Cho thấy các quy luật nội dung trong suy nghĩ lo âu.</p>
+        <div style="margin-top:12px;"><span class="field-tag">worry_topic</span><span class="field-tag">did_avoid</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Lo âu xã hội</div>
+        <h4>Rối loạn lo âu xã hội</h4>
+        <p>Phân biệt lo trước với phản ứng tại chỗ, ghi loại tình huống và thân chủ có tránh hoàn toàn hay không - rất quan trọng cho việc xây thang phơi nhiễm.</p>
+        <div style="margin-top:12px;"><span class="field-tag">anticipatory_reactive</span><span class="field-tag">situation_type</span><span class="field-tag">avoided_entirely</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Ám ảnh sợ đặc hiệu</div>
+        <h4>Ám ảnh sợ đặc hiệu</h4>
+        <p>Ghi loại ám ảnh sợ, việc phơi nhiễm có diễn ra không và hành vi né tránh. Hỗ trợ theo dõi việc thực hiện bài tập phơi nhiễm giữa các buổi.</p>
+        <div style="margin-top:12px;"><span class="field-tag">phobia_type</span><span class="field-tag">exposure_occurred</span><span class="field-tag">avoided</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Rối loạn hoảng sợ</div>
+        <h4>Rối loạn hoảng sợ</h4>
+        <p>Ghi thời lượng của cơn, thân chủ có rời khỏi tình huống không và loại bối cảnh. Hỗ trợ theo dõi cả phơi nhiễm nội cảm và phơi nhiễm tình huống.</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_duration</span><span class="field-tag">left_situation</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Ám ảnh sợ khoảng trống</div>
+        <h4>Ám ảnh sợ khoảng trống</h4>
+        <p>Theo dõi các tình huống gây sợ cụ thể (phương tiện đi lại, đám đông, không gian mở), sự né tránh và việc dùng hành vi an toàn - thiết yếu cho kế hoạch phơi nhiễm tăng dần.</p>
+        <div style="margin-top:12px;"><span class="field-tag">situation_type</span><span class="field-tag">avoided_entirely</span><span class="field-tag">safety_behavior</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">MDD</div>
+        <h4>Rối loạn trầm cảm nặng</h4>
+        <p>Theo dõi mức năng lượng (thang đảo: cao = xanh), số giờ ngủ, việc tự chăm sóc và sự cô lập xã hội - các dấu hiệu hành vi của giai đoạn trầm cảm.</p>
+        <div style="margin-top:12px;"><span class="field-tag">energy_level</span><span class="field-tag">sleep_hours</span><span class="field-tag">self_care</span><span class="field-tag">isolated</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">Rối loạn lưỡng cực</div>
+        <h4>Lưỡng cực I &amp; II</h4>
+        <p>Ghi trạng thái khí sắc trên toàn phổ (trầm cảm → hưng cảm), mức năng lượng, suy nghĩ dồn dập và hành vi bốc đồng - rất quan trọng cho việc theo dõi giai đoạn.</p>
+        <div style="margin-top:12px;"><span class="field-tag">mood_state</span><span class="field-tag">energy_level</span><span class="field-tag">racing_thoughts</span><span class="field-tag">impulsive_behavior</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">BPD</div>
+        <h4>Nhân cách ranh giới</h4>
+        <p>Ghi loại yếu tố kích hoạt (dấu hiệu bị bỏ rơi, bị từ chối, bị phủ nhận), thân chủ có hành động theo cảm xúc không và mức độ hối hận - lý tưởng cho phân tích chuỗi của DBT.</p>
+        <div style="margin-top:12px;"><span class="field-tag">trigger_type</span><span class="field-tag">acted_on_emotion</span><span class="field-tag">action_taken</span><span class="field-tag">regret_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">PMDD</div>
+        <h4>Rối loạn khí sắc tiền kinh nguyệt</h4>
+        <p>Ghi giai đoạn chu kỳ, loại triệu chứng (cáu gắt, trầm cảm, lo âu, mệt mỏi) và ảnh hưởng đến sinh hoạt. Cho thấy quy luật ở pha hoàng thể qua nhiều tháng.</p>
+        <div style="margin-top:12px;"><span class="field-tag">cycle_phase</span><span class="field-tag">symptom_type</span><span class="field-tag">functioning_impact</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">ADHD</div>
+        <h4>ADHD</h4>
+        <p>Ghi loại cơn (tập trung cao độ, khép kín, RSD, bốc đồng) và việc dùng thuốc. Hỗ trợ nhận ra quy luật giữa ngày có thuốc và ngày không thuốc.</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_type</span><span class="field-tag">medication_taken</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">Phổ tự kỷ</div>
+        <h4>Rối loạn phổ tự kỷ</h4>
+        <p>Ghi loại cơn (quá tải cảm xúc hay khép kín), yếu tố kích hoạt giác quan và thời gian hồi phục ước tính - hữu ích để hiểu sức chịu đựng và nhu cầu điều chỉnh.</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_type</span><span class="field-tag">sensory_trigger</span><span class="field-tag">recovery_time</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">RSD</div>
+        <h4>Phiền muộn do nhạy cảm với sự từ chối</h4>
+        <p>Theo dõi nguồn kích hoạt theo cảm nhận, thời lượng của cơn và thân chủ có hành động theo cảm xúc không - hỗ trợ nhận ra RSD như một điều khác với phản ứng của BPD.</p>
+        <div style="margin-top:12px;"><span class="field-tag">trigger_source</span><span class="field-tag">episode_duration</span><span class="field-tag">acted_on_it</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">Chứng nhổ tóc</div>
+        <h4>Chứng nhổ tóc</h4>
+        <p>Ghi thân chủ có làm theo thôi thúc không, thời lượng, vị trí trên cơ thể và mức độ nhận biết (tự động hay có chủ ý). Hỗ trợ theo dõi tiến trình HRT/ACT.</p>
+        <div style="margin-top:12px;"><span class="field-tag">acted_on_urge</span><span class="field-tag">duration</span><span class="field-tag">awareness_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">Cào gãi da</div>
+        <h4>Rối loạn cào gãi da</h4>
+        <p>Ghi thôi thúc, thời lượng, vị trí trên cơ thể, mức độ nhận biết và yếu tố kích hoạt (gương, căng thẳng, buồn chán) - cho phép phân tích quy luật hành vi cho ERP và HRT.</p>
+        <div style="margin-top:12px;"><span class="field-tag">acted_on_urge</span><span class="field-tag">trigger</span><span class="field-tag">awareness_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">BDD</div>
+        <h4>Rối loạn mặc cảm ngoại hình</h4>
+        <p>Theo dõi loại hành vi soi xét (gương, ảnh, so sánh), hành vi né tránh và thời gian dành cho nỗi lo về ngoại hình - các mục tiêu cốt lõi của ERP.</p>
+        <div style="margin-top:12px;"><span class="field-tag">checking_behavior</span><span class="field-tag">avoidance_behavior</span><span class="field-tag">appearance_time</span></div>
+      </div>
+
+      <div class="condition-card" data-category="other">
+        <div class="badge" style="margin-bottom:12px;background:rgba(224,85,85,0.1);color:var(--danger);border:1px solid rgba(224,85,85,0.25);">Đau mãn tính</div>
+        <h4>Đau mãn tính</h4>
+        <p>Ghi số giờ đau đáng kể và ảnh hưởng chức năng lên sinh hoạt hằng ngày. Hỗ trợ kết hợp tâm lý học về đau và đồng quản lý y khoa.</p>
+        <div style="margin-top:12px;"><span class="field-tag">duration</span><span class="field-tag">affected_function</span></div>
+      </div>
+
+      <div class="condition-card" data-category="other">
+        <div class="badge badge-teal" style="margin-bottom:12px;">+ Tùy chỉnh</div>
+        <h4>Tự tạo tình trạng tùy chỉnh</h4>
+        <p>Không thấy tình trạng cần tìm? Hãy tự tạo với các loại trường tùy chỉnh: thang điểm, bánh xe số, chọn một, chọn nhiều và văn bản tự do. Lý tưởng cho những biểu hiện ít gặp.</p>
+        <div style="margin-top:12px;"><span class="field-tag">mọi loại trường</span><span class="field-tag">do chuyên gia thiết kế</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Patient Safety & Data Integrity ───────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">An toàn bệnh nhân &amp; toàn vẹn dữ liệu</div>
+      <h2 class="h2">Triệu chứng được chuyển đến an toàn trong môi trường theo định hướng HIPAA của bạn</h2>
+      <p class="lead">Dữ liệu nằm lại trên thiết bị của thân chủ cho đến khi họ chia sẻ. Khi đó, nó đến dưới dạng tệp có mật khẩu bảo vệ, mã hóa AES-256, mở được trong các công cụ an toàn bạn đang có. Không bên thứ ba nào chạm vào. Không máy chủ nào của Surfacing nhận được.</p>
+    </div>
+
+    <div class="grid-3 fade-up" style="gap:24px;margin-bottom:40px;">
+      <div class="card" style="padding:28px;">
+        <div class="card-icon" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3B8EF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Mã hóa ở mọi bước</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Dữ liệu được mã hóa AES-256 trên thiết bị của thân chủ, được mã hóa trong tệp xuất và chỉ được giải mã tại chỗ trên máy bạn khi bạn nhập mật khẩu của báo cáo. Nó không bao giờ đi qua máy chủ.</p>
+      </div>
+      <div class="card" style="padding:28px;">
+        <div class="card-icon teal" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Hoạt động trong quy trình HIPAA sẵn có của bạn</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Mở báo cáo trong bất kỳ trình duyệt nào trên máy làm việc theo định hướng HIPAA sẵn có. Nó hòa vào hệ thống hiện tại của bạn - không phần mềm mới, không thêm bề mặt tuân thủ, không phải xin ngoại lệ.</p>
+      </div>
+      <div class="card" style="padding:28px;">
+        <div class="card-icon purple" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Chuyên gia xem, không phải chuyên gia lưu trữ</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Bạn nhận tệp trực tiếp từ thân chủ, giống như bất kỳ tài liệu nào họ mang đến buổi hẹn. Đó là PHI mà bạn xử lý theo các nghĩa vụ HIPAA hiện có, nhưng nó không đi vào hệ thống mới nào: nếu bạn không lưu sau khi xem, nó không được thêm vào hồ sơ của bạn. Luôn hỏi ý kiến cán bộ phụ trách quyền riêng tư về nghĩa vụ lưu giữ tại nơi bạn hành nghề.</p>
+      </div>
+    </div>
+
+    <div class="fade-up" style="max-width:820px;margin:0 auto;background:rgba(245,158,11,0.08);border:1.5px solid rgba(245,158,11,0.35);border-radius:var(--radius);padding:24px 28px;">
+      <p style="color:#f59e0b;font-size:13px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;margin:0 0 12px;">⚠️ Cách dùng có trách nhiệm</p>
+      <ul style="color:var(--text2);font-size:14px;line-height:1.8;margin:0;padding-left:20px;">
+        <li><strong style="color:var(--text);">Nó bổ sung cho các công cụ đã được chuẩn hóa,</strong> không thay thế chúng. Surfacing thêm dữ liệu tức thời, trong bối cảnh tự nhiên, bên cạnh PHQ-9, GAD-7, PCL-5 và nhận định lâm sàng của bạn. Đây không phải là thang đánh giá có chuẩn so sánh.</li>
+        <li><strong style="color:var(--text);">Nó dùng để xem lại trong buổi hẹn, không phải để giám sát theo thời gian thực hay ứng phó khủng hoảng.</strong> Bạn thấy dữ liệu khi thân chủ mang đến. Thân chủ đang khủng hoảng nên liên hệ 988 (Hoa Kỳ) hoặc dịch vụ khẩn cấp, không phải viết ghi chép.</li>
+        <li><strong style="color:var(--text);">Đây là tự thuật.</strong> Dữ liệu ghi lại phản ánh cảm nhận của bệnh nhân. Quyết định lâm sàng không bao giờ nên chỉ dựa vào dữ liệu ứng dụng. Surfacing không phải là thiết bị y tế và không đưa ra tuyên bố nào về chẩn đoán hay điều trị.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ────────────────────────────────────────────────────────────────── -->
+<section id="contact" style="background:var(--surface);border-top:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Hợp tác với chúng tôi</div>
+      <h2 class="h2">Đưa Surfacing vào hoạt động hành nghề của bạn</h2>
+      <p class="lead">Chúng tôi làm việc với chuyên gia hành nghề tư, phòng khám nhóm và chương trình ngoại trú. Hãy liên hệ để trao đổi về cách bố trí của bạn.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Bạn thích dùng email hơn? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+    </div>
+    <div style="max-width:600px;margin:0 auto;" class="fade-up">
+      <div id="form-success" class="form-success">✓ Đã nhận được tin nhắn! Chúng tôi sẽ liên lạc trong vòng 48 giờ.</div>
+      <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+        <div class="form-row">
+          <div class="form-group"><label>Tên</label><input type="text" name="first_name" placeholder="BS. Linh" required></div>
+          <div class="form-group"><label>Họ</label><input type="text" name="last_name" placeholder="Nguyễn" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Email</label><input type="email" name="email" placeholder="linh@example.com" required></div>
+          <div class="form-group"><label>Phòng khám / Tổ chức</label><input type="text" name="organization" placeholder="Phòng trị liệu Nguyễn"></div>
+        </div>
+        <div class="form-group">
+          <label>Lĩnh vực lâm sàng chính</label>
+          <select name="specialty">
+            <option value="">Chọn chuyên khoa</option>
+            <option>Sang chấn &amp; PTSD</option><option>Rối loạn lo âu</option>
+            <option>Rối loạn khí sắc</option><option>Chương trình DBT</option>
+            <option>Rối loạn ăn uống</option><option>Sử dụng chất</option>
+            <option>Phát triển thần kinh</option><option>Ngoại trú tổng quát</option>
+            <option>Khác</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Chúng tôi có thể giúp gì?</label><textarea name="message" placeholder="Cho chúng tôi biết về phòng khám của bạn và bạn muốn dùng Surfacing thế nào…" required></textarea></div>
+        <input type="hidden" name="role" value="clinician">
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Gửi cho nhóm lâm sàng</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/vi/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a><p>Ứng dụng riêng tư, ưu tiên ngoại tuyến, để theo dõi triệu chứng và các đợt sức khỏe tâm thần. Mọi dữ liệu đều nằm lại trên thiết bị.</p><div class="footer-social" aria-label="Surfacing trên mạng xã hội"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing trên Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing trên X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing trên Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div></div>
+      <div class="footer-col"><h5>Ứng dụng</h5><ul><li><a href="/vi/patients.html">Cho bệnh nhân</a></li><li><a href="/vi/clinicians.html">Cho chuyên gia</a></li><li><a href="/vi/research.html">Cho nghiên cứu</a></li>
+          <li><a href="/feelings.html">Cảm xúc</a></li>
+          <li><a href="/vi/mcp.html">Cho trợ lý AI</a></li></ul></div>
+      <div class="footer-col"><h5>Tuân thủ</h5><ul><li><a href="/hipaa.html">Tổng quan HIPAA</a></li><li><a href="/hipaa.html#architecture">Kiến trúc</a></li><li><a href="/hipaa.html#faq">Hỏi đáp</a></li></ul></div>
+      <div class="footer-col"><h5>Liên hệ</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/vi/#contact">Câu hỏi chung</a></li><li><a href="/vi/clinicians.html#contact">Đối tác lâm sàng</a></li><li><a href="/vi/research.html#contact">Cộng tác nghiên cứu</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Hiện có trên</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Tải xuống trên</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Tải trên</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Surfacing. Bảo lưu mọi quyền.</span><span>Riêng tư ngay từ thiết kế · Không thu thập dữ liệu · Không bao giờ.</span></div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

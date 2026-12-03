@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ingyenes tünetkövetés az ülések között - Surfacing</title>
+<meta name="description" content="Ülések közötti önmegfigyelő eszköz klienseknek: strukturált bejegyzés a pillanatban, és titkosított jelentés, amelyet Ön el tud olvasni. HIPAA-irányelvekhez igazított, ingyenes.">
+<link rel="canonical" href="https://surfacingapp.com/hu/clinicians.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/clinicians.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/clinicians.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/clinicians.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/clinicians.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/clinicians.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/clinicians.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/clinicians.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/clinicians.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/clinicians.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/clinicians.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/clinicians.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/clinicians.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/clinicians.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/clinicians.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/clinicians.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/clinicians.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/clinicians.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/clinicians.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/clinicians.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/clinicians.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/clinicians.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/clinicians.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/clinicians.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/clinicians.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/clinicians.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/clinicians.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/clinicians.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/clinicians.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/clinicians.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/clinicians.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/hu/clinicians.html">
+<meta property="og:title" content="Ingyenes, HIPAA-irányelvekhez igazított betegkövetés terapeutáknak - Surfacing">
+<meta property="og:description" content="Ajánlja a Surfacinget klienseinek. Ingyenes, HIPAA-irányelvekhez igazított, szerver nélkül. Tekintse át a titkosított DBT/CBT/ACT készségadatokat és klinikai jelentéseket az ülések között.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HIPAA-irányelvekhez igazított betegkövetés terapeutáknak - Surfacing">
+<meta name="twitter:description" content="Ingyenes. HIPAA-irányelvekhez igazított. Nem kell sem szerver, sem fiók. Az ülések közötti követőeszköz, amelyet a kliensei tényleg használni fognak.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.filter-pill {
+  padding: 7px 18px; border-radius: 100px; font-size: 13px; font-weight: 600;
+  background: var(--surface2); border: 1.5px solid var(--border); color: var(--text2);
+  cursor: pointer; transition: all 0.18s;
+}
+.filter-pill.active, .filter-pill:hover {
+  background: var(--teal-dim); border-color: var(--teal); color: var(--teal);
+}
+.condition-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 24px; transition: all 0.18s;
+}
+.condition-card:hover { border-color: rgba(78,205,196,0.3); transform: translateY(-2px); }
+.condition-card h4 { font-weight: 700; margin-bottom: 8px; }
+.condition-card p { color: var(--text2); font-size: 14px; line-height: 1.6; }
+.field-tag {
+  display: inline-block; padding: 3px 10px; border-radius: 100px; font-size: 11px;
+  font-weight: 600; background: var(--surface3); color: var(--text3); margin: 2px;
+}
+.free-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 18px; border-radius: 100px; font-size: 14px; font-weight: 600;
+  background: rgba(78,205,196,0.1); border: 1.5px solid rgba(78,205,196,0.3); color: var(--teal);
+}
+.free-badge .check { font-style: normal; }
+.iso-wrapper { perspective:1400px; display:flex; justify-content:center; padding:48px 24px 64px; overflow:hidden; }
+.iso-frame { width:min(700px,100%); background:#091929; border-radius:10px; border:1px solid rgba(255,255,255,0.1); transform:rotateX(18deg) rotateY(-16deg); transform-style:preserve-3d; box-shadow:-52px 52px 110px rgba(0,0,0,0.75),0 0 0 1px rgba(255,255,255,0.04),inset 0 1px 0 rgba(255,255,255,0.07); }
+.iso-chrome { background:#0C1F3A; padding:8px 14px; display:flex; align-items:center; gap:6px; border-bottom:1px solid rgba(255,255,255,0.06); }
+.iso-dot { width:9px; height:9px; border-radius:50%; }
+.iso-url-bar { flex:1; background:rgba(255,255,255,0.05); border-radius:4px; height:20px; margin:0 8px; display:flex; align-items:center; padding:0 10px; font-size:10px; color:rgba(255,255,255,0.3); font-family:monospace; }
+.iso-rpt-header { padding:10px 16px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,0.06); }
+.iso-filters { padding:8px 16px; display:flex; gap:6px; flex-wrap:wrap; background:rgba(255,255,255,0.02); border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-filter-chip { padding:3px 10px; border-radius:100px; font-size:9px; font-weight:600; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); color:rgba(255,255,255,0.4); }
+.iso-filter-chip.active { background:rgba(59,142,240,0.2); border-color:rgba(59,142,240,0.5); color:#7AAED5; }
+.iso-stats { display:flex; border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-stat { flex:1; padding:10px; text-align:center; border-right:1px solid rgba(255,255,255,0.05); }
+.iso-stat:last-child { border-right:none; }
+.iso-stat-num { font-size:18px; font-weight:900; color:#3B8EF0; line-height:1; }
+.iso-stat-label { font-size:8px; color:rgba(255,255,255,0.3); margin-top:3px; letter-spacing:.5px; text-transform:uppercase; }
+.iso-chart { padding:10px 16px; border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-chart-bars { display:flex; align-items:flex-end; gap:3px; height:56px; margin-top:6px; }
+.iso-bar { flex:1; border-radius:2px 2px 0 0; background:linear-gradient(to top,#1A5CC0,#3B8EF0); min-height:4px; }
+.iso-entry { display:flex; align-items:center; gap:8px; padding:8px 16px; border-bottom:1px solid rgba(255,255,255,0.04); font-size:10px; }
+.iso-entry-dot { width:6px; height:6px; border-radius:50%; flex-shrink:0; }
+.iso-entry-time { color:rgba(255,255,255,0.3); width:80px; flex-shrink:0; }
+.iso-entry-text { flex:1; color:rgba(255,255,255,0.7); }
+.iso-entry-score { font-weight:700; color:#3B8EF0; }
+/* extra iso graph panels (same isometric format) */
+.iso-grid { display:grid; grid-template-columns:1fr 1fr; gap:56px; perspective:1700px; max-width:1040px; margin:0 auto; }
+.iso-grid .iso-frame { width:100%; transform:rotateX(15deg) rotateY(-13deg); }
+.iso-chart-title { font-size:9px; color:rgba(255,255,255,0.35); font-weight:700; letter-spacing:.6px; }
+.iso-hbar { display:flex; align-items:center; gap:8px; padding:6px 16px; font-size:10px; }
+.iso-hbar-label { width:78px; flex-shrink:0; color:rgba(255,255,255,0.6); }
+.iso-hbar-track { flex:1; height:9px; background:rgba(255,255,255,0.06); border-radius:100px; overflow:hidden; }
+.iso-hbar-fill { height:100%; border-radius:100px; }
+.iso-hbar-val { width:22px; flex-shrink:0; text-align:right; font-weight:700; color:rgba(255,255,255,0.85); }
+@media (max-width:820px){ .iso-grid{ grid-template-columns:1fr; gap:72px; } .iso-grid .iso-frame{ width:min(440px,100%); margin:0 auto; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Surfacing - Free HIPAA-Aligned Patient Symptom Tracking for Therapists",
+  "description": "Recommend Surfacing to clients as a free, HIPAA-aligned between-session tracker. DBT, CBT & ACT skill data and clinical reports.",
+  "url": "https://surfacingapp.com/clinicians.html",
+  "audience": { "@type": "MedicalAudience", "audienceType": "Clinician" }
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/hu/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/hu/patients.html">Betegek</a></li>
+      <li><a href="/hu/clinicians.html" class="active">Szakemberek</a></li>
+      <li><a href="/hu/research.html">Kutatás</a></li>
+      <li><a href="/hu/reporting.html">Jelentések</a></li>
+      <li><a href="/hu/ai-analytics.html">AI-elemzés</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Érzések</a></li>
+      <li><a href="/hu/download.html">Letöltés</a></li>
+      <li><a href="#contact" class="nav-cta">Kapcsolat</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">A fejlesztő támogatása</span><span class="ns-short">Támogatás</span></button>
+    <button class="hamburger" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/hu/">Kezdőlap</a><a href="/hu/patients.html">Betegek</a><a href="/hu/clinicians.html">Szakemberek</a> <a href="/hu/research.html">Kutatás</a><a href="/hu/reporting.html">Jelentések</a><a href="/hu/ai-analytics.html">AI-elemzés</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Érzések</a><a href="/hu/download.html">Letöltés</a><a href="#contact">Kapcsolat</a>
+</div>
+
+<!-- ── Hero ──────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:5px"><path d="M4 3v6a5 5 0 0 0 10 0V3"/><path d="M9 18a4 4 0 0 0 8 0v-1"/><circle cx="19" cy="14" r="2"/></svg>Szakembereknek &amp; terapeutáknak</span>
+    <h1 class="h1">Ülések közötti adatok, <br>amelyek tényleg számítanak.</h1>
+    <p class="lead" style="margin-top:16px;">A kliensek abban a pillanatban rögzítik az epizódot, amikor megtörténik, egy rövid, strukturált bejegyzéssel. Ez ugyanaz az önmegfigyelés, amelyet a naplókártya kér, és egy kis szünetet is ad a kiváltó ok és a reakció között. Az ülésre már mindketten tudják, milyen volt a hét.</p>
+    <div style="margin-top:28px;display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center;">
+      <span class="free-badge"><span class="check">✓</span> Teljesen ingyenes</span> <span class="free-badge"><span class="check">✓</span> HIPAA-irányelvekhez igazított kialakítás</span> <span class="free-badge"><span class="check">✓</span> Önnek nem kell sem fiók, sem alkalmazás</span>
+    </div>
+    <div style="margin-top:30px;">
+      <a href="/hu/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Élő mintajelentés megnyitása →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:12px;">Új lapon nyílik meg &middot; szemléltető adatok, nem valódi személy</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── No app required (self-contained) ──────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Nincs telepítés &middot; Nincs fiók</div>
+      <h2 class="h2">Önnek nincs szüksége az alkalmazásra. Az adatok eljutnak Önhöz.</h2>
+      <p class="lead">A követést a kliens végzi. Önhöz egyetlen önálló fájl érkezik: egy titkosított HTML jelentés, amely bármelyik, már használt böngészőben megnyílik, és soha nem csatlakozik az internethez. Nincs mit telepíteni, nincs bejelentkezés, nincs portál, nem kell új rendszert megtanulni.</p>
+    </div>
+    <div class="grid-3 fade-up" style="gap:24px;">
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon teal" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20"/><circle cx="5" cy="6.5" r="0.5" fill="#4ECDC4"/><circle cx="7.5" cy="6.5" r="0.5" fill="#4ECDC4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Bármelyik böngészőben megnyílik</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Chrome, Safari, Firefox, Edge. Kattintson duplán a fájlra, illessze be a jelszót (vagy a teljes üzenetet, amelyben érkezett), és betöltődik a teljes áttekintés, azon a HIPAA-irányelvekhez igazított munkaállomáson, amely már megvan.</p>
+      </div>
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3B8EF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Teljesen önálló</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">A diagramok, a szűrők és a teljes bejegyzésnapló egyetlen fájlban vannak. Internetkapcsolat nem kell, és a fájl soha nem is használja. Semmi nem töltődik szerverről, semmi nem megy sehová.</p>
+      </div>
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon purple" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="17" y1="8" x2="22" y2="13"/><line x1="22" y1="8" x2="17" y2="13"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Az Ön oldalán semmi teendő</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Nincs telepítendő alkalmazás, létrehozandó fiók vagy előfizetés. A kliens telepíti a Surfacinget; Ön csak megnyitja, amit átad.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Export workflow ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Így működik</div>
+      <h2 class="h2">Az epizódtól az ülésig 3 lépésben</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/><path d="M9 6h6"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">1. lépés</div>
+        <h3 class="h3" style="margin-bottom:12px;">A kliens valós időben naplóz</h3>
+        <p style="color:var(--text2);font-size:15px;">Az epizódok másodperceken belül, állapotspecifikus mezőkkel kerülnek rögzítésre. Minden adat az ő eszközén marad, titkosítva.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">2. lépés</div>
+        <h3 class="h3" style="margin-bottom:12px;">A kliens exportál egy fájlt az üléshez</h3>
+        <p style="color:var(--text2);font-size:15px;">A találkozó előtt jelszóval védett HTML fájlt exportál a választott időszakról. Tetszőleges módon megosztja, a jelszó pedig külön üzenetben érkezik.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">3. lépés</div>
+        <h3 class="h3" style="margin-bottom:12px;">Ön bármelyik böngészőben áttekinti</h3>
+        <p style="color:var(--text2);font-size:15px;">Nyissa meg a fájlt bármelyik böngészőben a HIPAA-irányelvekhez igazított munkaállomásán, és írja be a jelentés jelszavát. A fájl teljes egészében az Ön gépén fejtődik vissza, szűrhető, diagramon ábrázolható teljes előzménnyé. Nincs internet, nincs alkalmazás, nincs PHI külső szervereken.</p>
+      </div>
+    </div>
+    <div class="callout" style="margin-top:32px;" class="fade-up">
+      <h4>⚠️ Fontos: az adatokhoz harmadik fél soha nem fér hozzá</h4>
+      <p>A jelentés közvetlenül a klienstől kerül Önhöz, ugyanúgy, mint bármely dokumentum, amelyet egy beteg az ülésen átad. PHI-nak (védett egészségügyi információnak) minősül, és Ön a rá már vonatkozó HIPAA-kötelezettségek szerint kezeli. De sem Surfacing-szerver, sem felhőszolgáltató nem kapja meg, így nincs új üzleti partner (business associate) és nincs további adatvédelmi támadási felület, és Ön dönti el, megőrzi-e a fájlt. Tekintse át <a href="/hipaa.html">a teljes megfelelőségi dokumentációnkat.</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ── The report: mockup + charts + live sample ────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">A jelentés</div>
+      <h2 class="h2">Ezt fogja megnyitni a böngészőjében</h2>
+      <p class="lead">Interaktív, szűrhető és teljesen offline. A jelentés jelszavával fejthető vissza, és azonnal betöltődik, internet, alkalmazás és fiók nélkül. Megnyitáskor készen várja az átlagos és a legnagyobb erősség az idő során, egy éves naptár, az érzések és érzéspárok, a kiváltó okok, a készségek, valamint egy diagram minden állapotkérdéshez. A többiről a kattintással kezelhető diagramkészítő gondoskodik.</p>
+    </div>
+    <div class="iso-wrapper fade-up">
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div>
+          <div class="iso-dot" style="background:#ffbd2e"></div>
+          <div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">surfacing-report-dec2026.html &nbsp;·&nbsp; <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2.5" style="vertical-align:-1px"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Helyben visszafejtve</div>
+        </div>
+        <div class="iso-rpt-header">
+          <div>
+            <div style="font-size:11px;font-weight:800;color:rgba(255,255,255,0.9);">Surfacing klinikai jelentés</div>
+            <div style="font-size:9px;color:rgba(255,255,255,0.3);margin-top:2px;">2026. nov. 1. - dec. 15. &nbsp;·&nbsp; GAD + PTSD &nbsp;·&nbsp; 42 rögzített bejegyzés</div>
+          </div>
+          <div style="font-size:9px;color:#3B8EF0;font-weight:600;">Szűrő ▾</div>
+        </div>
+        <div class="iso-filters">
+          <div class="iso-filter-chip active">Minden állapot</div>
+          <div class="iso-filter-chip">GAD</div>
+          <div class="iso-filter-chip">PTSD</div>
+          <div class="iso-filter-chip">Csak készségek</div>
+          <div class="iso-filter-chip" style="margin-left:auto;">Nov. 1. - dec. 15. ▾</div>
+        </div>
+        <div class="iso-stats">
+          <div class="iso-stat"><div class="iso-stat-num">42</div><div class="iso-stat-label">Epizódok</div></div>
+          <div class="iso-stat"><div class="iso-stat-num" style="color:#f59e0b;">7.4</div><div class="iso-stat-label">Átl. erősség</div></div>
+          <div class="iso-stat"><div class="iso-stat-num" style="color:#4ade80;">7.2</div><div class="iso-stat-label">Készségpontszám</div></div>
+          <div class="iso-stat"><div class="iso-stat-num">18</div><div class="iso-stat-label">Rögzített készségek</div></div>
+        </div>
+        <div class="iso-chart">
+          <div style="font-size:9px;color:rgba(255,255,255,0.3);font-weight:600;letter-spacing:.5px;">EPIZÓDOK HETENTE</div>
+          <div class="iso-chart-bars">
+            <div class="iso-bar" style="height:30%"></div><div class="iso-bar" style="height:65%"></div>
+            <div class="iso-bar" style="height:42%"></div><div class="iso-bar" style="height:88%"></div>
+            <div class="iso-bar" style="height:55%"></div><div class="iso-bar" style="height:72%"></div>
+            <div class="iso-bar" style="height:38%"></div><div class="iso-bar" style="height:95%"></div>
+            <div class="iso-bar" style="height:60%"></div><div class="iso-bar" style="height:78%"></div>
+            <div class="iso-bar" style="height:48%"></div><div class="iso-bar" style="height:85%"></div>
+            <div class="iso-bar" style="height:66%"></div><div class="iso-bar" style="height:52%"></div>
+          </div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#e05555"></div>
+          <div class="iso-entry-time">V, nov. 8. · 17:12</div>
+          <div class="iso-entry-text">PTSD · Tolakodó emlék · Autópálya · Földelő gyakorlat</div>
+          <div class="iso-entry-score">8/10</div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#f59e0b"></div>
+          <div class="iso-entry-time">H, nov. 9. · 14:30</div>
+          <div class="iso-entry-text">GAD · Munka/pénzügyek · Otthoni iroda · Lassított légzés</div>
+          <div class="iso-entry-score">5/10</div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#4ade80"></div>
+          <div class="iso-entry-time">Sze, nov. 11. · 10:15</div>
+          <div class="iso-entry-text">GAD · Erősség 3 · Készség hatékonysága 9/10 · Teljes enyhülés</div>
+          <div class="iso-entry-score">3/10</div>
+        </div>
+        <div class="iso-entry" style="opacity:0.45">
+          <div class="iso-entry-dot" style="background:rgba(255,255,255,0.2)"></div>
+          <div class="iso-entry-time">+ 39 további</div>
+          <div class="iso-entry-text" style="color:rgba(255,255,255,0.3);">Görgessen a teljes idővonalhoz ···</div>
+          <div class="iso-entry-score" style="color:rgba(255,255,255,0.2);">···</div>
+        </div>
+      </div>
+    </div>
+    <div class="iso-grid fade-up">
+
+      <!-- Panel: intensity over time -->
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div><div class="iso-dot" style="background:#ffbd2e"></div><div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">Erősség az idő során</div>
+        </div>
+        <div class="iso-chart" style="border-bottom:none;padding:14px 16px 16px;">
+          <div class="iso-chart-title">TÜNETEK ERŐSSÉGE · 12 HÉT</div>
+          <svg viewBox="0 0 280 96" width="100%" style="margin-top:8px;display:block;height:auto;" role="img" aria-label="Vonaldiagram a tünetek erősségének csökkenéséről tizenkét hét alatt">
+            <defs><linearGradient id="isoLine" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#e05555"/><stop offset="0.55" stop-color="#f59e0b"/><stop offset="1" stop-color="#facc15"/>
+            </linearGradient></defs>
+            <line x1="0" y1="22" x2="280" y2="22" stroke="rgba(255,255,255,0.05)"/>
+            <line x1="0" y1="59" x2="280" y2="59" stroke="rgba(255,255,255,0.05)"/>
+            <polyline fill="none" stroke="url(#isoLine)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+              points="6,20 30,12 54,28 78,18 102,40 126,33 150,52 174,45 198,66 222,57 246,76 270,70"/>
+            <g fill="#0C1F3A" stroke="#facc15" stroke-width="2">
+              <circle cx="6" cy="20" r="2.6"/><circle cx="30" cy="12" r="2.6"/><circle cx="54" cy="28" r="2.6"/><circle cx="78" cy="18" r="2.6"/>
+              <circle cx="102" cy="40" r="2.6"/><circle cx="126" cy="33" r="2.6"/><circle cx="150" cy="52" r="2.6"/><circle cx="174" cy="45" r="2.6"/>
+              <circle cx="198" cy="66" r="2.6"/><circle cx="222" cy="57" r="2.6"/><circle cx="246" cy="76" r="2.6"/><circle cx="270" cy="70" r="2.6"/>
+            </g>
+          </svg>
+          <div style="display:flex;justify-content:space-between;font-size:7px;color:rgba(255,255,255,0.25);margin-top:5px;"><span>1. hét</span><span>6. hét</span><span>12. hét</span></div>
+        </div>
+      </div>
+
+      <!-- Panel: skill effectiveness -->
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div><div class="iso-dot" style="background:#ffbd2e"></div><div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">Készséghatékonyság</div>
+        </div>
+        <div class="iso-chart" style="border-bottom:none;padding:14px 0 16px;">
+          <div class="iso-chart-title" style="padding:0 16px 6px;">KÉSZSÉGHATÉKONYSÁG · ÁTLAG /10</div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Dobozlégzés</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:70%;background:linear-gradient(90deg,#1A5CC0,#4ade80)"></div></div><div class="iso-hbar-val">7.0</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Földelő gyakorlat</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:68%;background:linear-gradient(90deg,#1A5CC0,#4ade80)"></div></div><div class="iso-hbar-val">6.8</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Hideg víz</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:57%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">5.7</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">5-4-3-2-1</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:50%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">5.0</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Testpásztázás</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:48%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">4.8</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">Tájékozódás</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:47%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">4.7</div></div>
+        </div>
+      </div>
+
+    </div>
+    <p style="text-align:center;font-size:13px;color:var(--text3);margin-top:44px;">
+      <em>Szemléltető látványtervek. Az élő jelentés mindent a kliens tényleges bejegyzéseiből jelenít meg.</em>
+    </p>
+    <div class="fade-up" style="text-align:center;margin-top:36px;">
+      <a href="/hu/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Élő mintajelentés megnyitása →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:14px;">Új lapon nyílik meg &middot; szemléltető adatok, nem valódi személy</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Clinical value prop ────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;">
+      <div class="fade-up">
+        <div class="label" style="margin-bottom:14px;">A klinikai hiány</div>
+        <h2 class="h2" style="margin-bottom:20px;">A kliensei találgatnak. Ön vázlatból dolgozik.</h2>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:24px;">
+          A járóbeteg-ellátásban az utólagos önbeszámoló az alap. Az emlékezet azonban rekonstruál, a trauma összesűríti az idővonalat, és a felidézést az erős érzelmi állapotok uralják. Ön hiányos adatok alapján dönt a kezelésről.
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          A Surfacing a bemeneten változtat. A kliensek valós időben naplóznak (erősség, kiváltó ok, helyszín, készség, eredmény), így minden bejegyzés tulajdonképpen egy kis láncelemzés: előzmény, reakció, készség, eredmény. Az ülés strukturált feljegyzéssel kezdődik arról, ami ténylegesen történt.
+        </p>
+        <div class="callout">
+          <h4>EMA-szintű adatok kutatási infrastruktúra nélkül</h4>
+          <p>Az ökológiai pillanatnyi felmérés (EMA) a mentális egészségre vonatkozó adatok arany standardja. A Surfacing fogyasztói alkalmazásban nyújtja: nincs IRB, nincs kutatási költség, nincs technikai akadály.</p>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-2">
+        <div class="card">
+          <div class="label" style="margin-bottom:16px;">Ami a klinikai áttekintéshez megérkezik</div>
+          <div class="ep-entries" style="display:flex;flex-direction:column;gap:12px;">
+
+            <!-- Entry 1: PTSD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">H · 11:34 · Erősség 8/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">PTSD epizód - Vezetés a munkába, autópálya (egyedül)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Visszaemlékezés típusa: Tolakodó emlék · Ismert kiváltó ok: Igen · Érzések: Félelem, Szégyen, Túlzott éberség</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Testi tünetek: Száguldó szív, izzadás, disszociáció · Időtartam: kb. 25 perc</div>
+              <div style="font-size:13px;color:var(--teal);">Készség: Földelő gyakorlat (5-4-3-2-1) · Hatékonyság: 6/10 · Elhagyta a helyzetet: Igen</div>
+            </div>
+
+            <!-- Entry 2: GAD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">SZE · 19:12 · Erősség 5/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">GAD epizód - Otthoni iroda (mások a közelben)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Aggodalom témái: Munkateljesítmény, Pénzügyek · Elkerülés: Nem · Testi: Feszültség, nyugtalanság</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Társas helyzet: Másokkal · Időtartam: kb. 40 perc · Érzések: Rettegés, Tehetetlenség</div>
+              <div style="font-size:13px;color:var(--teal);">Készség: Lassított légzés · Hatékonyság: 9/10 · Enyhülés: Teljes</div>
+            </div>
+
+            <!-- Entry 3: MDD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">P · 3:48 · Erősség 9/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">MDD epizód - Hálószoba (egyedül, hajnali 1 óta ébren)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Energia: 2/10 · Alvás: 3 óra · Öngondoskodás megtörtént: Nem · Elzárkózás: Igen</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">Érzések: Reménytelenség, Üresség, Szégyen · Testi: Fáradtság, elnehezült test</div>
+              <div style="font-size:13px;color:#f59e0b;">Nem próbált készséget · Egymást követő nehéz napok: 4</div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Low-friction capture ───────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;">
+
+      <div class="fade-up">
+        <div class="label" style="margin-bottom:14px;">A legnehezebb pillanatokra tervezve</div>
+        <h2 class="h2" style="margin-bottom:20px;">A Surfacing klinikai szemléletű rögzítőeszközt ad a klienseknek, amely akkor is működik - amikor ők éppen nem.</h2>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:20px;">
+          A legtöbb naplózó eszköz elsőként a legnagyobb segítségre szoruló klienseknél mond csődöt. Pánik vagy leállás közben a bejelentkezési képernyő és az üres szövegmező akadály. A Surfacing alapelve: egy epizódot 30 másodpercen belül, közel nulla kognitív terheléssel kell tudni rögzíteni.
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          Az ADHD-val élő kliens azért felejt, mert a végrehajtó működés terhelés alatt összeomlik, nem azért, mert nem érdekli. A strukturált, koppintásos folyamat kevesebb erőfeszítés, mint egy SMS, és többet rögzít, mint bármely nyitott végű napló.
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          Megválaszolni, hogy mi váltotta ki, mennyire erős, és melyik készséghez nyúlt: ez az önmegfigyelés apró, strukturált aktusa a pillanatban, az utána maradó bejegyzést pedig közösen tekintik át az ülésen.
+        </p>
+        <div class="callout teal">
+          <h4>Éppen a legrosszabb pillanatok adatai hiányoznak</h4>
+          <p>A szokásos naplók azokat az epizódokat rögzítik, amelyekről a kliens később eszébe jut írni. A Surfacing akkor rögzíti az epizódot, amikor a kliens még benne van - vagyis azokat a részleteket, amelyek a következő ülésig általában elvesznek.</p>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Kevesebb mint 30 másodperc egy epizód rögzítése</h4>
+              <p>Állapotspecifikus koppintások, csúszkák és gyorsválasztók. Az erős érzelmi állapotban történő gyors rögzítésre készült.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Könnyed az ADHD-val, autizmussal és végrehajtó funkciós nehézségekkel élő klienseknek</h4>
+              <p>Nincs üres oldal, nincs „hol is kezdjem?”. Minden mező konkrét, megválaszolható kérdés, amely megkerüli a nyitott naplózás végrehajtó terhelését.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><line x1="2" y1="2" x2="22" y2="22"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Teljesen offline - bárhol, azonnal naplózható</h4>
+              <p>Nincs wifi, nincs térerő, nincs fiók. Az epizódok az autóban vagy este 11-kor egy parkolóban történnek, és a Surfacing mindegyiknél ott van.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Egyetlen biometrikus érintés a distressz és az adat között</h4>
+              <p>Az alkalmazás Face ID-val vagy ujjlenyomattal azonnal megnyílik. A distressz és a rögzítés között nincs bejelentkezési folyamat, így a pillanat akkor kerül a naplóba, amikor még valós.</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>Könnyed, strukturált jelentések - kézi összefoglaló nélkül</h4>
+              <p>Minden epizód automatikusan bekerül egy formázott, szűrhető jelentésbe. A kliensnek nem kell elbeszélést írnia, Önnek nem kell összefoglalnia.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Condition scenarios ─────────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Klinikai felhasználási helyzetek</div>
+      <h2 class="h2">Beépített állapotspecifikus naplózás</h2>
+      <p class="lead">A Surfacing több mint 40 állapothoz tartalmaz bizonyítékokon alapuló szemléletű mezőket. Mindegyik ahhoz igazodik, ami diagnosztikailag releváns - nem csak általános „hangulatkövetés”.</p>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px;justify-content:center;" class="fade-up">
+      <button class="filter-pill active" data-filter="all">Minden állapot</button>
+      <button class="filter-pill" data-filter="anxiety">Szorongás &amp; trauma</button>
+      <button class="filter-pill" data-filter="mood">Hangulatzavarok</button>
+      <button class="filter-pill" data-filter="neuro">Idegfejlődési zavarok</button>
+      <button class="filter-pill" data-filter="ocd">OCD spektrum</button>
+      <button class="filter-pill" data-filter="other">Egyéb</button>
+    </div>
+    <div class="grid-3 fade-up" style="gap:16px;" id="condition-grid">
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">PTSD</div>
+        <h4>Poszttraumás stressz</h4>
+        <p>Rögzíti az ismert kiváltó okot (igen/nem), a visszaemlékezés típusát és a körülményeket. Segít követni, hogyan csoportosulnak az epizódok adott kiváltó okok vagy időpontok köré.</p>
+        <div style="margin-top:12px;"><span class="field-tag">known_trigger</span><span class="field-tag">flashback_type</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">GAD</div>
+        <h4>Generalizált szorongás</h4>
+        <p>Rögzíti az aggodalom témáit testreszabható kategóriákkal, az elkerülő viselkedést és a készség eredményét. Feltárja a szorongó gondolkodás tartalmi mintázatait.</p>
+        <div style="margin-top:12px;"><span class="field-tag">worry_topic</span><span class="field-tag">did_avoid</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Szociális szorongás</div>
+        <h4>Szociális szorongásos zavar</h4>
+        <p>Megkülönbözteti az előzetes és a reaktív szorongást, rögzíti a helyzet típusát, és azt, hogy a kliens teljesen elkerülte-e - ez kulcsfontosságú az expozíciós hierarchiával végzett munkához.</p>
+        <div style="margin-top:12px;"><span class="field-tag">anticipatory_reactive</span><span class="field-tag">situation_type</span><span class="field-tag">avoided_entirely</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Specifikus fóbia</div>
+        <h4>Specifikus fóbia</h4>
+        <p>Rögzíti a fóbia típusát, az expozíció megtörténtét és az elkerülő viselkedést. Támogatja az ülések közötti expozíciós házi feladatok teljesítésének követését.</p>
+        <div style="margin-top:12px;"><span class="field-tag">phobia_type</span><span class="field-tag">exposure_occurred</span><span class="field-tag">avoided</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Pánikzavar</div>
+        <h4>Pánikzavar</h4>
+        <p>Rögzíti az epizód időtartamát, hogy a kliens elhagyta-e a helyzetet, és a környezet típusát. Az interoceptív és a helyzeti expozíció követését egyaránt támogatja.</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_duration</span><span class="field-tag">left_situation</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">Agorafóbia</div>
+        <h4>Agorafóbia</h4>
+        <p>Követi a konkrét félt helyzeteket (közlekedés, tömeg, nyílt terek), az elkerülést és a biztonsági viselkedések használatát - ez elengedhetetlen a fokozatos expozíció tervezéséhez.</p>
+        <div style="margin-top:12px;"><span class="field-tag">situation_type</span><span class="field-tag">avoided_entirely</span><span class="field-tag">safety_behavior</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">MDD</div>
+        <h4>Major depresszió</h4>
+        <p>Követi az energiaszintet (fordított skála: magas = zöld), az alvásórákat, az öngondoskodás megtörténtét és a társas elzárkózást - a depresszív epizódok viselkedéses jelzőit.</p>
+        <div style="margin-top:12px;"><span class="field-tag">energy_level</span><span class="field-tag">sleep_hours</span><span class="field-tag">self_care</span><span class="field-tag">isolated</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">Bipoláris zavar</div>
+        <h4>Bipoláris I &amp; II</h4>
+        <p>Rögzíti a hangulati állapotot a teljes spektrumon (depresszív → mániás), az energiaszintet, a száguldó gondolatokat és az impulzív viselkedést - ez kulcsfontosságú a fázisok követéséhez.</p>
+        <div style="margin-top:12px;"><span class="field-tag">mood_state</span><span class="field-tag">energy_level</span><span class="field-tag">racing_thoughts</span><span class="field-tag">impulsive_behavior</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">BPD</div>
+        <h4>Borderline személyiségzavar</h4>
+        <p>Rögzíti a kiváltó ok típusát (elhagyásra utaló jel, elutasítás, lekicsinylés), hogy a kliens engedett-e az érzelemnek, és a megbánás mértékét - ideális a DBT láncelemzéshez.</p>
+        <div style="margin-top:12px;"><span class="field-tag">trigger_type</span><span class="field-tag">acted_on_emotion</span><span class="field-tag">action_taken</span><span class="field-tag">regret_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">PMDD</div>
+        <h4>Premenstruációs diszfória</h4>
+        <p>Rögzíti a ciklusfázist, a tünet típusát (ingerlékenység, depresszió, szorongás, fáradtság) és a működésre gyakorolt hatást. Hónapokon át feltárja a luteális fázis mintázatait.</p>
+        <div style="margin-top:12px;"><span class="field-tag">cycle_phase</span><span class="field-tag">symptom_type</span><span class="field-tag">functioning_impact</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">ADHD</div>
+        <h4>ADHD</h4>
+        <p>Rögzíti az epizód típusát (hiperfókusz, leállás, RSD, impulzivitás) és a gyógyszerszedést. Segít azonosítani a mintázatokat a gyógyszeres és gyógyszer nélküli napok között.</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_type</span><span class="field-tag">medication_taken</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">Autizmus spektrum</div>
+        <h4>Autizmus spektrumzavar</h4>
+        <p>Rögzíti az epizód típusát (összeomlás vagy leállás), a szenzoros kiváltó okot és a becsült felépülési időt - hasznos a terhelhetőség és az alkalmazkodási igények megértéséhez.</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_type</span><span class="field-tag">sensory_trigger</span><span class="field-tag">recovery_time</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">RSD</div>
+        <h4>Elutasításérzékenységi diszfória</h4>
+        <p>Követi az észlelt kiváltó ok forrását, az epizód időtartamát, és azt, hogy a kliens engedett-e az érzelemnek - segít az RSD-t a BPD-s reaktivitástól elkülönülten azonosítani.</p>
+        <div style="margin-top:12px;"><span class="field-tag">trigger_source</span><span class="field-tag">episode_duration</span><span class="field-tag">acted_on_it</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">Trichotillománia</div>
+        <h4>Trichotillománia</h4>
+        <p>Rögzíti, hogy a kliens engedett-e a késztetésnek, az időtartamot, a testtájat és a tudatosság szintjét (automatikus vagy fókuszált). Támogatja a HRT/ACT előrehaladásának követését.</p>
+        <div style="margin-top:12px;"><span class="field-tag">acted_on_urge</span><span class="field-tag">duration</span><span class="field-tag">awareness_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">Excoriáció</div>
+        <h4>Bőrkaparás (excoriáció)</h4>
+        <p>Rögzíti a késztetést, az időtartamot, a testtájat, a tudatosságot és a kiváltó okot (tükör, stressz, unalom) - lehetővé teszi a viselkedési mintázatok elemzését az ERP-hez és a HRT-hez.</p>
+        <div style="margin-top:12px;"><span class="field-tag">acted_on_urge</span><span class="field-tag">trigger</span><span class="field-tag">awareness_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">BDD</div>
+        <h4>Testdiszmorfiás zavar</h4>
+        <p>Követi az ellenőrző viselkedés típusát (tükör, fotó, összehasonlítás), az elkerülő viselkedést és a külsővel kapcsolatos aggodalmakra fordított időt - ezek az ERP fő célpontjai.</p>
+        <div style="margin-top:12px;"><span class="field-tag">checking_behavior</span><span class="field-tag">avoidance_behavior</span><span class="field-tag">appearance_time</span></div>
+      </div>
+
+      <div class="condition-card" data-category="other">
+        <div class="badge" style="margin-bottom:12px;background:rgba(224,85,85,0.1);color:var(--danger);border:1px solid rgba(224,85,85,0.25);">Krónikus fájdalom</div>
+        <h4>Krónikus fájdalom</h4>
+        <p>Rögzíti a jelentős fájdalomban töltött órákat és a napi tevékenységekre gyakorolt hatást. Támogatja a fájdalompszichológiai integrációt és az orvosi társkezelést.</p>
+        <div style="margin-top:12px;"><span class="field-tag">duration</span><span class="field-tag">affected_function</span></div>
+      </div>
+
+      <div class="condition-card" data-category="other">
+        <div class="badge badge-teal" style="margin-bottom:12px;">+ Egyéni</div>
+        <h4>Egyéni állapot készítése</h4>
+        <p>Nincs a listán az állapot? Készítsen sajátot egyéni mezőtípusokkal: értékelés, görgethető számválasztó, egyszeres választás, többszörös választás és szabad szöveg. Ideális a ritkább klinikai képekhez.</p>
+        <div style="margin-top:12px;"><span class="field-tag">bármilyen mezőtípus</span><span class="field-tag">szakember által tervezett</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Patient Safety & Data Integrity ───────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Betegbiztonság &amp; adatintegritás</div>
+      <h2 class="h2">A tünetek biztonságosan érkeznek az Ön HIPAA-irányelvekhez igazított környezetébe</h2>
+      <p class="lead">Az adatok a kliens eszközén maradnak, amíg meg nem osztja őket. Amikor megosztja, jelszóval védett, AES-256 titkosítású fájlként érkeznek, amely az Ön meglévő biztonságos eszközeiben nyílik meg. Harmadik fél nem fér hozzá. Surfacing-szerver nem kapja meg.</p>
+    </div>
+
+    <div class="grid-3 fade-up" style="gap:24px;margin-bottom:40px;">
+      <div class="card" style="padding:28px;">
+        <div class="card-icon" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3B8EF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Minden lépésben titkosítva</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Az adatok AES-256 titkosítással védettek a kliens eszközén, titkosítva vannak az exportfájlban, és csak helyben, az Ön gépén fejtődnek vissza, amikor beírja a jelentés jelszavát. Soha nem haladnak át szerveren.</p>
+      </div>
+      <div class="card" style="padding:28px;">
+        <div class="card-icon teal" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Működik a meglévő HIPAA-munkafolyamatában</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Nyissa meg a jelentést bármelyik böngészőben a meglévő, HIPAA-irányelvekhez igazított munkaállomásán. Beilleszkedik a jelenlegi rendszerébe - nincs új szoftver, nincs új megfelelőségi felület, nem kell kivételt kérelmezni.</p>
+      </div>
+      <div class="card" style="padding:28px;">
+        <div class="card-icon purple" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">Szakmai áttekintés, nem adattárolás a szakembernél</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">A fájlt közvetlenül a klienstől kapja, ugyanúgy, mint bármely dokumentumot, amelyet az ülésre hoz. Ez PHI, amelyet a meglévő HIPAA-kötelezettségei szerint kezel, de nem kerül új rendszerbe: ha az áttekintés után nem menti el, nem kerül a nyilvántartásába. A megőrzési kötelezettségekről mindig egyeztessen az adatvédelmi felelősével az Ön joghatósága szerint.</p>
+      </div>
+    </div>
+
+    <div class="fade-up" style="max-width:820px;margin:0 auto;background:rgba(245,158,11,0.08);border:1.5px solid rgba(245,158,11,0.35);border-radius:var(--radius);padding:24px 28px;">
+      <p style="color:#f59e0b;font-size:13px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;margin:0 0 12px;">⚠️ Felelős használat</p>
+      <ul style="color:var(--text2);font-size:14px;line-height:1.8;margin:0;padding-left:20px;">
+        <li><strong style="color:var(--text);">Kiegészíti a validált mérőeszközöket,</strong> nem helyettesíti őket. A Surfacing ökológiai, pillanatnyi adatokat ad a PHQ-9, a GAD-7, a PCL-5 és a klinikai megítélés mellé. Nem normált mérőskála.</li>
+        <li><strong style="color:var(--text);">Ülésen történő áttekintésre való, nem valós idejű megfigyelésre vagy krízisellátásra.</strong> Az adatokat akkor látja, amikor a kliens elhozza. A krízisben lévő kliens a 988-at (USA) vagy a segélyhívót hívja, ne bejegyzést rögzítsen.</li>
+        <li><strong style="color:var(--text);">Önbeszámoló.</strong> A rögzített adatok a beteg észlelését tükrözik. Klinikai döntés soha ne alapuljon kizárólag az alkalmazás adatain. A Surfacing nem orvostechnikai eszköz, és nem állít semmit diagnózisról vagy kezelésről.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ────────────────────────────────────────────────────────────────── -->
+<section id="contact" style="background:var(--surface);border-top:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Legyen a partnerünk</div>
+      <h2 class="h2">Integrálja a Surfacinget a praxisába</h2>
+      <p class="lead">Magánpraxisokkal, csoportpraxisokkal és járóbeteg-programokkal dolgozunk együtt. Lépjen velünk kapcsolatba, és beszéljük meg az Ön igényeit.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Inkább e-mailt írnál? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+    </div>
+    <div style="max-width:600px;margin:0 auto;" class="fade-up">
+      <div id="form-success" class="form-success">✓ Az üzenet megérkezett! 48 órán belül jelentkezünk.</div>
+      <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+        <div class="form-row">
+          <div class="form-group"><label>Keresztnév</label><input type="text" name="first_name" placeholder="Dr. Jane" required></div>
+          <div class="form-group"><label>Vezetéknév</label><input type="text" name="last_name" placeholder="Smith" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>E-mail</label><input type="email" name="email" placeholder="jane@example.com" required></div>
+          <div class="form-group"><label>Praxis / szervezet</label><input type="text" name="organization" placeholder="Smith Terápiás Csoport"></div>
+        </div>
+        <div class="form-group">
+          <label>Elsődleges klinikai terület</label>
+          <select name="specialty">
+            <option value="">Válasszon szakterületet</option>
+            <option>Trauma &amp; PTSD</option><option>Szorongásos zavarok</option>
+            <option>Hangulatzavarok</option><option>DBT program</option>
+            <option>Evészavarok</option><option>Szerhasználat</option>
+            <option>Idegfejlődési zavarok</option><option>Általános járóbeteg-ellátás</option>
+            <option>Egyéb</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Miben segíthetünk?</label><textarea name="message" placeholder="Írja le, milyen a praxisa, és hogyan szeretné használni a Surfacinget…" required></textarea></div>
+        <input type="hidden" name="role" value="clinician">
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Küldés a klinikai csapatnak</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/hu/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a><p>Privát, elsősorban offline működő mentális tünet- és epizódkövető. Minden adat az eszközön marad.</p><div class="footer-social" aria-label="A Surfacing a közösségi médiában"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="A Surfacing az Instagramon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="A Surfacing az X-en"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="A Surfacing a Redditen"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div></div>
+      <div class="footer-col"><h5>Alkalmazás</h5><ul><li><a href="/hu/patients.html">Betegeknek</a></li><li><a href="/hu/clinicians.html">Szakembereknek</a></li><li><a href="/hu/research.html">Kutatóknak</a></li>
+          <li><a href="/feelings.html">Érzések</a></li>
+          <li><a href="/hu/mcp.html">AI-asszisztensekhez</a></li></ul></div>
+      <div class="footer-col"><h5>Megfelelőség</h5><ul><li><a href="/hipaa.html">HIPAA-áttekintés</a></li><li><a href="/hipaa.html#architecture">Architektúra</a></li><li><a href="/hipaa.html#faq">GYIK</a></li></ul></div>
+      <div class="footer-col"><h5>Kapcsolat</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/hu/#contact">Általános kérdések</a></li><li><a href="/hu/clinicians.html#contact">Klinikai partnerek</a></li><li><a href="/hu/research.html#contact">Kutatási együttműködés</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Már elérhető itt:</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Letölthető itt:</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Letölthető itt:</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Surfacing. Minden jog fenntartva.</span><span>Beépített adatvédelemmel készült · Nincs adatgyűjtés · Soha.</span></div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

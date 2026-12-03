@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>メンタルヘルス研究のためのEMAツール - Surfacing</title>
+<meta name="description" content="Surfacingを、構造化されたEMAによるメンタルヘルス研究に。IRBの審査に配慮した設計、PIIの収集なし、JSONエクスポート。インフラ費用ゼロ、すべて端末内で完結。">
+<link rel="canonical" href="https://surfacingapp.com/ja/research.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/research.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/research.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/research.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/research.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/research.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/research.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/research.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/research.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/research.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/research.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/research.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/research.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/research.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/research.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/research.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/research.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/research.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/research.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/research.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/research.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/research.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/research.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/research.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/research.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/research.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/research.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/research.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/research.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/research.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/research.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/ja/research.html">
+<meta property="og:title" content="メンタルヘルス研究のためのEMAツール - Surfacing">
+<meta property="og:description" content="IRBの審査に配慮した生態学的経時的評価。PIIの収集なし。JSONエクスポート。カスタム疾患の作成。インフラ費用ゼロ。">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EMAによるメンタルヘルス研究 - Surfacing">
+<meta name="twitter:description" content="構造化された生態学的経時的評価。サーバーなし。IRBの審査に配慮した設計。どの分析パイプラインにも使えるJSONエクスポート。">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "EMA Mental Health Research Tool - Ecological Momentary Assessment App",
+  "description": "Use Surfacing for structured EMA mental health research. IRB-friendly, no PII collected, JSON export, custom condition builder.",
+  "url": "https://surfacingapp.com/research.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/ja/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/ja/patients.html">患者</a></li>
+      <li><a href="/ja/clinicians.html">専門家</a></li>
+      <li><a href="/ja/research.html" class="active">研究</a></li>
+      <li><a href="/ja/reporting.html">レポート</a></li>
+      <li><a href="/ja/ai-analytics.html">AI分析</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">気持ち一覧</a></li>
+      <li><a href="/ja/download.html">入手</a></li>
+      <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">開発者を応援</span><span class="ns-short">応援</span></button>
+    <button class="hamburger" aria-label="メニュー"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/ja/">ホーム</a><a href="/ja/patients.html">患者</a><a href="/ja/clinicians.html">専門家</a> <a href="/ja/research.html">研究</a><a href="/ja/reporting.html">レポート</a><a href="/ja/ai-analytics.html">AI分析</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">気持ち一覧</a><a href="/ja/download.html">入手</a><a href="#contact">お問い合わせ</a>
+</div>
+
+<!-- ── Hero ──────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-amber" style="margin-bottom:20px;">🔬 研究者 &amp; 学生の方へ</span>
+    <h1 class="h1">EMA水準のデータを。<br>インフラ費用はゼロ。</h1>
+    <p class="lead" style="margin-top:16px;">Surfacingは、参加者が実際に使うモバイルアプリで生態学的経時的評価(EMA)を実現します。独自開発も、サーバー費用も、PII(個人を特定できる情報)の露出もありません。構造化され、エクスポートでき、疾患ごとに設計された行動データだけが得られます。</p>
+  </div>
+</div>
+
+<!-- ── Research value props ───────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Surfacingが研究に向く理由</div>
+      <h2 class="h2">研究者が待っていたEMAツール</h2>
+    </div>
+    <div class="grid-2" style="gap:32px;">
+      <div class="fade-up fade-up-delay-1">
+        <div class="card" style="height:100%;">
+          <div class="card-icon">📱</div>
+          <h3 class="h3" style="margin-bottom:12px;">自然な環境でのリアルタイム記録</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">EMAが行動データ収集のゴールドスタンダードとされるのは、まさに想起バイアスを減らすからです。参加者は、エピソードが起きたときに記録します - 自然な環境で、起きたその瞬間に。</p>
+          <div style="margin-top:20px;" class="callout">
+            <h4>あとから振り返る日誌法との比較</h4>
+            <p>EMA研究では、感情の強い状態において、リアルタイムの自己報告とあとから振り返る自己報告の間に40〜60%の乖離があることが一貫して示されています。Surfacingはその差を縮めるために作られています。</p>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-2">
+        <div class="card" style="height:100%;">
+          <div class="card-icon" style="background:rgba(245,158,11,0.15);">🔒</div>
+          <h3 class="h3" style="margin-bottom:12px;">IRBに歓迎されるプライバシー設計</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">参加者のデータを受け取るサーバーはありません。PIIを保存するアカウントもありません。アプリは、Surfacingがアクセスできる情報を一切収集しません。データは参加者の端末にあり、参加者が選んだときに、選んだ相手にだけエクスポートされます。</p>
+          <div style="margin-top:20px;" class="callout amber">
+            <h4>IRB向けデータセキュリティの記載文</h4>
+            <p>参加者のデータは、参加者個人の端末で保存時に暗号化されます(AES-256)。データがサーバーに送信されることはありません。研究チームは、第三者を介さず、参加者から直接エクスポートファイルを受け取ります。</p>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-3">
+        <div class="card" style="height:100%;">
+          <div class="card-icon" style="background:rgba(139,92,246,0.15);">⚙️</div>
+          <h3 class="h3" style="margin-bottom:12px;">カスタム疾患 &amp; 項目の作成</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">研究に必要な項目だけを、そのとおりに定義できます。評価尺度、カテゴリー選択、数値ホイール、自由記述を、自由に組み合わせられます。既定の臨床セットではなく、研究計画に合った疾患項目を作れます。</p>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;margin-top:12px;">カスタム疾患は、標準の臨床疾患と並んで表示されます。参加者は複数の疾患を同時に記録できます - 併存症の研究に役立ちます。</p>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-4">
+        <div class="card" style="height:100%;">
+          <div class="card-icon" style="background:rgba(34,197,94,0.12);">📊</div>
+          <h3 class="h3" style="margin-bottom:12px;">構造化されたJSONエクスポート</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">すべてのエクスポートに構造化されたJSONが含まれます - HTMLの表の解析もPDFからの抽出も不要です。各記録には、タイムスタンプ、疾患の種類、すべての項目の値、対処法のデータ、環境の状況が含まれます。R、Python、SPSS、その他どの分析パイプラインでもそのまま使えます。</p>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;margin-top:12px;">暗号化されたHTMLエクスポートファイルのペイロードは、ファイルに埋め込まれた標準的なJSONです - 参加者のパスワードがあれば、一度の復号呼び出しで取り出せます。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Data schema ────────────────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">データ構造</div>
+      <h2 class="h2">エクスポートに含まれるもの</h2>
+      <p class="lead">参加者のエクスポートは、どれも1ファイルで完結する暗号化HTMLファイルです。中のペイロードは構造化されたJSONで - 再現可能、バージョン管理済みで、すぐに分析できます。</p>
+    </div>
+    <div class="fade-up">
+      <div class="code-block">
+<span class="c-comment">// 記録オブジェクト - 記録されたエピソード1件につき1つ</span> { <span class="c-teal">"id"</span>: <span class="c-amber">1</span>, <span class="c-teal">"created_at"</span>: <span class="c-green">"2026-04-14T14:32:07.000Z"</span>, <span class="c-teal">"condition_type"</span>: <span class="c-green">"ptsd"</span>, <span class="c-teal">"intensity_rating"</span>: <span class="c-amber">8</span>, <span class="c-teal">"urge_intensity"</span>: <span class="c-amber">6</span>, <span class="c-teal">"environment"</span>: <span class="c-green">"Car"</span>, <span class="c-teal">"description"</span>: <span class="c-green">"Triggered by news radio. Left the situation."</span>, <span class="c-teal">"feelings"</span>: <span class="c-green">"Fear, Shame, Anger"</span>, <span class="c-teal">"skill_attempted"</span>: <span class="c-amber">true</span>, <span class="c-teal">"skill_name"</span>: <span class="c-green">"Grounding 5-4-3-2-1"</span>, <span class="c-teal">"skill_success"</span>: <span class="c-amber">6</span>, <span class="c-teal">"condition_data"</span>: { <span class="c-teal">"known_trigger"</span>: <span class="c-amber">true</span>, <span class="c-teal">"flashback_type"</span>: <span class="c-green">"Intrusive memory"</span> } }
+      </div>
+    </div>
+    <div class="grid-3" style="margin-top:32px;">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="label" style="margin-bottom:10px;">標準項目</div>
+        <ul class="checklist" style="font-size:14px;">
+          <li>ISOタイムスタンプ</li>
+          <li>疾患の種類</li>
+          <li>強さの評価(1〜10)</li>
+          <li>衝動の強さ(1〜10)</li>
+          <li>場所 / 環境</li>
+          <li>自由記述による説明</li>
+          <li>気持ち(複数選択)</li>
+          <li>体の症状</li>
+          <li>対処法の名前 &amp; 成功度の評価</li>
+        </ul>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="label" style="margin-bottom:10px;">病気ごとの項目</div>
+        <ul class="checklist" style="font-size:14px;">
+          <li><span class="mono" style="font-size:12px;">condition_data</span>のすべての項目</li>
+          <li>評価項目(1〜10)</li>
+          <li>数値項目(時間数など)</li>
+          <li>真偽値の項目</li>
+          <li>単一選択のカテゴリー</li>
+          <li>複数選択の配列</li>
+          <li>自由記述の項目</li>
+          <li>研究者が定義したカスタム項目</li>
+        </ul>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="label" style="margin-bottom:10px;">エクスポートのメタデータ</div>
+        <ul class="checklist" style="font-size:14px;">
+          <li>エクスポートのタイムスタンプ</li>
+          <li>選択した疾患のリスト</li>
+          <li>カスタム疾患の定義</li>
+          <li>カスタムグラフの設定</li>
+          <li>全記録の配列</li>
+          <li>AES-256で暗号化されたラッパー</li>
+          <li>パスワードで保護されたペイロード</li>
+          <li>1ファイルで完結するHTML</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Use cases ──────────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">研究での活用例</div>
+      <h2 class="h2">Surfacingで研究できること</h2>
+    </div>
+    <div class="grid-2" style="gap:24px;">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">治療アウトカム研究</div>
+        <h3 class="h3" style="margin-bottom:10px;">介入前後の記録</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">介入の各段階を通じて、Surfacingを日々の測定ツールとして利用できます。エピソードの頻度、強さ、対処法の成功度のデータにより、PHQ-9やGAD-7のような一時点の評価にとどまらない、連続的なアウトカム指標が得られます。</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-purple" style="margin-bottom:14px;">DBTの有効性研究</div>
+        <h3 class="h3" style="margin-bottom:10px;">自然な環境での対処法の有用性</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Surfacingの対処法の記録では、参加者がDBT、CBT、ACTのどの対処法を、どのような状況で実際に使い、自己評価でどの程度うまくいったかを捉えます。セッション間の対処法の般化に関する研究を直接支えます。</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-amber" style="margin-bottom:14px;">併存症の研究</div>
+        <h3 class="h3" style="margin-bottom:10px;">複数の疾患の時間的パターン</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">参加者は複数の疾患を同時に記録できます。PTSDとBPDのエピソードがどのように同時に起きるか、ADHDの症状が不安とどう影響し合うかを - 数週間から数か月にわたり、タイムスタンプの精度で研究できます。</p>
+      </div>
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">デジタルフェノタイピング</div>
+        <h3 class="h3" style="margin-bottom:10px;">受動的 + 能動的なデータ収集</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Surfacingは、症状のデータとともに環境の状況(場所の種類、社会的状況、時間帯)を記録します - 端末のセンサーにアクセスすることなく、状況要因とエピソードの重症度の相関分析が可能になります。</p>
+      </div>
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">縦断研究</div>
+        <h3 class="h3" style="margin-bottom:10px;">参加者1人あたり数か月分の詳細なデータ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">アプリの購読料なしで、参加者の構造化されたエピソードデータが時間とともに蓄積されます。アプリは端末の中に無期限に保存します。エクスポートの収集間隔は自由です - 毎週、毎月、研究終了時など。</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-amber" style="margin-bottom:14px;">学位論文 &amp; 博士論文の研究</div>
+        <h3 class="h3" style="margin-bottom:10px;">学生研究者のための費用ゼロのEMA</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">市販のEMAプラットフォームは、1件の研究に数千ドルかかることがあります。Surfacingは参加者にとって無料で、研究者側のサーバーインフラなしに、エクスポートできる構造化データを生成します - 学位論文レベルの研究予算に最適です。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── IRB / Ethics section ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">IRB &amp; 倫理面の考慮事項</div>
+      <h2 class="h2">IRB申請の前に知っておきたいこと</h2>
+    </div>
+    <div class="accordion fade-up">
+      <div class="accordion-item open">
+        <div class="accordion-header">Surfacingは、個人を特定できる情報を収集しますか? <span class="icon">+</span></div>
+        <div class="accordion-body">いいえ。Surfacingにはアカウントの仕組みも、ログインも、サーバーもありません。唯一のネットワーク通信は、新しいバージョンが出ているかをアプリストアに問い合わせるものです。開発者のために収集されるデータは一切ありません。すべてのデータは、参加者の端末の中のAES-256で暗号化されたデータベースに保存されます。記録がスマートフォンの外に出るのは、参加者がエクスポートを共有したときだけです。IRB申請では、参加者がどのようにエクスポートをあなたに送るかを記載してください。</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">参加者は研究チームとどのようにデータを共有しますか? <span class="icon">+</span></div>
+        <div class="accordion-body">参加者は、アプリからパスワードで保護されたHTMLファイルをエクスポートします。このファイルには、参加者が選んだ期間の記録データが含まれ、アプリがそのファイルのために作成するワンタイムパスワードで暗号化されています。参加者はこのファイルを研究チームと直接共有します - メール、安全なファイル転送、またはIRBが承認した任意の手段を使います。パスワードは参加者が別途送ります。レポートはエクスポートから30日後に開けなくなるため、その期間内にデータを収集してください。この受け渡しにSurfacingが仲介者として関わることはありません。</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">研究計画に合わせたカスタム疾患を使えますか? <span class="icon">+</span></div>
+        <div class="accordion-body">はい。Surfacingには「カスタム病気の作成」機能があり、独自の項目セットを定義できます。評価尺度、数値ホイール、カテゴリー選択、チェックボックス(真偽値)、自由記述の項目を作れます。参加者がアプリで有効にできる、研究計画専用の疾患設定の作成については、お問い合わせください。</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">参加者の遵守状況はどのように確認しますか? <span class="icon">+</span></div>
+        <div class="accordion-body">エクスポートされたJSONペイロードには、すべての記録のISOタイムスタンプが含まれます。記録の件数や時間的な分布を確認し、記録数が最低記録要件を満たしているかを調べられます。エクスポートの日付範囲を使って、参加者が研究期間をカバーしたかどうかを確認することもできます。</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">参加者が過去の記録を編集できないようにする方法はありますか? <span class="icon">+</span></div>
+        <div class="accordion-body">Surfacingでは過去の記録を編集できます。研究目的の場合は、編集がデータの質を損なうことを参加者が理解するよう、研究計画に盛り込むことをお勧めします。また、エクスポートのタイムスタンプを使い、元の記録のタイムスタンプと照らして編集を特定することも検討できます(アプリは元のcreated_atの値を保持します)。記録の不変性が必須要件である場合は、研究専用ビルドについてご相談ください。</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">IRB申請のサポートを受けられますか? <span class="icon">+</span></div>
+        <div class="accordion-body">はい。下のフォームから、研究内容を添えてご連絡ください。IRB申請に含めるのに適した、Surfacingのデータ構成、プライバシーモデル、暗号化仕様の技術概要をご提供できます。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Researcher compliance standards ───────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">カスタマイズできるコンプライアンス</div>
+      <h2 class="h2">私たちが研究の基準に合わせます - その逆ではありません</h2>
+      <p class="lead">研究の状況ごとに、固有の規制上・倫理上の要件があります。研究に適用される個々の基準に沿い、それを適用できるよう、研究者の方に合わせてカスタマイズできる連携方法をご用意しています。以下は、整合を図るお手伝いができる枠組みです。</p>
+    </div>
+
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-amber" style="margin-bottom:14px;">45 CFR § 46 - コモン・ルール(米国)</div>
+        <h3 class="h3" style="margin-bottom:10px;">連邦政府による被験者保護</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">コモン・ルール(米国)は、連邦政府の資金による、人を対象とする研究を規律します。SurfacingはPIIを収集せず、データを参加者の端末にのみ保存するため、IRB申請では、データが第三者のサーバーを経由しないと正確に記載できます。IRBへの提出書類に含めるのに適した技術概要書をご提供できます。</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-teal" style="margin-bottom:14px;">HIPAA § 164.512(i) - 研究に関する例外</div>
+        <h3 class="h3" style="margin-bottom:10px;">個人の承認なしでのPHIの利用</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">HIPAAの研究に関する例外は、IRBによる免除や研究準備に関する文書などの特定の条件のもとで、対象事業者(covered entity)がPHIを研究のために利用または開示することを認めています。Surfacingのエクスポートは参加者が管理し、当事者間で直接受け渡されるため、標準的な対象事業者 / 業務提携者(business associate)の枠組みが簡素になります - これを正しく文書化するお手伝いができます。</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-purple" style="margin-bottom:14px;">FDA 21 CFR Part 11 - 電子記録</div>
+        <h3 class="h3" style="margin-bottom:10px;">臨床試験のデータ完全性の要件</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">FDAの規制対象となる研究では、電子記録が信頼でき、確実で、監査証跡を備えていることが求められます。Surfacingの端末内の監査ログは、記録の作成、変更、エクスポートのすべてのイベントをISOタイムスタンプ付きで残します。Part 11への厳密な適合が必要な研究には、不変性と監査の機能を強化した研究専用ビルドをご用意します。</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">NIHデータ共有ポリシー</div>
+        <h3 class="h3" style="margin-bottom:10px;">リポジトリ提出のための構造化データ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">NIHの2023年データ管理・共有ポリシーは、NIHの資金による研究の科学データを利用可能にすることを求めています。Surfacingは、データディクショナリの文書化に対応した構造化JSONをエクスポートします。NIMH Data Archiveや同様のリポジトリの要件に沿った、非識別化データセットの準備をお手伝いできます。</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">GDPR - EU一般データ保護規則</div>
+        <h3 class="h3" style="margin-bottom:10px;">国際的な研究参加者の保護</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">EUの参加者を含む研究では、適切な保護措置のもとで科学研究のために個人データを処理する場合に、GDPRの研究に関する例外規定(第89条)が適用されます。Surfacingの構成 - サーバーなし、収集なし、全データが参加者の端末にある - は、GDPRを遵守する研究デザインによく適しています。データの最小化や参加者の権利に関する文書化について助言できます。</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-amber" style="margin-bottom:14px;">ICH E6(R2) - 医薬品の臨床試験の実施基準(GCP)</div>
+        <h3 class="h3" style="margin-bottom:10px;">臨床試験の国際基準</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ICH GCPは、データの完全性と参加者の保護を確保するために、臨床試験のデザイン、実施、記録、報告の基準を定めています。臨床試験での利用には、監査証跡を強化したエクスポートや治験実施施設向けの文書をご用意し、治験依頼者やCROと協力して、Surfacingのデータ収集ツールを試験での利用に向けて検証できます。</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-purple" style="margin-bottom:14px;">APA倫理規定 § 8 - 研究 &amp; 出版</div>
+        <h3 class="h3" style="margin-bottom:10px;">心理学研究の倫理基準</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">APAの研究倫理基準は、適切なインフォームド・コンセント、データ保護、参加者の福祉への配慮を求めています。Surfacingは、参加者が自ら行わないかぎり個人を特定できる情報を収集せず、参加者が自分のデータを完全に管理でき、ユーザーの明示的な操作なしに心理学的データを第三者に送信しないことで、これらの基準を支えます。</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">PCORI方法論基準</div>
+        <h3 class="h3" style="margin-bottom:10px;">患者中心のアウトカム研究</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">PCORIの資金による比較効果研究には、患者の参画と厳密な方法論が求められます。SurfacingのEMAの手法は、自然な環境で患者報告アウトカムを捉えるというPCORIの基準に沿っています。研究で使うアウトカム指標に合わせて疾患ごとの項目セットをカスタマイズし、患者参画型の研究デザインを進めるお手伝いができます。</p>
+      </div>
+
+    </div>
+
+    <div class="callout teal" style="margin-top:32px;" class="fade-up">
+      <h4>どの基準が研究に当てはまるかわからない場合</h4>
+      <p>規制上の要件は、資金源、参加者集団、所属機関、実施国によって異なります。下のお問い合わせフォームで研究内容をお知らせください。関連する枠組みと、それを満たすためのSurfacingの設定方法を一緒に確認します。 </p>
+    </div>
+    <div style="text-align:center;margin-top:24px;" class="fade-up">
+      <p style="color:var(--text3);font-size:13px;"><em>このページの内容は、法律、コンプライアンス、IRBに関する助言ではありません。規制上の判断は、研究者、所属機関、および資格のある法律専門家の責任です。個別の研究計画の要件については、お問い合わせください。</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Custom research tooling ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">研究向けカスタムツール</div>
+      <h2 class="h2">研究計画に合わせて構築します。その逆ではありません</h2>
+      <p class="lead">一般向けアプリは、そのままで個人の自己記録に対応します。研究計画に基づく記録の促し、仮名化された参加登録、機関ごとのデータパイプラインを必要とする正式な研究には、Surfacingのコアの上にカスタムツールを構築します。学生および小規模な学術研究は無料です。大規模、企業資金、または縦断的な研究は有料で、プロジェクトごとにお見積もりします。</p>
+    </div>
+
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">仮名化された参加者ID</div>
+        <h3 class="h3" style="margin-bottom:10px;">エクスポートに氏名は含まれない</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">参加者は研究ID(氏名やメールアドレスではなく、PARTICIPANT_56465など)で登録します。研究IDと実際の身元との対応は、IRBの手順のもとで、研究者の登録記録にのみ存在します。Surfacingがエクスポートするすべての記録には研究IDだけが付くため、非識別化は後工程の処理ではなく、構造そのものに組み込まれています。</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-amber" style="margin-bottom:14px;">研究計画設定のホスティング</div>
+        <h3 class="h3" style="margin-bottom:10px;">研究の定義も、ホスティングも、研究者の手に</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">JSON形式の研究設定を、ご自身が管理する任意の静的URL(GitHub Pages、大学のウェブスペース、S3)に公開します。参加者がURLを貼り付けるかQRコードを読み取ると、Surfacingが設定を取得し、アプリが自動で構成されます。記録を促すスケジュール、質問セット、妥当性が検証された尺度、研究期間、同意文書などです。Surfacingの仲介はなく、当社側の研究ごとの初期費用もありません。</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-purple" style="margin-bottom:14px;">研究者に直接届くデータの流れ</div>
+        <h3 class="h3" style="margin-bottom:10px;">データはそのまま研究者のもとへ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">暗号化されたエクスポートは、アップロードのたびに明示的な同意を得て、参加者の端末から所属機関のエンドポイントへHTTPSで直接送られます。Surfacingのインフラが参加者のデータを受信、保存、処理することはありません。業務提携契約(BAA)が必要かどうかを含め、HIPAA上の責任は所属機関が判断します。</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">研究計画に合わせたカスタムビルド</div>
+        <h3 class="h3" style="margin-bottom:10px;">妥当性が検証された尺度、不変の記録、パイプライン連携</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">研究計画で、標準化された尺度(PANAS、PHQ-9、GAD-7、Brief Pain Inventory)、Part 11に適合するための記録の不変性、スケジュールに基づく複数回のEMAサンプリング、REDCapや同様の機関パイプラインとの直接連携が必要な場合は、研究専用のアプリを構築します。料金は、範囲、研究の規模、資金が学術、政府、企業のいずれかによって異なります。</p>
+      </div>
+
+    </div>
+
+    <div class="callout teal" style="margin-top:32px;" class="fade-up">
+      <h4>学生および小規模な学術研究は無料</h4>
+      <p>大学院生、博士論文執筆者、または資金のない、もしくは学位論文助成による小規模な研究を行う教員研究者の方には、研究計画の設定と小規模なカスタマイズを無料で作成します。成果の出版物での謝辞と、該当する場合は、製品の参考となりうる結果の早期共有をお願いしています。より大規模な研究、多施設研究、企業資金の研究、ピボタル試験については、範囲を添えてご連絡ください。料金をお送りします。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ────────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">共同研究</div>
+      <h2 class="h2">一緒に研究を設計しましょう</h2>
+      <p class="lead">初めての研究計画書を書く大学院生の方も、研究助成を受けている教員PIの方も、Surfacingを効果的に使えるようお手伝いします。</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">メールをご希望の方は <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+    </div>
+    <div style="max-width:600px;margin:0 auto;" class="fade-up">
+      <div id="form-success" class="form-success">✓ メッセージを受け取りました。研究チームからご連絡します。</div>
+      <form class="form" id="contact-form">
+        <div class="form-row">
+          <div class="form-group"><label>名</label><input type="text" name="first_name" placeholder="花子" required></div>
+          <div class="form-group"><label>姓</label><input type="text" name="last_name" placeholder="山田" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>メールアドレス</label><input type="email" name="email" placeholder="j.smith@example.com" required></div>
+          <div class="form-group"><label>所属機関</label><input type="text" name="institution" placeholder="〇〇大学"></div>
+        </div>
+        <div class="form-group">
+          <label>立場</label>
+          <select name="role">
+            <option value="">選択…</option>
+            <option>学部生</option>
+            <option>大学院生(修士課程)</option>
+            <option>博士課程の学生</option>
+            <option>博士研究員(ポスドク)</option>
+            <option>教員 / PI</option>
+            <option>企業の研究者</option>
+          </select>
+        </div>
+        <div class="form-group"><label>研究についてお聞かせください</label><textarea name="message" placeholder="研究デザイン、対象集団、対象とする疾患、スケジュール、IRB承認の有無など…" required></textarea></div>
+        <input type="hidden" name="source" value="research_page">
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">研究チームに連絡</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/ja/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a><p>プライベートでオフライン優先の、メンタルヘルス症状・エピソード記録アプリ。すべてのデータは端末の中に残ります。</p><div class="footer-social" aria-label="SurfacingのSNS"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="InstagramのSurfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="XのSurfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="RedditのSurfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div></div>
+      <div class="footer-col"><h5>アプリ</h5><ul><li><a href="/ja/patients.html">患者の方へ</a></li><li><a href="/ja/clinicians.html">専門家の方へ</a></li><li><a href="/ja/research.html">研究の方へ</a></li>
+          <li><a href="/feelings.html">気持ち一覧</a></li>
+          <li><a href="/ja/mcp.html">AIアシスタント向け</a></li></ul></div>
+      <div class="footer-col"><h5>コンプライアンス</h5><ul><li><a href="/hipaa.html">HIPAAの概要</a></li><li><a href="/hipaa.html#architecture">アーキテクチャ</a></li><li><a href="/hipaa.html#faq">よくある質問</a></li></ul></div>
+      <div class="footer-col"><h5>お問い合わせ</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/ja/#contact">一般のお問い合わせ</a></li><li><a href="/ja/clinicians.html#contact">臨床パートナー</a></li><li><a href="/ja/research.html#contact">共同研究</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">配信中のストア</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">ダウンロードは</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">入手は</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Surfacing. All rights reserved.</span><span>プライバシーを前提に設計 · データ収集は一切なし · これからも。</span></div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

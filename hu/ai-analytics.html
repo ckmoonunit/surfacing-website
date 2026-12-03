@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mentális mintázatok elemzése AI-val - Surfacing</title>
+<meta name="description" content="Exportáld a Surfacing-adataidat JSON-ként, és kérd meg a ChatGPT-t, a Claude-ot vagy a Geminit, hogy hozza felszínre a mintázatokat. A te adataid, a te kérdésed, a te eszközöd. Semmi nem küldődik el automatikusan.">
+<link rel="canonical" href="https://surfacingapp.com/hu/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/ai-analytics.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/ai-analytics.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/ai-analytics.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/ai-analytics.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/ai-analytics.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/ai-analytics.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/ai-analytics.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/ai-analytics.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/ai-analytics.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/ai-analytics.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/ai-analytics.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/ai-analytics.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/ai-analytics.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/ai-analytics.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/ai-analytics.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/ai-analytics.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/hu/ai-analytics.html">
+<meta property="og:title" content="Mentális mintázatok elemzése AI-val - Surfacing AI-elemzés">
+<meta property="og:description" content="Töltsd fel a JSON exportodat a ChatGPT-be, a Claude-ba vagy a Geminibe, és kapj közérthető felismeréseket, amelyeket a diagramjaid nem mutatnak meg. Választható, a beteg irányítja.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mentális felismerések AI-val - Surfacing">
+<meta name="twitter:description" content="Kérd meg a ChatGPT-t vagy a Claude-ot, hogy közérthetően értelmezze a mentális egészségügyi adataidat. Mintázatok, amelyeket a diagramjaid soha nem mutatnak meg.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/hu/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/hu/patients.html">Betegek</a></li>
+      <li><a href="/hu/clinicians.html">Szakemberek</a></li>
+      <li><a href="/hu/research.html">Kutatás</a></li>
+      <li><a href="/hu/reporting.html">Jelentések</a></li>
+      <li><a href="/hu/ai-analytics.html" class="active">AI-elemzés</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Érzések</a></li>
+      <li><a href="/hu/download.html">Letöltés</a></li>
+      <li><a href="#contact" class="nav-cta">Kapcsolat</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">A fejlesztő támogatása</span><span class="ns-short">Támogatás</span></button>
+    <button class="hamburger" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/hu/">Kezdőlap</a><a href="/hu/patients.html">Betegek</a><a href="/hu/clinicians.html">Szakemberek</a> <a href="/hu/research.html">Kutatás</a><a href="/hu/reporting.html">Jelentések</a><a href="/hu/ai-analytics.html">AI-elemzés</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Érzések</a><a href="/hu/download.html">Letöltés</a><a href="#contact">Kapcsolat</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 AI-elemzés</span>
+    <h1 class="h1">Az adataid számok. <br>Az AI történetet csinál belőlük.</h1>
+    <p class="lead" style="margin-top:16px;">Ha nem zavar, hogy a személyes mentális egészségügyi adataidat megosztod egy AI-asszisztenssel a jobb megértésért, exportálhatod a JSON fájlodat, és bármelyik AI-asszisztenst megkérheted, hogy fordítsa le közérthető nyelvre az epizódjaidat, értékeléseidet és készségpontszámaidat - mintázatokra, összefüggésekre és megfigyelésekre, amelyeket a diagramok és a számok önmagukban soha nem hoznak felszínre.</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>Ez NEM HIPAA-irányelvekhez igazított adattovábbítás.</strong> Az egészségügyi adatok feltöltése bármely harmadik fél AI-szolgáltatásába kívül esik a HIPAA keretein. Ez a funkció teljesen választható, és a beteg irányítja. A Surfacing sehová nem küldi az adataidat - te döntöd el, használod-e, és mikor.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>Exportáld a JSON fájlodat</h4>
+          <p>A Surfacing alkalmazásban koppints az Exportálás gombra → válaszd a JSON-t. Az összes bejegyzésed egyszerű szöveges fájlként letöltődik az eszközödre.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>Töltsd fel bármelyik AI-ba</h4>
+          <p>Nyisd meg a ChatGPT-t, a Claude-ot vagy a Geminit. Csatold a JSON fájlt, vagy illeszd be a tartalmát, majd tedd fel a kérdésedet a saját szavaiddal.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>Olvasd el a történetet</h4>
+          <p>Az AI a számaidat mintázatokká, közérthető összefoglalókká és olyan megfigyelésekké fordítja, amelyeket egy táblázat egyszerűen nem tud felszínre hozni.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Kompatibilis eszközök</div>
+      <h2 class="h2">Minden nagyobb AI-asszisztenssel működik</h2>
+      <p class="lead">Töltsd fel a JSON-t mellékletként, vagy illeszd be közvetlenül a tartalmát. Nem kell külön beállítás.</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>Csatold a JSON-t fájlként - kiváló az adatelemzésben és a szöveges összefoglalásban. Diagramokhoz használd az adatelemző módot.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>Illeszd be közvetlenül a JSON-t, vagy töltsd fel fájlként. Erős az árnyalt mintázatfelismerésben és az empatikus, világos összefoglalókban.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>Töltsd fel a JSON-t mellékletként. Jó az időbeli mintázatok elemzésében nagy bejegyzésszám esetén.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>Illeszd be vagy csatold. Jól használható strukturált összefoglalókhoz, amelyeket közvetlenül dokumentumba vagy ülésjegyzetbe vihetsz át.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Mintabeszélgetések</div>
+      <h2 class="h2">Amit az AI lát, de a diagramjaid nem</h2>
+      <p class="lead">Ezek mintaválaszok, hogy lásd, milyen felismeréseket adhat az AI a Surfacing JSON adataiból. Az ilyen mintázatokat nehéz meglátni egy számokkal teli táblázatban.</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">GAD - 6 hét adatai</div>
+        <div style="font-size:13px;color:var(--text3);">42 bejegyzés · worry_topic, erősség, készségnaplók</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Te</div>
+          Itt vannak a Surfacing alkalmazásom elmúlt 6 heti adatai. Milyen mintázatokat látsz a szorongásos epizódjaimban? Mit mondjak el a terapeutámnak?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Az AI válasza</div>
+          <p>Az adataid alapján a szorongásod nem véletlenszerű - <span class="highlight-warn">szorosan kötődik a vasárnap estékhez és a munkahétre való átálláshoz.</span> A 42 rögzített epizódodból 28 hétköznap történt, és <span class="highlight-warn">a 12 legerősebb bejegyzésedből 9 (8-as vagy magasabb értékelés) vasárnap 16 és 20 óra között.</span> A szombat délelőttök mutatják a legalacsonyabb átlagos erősséget (3,1), még akkor is, ha előző éjjel rosszul aludtál.</p>
+          <br>
+          <p>Az aggodalmaid témái következetes képet adnak: a <span class="highlight-phrase">„munkateljesítmény”</span> a nagy erősségű bejegyzéseid 67%-ában szerepelt, a <span class="highlight-phrase">„pénzügyek”</span> pedig kifejezetten minden hónap utolsó hetében sűrűsödött. Az együttes előfordulás figyelemre méltó - a legrosszabb bejegyzéseid általában mindkét témát tartalmazzák ugyanabban az alkalomban.</p>
+          <br>
+          <p>A készségeknél <span class="highlight-insight">egyértelműen a lassított légzés a legerősebb eszközöd (8,1-es átlagos hatékonyság, 11 használat).</span> Van azonban egy időzítési mintázat: jelentősen jobban működik, ha az epizód kezdetétől számított 10 percen belül rögzíted. A négy legalacsonyabb hatékonysági pontszámból három olyan bejegyzésből származik, ahol azt jegyezted fel, hogy az epizód már 30+ perce tartott. <span class="highlight-insight">Úgy tűnik, nálad sokat számít, ha korábban elkapod.</span></p>
+          <br>
+          <p>Egy mintázat, amelyet semmilyen diagram nem jelezne: <span class="highlight-insight">abból a 6 napból 5-ön, amikor érdemi társas kapcsolatot rögzítettél közeli barátokkal vagy családtagokkal, az aznapi átlagos erősség 3,6 volt - szemben a 7,1-gyel a hasonló, egyedül vagy munkatársakkal töltött napokon.</span> A legalacsonyabb erősségű szombati bejegyzéseid közül három olyan emberekkel töltött időt említ, akiket megnyugtatónak vagy stabilitást adónak írtál le. Az adataid talán csendben azt mondják, hogy bizonyos kapcsolatok nem egyszerűen élvezetesek - talán részei annak, ami segít nyugodtabbnak érezned magad.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Ez az a fajta felismerés, amely egy oszlopdiagramon láthatatlan - a társas helyzet, a napszak és az erősség kapcsolatában rejlik, több tucat bejegyzésen át. Ahhoz, hogy felszínre kerüljön, az AI-nak mindhárom mezőt össze kellett vetnie.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">BPD - DBT készségek követése</div>
+        <div style="font-size:13px;color:var(--text3);">31 bejegyzés · készségnaplók, kiváltó okok típusai, megbánás mértéke</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Te</div>
+          Két hónapja követem a DBT készségeimet a Surfacinggel. Mi az, ami tényleg beválik nálam, és mi nem? Úgy érzem, semmi sem működik, de az adatok talán mást mutatnak.
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Az AI válasza</div>
+          <p>A készségadataid árnyaltabb képet adnak, mint a „semmi sem működik” - és érdemes alaposan megnézni a körülményeket, nem csak az átlagokat.</p>
+          <br>
+          <p><span class="highlight-insight">A TIPP mind a 3 használatnál 100%-ban „némi enyhülést” hozott</span> - és mindhárom nagy erősségű (8-as vagy magasabb értékelésű), este rögzített epizód volt. Ez a legritkábban használt készséged, de lehet, hogy épp a legnagyobb diszregulációval járó pillanataidhoz illik.</p>
+          <br>
+          <p>A lassított légzés, a leggyakrabban használt készséged (11 alkalom), <span class="highlight-warn">az adataidban az összes készség közül a legnagyobb szórást mutatja:</span> reggel vagy napközben használva 9-es hatékonyság, 19 óra után átlagosan 5-re esik. Azokban a késő esti bejegyzésekben, ahol gyengébben teljesített, van egy közös szál - <span class="highlight-warn">a legtöbbjüknél „elhagyásra utaló jel” szerepel a kiváltó ok típusaként.</span> Ez fiziológiailag és érzelmileg más állapot, mint az általános stressz, és lehet, hogy a légzőtechnikák kevésbé hatékonyak, ha ez a diszreguláció már beindult.</p>
+          <br>
+          <p>Azokat a bejegyzéseket is érdemes megnézni, ahol engedtél az érzelemnek (31-ből 7). A hétből hatnál 20-40 perccel később nagy megbánást rögzítettél. De az az egy, amelyiknél nem - egy kedd esti bejegyzés - radikális elfogadást használt, 7/10-es hatékonysággal. <span class="highlight-insight">Kis minta, de ez az egyetlen olyan bejegyzés, ahol engedtél az érzelemnek, és utána nem volt nagy megbánás.</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Amit érdemes lehet a DBT terapeutáddal átbeszélni: TIPP a késő esti, nagy diszregulációval járó állapotokra, és közelebbről megnézni, miben mások az elhagyásra utaló jel által kiváltott epizódok a többihez képest.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">PTSD + krónikus fájdalom - Együttes követés</div>
+        <div style="font-size:13px;color:var(--text3);">58 bejegyzés, 2 állapot · 9 hét</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Te</div>
+          A PTSD-epizódjaimat és a krónikus fájdalmam fellángolásait is a Surfacingben követem. Van köztük bármilyen kapcsolat az adataimban?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Az AI válasza</div>
+          <p>Igen - és egyértelmű. <span class="highlight-warn">A 9 hétből, amikor adatot rögzítettél, 7-ben a legerősebb PTSD-epizódjaid 48 órán belül követtek egy 7-esre vagy magasabbra értékelt krónikus fájdalomfellángolást.</span> Az irány kétoldalúnak tűnik: úgy látszik, a fájdalom fellángolásai megelőzik a PTSD kiugrásait, de a legerősebb fájdalombejegyzéseid közül három szintén 24 órán belül követett egy nagy erősségű PTSD-epizódot.</p>
+          <br>
+          <p>Konkrétan: a legrosszabb fájdalomfellángolásaid (8-10 tartomány) átlagos erőssége 4,1 azokon a napokon, amikor nem rögzítettél PTSD-aktivitást. A PTSD-epizódtól számított 24 órán belüli napokon ez az átlag <span class="highlight-warn">7,8-ra</span> ugrik. Ez nem véletlen ingadozás - következetes, kétirányú mintázat a teljes adathalmazodban.</p>
+          <br>
+          <p>Van egy alvással kapcsolatos szál is: <span class="highlight-phrase">minden alkalmat, amikor 4 óránál kevesebb alvást rögzítettél, 36 órán belül legalább egy bejegyzés követett mindkét állapotban.</span> Úgy tűnik, a rossz alvás az a közös előzmény, amely megbízhatóan megelőzi a több állapotot érintő, nagy erősségű napokat.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Pontosan ez az az állapotokon átívelő mintázat, amely külön tünetkövetőkben láthatatlan. Érdemes lehet megosztanod a terapeutáddal és a fájdalomspecialistáddal is - megváltoztathatja, hogyan hangolják össze az ellátásodat.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>Ezek a válaszok szemléltető jellegűek.</strong> A példák mintaadatokból készültek. A te AI-válaszaid a ténylegesen rögzített adataidat tükrözik majd. Az AI kimenete nem klinikai értékelés, és nem használható orvosi vagy kezelési döntésekhez. A mintázatokat mindig beszéld meg engedéllyel rendelkező szakemberrel.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Kérdésötletek</div>
+      <h2 class="h2">Mit érdemes kérdezni</h2>
+      <p class="lead">A JSON fájl feltöltése után másold be ezeket a kérdéseket bármelyik AI-asszisztensbe.</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">Felkészülés az ülésre</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Írj 3 bekezdéses, közérthető összefoglalót az elmúlt 4 hét mentális egészségügyi adataimról - milyen mintázatok rajzolódnak ki, mely készségek működnek, és mi állhat a legrosszabb epizódjaim mögött.”</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">Mintázatkeresés</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Van olyan mintázat a legrosszabb epizódjaimban, amelyet talán nem veszek észre? Nézd meg a napszakot, a hét napját, a kiváltó ok típusát, és azt, mit csináltam előtte.”</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">Készségelemzés</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Az adataim alapján mely megküzdési készségek működnek nálam a legjobban? Mikor működnek - és mikor nem? Mit kellene többet használnom?”</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">Változás az idő során</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Hasonlítsd össze az első 3 hetem adatait az utolsó 3 hetemével. Jobban vagyok, rosszabbul, vagy ugyanúgy? Mi változik?”</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">Kiváltó okok feltérképezése</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Mi az 5 legfontosabb kiváltó okom a gyakoriság és az epizódok erőssége alapján? Elkerülhető vagy módosítható közülük bármelyik?”</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">Sikerek és erősségek</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Az adataimat nézve mi megy jól? Mi a közös a jó napjaimban? Miből kellene többet csinálnom?”</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Fontos tudnivalók</div>
+      <h2 class="h2">Amit a használat előtt tudnod kell</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>NEM HIPAA-irányelvekhez igazított.</strong> A mentális egészségügyi adatok feltöltése a ChatGPT-be, a Claude-ba, a Geminibe vagy bármely más, harmadik féltől származó AI-szolgáltatásba nem HIPAA-irányelvekhez igazított adattovábbítás. Ezek a szolgáltatások a saját adatvédelmi szabályzatuk és felhasználási feltételeik szerint működnek - nem üzleti partneri megállapodás (Business Associate Agreement) alapján. Ne használd ezt a funkciót, ha az adataid más emberekről is tartalmaznak információt, vagy ha betegadatokat megosztó, HIPAA szerinti érintett szervezet (covered entity) vagy.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>Nem klinikai értékelés.</strong> A Surfacing-adataid AI-val készült elemzése nem diagnózis, nem kockázatértékelés és nem klinikai javaslat. Az AI-modellek felismerhetnek mintázatokat az adatokban, de nem tudják értékelni a klinikai összefüggéseket, az öngyilkossági veszélyt, a dekompenzációt vagy a mentális egészséged teljes képét. Oszd meg az AI-összefoglalókat a szakembereddel - ne cselekedj pusztán azok alapján.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>A Surfacing nem fér hozzá az AI-adataidhoz.</strong> A JSON export egy fájl az eszközödön. A Surfacing nem vesz részt az általad harmadik fél AI-jába feltöltött adatok kezelésében, nem lát rájuk és nem fér hozzájuk. Arra, amit egy AI-szolgáltatással megosztasz, teljes egészében az adott szolgáltatás feltételei vonatkoznak - olvasd el őket, mielőtt egészségügyi információt töltesz fel.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>Teljes egészében a te döntésed.</strong> Ez a funkció választható. Sok felhasználó nagyon hasznosnak találja az AI-összefoglalókat a saját maga megértéséhez és az ülésekre való felkészüléshez. Sokan mások inkább teljesen privátan tartják az adataikat. Mindkettő rendben van. A szakembereddel való megosztáshoz továbbra is a klinikai HTML jelentés az adatvédelmi szempontból biztonságos, HIPAA-irányelvekhez igazított út. Lásd: <a href="/hu/reporting.html">hogyan működik a jelentéskészítés</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Írj nekünk</div>
+      <h2 class="h2" style="margin-bottom:16px;">Kérdésed van a Surfacingről?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">A Surfacing elérhető az App Store-ban és a Google Playen. Kérdésed van? Írj nekünk.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Inkább e-mailt írnál? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Köszönjük! Jelentkezni fogunk.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Keresztnév</label>
+              <input type="text" id="fname" name="first_name" placeholder="Jane" required>
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">Kérdésed van az AI-exportról?</label>
+            <textarea id="message" name="message" placeholder="Nem kötelező…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Üzenet küldése</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/hu/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Privát, elsősorban offline működő mentális tünet- és epizódkövető. Minden adat az eszközön marad.</p><div class="footer-social" aria-label="A Surfacing a közösségi médiában"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="A Surfacing az Instagramon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="A Surfacing az X-en"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="A Surfacing a Redditen"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>Alkalmazás</h5><ul><li><a href="/hu/patients.html">Betegeknek</a></li><li><a href="/hu/clinicians.html">Szakembereknek</a></li><li><a href="/hu/research.html">Kutatóknak</a></li>
+          <li><a href="/feelings.html">Érzések</a></li>
+          <li><a href="/hu/mcp.html">AI-asszisztensekhez</a></li></ul></div>
+      <div class="footer-col"><h5>Elemzés</h5><ul><li><a href="/hu/reporting.html">Klinikai jelentések</a></li><li><a href="/hu/ai-analytics.html">AI-elemzés</a></li><li><a href="/hipaa.html">HIPAA-áttekintés</a></li></ul></div>
+      <div class="footer-col"><h5>Kapcsolat</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/hu/#contact">Általános kérdések</a></li><li><a href="/hu/clinicians.html#contact">Klinikai partnerek</a></li><li><a href="/hu/research.html#contact">Kutatási együttműködés</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Már elérhető itt:</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Letölthető itt:</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Letölthető itt:</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Minden jog fenntartva.</span> <span>A Surfacing nem orvostechnikai eszköz · Nem helyettesíti a szakszerű ellátást</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

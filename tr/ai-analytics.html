@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yapay Zeka ile Ruh Sağlığı Örüntü Analizi - Surfacing</title>
+<meta name="description" content="Surfacing verilerini JSON olarak dışa aktar ve ChatGPT, Claude veya Gemini'den örüntüleri ortaya çıkarmasını iste. Senin verin, senin sorun, senin cihazın. Hiçbir şey otomatik gönderilmez.">
+<link rel="canonical" href="https://surfacingapp.com/tr/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/ai-analytics.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/ai-analytics.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/ai-analytics.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/ai-analytics.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/ai-analytics.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/ai-analytics.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/ai-analytics.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/ai-analytics.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/ai-analytics.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/ai-analytics.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/ai-analytics.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/ai-analytics.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/ai-analytics.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/ai-analytics.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/ai-analytics.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/ai-analytics.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/tr/ai-analytics.html">
+<meta property="og:title" content="Yapay Zeka ile Ruh Sağlığı Örüntü Analizi - Surfacing YZ Analizi">
+<meta property="og:description" content="JSON dosyanı ChatGPT, Claude veya Gemini'ye yükle ve grafiklerinin gösteremediği içgörüleri sade bir dille al. İsteğe bağlı, hastanın kontrolünde.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Yapay Zeka ile Ruh Sağlığı İçgörüleri - Surfacing">
+<meta name="twitter:description" content="ChatGPT veya Claude'dan ruh sağlığı verilerini sade bir dille yorumlamasını iste. Grafiklerinin asla göstermeyeceği örüntüler.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/tr/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/tr/patients.html">Hastalar</a></li>
+      <li><a href="/tr/clinicians.html">Uzmanlar</a></li>
+      <li><a href="/tr/research.html">Araştırma</a></li>
+      <li><a href="/tr/reporting.html">Raporlar</a></li>
+      <li><a href="/tr/ai-analytics.html" class="active">YZ Analizi</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Duygular</a></li>
+      <li><a href="/tr/download.html">İndir</a></li>
+      <li><a href="#contact" class="nav-cta">İletişim</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Geliştiriciye destek ol</span><span class="ns-short">Destek</span></button>
+    <button class="hamburger" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/tr/">Ana Sayfa</a><a href="/tr/patients.html">Hastalar</a><a href="/tr/clinicians.html">Uzmanlar</a> <a href="/tr/research.html">Araştırma</a><a href="/tr/reporting.html">Raporlar</a><a href="/tr/ai-analytics.html">YZ Analizi</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Duygular</a><a href="/tr/download.html">İndir</a><a href="#contact">İletişim</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 YZ Analizi</span>
+    <h1 class="h1">Verilerin sayılardan ibaret. <br>Yapay zeka onları hikayeye dönüştürür.</h1>
+    <p class="lead" style="margin-top:16px;">İçgörü kazanmak için kişisel ruh sağlığı verilerini bir yapay zeka asistanıyla paylaşmak seni rahatsız etmiyorsa, JSON dosyanı dışa aktarıp herhangi bir yapay zeka asistanından ataklarını, puanlarını ve beceri puanlarını sade bir dile çevirmesini isteyebilirsin - grafiklerin ve sayıların tek başına asla ortaya çıkaramayacağı örüntüler, ilişkiler ve gözlemler.</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>Bu, HIPAA odaklı bir veri aktarımı DEĞİLDİR.</strong> Sağlık verilerini herhangi bir üçüncü taraf yapay zeka hizmetine yüklemek HIPAA çerçevesinin dışındadır. Bu özellik tamamen isteğe bağlıdır ve hastanın kontrolündedir. Surfacing verilerini hiçbir yere göndermez - kullanıp kullanmayacağına ve ne zaman kullanacağına sen karar verirsin.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>JSON'unu dışa aktar</h4>
+          <p>Surfacing uygulamasında Dışa Aktar'a dokun → JSON'u seç. Tüm kayıtlarının düz metin dosyası cihazına iner.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>Herhangi bir yapay zekaya yükle</h4>
+          <p>ChatGPT, Claude veya Gemini'yi aç. JSON dosyasını ekle veya içeriğini yapıştır, ardından sorunu sade bir dille sor.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>Anlatıyı oku</h4>
+          <p>Yapay zeka sayılarını örüntülere, sade dilli özetlere ve bir tablonun ortaya çıkaramayacağı gözlemlere çevirir.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Uyumlu Araçlar</div>
+      <h2 class="h2">Başlıca tüm yapay zeka asistanlarıyla çalışır</h2>
+      <p class="lead">JSON'u dosya eki olarak yükle veya içeriğini doğrudan yapıştır. Özel bir kurulum gerekmez.</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>JSON'u dosya olarak ekle - veri analizinde ve anlatı oluşturmada çok iyidir. Grafikler için veri analisti modunu kullan.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>JSON'u doğrudan yapıştır veya dosya olarak yükle. İnce örüntüleri fark etmede ve empatik, net özetlerde güçlüdür.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>JSON'u dosya eki olarak yükle. Büyük kayıt kümelerinde zamansal örüntü analizinde iyidir.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>Yapıştır veya ekle. Doğrudan bir belgeye veya seans notlarına taşıyabileceğin yapılandırılmış özetler için iyi çalışır.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Örnek Konuşmalar</div>
+      <h2 class="h2">Yapay zekanın görüp grafiklerinin göremediği</h2>
+      <p class="lead">Bunlar, yapay zekanın Surfacing JSON verilerinden verebileceği içgörü türünü göstermek için hazırlanmış örnek yanıtlardır. Bu tür örüntüleri bir sayı tablosunda görmek zordur.</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">YAB - 6 haftalık veri</div>
+        <div style="font-size:13px;color:var(--text3);">42 kayıt · worry_topic, yoğunluk, beceri kayıtları</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Sen</div>
+          İşte son 6 haftaya ait Surfacing uygulaması verilerim. Kaygı ataklarımda hangi örüntüleri görüyorsun? Terapistime ne söylemeliyim?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Yapay Zeka Yanıtı</div>
+          <p>Verilerine bakınca kaygının rastgele olmadığı görülüyor - <span class="highlight-warn">pazar akşamlarına ve iş haftasına geçişe derinden bağlı.</span> Kaydettiğin 42 ataktan 28'i hafta içi yaşandı ve <span class="highlight-warn">en yüksek yoğunluklu 12 kaydından 9'u (8 veya üzeri puanlı) pazar günü 16:00 ile 20:00 arasında oldu.</span> Cumartesi sabahların, önceki gece kötü uyuduğunda bile en düşük ortalama yoğunluğunu gösteriyor (3,1).</p>
+          <br>
+          <p>Endişe konuların tutarlı bir hikaye anlatıyor: <span class="highlight-phrase">"iş performansı"</span> yüksek yoğunluklu kayıtlarının %67'sinde geçti, <span class="highlight-phrase">"maddi durum"</span> ise özellikle her ayın son haftasında kümelendi. Birlikte görülmeleri dikkat çekici - en kötü kayıtların genellikle iki konuyu aynı kayıtta birleştiriyor.</p>
+          <br>
+          <p>Beceri tarafında <span class="highlight-insight">tempolu nefes açıkça en güçlü aracın (ortalama etkililik 8,1, 11 kullanım).</span> Ama bir zamanlama örüntüsü var: atak başladıktan sonraki 10 dakika içinde kaydettiğinde belirgin biçimde daha iyi çalışıyor. En düşük dört etkililik puanından üçü, atağın 30+ dakikadır sürdüğünü not ettiğin kayıtlardan geldi. <span class="highlight-insight">Erken fark etmek senin için epey önemli görünüyor.</span></p>
+          <br>
+          <p>Hiçbir grafiğin işaret etmeyeceği bir örüntü: <span class="highlight-insight">yakın arkadaşların veya ailenle anlamlı sosyal etkileşim kaydettiğin 6 günün 5'inde o günkü ortalama atak yoğunluğun 3,6'ydı - yalnız veya iş arkadaşlarıyla geçen benzer günlerde ise 7,1.</span> En düşük yoğunluklu cumartesi kayıtlarından üçünde, sakinleştirici veya dengeleyici olarak tanımladığın insanlarla geçirilen zaman not edilmiş. Verilerin sana sessizce, belirli ilişkilerin yalnızca keyifli olmadığını söylüyor olabilir - daha sakin hissetmene yardımcı olan şeylerin bir parçası olabilirler.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Bu, çubuk grafikte görünmeyen türden bir içgörü - onlarca kayıt boyunca sosyal bağlam, günün saati ve yoğunluk arasındaki ilişkide yatıyor. Ortaya çıkması için yapay zekanın üç alanı da karşılaştırması gerekti.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">SKB - DBT Beceri Takibi</div>
+        <div style="font-size:13px;color:var(--text3);">31 kayıt · beceri kayıtları, tetikleyici türleri, pişmanlık düzeyleri</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Sen</div>
+          İki aydır DBT becerilerimi Surfacing ile takip ediyorum. Bende gerçekten işe yarayan ve yaramayan ne? Hiçbir şey işe yaramıyor gibi hissediyorum ama veriler farklı bir şey söylüyor olabilir.
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Yapay Zeka Yanıtı</div>
+          <p>Beceri verilerin "hiçbir şey işe yaramıyor"dan daha incelikli bir şey anlatıyor - ve yalnızca ortalamalara değil, bağlama da yakından bakmaya değer.</p>
+          <br>
+          <p><span class="highlight-insight">TIPP, 3 kullanımın tamamında %100 "biraz rahatlama" oranına sahip</span> - ve üçü de akşam kaydedilmiş yüksek yoğunluklu ataklardı (8 veya üzeri puanlı). En az kullandığın becerin bu, ama en yüksek düzensizlik anların için özellikle uygun olabilir.</p>
+          <br>
+          <p>En çok kullandığın beceri olan tempolu nefes (11 kez), <span class="highlight-warn">verilerindeki tüm beceriler arasında en geniş değişkenliği gösteriyor:</span> sabah veya gün ortasında kullanıldığında etkililik 9, 19:00'dan sonra ortalama 5'e düşüyor. Yetersiz kaldığı geç akşam kayıtlarının ortak bir noktası var - <span class="highlight-warn">bu kayıtların çoğunda tetikleyici türü olarak "terk edilme işareti" kaydedilmiş.</span> Bu, genel stresten fizyolojik ve duygusal olarak farklı bir durum; düzensizlik bir kez etkinleştiğinde nefes teknikleri o kadar etkili olmayabilir.</p>
+          <br>
+          <p>Bir duyguyla hareket ettiğin kayıtlara da (31'de 7) bakmaya değer. Bu yedi kayıttan altısında 20 ile 40 dakika sonra kaydedilmiş yüksek pişmanlık var. Ama farklı olan biri - bir salı akşamı kaydı - Radikal Kabul kullanmış ve etkililiği 7/10 puanlanmış. <span class="highlight-insight">Küçük bir örneklem, ama duyguyla hareket edilip sonrasında yüksek pişmanlık olmayan tek kayıt bu.</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>DBT terapistinle keşfedebileceğin bir konu: geç akşamdaki yüksek düzensizlik halleri için TIPP ve terk edilme işareti ataklarının diğer tetikleyicilerden nasıl farklı olduğuna daha yakından bakmak.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">TSSB + Kronik Ağrı - Eş tanı takibi</div>
+        <div style="font-size:13px;color:var(--text3);">2 sağlık durumunda 58 kayıt · 9 hafta</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Sen</div>
+          Surfacing'de hem TSSB ataklarımı hem de kronik ağrı alevlenmelerimi takip ediyorum. Verilerimde aralarında bir bağlantı var mı?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Yapay Zeka Yanıtı</div>
+          <p>Evet - hem de net bir bağlantı. <span class="highlight-warn">Veri kaydettiğin 9 haftanın 7'sinde, en yüksek yoğunluklu TSSB atakların 7 veya üzeri puanlanan bir kronik ağrı alevlenmesinden sonraki 48 saat içinde yaşandı.</span> Yön iki taraflı görünüyor: ağrı alevlenmeleri TSSB artışlarından önce geliyor gibi, ama en yüksek yoğunluklu ağrı kayıtlarından üçü de yüksek yoğunluklu bir TSSB atağını izleyen 24 saat içinde gelmiş.</p>
+          <br>
+          <p>Daha açık söylemek gerekirse: en kötü ağrı alevlenmelerin (8 ile 10 arası), TSSB etkinliği kaydedilmeyen günlerde ortalama 4,1 yoğunlukta. Bir TSSB atağına 24 saatten yakın günlerde bu ortalama <span class="highlight-warn">7,8'e</span> çıkıyor. Bu rastgele bir dalgalanma değil - tüm veri kümende tutarlı, iki yönlü bir örüntü.</p>
+          <br>
+          <p>Bir de uyku bağlantısı var: <span class="highlight-phrase">4 saatin altında uyku kaydettiğin her seferi, 36 saat içinde iki sağlık durumunda da en az bir kayıt izledi.</span> Kötü uyku, birden fazla durumun yüksek yoğunlukta olduğu günlerden önce düzenli olarak görülen ortak etken gibi duruyor.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Bu, ayrı belirti takip araçlarında görünmeyen, durumlar arası örüntünün tam da kendisi. Bunu hem terapistinle hem de ağrı uzmanınla paylaşmayı düşün - bakımını nasıl koordine ettiklerini değiştirebilir.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>Bu yanıtlar örnektir.</strong> Bu örnekler, örnek veriler kullanılarak oluşturuldu. Senin alacağın yapay zeka yanıtları gerçekten kaydettiğin verileri yansıtır. Yapay zeka çıktıları klinik değerlendirme değildir ve tıbbi kararlar ya da tedavi kararları için kullanılmamalıdır. Örüntüleri her zaman lisanslı bir uzmanla konuş.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Soru Fikirleri</div>
+      <h2 class="h2">Gerçekte ne sorabilirsin</h2>
+      <p class="lead">JSON dosyanı yükledikten sonra bu metinleri doğrudan herhangi bir yapay zeka asistanına kopyala.</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">Seans hazırlığı</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Son 4 haftadaki ruh sağlığı verilerimin 3 paragraflık, sade dilli bir özetini yaz - hangi örüntüler ortaya çıkıyor, hangi beceriler işe yarıyor ve en kötü ataklarımı ne tetikliyor gibi görünüyor."</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">Örüntü bulma</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"En kötü ataklarımda gözden kaçırıyor olabileceğim örüntüler var mı? Günün saatine, haftanın gününe, tetikleyici türüne ve öncesinde ne yaptığıma bak."</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">Beceri analizi</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Verilerime göre hangi başa çıkma becerileri bende en çok işe yarıyor? Ne zaman işe yarıyorlar - ne zaman yaramıyorlar? Neyi daha çok kullanmalıyım?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">Zaman içinde gelişim</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"İlk 3 haftalık verilerimi son 3 haftamla karşılaştır. İyiye mi gidiyorum, kötüye mi, yoksa aynı mı kalıyorum? Ne değişiyor?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">Tetikleyici haritası</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Sıklığa ve atak yoğunluğuna göre ilk 5 tetikleyicim neler? Kaçınılabilir veya değiştirilebilir olan var mı?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">Kazanımlar ve güçlü yönler</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Verilerime bakınca neler iyi gidiyor? İyi günlerimin ortak noktası ne? Neyi daha çok yapmalıyım?"</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Önemli Açıklamalar</div>
+      <h2 class="h2">Bunu kullanmadan önce bilmen gerekenler</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>HIPAA odaklı DEĞİLDİR.</strong> Ruh sağlığı verilerini ChatGPT, Claude, Gemini veya başka bir üçüncü taraf yapay zeka hizmetine yüklemek HIPAA odaklı bir veri aktarımı değildir. Bu hizmetler bir İş Ortağı Sözleşmesi (Business Associate Agreement) kapsamında değil, kendi gizlilik politikaları ve hizmet koşulları kapsamında çalışır. Verilerin başka kişiler hakkında bilgi içeriyorsa veya hasta verisi paylaşan, HIPAA kapsamında bir kuruluşsan bu özelliği kullanma.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>Klinik değerlendirme değildir.</strong> Surfacing verilerinin yapay zeka tarafından yapılan analizi bir tanı, risk değerlendirmesi veya klinik öneri değildir. Yapay zeka modelleri verilerdeki örüntüleri belirleyebilir, ancak klinik bağlamı, intihar eğilimini, dekompansasyonu veya ruh sağlığının bütününü değerlendiremez. Yapay zeka özetlerini uzmanınla paylaş - yalnızca onlara dayanarak hareket etme.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>Surfacing yapay zeka verilerine dokunmaz.</strong> JSON dosyası cihazındaki bir dosyadır. Surfacing'in, üçüncü taraf bir yapay zekaya yüklediğin verilerle ilgisi, onlara dair görünürlüğü veya erişimi yoktur. Bir yapay zeka hizmetiyle paylaştıkların tamamen o hizmetin koşullarına tabidir - sağlık bilgisi yüklemeden önce bu koşulları oku.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>Tamamen senin seçimin.</strong> Bu özellik isteğe bağlıdır. Birçok kullanıcı, kendini anlamak ve seansa hazırlanmak için yapay zeka özetlerini çok değerli buluyor. Birçoğu da verilerini tamamen gizli tutmayı tercih ediyor. İkisi de geçerli. Klinik HTML raporu, uzmanınla paylaşmanın gizlilik açısından güvenli, HIPAA odaklı yolu olmayı sürdürür. <a href="/tr/reporting.html">Raporlamanın nasıl çalıştığına</a> bak.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Bize ulaşın</div>
+      <h2 class="h2" style="margin-bottom:16px;">Surfacing hakkında sorun mu var?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing, App Store ve Google Play'de yayında. Bir sorun mu var? Bize yaz.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">E-postayı mı tercih edersiniz? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Teşekkürler! Sana dönüş yapacağız.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Ad</label>
+              <input type="text" id="fname" name="first_name" placeholder="Ayşe" required>
+            </div>
+            <div class="form-group">
+              <label for="email">E-posta</label>
+              <input type="email" id="email" name="email" placeholder="ayse@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">Yapay zeka için dışa aktarma özelliği hakkında sorun mu var?</label>
+            <textarea id="message" name="message" placeholder="İsteğe bağlı…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Mesajı gönder</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/tr/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Gizli, önce çevrimdışı çalışan bir ruh sağlığı belirti ve atak takip uygulaması. Tüm veriler cihazda kalır.</p><div class="footer-social" aria-label="Sosyal medyada Surfacing"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Instagram'da Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="X'te Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Reddit'te Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>Uygulama</h5><ul><li><a href="/tr/patients.html">Hastalar için</a></li><li><a href="/tr/clinicians.html">Uzmanlar için</a></li><li><a href="/tr/research.html">Araştırma için</a></li>
+          <li><a href="/feelings.html">Duygular</a></li>
+          <li><a href="/tr/mcp.html">YZ asistanları için</a></li></ul></div>
+      <div class="footer-col"><h5>Analiz</h5><ul><li><a href="/tr/reporting.html">Klinik Raporlar</a></li><li><a href="/tr/ai-analytics.html">YZ Analizi</a></li><li><a href="/hipaa.html">HIPAA Özeti</a></li></ul></div>
+      <div class="footer-col"><h5>İletişim</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/tr/#contact">Genel Sorular</a></li><li><a href="/tr/clinicians.html#contact">Klinik Ortaklar</a></li><li><a href="/tr/research.html#contact">Araştırma İş Birliği</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Şimdi şuralarda:</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">İndir:</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Hemen edin:</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Tüm hakları saklıdır.</span> <span>Surfacing tıbbi cihaz değildir · Profesyonel bakımın yerini tutmaz</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

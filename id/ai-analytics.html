@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analisis Pola Kesehatan Mental dengan AI - Surfacing</title>
+<meta name="description" content="Ekspor data Surfacing-mu sebagai JSON dan minta ChatGPT, Claude, atau Gemini memunculkan polanya. Datamu, prompt-mu, perangkatmu. Tidak ada yang dikirim otomatis.">
+<link rel="canonical" href="https://surfacingapp.com/id/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/ai-analytics.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/ai-analytics.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/ai-analytics.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/ai-analytics.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/ai-analytics.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/ai-analytics.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/ai-analytics.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/ai-analytics.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/ai-analytics.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/ai-analytics.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/ai-analytics.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/ai-analytics.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/ai-analytics.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/ai-analytics.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/ai-analytics.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/ai-analytics.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/id/ai-analytics.html">
+<meta property="og:title" content="Analisis Pola Kesehatan Mental dengan AI - Analisis AI Surfacing">
+<meta property="og:description" content="Unggah ekspor JSON ke ChatGPT, Claude, atau Gemini dan dapatkan wawasan berbahasa sederhana yang tidak bisa dimunculkan grafikmu. Opsional, dikendalikan pasien.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Wawasan Kesehatan Mental dengan AI - Surfacing">
+<meta name="twitter:description" content="Minta ChatGPT atau Claude menafsirkan data kesehatan mentalmu dalam bahasa sederhana. Pola yang tidak akan pernah ditunjukkan grafikmu.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/id/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/id/patients.html">Pasien</a></li>
+      <li><a href="/id/clinicians.html">Klinisi</a></li>
+      <li><a href="/id/research.html">Riset</a></li>
+      <li><a href="/id/reporting.html">Laporan</a></li>
+      <li><a href="/id/ai-analytics.html" class="active">Analisis AI</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Daftar Perasaan</a></li>
+      <li><a href="/id/download.html">Unduh</a></li>
+      <li><a href="#contact" class="nav-cta">Kontak</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Dukung pengembang</span><span class="ns-short">Dukung</span></button>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/id/">Beranda</a><a href="/id/patients.html">Pasien</a><a href="/id/clinicians.html">Klinisi</a> <a href="/id/research.html">Riset</a><a href="/id/reporting.html">Laporan</a><a href="/id/ai-analytics.html">Analisis AI</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Daftar Perasaan</a><a href="/id/download.html">Unduh</a><a href="#contact">Kontak</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 Analisis AI</span>
+    <h1 class="h1">Datamu adalah angka. <br>AI menjadikannya cerita.</h1>
+    <p class="lead" style="margin-top:16px;">Kalau kamu nyaman membagikan data kesehatan mental pribadimu ke asisten AI untuk mendapat wawasan, kamu bisa memilih mengekspor JSON dan meminta asisten AI mana pun menerjemahkan episode, penilaian, dan skor keterampilanmu ke bahasa sederhana - pola, korelasi, dan pengamatan yang tidak akan pernah muncul dari grafik dan angka saja.</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>Ini BUKAN transfer data yang selaras HIPAA.</strong> Mengunggah data kesehatan ke layanan AI pihak ketiga mana pun berada di luar kerangka HIPAA. Fitur ini sepenuhnya opsional dan dikendalikan pasien. Surfacing tidak mengirim datamu ke mana pun - kamu yang memutuskan apakah dan kapan memakainya.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>Ekspor JSON-mu</h4>
+          <p>Di aplikasi Surfacing, ketuk Ekspor → pilih JSON. Berkas teks biasa berisi semua entrimu akan terunduh ke perangkatmu.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>Unggah ke AI mana pun</h4>
+          <p>Buka ChatGPT, Claude, atau Gemini. Lampirkan berkas JSON atau tempel isinya, lalu ajukan pertanyaanmu dalam bahasa sederhana.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>Baca ceritanya</h4>
+          <p>AI menerjemahkan angkamu menjadi pola, ringkasan berbahasa sederhana, dan pengamatan yang tidak bisa dimunculkan oleh tabel.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Alat yang Kompatibel</div>
+      <h2 class="h2">Bekerja dengan semua asisten AI utama</h2>
+      <p class="lead">Unggah JSON sebagai lampiran berkas, atau tempel langsung isinya. Tidak perlu pengaturan khusus.</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>Lampirkan JSON sebagai berkas - sangat baik untuk analisis data dan penyusunan narasi. Gunakan mode analis data untuk grafik.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>Tempel JSON langsung atau unggah sebagai berkas. Kuat dalam mengenali pola yang bernuansa serta memberi ringkasan yang empatik dan jelas.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>Unggah JSON lewat lampiran berkas. Baik untuk analisis pola waktu di kumpulan entri yang besar.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>Tempel atau lampirkan. Cocok untuk ringkasan terstruktur yang bisa langsung kamu masukkan ke dokumen atau catatan sesi.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Contoh Percakapan</div>
+      <h2 class="h2">Yang bisa dilihat AI tetapi tidak oleh grafikmu</h2>
+      <p class="lead">Ini contoh jawaban, untuk menunjukkan jenis wawasan yang bisa diberikan AI dari data JSON Surfacing. Pola seperti ini sulit terlihat dalam tabel angka.</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">GAD - data 6 minggu</div>
+        <div style="font-size:13px;color:var(--text3);">42 entri · worry_topic, intensitas, catatan keterampilan</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Kamu</div>
+          Ini data aplikasi Surfacing-ku dari 6 minggu terakhir. Pola apa yang kamu lihat dalam episode kecemasanku? Apa yang sebaiknya kusampaikan ke terapisku?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Jawaban AI</div>
+          <p>Melihat datamu, kecemasanmu tidak acak - kecemasanmu <span class="highlight-warn">sangat terkait dengan Minggu malam dan peralihan ke minggu kerja.</span> Dari 42 episode yang kamu catat, 28 terjadi pada hari kerja, dan <span class="highlight-warn">9 dari 12 entri berintensitas tertinggi (dinilai 8 atau lebih) terjadi pada hari Minggu antara pukul 4-8 malam.</span> Sabtu pagi menunjukkan intensitas rata-rata terendahmu (3.1), bahkan saat malam sebelumnya kamu kurang tidur.</p>
+          <br>
+          <p>Topik kekhawatiranmu menceritakan hal yang konsisten: <span class="highlight-phrase">"kinerja kerja"</span> muncul di 67% entri berintensitas tinggimu, dan <span class="highlight-phrase">"keuangan"</span> mengelompok khusus di minggu terakhir setiap bulan. Kemunculan bersamanya patut dicatat - entri terburukmu cenderung menggabungkan kedua topik dalam sesi yang sama.</p>
+          <br>
+          <p>Dari sisi keterampilan, <span class="highlight-insight">pernapasan teratur jelas merupakan alat terkuatmu (rata-rata efektivitas 8.1, 11 kali dipakai).</span> Tetapi ada pola waktu: hasilnya jauh lebih baik saat kamu mencatatnya dalam 10 menit sejak episode dimulai. Tiga dari empat skor efektivitas terendahmu berasal dari entri di mana kamu mencatat episode sudah berlangsung 30+ menit. <span class="highlight-insight">Menangkapnya lebih awal tampaknya sangat berarti bagimu.</span></p>
+          <br>
+          <p>Satu pola yang tidak akan pernah ditandai grafik: <span class="highlight-insight">pada 5 dari 6 hari saat kamu mencatat interaksi sosial yang bermakna dengan teman dekat atau keluarga, rata-rata intensitas episodemu hari itu 3.6 - dibandingkan 7.1 pada hari serupa yang dilalui sendirian atau bersama rekan kerja.</span> Tiga entri Sabtu dengan intensitas terendahmu semuanya mencatat waktu bersama orang yang kamu gambarkan menenangkan atau membuatmu berpijak. Datamu mungkin diam-diam memberitahumu bahwa hubungan tertentu bukan hanya menyenangkan - hubungan itu mungkin bagian dari yang membantumu merasa lebih tenang.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Inilah jenis wawasan yang tidak terlihat di grafik batang - letaknya pada hubungan antara konteks sosial, waktu, dan intensitas di puluhan entri. Butuh AI yang merujuk silang ketiga kolom itu untuk memunculkannya.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">BPD - Pencatatan Keterampilan DBT</div>
+        <div style="font-size:13px;color:var(--text3);">31 entri · catatan keterampilan, jenis pemicu, tingkat penyesalan</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Kamu</div>
+          Aku sudah mencatat keterampilan DBT-ku dengan Surfacing selama dua bulan. Apa yang sebenarnya berhasil untukku dan apa yang tidak? Rasanya tidak ada yang berhasil, tetapi datanya mungkin bercerita lain.
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Jawaban AI</div>
+          <p>Data keterampilanmu bercerita lebih bernuansa daripada "tidak ada yang berhasil" - dan ada baiknya melihat konteksnya dengan saksama, bukan hanya rata-ratanya.</p>
+          <br>
+          <p><span class="highlight-insight">TIPP punya tingkat "agak lega" 100% di ketiga pemakaian</span> - dan ketiganya adalah episode berintensitas tinggi (dinilai 8 atau lebih) yang dicatat pada malam hari. Ini keterampilan yang paling jarang kamu pakai, tetapi mungkin khusus cocok untuk momen disregulasi tertinggimu.</p>
+          <br>
+          <p>Pernapasan teratur, keterampilan yang paling sering kamu pakai (11 kali), menunjukkan <span class="highlight-warn">variasi terlebar dari semua keterampilan di datamu:</span> efektivitas 9 saat dipakai pagi atau tengah hari, turun ke rata-rata 5 setelah pukul 7 malam. Entri larut malam yang hasilnya kurang baik punya benang merah - <span class="highlight-warn">sebagian besar entri itu mencatat "isyarat ditinggalkan" sebagai jenis pemicu.</span> Itu keadaan yang secara fisiologis dan emosional berbeda dari stres umum, dan teknik pernapasan mungkin tidak seefektif itu setelah disregulasi tersebut telanjur aktif.</p>
+          <br>
+          <p>Entri saat kamu bertindak menuruti emosi (7 dari 31) juga patut dilihat. Enam dari tujuh itu menunjukkan penyesalan tinggi yang dicatat 20-40 menit kemudian. Tetapi satu yang tidak - entri Selasa malam - memakai Penerimaan Radikal dan dinilai efektivitas 7/10. <span class="highlight-insight">Sampelnya kecil, tetapi itu satu-satunya entri menuruti emosi tanpa penyesalan tinggi setelahnya.</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Yang bisa ditelusuri bersama terapis DBT-mu: TIPP untuk keadaan disregulasi tinggi larut malam, dan melihat lebih dekat apa yang berbeda pada episode isyarat ditinggalkan dibanding pemicu lain.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">PTSD + Nyeri Kronis - Pencatatan komorbid</div>
+        <div style="font-size:13px;color:var(--text3);">58 entri di 2 kondisi · 9 minggu</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Kamu</div>
+          Aku mencatat episode PTSD dan kekambuhan nyeri kronisku di Surfacing. Apakah ada hubungan di antara keduanya dalam dataku?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Jawaban AI</div>
+          <p>Ya - dan hubungannya jelas. <span class="highlight-warn">Pada 7 dari 9 minggu kamu mencatat data, episode PTSD berintensitas tertinggimu terjadi dalam 48 jam dari kekambuhan nyeri kronis yang dinilai 7 atau lebih.</span> Arahnya tampak bolak-balik: kekambuhan nyeri sepertinya mendahului lonjakan PTSD, tetapi tiga entri nyeri berintensitas tertinggimu juga menyusul dalam 24 jam setelah episode PTSD berintensitas tinggi.</p>
+          <br>
+          <p>Lebih spesifik: kekambuhan nyeri terburukmu (rentang 8-10) rata-rata berintensitas 4.1 pada hari tanpa aktivitas PTSD yang tercatat. Pada hari-hari dalam 24 jam dari episode PTSD, rata-rata itu melonjak menjadi <span class="highlight-warn">7.8.</span> Itu bukan variasi acak - itu pola dua arah yang konsisten di seluruh datamu.</p>
+          <br>
+          <p>Ada juga benang merah tidur: <span class="highlight-phrase">setiap kali kamu mencatat tidur kurang dari 4 jam, dalam 36 jam menyusul setidaknya satu entri di kedua kondisi.</span> Tidur yang buruk tampaknya menjadi faktor hulu bersama yang secara konsisten mendahului hari-hari berintensitas tinggi di beberapa kondisi.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Inilah persisnya jenis pola lintas kondisi yang tidak terlihat di pencatat gejala yang terpisah. Pertimbangkan untuk membagikannya ke terapis dan dokter spesialis nyerimu - ini mungkin mengubah cara mereka mengoordinasikan perawatanmu.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>Jawaban-jawaban ini ilustrasi.</strong> Data contoh dipakai untuk membuat contoh ini. Jawaban AI-mu akan mencerminkan data yang benar-benar kamu catat. Keluaran AI bukan asesmen klinis dan tidak boleh dipakai untuk membuat keputusan medis atau pengobatan. Selalu bahas pola dengan profesional berlisensi.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Ide Prompt</div>
+      <h2 class="h2">Apa yang sebaiknya ditanyakan</h2>
+      <p class="lead">Salin prompt ini langsung ke asisten AI mana pun setelah mengunggah berkas JSON-mu.</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">Persiapan sesi</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Tulis ringkasan 3 paragraf berbahasa sederhana tentang data kesehatan mentalku dari 4 minggu terakhir - pola apa yang muncul, keterampilan mana yang berhasil, dan apa yang tampaknya mendorong episode terburukku."</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">Mencari pola</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Apakah ada pola dalam episode terburukku yang mungkin kulewatkan? Lihat waktu, hari dalam seminggu, jenis pemicu, dan apa yang kulakukan sebelumnya."</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">Analisis keterampilan</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Keterampilan koping mana yang paling berhasil untukku berdasarkan dataku? Kapan berhasil - dan kapan tidak? Mana yang sebaiknya lebih sering kupakai?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">Kemajuan dari waktu ke waktu</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Bandingkan 3 minggu pertama dataku dengan 3 minggu terakhir. Apakah aku membaik, memburuk, atau sama saja? Apa yang berubah?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">Pemetaan pemicu</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Apa 5 pemicu teratasku berdasarkan frekuensi dan intensitas episode? Adakah yang bisa dihindari atau diubah?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">Pencapaian dan kekuatan</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"Melihat dataku, apa yang berjalan baik? Apa kesamaan hari-hari baikku? Apa yang sebaiknya lebih banyak kulakukan?"</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Pemberitahuan Penting</div>
+      <h2 class="h2">Yang perlu kamu tahu sebelum memakainya</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>TIDAK selaras HIPAA.</strong> Mengunggah data kesehatan mental ke ChatGPT, Claude, Gemini, atau layanan AI pihak ketiga lainnya bukan transfer data yang selaras HIPAA. Layanan ini beroperasi berdasarkan kebijakan privasi dan ketentuan layanannya sendiri - bukan Business Associate Agreement. Jangan gunakan fitur ini jika datamu memuat informasi tentang orang lain, atau jika kamu adalah entitas tercakup (covered entity) yang membagikan data pasien.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>Bukan asesmen klinis.</strong> Analisis buatan AI atas data Surfacing-mu bukan diagnosis, penilaian risiko, atau rekomendasi klinis. Model AI bisa mengenali pola dalam data tetapi tidak bisa mengevaluasi konteks klinis, kecenderungan bunuh diri, dekompensasi, atau gambaran lengkap kesehatan mentalmu. Bagikan ringkasan AI ke tenaga kesehatanmu - jangan bertindak hanya berdasarkan itu.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>Surfacing tidak menyentuh data AI-mu.</strong> Ekspor JSON adalah berkas di perangkatmu. Surfacing tidak terlibat dalam, tidak dapat melihat, dan tidak punya akses ke data apa pun yang kamu unggah ke AI pihak ketiga. Yang kamu bagikan ke layanan AI sepenuhnya diatur oleh ketentuan layanan itu - bacalah sebelum mengunggah informasi kesehatan.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>Sepenuhnya pilihanmu.</strong> Fitur ini opsional. Banyak pengguna merasa ringkasan buatan AI sangat berguna untuk pemahaman pribadi dan persiapan sesi. Banyak yang lain lebih suka menjaga datanya sepenuhnya privat. Keduanya sah. Laporan klinis HTML tetap menjadi jalur yang aman bagi privasi dan selaras HIPAA untuk berbagi dengan tenaga kesehatanmu. Lihat <a href="/id/reporting.html">cara kerja laporan</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Hubungi kami</div>
+      <h2 class="h2" style="margin-bottom:16px;">Ada pertanyaan tentang Surfacing?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing sudah tersedia di App Store dan Google Play. Ada pertanyaan? Kirimi kami pesan.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Lebih suka email? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Terima kasih! Kami akan menghubungimu.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Nama depan</label>
+              <input type="text" id="fname" name="first_name" placeholder="Dewi" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="dewi@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">Ada pertanyaan tentang fitur ekspor AI?</label>
+            <textarea id="message" name="message" placeholder="Opsional…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Kirim pesan</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/id/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Pencatat gejala dan episode kesehatan mental yang privat dan mengutamakan offline. Semua data tetap di perangkat.</p><div class="footer-social" aria-label="Surfacing di media sosial"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing di Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing di X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing di Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>Aplikasi</h5><ul><li><a href="/id/patients.html">Untuk Pasien</a></li><li><a href="/id/clinicians.html">Untuk Klinisi</a></li><li><a href="/id/research.html">Untuk Riset</a></li>
+          <li><a href="/feelings.html">Daftar Perasaan</a></li>
+          <li><a href="/id/mcp.html">Untuk Asisten AI</a></li></ul></div>
+      <div class="footer-col"><h5>Analisis</h5><ul><li><a href="/id/reporting.html">Laporan Klinis</a></li><li><a href="/id/ai-analytics.html">Analisis AI</a></li><li><a href="/hipaa.html">Ringkasan HIPAA</a></li></ul></div>
+      <div class="footer-col"><h5>Kontak</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/id/#contact">Pertanyaan Umum</a></li><li><a href="/id/clinicians.html#contact">Mitra Klinis</a></li><li><a href="/id/research.html#contact">Kolaborasi Riset</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Kini tersedia di</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Unduh di</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Dapatkan di</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Semua hak dilindungi.</span> <span>Surfacing bukan alat medis · Bukan pengganti perawatan profesional</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

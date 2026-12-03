@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Serveur MCP Surfacing Feelings - Nommer les ressentis dans toute IA</title>
+<meta name="description" content="Serveur MCP gratuit qui donne à Claude, ChatGPT et d'autres assistants IA la liste des ressentis et la carte du corps de Surfacing. Lecture seule, sans compte, ne stocke rien.">
+<link rel="canonical" href="https://surfacingapp.com/fr/mcp.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/mcp.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/mcp.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/mcp.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/mcp.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/mcp.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/mcp.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/mcp.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/mcp.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/mcp.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/mcp.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/mcp.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/mcp.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/mcp.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/mcp.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/mcp.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/mcp.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/mcp.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/mcp.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/mcp.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/mcp.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/mcp.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/mcp.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/mcp.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/mcp.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/mcp.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/mcp.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/mcp.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/mcp.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/mcp.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/mcp.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/fr/mcp.html">
+<meta property="og:title" content="Serveur MCP Surfacing Feelings">
+<meta property="og:description" content="Donne à ton assistant IA 796 mots de ressentis et une carte du corps avec 243 sensations. Lecture seule, ne stocke rien.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.mcp { padding: calc(var(--nav-h) + 64px) 0 40px; }
+.mcp h1 { margin-bottom: 14px; }
+.mcp h2 { font-size: 1.35rem; margin: 44px 0 12px; }
+.mcp p, .mcp li { color: var(--text2); line-height: 1.75; }
+.mcp ol, .mcp ul { padding-left: 22px; }
+.mcp li { margin: 6px 0; }
+.mcp strong { color: var(--text); }
+.endpoint { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 18px 0 6px; }
+.endpoint code { font-family: var(--mono); font-size: 14px; color: var(--teal); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 10px 14px; word-break: break-all; }
+.tools { display: grid; gap: 12px; margin-top: 14px; }
+.tools div { background: var(--surface); border: 1px solid var(--border2); border-radius: var(--radius); padding: 16px 18px; }
+.tools code { font-family: var(--mono); color: var(--teal); font-size: 14px; }
+.note { background: var(--teal-dim); border: 1px solid rgba(78,205,196,0.35); border-radius: var(--radius); padding: 16px 18px; margin-top: 18px; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/fr/" class="nav-logo">
+      <img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span> </a>
+    <ul class="nav-links">
+      <li><a href="/fr/patients.html">Patient·es</a></li>
+      <li><a href="/fr/clinicians.html">Soignant·es</a></li>
+      <li><a href="/fr/research.html">Recherche</a></li>
+      <li><a href="/fr/reporting.html">Rapports</a></li>
+      <li><a href="/fr/ai-analytics.html">Analyse IA</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Ressentis</a></li>
+      <li><a href="/fr/download.html">Télécharger</a></li>
+      <li><a href="/fr/#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Soutenir le développeur</span><span class="ns-short">Soutenir</span></button>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/fr/">Accueil</a> <a href="/fr/patients.html">Patient·es</a> <a href="/fr/clinicians.html">Soignant·es</a> <a href="/fr/research.html">Recherche</a> <a href="/fr/reporting.html">Rapports</a> <a href="/fr/ai-analytics.html">Analyse IA</a> <a href="/hipaa.html">HIPAA</a> <a href="/feelings.html">Ressentis</a> <a href="/fr/download.html">Télécharger</a> <a href="/fr/#contact">Contact</a>
+</div>
+
+<main class="mcp">
+<div class="container-sm">
+  <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">Serveur MCP</p>
+  <h1 class="h1">Surfacing Feelings pour ton assistant IA</h1>
+  <p class="lead">Un serveur MCP gratuit qui donne à Claude, ChatGPT et d'autres assistants IA la <a href="/feelings.html">liste des ressentis de Surfacing</a> : 796 mots de ressentis dans 22 catégories et une carte du corps avec 243 sensations physiques. Quand quelqu'un ne trouve pas le mot pour ce qu'il ressent, l'assistant peut le chercher au lieu de deviner.</p>
+
+  <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Copier l'URL</button></div>
+  <p style="font-size:14px">Streamable HTTP. Sans compte, sans clé API, sans connexion. Répertorié dans le MCP Registry officiel sous <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>.</p>
+
+  <h2>L'ajouter à Claude</h2>
+  <ol>
+    <li>Ouvre <strong>Settings</strong> (Paramètres), puis <strong>Connectors</strong> (Connecteurs).</li>
+    <li>Choisis <strong>Add custom connector</strong> (Ajouter un connecteur personnalisé).</li>
+    <li>Nomme-le <strong>Surfacing Feelings</strong>, colle l'URL ci-dessus et enregistre. Aucune authentification n'est nécessaire.</li>
+    <li>Quand Claude demande l'autorisation d'utiliser un outil, choisis <strong>Always allow</strong> (Toujours autoriser). Les outils ne font que lire la liste de mots, donc cela t'évite une demande à chaque recherche.</li>
+    <li>Dans une discussion, essaie : « Je me sens bizarre aujourd'hui et je n'arrive pas à mettre un nom dessus. Aide-moi à trouver le mot. »</li>
+  </ol>
+
+  <h2>L'ajouter à d'autres assistants</h2>
+  <ul>
+    <li><strong>ChatGPT :</strong> avec le mode développeur activé, ajoute un connecteur avec l'URL ci-dessus et sans authentification.</li>
+    <li><strong>Claude Code, Cursor, VS Code et autres clients MCP :</strong> ajoute un serveur MCP distant (HTTP) avec l'URL ci-dessus. Pour Claude Code : <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
+  </ul>
+
+  <h2>Outils</h2>
+  <div class="tools">
+    <div><code>list_categories</code><p>Toutes les catégories de ressentis avec des exemples de mots, et toutes les zones du corps.</p></div>
+    <div><code>get_feeling_words</code><p>Tous les mots d'une catégorie, comme Sadness (Tristesse), Overwhelmed (Dépassé·e) ou Calm &amp; Grounded (Calme et ancrage).</p></div>
+    <div><code>get_body_sensations</code><p>Les sensations que les gens signalent dans une zone du corps, comme Heart &amp; Chest (Cœur et poitrine) ou Stomach (Ventre).</p></div>
+    <div><code>search_words</code><p>Cherche un mot ou un fragment dans tous les ressentis et toutes les sensations, comme « heavy » (lourd) ou « tight » (serré).</p></div>
+  </div>
+  <p style="margin-top:12px">Tous les outils sont en lecture seule. La liste de mots est la même que celle intégrée à l'app Surfacing et affichée sur la page <a href="/feelings.html">Liste des ressentis</a>.</p>
+
+  <h2>Confidentialité</h2>
+  <p>Le serveur ne stocke rien. Il n'a pas de base de données, la journalisation des requêtes est désactivée et il ne voit jamais tes entrées Surfacing. Ta conversation reste chez ton fournisseur d'IA. Tous les détails sont dans la <a href="/privacy.html#mcp">section 8 de la politique de confidentialité</a>.</p>
+
+  <div class="note"><strong>Ni thérapie ni aide en cas de crise.</strong> Ce serveur fournit des mots, pas des conseils ni un diagnostic. Si tu es en crise, aux États-Unis, appelle le 988 ou envoie-lui un SMS. Ailleurs, contacte les services d'urgence locaux.</div>
+
+  <h2>Assistance</h2>
+  <p>Questions ou problèmes : <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+</div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/fr/" class="nav-logo" style="font-size:18px;">
+          <img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">
+          Sur<span>facing</span> </a>
+        <p>Un outil privé de suivi des symptômes et des épisodes de santé mentale, pensé d'abord pour le hors ligne. Toutes les données restent sur l'appareil.</p><div class="footer-social" aria-label="Surfacing sur les réseaux sociaux"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing sur Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing sur X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing sur Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col">
+        <h5>App</h5>
+        <ul>
+          <li><a href="/fr/patients.html">Pour les patient·es</a></li>
+          <li><a href="/fr/clinicians.html">Pour les soignant·es</a></li>
+          <li><a href="/fr/research.html">Pour la recherche</a></li>
+          <li><a href="/feelings.html">Ressentis</a></li>
+          <li><a href="/fr/mcp.html">Pour les assistants IA</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Conformité</h5>
+        <ul>
+          <li><a href="/hipaa.html">Aperçu HIPAA</a></li>
+          <li><a href="/hipaa.html#architecture">Architecture</a></li>
+          <li><a href="/hipaa.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li>
+          <li><a href="/fr/#contact">Questions générales</a></li>
+          <li><a href="/fr/clinicians.html#contact">Partenaires cliniques</a></li>
+          <li><a href="/fr/research.html#contact">Collaborations de recherche</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Maintenant disponible sur</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Télécharger dans</span><span class="badge-name">l'App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Disponible sur</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Tous droits réservés.</span> <span>La confidentialité dès la conception · Aucune donnée collectée · Jamais.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

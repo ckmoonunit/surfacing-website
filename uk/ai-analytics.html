@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ШІ-аналіз закономірностей психічного здоров’я - Surfacing</title>
+<meta name="description" content="Експортуй дані Surfacing у JSON і попроси ChatGPT, Claude або Gemini знайти закономірності. Твої дані, твій запит, твій пристрій. Нічого не надсилається автоматично.">
+<link rel="canonical" href="https://surfacingapp.com/uk/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/ai-analytics.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/ai-analytics.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/ai-analytics.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/ai-analytics.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/ai-analytics.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/ai-analytics.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/ai-analytics.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/ai-analytics.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/ai-analytics.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/ai-analytics.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/ai-analytics.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/ai-analytics.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/ai-analytics.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/ai-analytics.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/ai-analytics.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/ai-analytics.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/uk/ai-analytics.html">
+<meta property="og:title" content="ШІ-аналіз закономірностей психічного здоров’я - Surfacing">
+<meta property="og:description" content="Завантаж експорт JSON у ChatGPT, Claude або Gemini й отримай спостереження простими словами, яких графіки показати не можуть. За бажанням, під контролем пацієнта.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ШІ-спостереження про психічне здоров’я - Surfacing">
+<meta name="twitter:description" content="Попроси ChatGPT або Claude пояснити твої дані про психічне здоров’я простими словами. Закономірності, яких графіки ніколи не покажуть.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/uk/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/uk/patients.html">Пацієнтам</a></li>
+      <li><a href="/uk/clinicians.html">Фахівцям</a></li>
+      <li><a href="/uk/research.html">Дослідження</a></li>
+      <li><a href="/uk/reporting.html">Звіти</a></li>
+      <li><a href="/uk/ai-analytics.html" class="active">ШІ-аналіз</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Почуття</a></li>
+      <li><a href="/uk/download.html">Завантажити</a></li>
+      <li><a href="#contact" class="nav-cta">Контакти</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Підтримати розробника</span><span class="ns-short">Підтримати</span></button>
+    <button class="hamburger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/uk/">Головна</a><a href="/uk/patients.html">Пацієнтам</a><a href="/uk/clinicians.html">Фахівцям</a> <a href="/uk/research.html">Дослідження</a><a href="/uk/reporting.html">Звіти</a><a href="/uk/ai-analytics.html">ШІ-аналіз</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Почуття</a><a href="/uk/download.html">Завантажити</a><a href="#contact">Контакти</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 ШІ-аналіз</span>
+    <h1 class="h1">Твої дані складаються з чисел. <br>ШІ робить із них історію.</h1>
+    <p class="lead" style="margin-top:16px;">Якщо тобі комфортно ділитися особистими даними про психічне здоров’я з ШІ-асистентом заради нових спостережень, можна експортувати JSON і попросити будь-який ШІ-асистент перекласти твої епізоди, оцінки й результати навичок на просту мову - закономірності, взаємозв’язки та спостереження, яких самі графіки й числа ніколи не покажуть.</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>Це НЕ передавання даних з орієнтацією на HIPAA.</strong> Завантаження даних про здоров’я в будь-який сторонній ШІ-сервіс перебуває поза рамками HIPAA. Ця функція повністю необов’язкова і контролюється пацієнтом. Surfacing нікуди не надсилає твої дані - ти вирішуєш, чи користуватися нею і коли.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>Експортуй JSON</h4>
+          <p>У застосунку Surfacing натисни «Експорт» → обери JSON. На пристрій збережеться текстовий файл з усіма твоїми записами.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>Завантаж у будь-який ШІ</h4>
+          <p>Відкрий ChatGPT, Claude або Gemini. Прикріпи файл JSON або встав вміст, тоді постав запитання простими словами.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>Прочитай розповідь</h4>
+          <p>ШІ перетворює твої числа на закономірності, підсумки простими словами й спостереження, яких таблиця просто не може показати.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Сумісні інструменти</div>
+      <h2 class="h2">Працює з будь-яким великим ШІ-асистентом</h2>
+      <p class="lead">Завантаж JSON як вкладення або встав вміст напряму. Спеціального налаштування не потрібно.</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>Прикріпи JSON файлом - чудово аналізує дані й складає розповідь. Для графіків користуйся режимом аналізу даних.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>Встав JSON напряму або завантаж файлом. Сильний у тонкому розпізнаванні закономірностей і чуйних, ясних підсумках.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>Завантаж JSON як вкладення. Добре аналізує закономірності в часі на великих наборах записів.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>Встав або прикріпи. Добре підходить для структурованих підсумків, які можна одразу перенести в документ чи нотатки до сесії.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Приклади розмов</div>
+      <h2 class="h2">Що ШІ бачить, а твої графіки ні</h2>
+      <p class="lead">Це приклади відповідей, щоб показати, які спостереження ШІ може зробити за даними JSON із Surfacing. Такі закономірності важко побачити в таблиці чисел.</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">ГТР - дані за 6 тижнів</div>
+        <div style="font-size:13px;color:var(--text3);">42 записи · worry_topic, інтенсивність, записи навичок</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Ти</div>
+          Ось дані із застосунку Surfacing за останні 6 тижнів. Які закономірності ти бачиш у моїх тривожних епізодах? Що мені варто розповісти психотерапевтові?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Відповідь ШІ</div>
+          <p>Судячи з даних, твоя тривога не випадкова - вона <span class="highlight-warn">тісно пов’язана з недільними вечорами та переходом до робочого тижня.</span> Із 42 записаних епізодів 28 припали на будні, а <span class="highlight-warn">9 із 12 записів із найвищою інтенсивністю (8 і вище) трапилися в неділю між 16 і 20 годинами.</span> Суботнього ранку в тебе найнижча середня інтенсивність (3.1), навіть після поганого сну напередодні.</p>
+          <br>
+          <p>Теми тривоги складаються в одну картину: <span class="highlight-phrase">«результати роботи»</span> трапляються в 67% записів високої інтенсивності, а <span class="highlight-phrase">«фінанси»</span> зосереджені саме в останній тиждень кожного місяця. Прикметно, що вони збігаються - у найважчих записах обидві теми зазвичай з’являються разом.</p>
+          <br>
+          <p>Щодо навичок, <span class="highlight-insight">розмірене дихання явно твій найсильніший інструмент (середня ефективність 8.1, 11 застосувань).</span> Але є закономірність у часі: воно працює значно краще, коли ти записуєш його в перші 10 хвилин епізоду. Три з чотирьох найнижчих оцінок ефективності належать до записів, де зазначено, що епізод тривав уже 30+ хвилин. <span class="highlight-insight">Схоже, для тебе дуже важливо помітити його раніше.</span></p>
+          <br>
+          <p>Закономірність, якої не показав би жоден графік: <span class="highlight-insight">у 5 із 6 днів, коли записано значуще спілкування з близькими друзями чи родиною, середня інтенсивність епізодів становила 3.6 - проти 7.1 у зіставні дні на самоті чи з колегами.</span> В усіх трьох суботніх записах із найнижчою інтенсивністю зазначено час із людьми, яких ти описуєш як таких, що заспокоюють чи дають опору. Можливо, дані тихо підказують, що певні стосунки не просто приємні - вони можуть бути частиною того, що допомагає тобі почуватися спокійніше.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Таке спостереження невидиме на стовпчастому графіку - воно живе у взаємозв’язку соціального контексту, часу доби й інтенсивності в десятках записів. Щоб винести його на поверхню, ШІ мав зіставити всі три поля.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">Прикордонний розлад - облік навичок DBT</div>
+        <div style="font-size:13px;color:var(--text3);">31 запис · навички, типи тригерів, рівень жалю</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Ти</div>
+          Я два місяці відстежую навички DBT у Surfacing. Що мені насправді допомагає, а що ні? Здається, що нічого не працює, але дані, можливо, кажуть про інше.
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Відповідь ШІ</div>
+          <p>Дані про навички розповідають складнішу історію, ніж «нічого не працює» - і варто уважно подивитися на контекст, а не лише на середні значення.</p>
+          <br>
+          <p><span class="highlight-insight">У TIPP 100% результатів «деяке полегшення» в усіх 3 застосуваннях</span> - і всі три були епізодами високої інтенсивності (8 і вище), записаними ввечері. Це твоя найрідша навичка, але, можливо, вона підходить саме для моментів найсильнішої дисрегуляції.</p>
+          <br>
+          <p>У розміреного дихання, твоєї найчастішої навички (11 разів), <span class="highlight-warn">найбільший розкид серед усіх навичок:</span> ефективність 9 вранці чи вдень і падіння в середньому до 5 після 19:00. Пізні вечірні записи, де воно спрацювало гірше, мають спільну рису - <span class="highlight-warn">у більшості з них типом тригера зазначено «сигнал покинутості».</span> Фізіологічно й емоційно це інший стан, ніж звичайний стрес, і дихальні техніки можуть бути менш ефективними, коли така дисрегуляція вже запустилася.</p>
+          <br>
+          <p>Записи, де була дія під впливом емоції (7 із 31), теж варті уваги. У шести із семи через 20-40 хвилин зазначено сильний жаль. Але в одному, у вівторок увечері, його не було - там застосовано радикальне прийняття з оцінкою ефективності 7/10. <span class="highlight-insight">Вибірка мала, але це єдиний запис із дією без сильного жалю потім.</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Що можна обговорити з психотерапевтом DBT: TIPP для пізніх вечірніх станів сильної дисрегуляції та те, чим епізоди із сигналом покинутості відрізняються від інших тригерів.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">ПТСР + хронічний біль - коморбідні стани</div>
+        <div style="font-size:13px;color:var(--text3);">58 записів за 2 станами · 9 тижнів</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Ти</div>
+          Я відстежую в Surfacing і епізоди ПТСР, і спалахи хронічного болю. Чи є між ними зв’язок у моїх даних?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Відповідь ШІ</div>
+          <p>Так - і він чіткий. <span class="highlight-warn">У 7 із 9 тижнів із записами твої найінтенсивніші епізоди ПТСР траплялися в межах 48 годин від спалаху хронічного болю з оцінкою 7 і вище.</span> Схоже, зв’язок іде в обидва боки: спалахи болю, імовірно, передують загостренням ПТСР, але й три найінтенсивніші записи про біль з’явилися в межах 24 годин після епізоду ПТСР високої інтенсивності.</p>
+          <br>
+          <p>Конкретніше: найважчі спалахи болю (8-10) мають середню інтенсивність 4.1 у дні без записів ПТСР. У межах 24 годин від епізоду ПТСР середнє підскакує до <span class="highlight-warn">7.8.</span> Це не випадкове коливання - це стійка двобічна закономірність у всьому наборі даних.</p>
+          <br>
+          <p>Є і зв’язок зі сном: <span class="highlight-phrase">після кожного випадку, коли записано сон менше 4 годин, протягом 36 годин з’являвся щонайменше один запис за обома станами.</span> Поганий сон, схоже, спільний попередній чинник, за яким стабільно йдуть дні високої інтенсивності за кількома станами.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Саме таку закономірність між станами не видно в окремих щоденниках симптомів. Подумай про те, щоб показати це і психотерапевтові, і фахівцеві з болю - можливо, це змінить те, як вони узгоджують твою допомогу.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>Ці відповіді наведено для ілюстрації.</strong> Приклади створено на умовних даних. Відповіді твого ШІ відображатимуть твої реальні записи. Результати ШІ не є клінічною оцінкою, і ухвалювати на їх основі медичні рішення чи рішення про лікування не слід. Завжди обговорюй закономірності з ліцензованим фахівцем.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Ідеї запитів</div>
+      <h2 class="h2">Про що саме запитати</h2>
+      <p class="lead">Скопіюй ці запити просто в будь-який ШІ-асистент після завантаження файлу JSON.</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">Підготовка до сесії</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«Напиши простими словами підсумок моїх даних про психічне здоров’я за останні 4 тижні у 3 абзацах - які закономірності проявляються, які навички працюють і що, схоже, спричиняє мої найгірші епізоди».</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">Пошук закономірностей</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«Чи є в моїх найгірших епізодах закономірності, яких я можу не помічати? Подивися на час доби, день тижня, тип тригера й те, чим я займаюся перед цим».</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">Аналіз навичок</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«Які навички подолання, судячи з даних, допомагають мені найкраще? Коли вони працюють - а коли ні? Що мені варто застосовувати частіше?»</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">Динаміка в часі</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«Порівняй мої перші 3 тижні даних з останніми 3 тижнями. Мені стає краще, гірше чи так само? Що змінюється?»</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">Мапа тригерів</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«Які в мене 5 головних тригерів за частотою та інтенсивністю епізодів? Чи можна якихось із них уникнути або щось у них змінити?»</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">Успіхи й сильні сторони</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«Що, судячи з даних, іде добре? Що спільного в моїх хороших днів? Чого мені варто робити більше?»</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Важливі попередження</div>
+      <h2 class="h2">Що варто знати, перш ніж цим користуватися</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>НЕМАЄ орієнтації на HIPAA.</strong> Завантаження даних про психічне здоров’я в ChatGPT, Claude, Gemini чи будь-який інший сторонній ШІ-сервіс не є передаванням даних з орієнтацією на HIPAA. Ці сервіси працюють за власною політикою приватності й умовами обслуговування - а не за угодою Business Associate Agreement. Не користуйся цією функцією, якщо у твоїх даних є відомості про інших людей або якщо ти, як суб’єкт HIPAA (covered entity), передаєш дані пацієнтів.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>Не клінічна оцінка.</strong> Аналіз даних Surfacing, створений ШІ, не є діагнозом, оцінкою ризику чи клінічною рекомендацією. Моделі ШІ можуть знаходити закономірності в даних, але не можуть оцінити клінічний контекст, суїцидальність, декомпенсацію чи повну картину твого психічного здоров’я. Покажи підсумки ШІ своєму фахівцеві - не дій лише на їх основі.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>Surfacing не торкається твоїх даних для ШІ.</strong> Експорт JSON - це файл на твоєму пристрої. Surfacing не бере участі в тому, що ти завантажуєш у сторонній ШІ, не бачить цього й не має до цього доступу. Те, чим ти ділишся з ШІ-сервісом, повністю регулюється умовами цього сервісу - прочитай їх, перш ніж завантажувати відомості про здоров’я.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>Повністю твій вибір.</strong> Ця функція необов’язкова. Багато користувачів знаходять у підсумках ШІ велику користь для розуміння себе й підготовки до сесій. Багато інших воліють тримати дані повністю при собі. І те, і те нормально. Клінічний звіт у форматі HTML лишається безпечним для приватності шляхом з орієнтацією на HIPAA, щоб поділитися зі своїм фахівцем. Дізнайся, <a href="/uk/reporting.html">як працюють звіти</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Зв’язатися з нами</div>
+      <h2 class="h2" style="margin-bottom:16px;">Є запитання про Surfacing?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing доступний в App Store і Google Play. Маєш запитання? Напиши нам.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Зручніше поштою? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Дякуємо! Ми зв’яжемося з тобою.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Ім’я</label>
+              <input type="text" id="fname" name="first_name" placeholder="Олена" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Ел. пошта</label>
+              <input type="email" id="email" name="email" placeholder="olena@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">Є запитання про експорт для ШІ?</label>
+            <textarea id="message" name="message" placeholder="Необов’язково…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Надіслати повідомлення</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/uk/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Приватний щоденник симптомів і епізодів психічного здоров’я, що працює передусім офлайн. Усі дані залишаються на пристрої.</p><div class="footer-social" aria-label="Surfacing у соцмережах"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing в Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing в X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing на Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>Застосунок</h5><ul><li><a href="/uk/patients.html">Пацієнтам</a></li><li><a href="/uk/clinicians.html">Фахівцям</a></li><li><a href="/uk/research.html">Дослідникам</a></li>
+          <li><a href="/feelings.html">Почуття</a></li>
+          <li><a href="/uk/mcp.html">Для ШІ-асистентів</a></li></ul></div>
+      <div class="footer-col"><h5>ШІ-аналіз</h5><ul><li><a href="/uk/reporting.html">Клінічні звіти</a></li><li><a href="/uk/ai-analytics.html">ШІ-аналіз</a></li><li><a href="/hipaa.html">Огляд HIPAA</a></li></ul></div>
+      <div class="footer-col"><h5>Контакти</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/uk/#contact">Загальні запитання</a></li><li><a href="/uk/clinicians.html#contact">Клінічним партнерам</a></li><li><a href="/uk/research.html#contact">Спільні дослідження</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Уже доступно в</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Завантажте в</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Доступно в</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Усі права захищено.</span> <span>Surfacing не є медичним виробом · Не замінює професійну допомогу</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>

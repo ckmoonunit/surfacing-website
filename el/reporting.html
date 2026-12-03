@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Κρυπτογραφημένες αναφορές ψυχικής υγείας - Surfacing</title>
+<meta name="description" content="Το Surfacing δημιουργεί αυτόνομες κλινικές αναφορές HTML με κρυπτογράφηση AES-256 για τον θεραπευτή σου. Γραφήματα, φίλτρα και πλήρες ιστορικό, που στέλνονται μόνο όταν το επιλέξεις.">
+<link rel="canonical" href="https://surfacingapp.com/el/reporting.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/reporting.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/reporting.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/reporting.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/reporting.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/reporting.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/reporting.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/reporting.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/reporting.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/reporting.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/reporting.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/reporting.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/reporting.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/reporting.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/reporting.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/reporting.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/reporting.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/reporting.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/reporting.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/reporting.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/reporting.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/reporting.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/reporting.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/reporting.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/reporting.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/reporting.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/reporting.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/reporting.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/reporting.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/reporting.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/reporting.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/el/reporting.html">
+<meta property="og:title" content="Κρυπτογραφημένες κλινικές αναφορές ψυχικής υγείας - Surfacing">
+<meta property="og:description" content="Αυτόνομες αναφορές HTML με κρυπτογράφηση AES-256. Μηδενική δικτυακή δραστηριότητα. Λειτουργούν εκτός σύνδεσης. Σχεδιασμός ευθυγραμμισμένος με τον HIPAA. Στείλε τες απευθείας στον θεραπευτή σου.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Κρυπτογραφημένες κλινικές αναφορές - Surfacing">
+<meta name="twitter:description" content="Αυτόνομες κρυπτογραφημένες αναφορές HTML για τον θεραπευτή σου. Ανοίγουν εκτός σύνδεσης. Χωρίς λογαριασμό, χωρίς ανέβασμα, χωρίς cloud.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=15">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.step-pill {
+  display: flex; align-items: center; gap: 20px;
+  padding: 24px 28px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-pill-num {
+  width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 16px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-pill h4 { font-weight: 700; margin-bottom: 4px; }
+.step-pill p  { color: var(--text2); font-size: 14px; }
+
+.report-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.report-card-header {
+  display: flex; align-items: center; gap: 14px;
+  padding: 18px 24px; border-bottom: 1px solid var(--border);
+  background: var(--surface2);
+}
+.report-card-header .icon { font-size: 20px; }
+.report-card-header h4 { font-weight: 700; font-size: 15px; margin-bottom: 2px; }
+.report-card-header p { font-size: 12px; color: var(--text3); }
+.report-card-body { padding: 16px 24px; }
+.rf { display: flex; justify-content: space-between; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--border2); font-size: 14px; }
+.rf:last-child { border-bottom: none; }
+.rf .k { color: var(--text2); }
+.rf .v { font-weight: 600; }
+.rf .v.g { color: #4ade80; }
+.rf .v.w { color: var(--amber); }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box .icon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; }
+.disclaimer-box strong { color: var(--amber); }
+
+.ai-highlight {
+  background: linear-gradient(135deg, rgba(139,92,246,0.08) 0%, rgba(59,142,240,0.06) 100%);
+  border: 1px solid rgba(139,92,246,0.2); border-radius: var(--radius-lg);
+  padding: 28px 32px;
+}
+
+/* ── Isometric report graphic ─────────────────────────── */
+.iso-wrapper { perspective: 1200px; display: flex; justify-content: center; margin: 48px 0 16px; }
+.iso-box {
+  width: 580px; max-width: 100%;
+  background: #0C1F36; border: 1px solid rgba(59,142,240,0.25);
+  border-radius: 10px; overflow: hidden;
+  transform: rotateX(18deg) rotateY(-16deg);
+  box-shadow: -52px 52px 110px rgba(0,0,0,0.75);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 9px; line-height: 1.4; color: #cdd6e0;
+}
+.iso-chrome {
+  background: #0A1628; padding: 9px 14px;
+  display: flex; align-items: center; gap: 10px;
+  border-bottom: 1px solid rgba(59,142,240,0.2);
+}
+.iso-dot { width: 8px; height: 8px; border-radius: 50%; }
+.iso-url {
+  background: #0D1F35; border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 4px; padding: 3px 10px; font-size: 8px;
+  color: #6b7a8d; flex: 1;
+}
+.iso-filters {
+  display: flex; gap: 6px; padding: 8px 14px;
+  background: rgba(59,142,240,0.06);
+  border-bottom: 1px solid rgba(59,142,240,0.12);
+  flex-wrap: wrap;
+}
+.iso-chip {
+  background: rgba(59,142,240,0.18); border: 1px solid rgba(59,142,240,0.35);
+  border-radius: 20px; padding: 2px 8px; font-size: 8px; color: #3B8EF0;
+}
+.iso-chip.active { background: #3B8EF0; color: #fff; }
+.iso-stats { display: flex; border-bottom: 1px solid rgba(59,142,240,0.12); }
+.iso-stat {
+  flex: 1; padding: 8px 12px;
+  border-right: 1px solid rgba(59,142,240,0.12);
+}
+.iso-stat:last-child { border-right: none; }
+.iso-stat-num { font-size: 14px; font-weight: 700; color: #3B8EF0; }
+.iso-stat-lbl { font-size: 7px; color: #6b7a8d; margin-top: 1px; }
+.iso-chart { padding: 10px 14px; border-bottom: 1px solid rgba(59,142,240,0.12); }
+.iso-chart-lbl { font-size: 7px; color: #6b7a8d; margin-bottom: 6px; text-transform: uppercase; letter-spacing: .5px; }
+.iso-bars { display: flex; align-items: flex-end; gap: 3px; height: 44px; }
+.iso-bar { flex: 1; background: rgba(59,142,240,0.22); border-radius: 2px 2px 0 0; }
+.iso-bar.hi { background: rgba(59,142,240,0.6); }
+.iso-bar.peak { background: #3B8EF0; }
+.iso-entries { padding: 4px 0; }
+.iso-entry {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 14px; border-bottom: 1px solid rgba(255,255,255,0.04);
+  font-size: 8px;
+}
+.iso-entry:last-child { border-bottom: none; }
+.iso-badge {
+  width: 20px; height: 20px; border-radius: 4px; flex-shrink: 0;
+  font-size: 9px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+}
+.iso-badge.red   { background: rgba(239,68,68,0.2);  color: #f87171; }
+.iso-badge.amber { background: rgba(245,158,11,0.2); color: #fbbf24; }
+.iso-badge.green { background: rgba(74,222,128,0.15);color: #4ade80; }
+.iso-entry-detail { flex: 1; color: #8a99a8; }
+.iso-entry-skill { color: #4ECDC4; font-size: 7px; flex-shrink: 0; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Encrypted Mental Health Clinical Reports - How Surfacing Reporting Works",
+  "description": "AES-256 encrypted, self-contained HTML clinical reports for your therapist. Zero network activity, HIPAA-aligned design.",
+  "url": "https://surfacingapp.com/reporting.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/el/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/el/patients.html">Ασθενείς</a></li>
+      <li><a href="/el/clinicians.html">Ειδικοί</a></li>
+      <li><a href="/el/research.html">Έρευνα</a></li>
+      <li><a href="/el/reporting.html" class="active">Αναφορές</a></li>
+      <li><a href="/el/ai-analytics.html">Ανάλυση AI</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/feelings.html">Συναισθήματα</a></li>
+      <li><a href="/el/download.html">Λήψη</a></li>
+      <li><a href="#contact" class="nav-cta">Επικοινωνία</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Στήριξε τον δημιουργό</span><span class="ns-short">Στήριξη</span></button>
+    <button class="hamburger" aria-label="Μενού"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/el/">Αρχική</a><a href="/el/patients.html">Ασθενείς</a><a href="/el/clinicians.html">Ειδικοί</a> <a href="/el/research.html">Έρευνα</a><a href="/el/reporting.html">Αναφορές</a><a href="/el/ai-analytics.html">Ανάλυση AI</a><a href="/hipaa.html">HIPAA</a><a href="/feelings.html">Συναισθήματα</a><a href="/el/download.html">Λήψη</a><a href="#contact">Επικοινωνία</a>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     TOP - BRIEF SUMMARY
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-blue" style="margin-bottom:20px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:5px"><line x1="3" y1="20" x2="21" y2="20"/><line x1="6" y1="20" x2="6" y2="13"/><line x1="12" y1="20" x2="12" y2="7"/><line x1="18" y1="20" x2="18" y2="10"/></svg>Αναφορές</span>
+    <h1 class="h1">Τα δεδομένα σου, ευανάγνωστα. <br>Με τον τρόπο σου.</h1>
+    <p class="lead" style="margin-top:16px;">Το Surfacing μετατρέπει τις καταγραφές σου σε μια πλήρως κρυπτογραφημένη κλινική αναφορά: ένα αρχείο που ανοίγει τοπικά και το διαβάζει κάθε ειδικός σε οποιοδήποτε πρόγραμμα περιήγησης. Προαιρετικά, κάνε εξαγωγή ακατέργαστου JSON για να εξερευνήσεις τα μοτίβα σου με εργαλεία AI, με τους δικούς σου όρους.</p>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px;">
+      <span class="free-badge"><span class="check">✓</span> Προβολή χωρίς διαδίκτυο</span> <span class="free-badge"><span class="check">✓</span> Λειτουργεί σε κάθε πρόγραμμα περιήγησης</span> <span class="free-badge"><span class="check">✓</span> Σχεδιασμένο με γνώμονα τη συμμόρφωση με τον HIPAA</span>
+    </div>
+    <div style="margin-top:30px;">
+      <a href="/el/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Ανοίξτε ένα δείγμα αναφοράς →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:12px;">Ανοίγει σε νέα καρτέλα &middot; ενδεικτικά δεδομένα, όχι πραγματικό πρόσωπο</p>
+    </div>
+  </div>
+</div>
+
+<!-- Quick 3-step -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-pill fade-up fade-up-delay-1">
+        <div class="step-pill-num">1</div>
+        <div>
+          <h4>Κατάγραψε σε πραγματικό χρόνο</h4>
+          <p>Καταγραφές 30 δευτερολέπτων τη στιγμή που συμβαίνουν, αποθηκευμένες κρυπτογραφημένα στη συσκευή σου.</p>
+        </div>
+      </div>
+      <div class="step-pill fade-up fade-up-delay-2">
+        <div class="step-pill-num">2</div>
+        <div>
+          <h4>Εξαγωγή &amp; κωδικός πρόσβασης</h4>
+          <p>Δημιούργησε ένα αυτόνομο κρυπτογραφημένο αρχείο HTML, στα αγγλικά ή στη γλώσσα της εφαρμογής σου. Κάθε αναφορά έχει δικό της νέο κωδικό πρόσβασης 21 χαρακτήρων, που φτιάχνεται στο τηλέφωνό σου και στέλνεται σε ξεχωριστό μήνυμα. Το Surfacing δεν τον βλέπει ποτέ.</p>
+        </div>
+      </div>
+      <div class="step-pill fade-up fade-up-delay-3">
+        <div class="step-pill-num">3</div>
+        <div>
+          <h4>Ανοίγει σε περιβάλλον ευθυγραμμισμένο με τον HIPAA</h4>
+          <p>Το κρυπτογραφημένο αρχείο ανοίγει τοπικά: μηδενική δικτυακή δραστηριότητα, μηδενική μεταφόρτωση. Στις επιλογές περιλαμβάνονται η μεταφορά μέσω τερματικού μηνυμάτων ευθυγραμμισμένου με τον HIPAA απευθείας στα κλινικά εισερχόμενα, κρυπτογραφημένο email μέσα σε σύστημα EHR (ηλεκτρονικός φάκελος υγείας) ή ασφαλής μεταφορά αρχείων. Κάθε βήμα διατηρεί το απόρρητο και την ασφάλεια μέσα στο ευθυγραμμισμένο με τον HIPAA περιβάλλον του ειδικού. <em style="color:var(--text3);font-size:12px;">Διευκρίνιση: Το Surfacing δεν ελέγχει το κανάλι μεταφοράς. Ασθενείς και ειδικοί πρέπει να χρησιμοποιούν ασφαλή μέθοδο, ευθυγραμμισμένη με τον HIPAA και κατάλληλη για τις πολιτικές του οργανισμού τους.</em></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     MIDDLE - IN DEPTH
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<!-- What's in the report -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Η κλινική αναφορά</div>
+      <h2 class="h2">Τι βλέπει στην πράξη ο ειδικός σου</h2>
+      <p class="lead">Μια διαδραστική επισκόπηση, όχι ένα στατικό PDF. Οι ειδικοί μπορούν να φιλτράρουν ανά ημερομηνία, ένταση, ώρα της ημέρας και τμήμα, να αλλάζουν το χρονικό βήμα κάθε γραφήματος με ένα ρυθμιστικό και να κάνουν κλικ σε όποια γραμμή θέλουν για να διαβάσουν ολόκληρη την καταγραφή. Όλα από ένα τοπικό αρχείο.</p>
+    </div>
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="report-card fade-up fade-up-delay-1">
+        <div class="report-card-header">
+          <div class="icon">📈</div>
+          <div><h4>Γενική επισκόπηση</h4><p>Σύνοψη της περιόδου αναφοράς με μια ματιά</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Σύνολο επεισοδίων</span><span class="v">42</span></div>
+          <div class="rf"><span class="k">Περίοδος αναφοράς</span><span class="v">6 εβδομάδες</span></div>
+          <div class="rf"><span class="k">Ημέρα αιχμής επεισοδίων</span><span class="v w">Κυριακή</span></div>
+          <div class="rf"><span class="k">Ώρα αιχμής επεισοδίων</span><span class="v w">4 - 7 μ.μ.</span></div>
+          <div class="rf"><span class="k">Χρήση δεξιοτήτων</span><span class="v">18 καταγραφές</span></div>
+          <div class="rf"><span class="k">Μέση αποτελεσματικότητα δεξιοτήτων</span><span class="v g">7,2 / 10</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-2">
+        <div class="report-card-header">
+          <div class="icon">🧠</div>
+          <div><h4>Δεδομένα ανά πάθηση</h4><p>Κάθε πεδίο, ακριβώς όπως καταγράφηκε</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Πάθηση</span><span class="v">Γενικευμένο άγχος</span></div>
+          <div class="rf"><span class="k">Ένταση (μ.ο.)</span><span class="v w">6,8 / 10</span></div>
+          <div class="rf"><span class="k">Κύριο θέμα ανησυχίας</span><span class="v">Δουλειά / απόδοση</span></div>
+          <div class="rf"><span class="k">Κοινωνικό πλαίσιο</span><span class="v">Μόνος/η: 61%</span></div>
+          <div class="rf"><span class="k">Εύρος διάρκειας</span><span class="v">15 - 90 λεπτά</span></div>
+          <div class="rf"><span class="k">Ανακούφιση</span><span class="v g">Μερική: 48%</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-3">
+        <div class="report-card-header">
+          <div class="icon">🧰</div>
+          <div><h4>Πίνακας αποτελεσματικότητας δεξιοτήτων</h4><p>Τι δοκίμασε ο ασθενής και πόσο καλά λειτούργησε</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Ρυθμική αναπνοή</span><span class="v g">8,1 / 10 · 11 χρήσεις</span></div>
+          <div class="rf"><span class="k">Γείωση (5-4-3-2-1)</span><span class="v g">7,4 / 10 · 6 χρήσεις</span></div>
+          <div class="rf"><span class="k">Γνωσιακή αναδόμηση</span><span class="v w">5,2 / 10 · 4 χρήσεις</span></div>
+          <div class="rf"><span class="k">TIPP</span><span class="v">6,8 / 10 · 3 χρήσεις</span></div>
+          <div class="rf"><span class="k">Αυτοκαταπράυνση</span><span class="v w">4,0 / 10 · 2 χρήσεις</span></div>
+          <div class="rf"><span class="k">Ριζική αποδοχή</span><span class="v">7,0 / 10 · 1 χρήση</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-4">
+        <div class="report-card-header">
+          <div class="icon">📅</div>
+          <div><h4>Πλήρες χρονολόγιο καταγραφών</h4><p>Κάθε καταγραφή, με χρονολογική σειρά</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">3 Νοε · 5:12 μ.μ.</span><span class="v w">Ένταση 8 - ερέθισμα στη δουλειά</span></div>
+          <div class="rf"><span class="k">4 Νοε · 2:30 μ.μ.</span><span class="v">Ένταση 4 - χρήση αναπνοής</span></div>
+          <div class="rf"><span class="k">6 Νοε · 6:00 μ.μ.</span><span class="v w">Ένταση 9 - έναρξη το βράδυ</span></div>
+          <div class="rf"><span class="k">8 Νοε · 10:15 π.μ.</span><span class="v g">Ένταση 3 - αποτελεσματική δεξιότητα</span></div>
+          <div class="rf"><span class="k">9 Νοε · 4:45 μ.μ.</span><span class="v w">Ένταση 7 - ερέθισμα: σύσκεψη</span></div>
+          <div class="rf" style="justify-content:center;color:var(--text3);font-size:13px;border-bottom:none;">+ 37 ακόμα καταγραφές</div>
+        </div>
+      </div>
+
+    </div>
+    <div class="callout" style="margin-top:28px;" class="fade-up">
+      <h4>📊 Τα γραφήματα που ταιριάζουν στις παθήσεις</h4>
+      <p>Μέση και υψηλότερη ένταση στον χρόνο, ημερολόγιο ολόκληρης της χρονιάς, συναισθήματα και συναισθήματα που αναφέρονται μαζί, περιοχές του σώματος, ερεθίσματα, δεξιότητες (με επιλογή να σημειώνεται στα χρονικά γραφήματα πότε χρησιμοποιήθηκαν) και ένα γράφημα για κάθε ερώτηση των παθήσεων που παρακολουθούνται. Τα γραφήματα από τη Δημιουργία γραφημάτων της εφαρμογής έρχονται μαζί, και η αναφορά έχει τη δική της Δημιουργία γραφημάτων. Κάθε γράφημα ανοίγει σε πλήρη οθόνη ή ως απλός πίνακας. Κίτρινα βέλη δείχνουν τα χειριστήρια την πρώτη φορά και ένα πάτημα τα κρύβει.</p>
+    </div>
+    <div class="disclaimer-box" style="margin-top:16px;">
+      <div class="icon">ℹ️</div>
+      <p><strong>Μόνο για ενημέρωση.</strong> Οι αναφορές του Surfacing είναι κλινικά εργαλεία αναφοράς που προορίζονται να υποστηρίξουν, όχι να αντικαταστήσουν, την επαγγελματική αξιολόγηση. Τα δεδομένα της αναφοράς αντανακλούν την αυτοαναφορά του ασθενούς και πρέπει να ερμηνεύονται στο πλαίσιο μιας θεραπευτικής σχέσης. Το Surfacing δεν είναι ιατροτεχνολογικό προϊόν και δεν παρέχει διάγνωση ή συστάσεις θεραπείας.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Isometric Report Visual -->
+<section style="background:var(--bg);border-top:1px solid var(--border);overflow:hidden;">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Δες το στην πράξη</div>
+      <h2 class="h2">Πώς είναι πραγματικά η αναφορά</h2>
+      <p class="lead">Μια διαδραστική επισκόπηση με φίλτρα, όχι ένα επίπεδο PDF. Κάθε γράφημα είναι ζωντανό και έχει προβολή πίνακα, και τα δεδομένα εξάγονται σε CSV ή JSON από το ίδιο αυτόνομο αρχείο.</p>
+    </div>
+    <div class="iso-wrapper fade-up">
+      <div class="iso-box">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#f87171;"></div>
+          <div class="iso-dot" style="background:#fbbf24;"></div>
+          <div class="iso-dot" style="background:#4ade80;"></div>
+          <div class="iso-url">surfacing-report_nov2026.html - 🔓 Αποκρυπτογραφημένο · Τοπικά · Χωρίς δίκτυο</div>
+        </div>
+        <div class="iso-filters">
+          <span class="iso-chip active">Τελευταίες 6 εβδομάδες</span> <span class="iso-chip">Γενικευμένο άγχος</span> <span class="iso-chip">Όλες οι δεξιότητες</span> <span class="iso-chip">Ένταση ≥ 5</span> <span class="iso-chip">Ταξινόμηση: Ημερομηνία ↓</span>
+        </div>
+        <div class="iso-stats">
+          <div class="iso-stat">
+            <div class="iso-stat-num">42</div>
+            <div class="iso-stat-lbl">Επεισόδια</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#fbbf24;">6.8</div>
+            <div class="iso-stat-lbl">Μέση ένταση</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#4ade80;">8.1</div>
+            <div class="iso-stat-lbl">Καλύτερος βαθμός</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#4ECDC4;">18</div>
+            <div class="iso-stat-lbl">Δεξιότητες</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#f87171;">Κυρ</div>
+            <div class="iso-stat-lbl">Ημέρα αιχμής</div>
+          </div>
+        </div>
+        <div class="iso-chart">
+          <div class="iso-chart-lbl">Συχνότητα επεισοδίων - τελευταίες 6 εβδομάδες ανά ημέρα</div>
+          <div class="iso-bars">
+            <div class="iso-bar" style="height:28%;"></div>
+            <div class="iso-bar" style="height:42%;"></div>
+            <div class="iso-bar hi" style="height:58%;"></div>
+            <div class="iso-bar" style="height:32%;"></div>
+            <div class="iso-bar" style="height:48%;"></div>
+            <div class="iso-bar hi" style="height:72%;"></div>
+            <div class="iso-bar peak" style="height:100%;"></div>
+            <div class="iso-bar" style="height:38%;"></div>
+            <div class="iso-bar hi" style="height:64%;"></div>
+            <div class="iso-bar" style="height:30%;"></div>
+            <div class="iso-bar" style="height:52%;"></div>
+            <div class="iso-bar peak" style="height:88%;"></div>
+            <div class="iso-bar" style="height:44%;"></div>
+            <div class="iso-bar hi" style="height:76%;"></div>
+          </div>
+        </div>
+        <div class="iso-entries">
+          <div class="iso-entry">
+            <div class="iso-badge red">8</div>
+            <div class="iso-entry-detail">6 Νοε · 6:00 μ.μ. · Γενικευμένο άγχος · Μηρυκασμός για τη δουλειά · Μόνος/η στο σπίτι · 90 λεπτά · Δοκιμή ρυθμικής αναπνοής</div>
+            <div class="iso-entry-skill">Ρυθμική αναπνοή ✓ 8,5</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge amber">6</div>
+            <div class="iso-entry-detail">8 Νοε · 2:15 μ.μ. · Γενικευμένο άγχος · Ανησυχία για την απόδοση · Γραφείο · Παρόντες συνάδελφοι · 45 λεπτά</div>
+            <div class="iso-entry-skill">Γείωση ✓ 7,0</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge red">9</div>
+            <div class="iso-entry-detail">10 Νοε · 5:45 μ.μ. · Γενικευμένο άγχος · Έναρξη το βράδυ · Οικονομικά + δουλειά · Μόνος/η στο σπίτι · 120 λεπτά</div>
+            <div class="iso-entry-skill">TIPP ✓ 6,8</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge green">3</div>
+            <div class="iso-entry-detail">12 Νοε · 10:00 π.μ. · Γενικευμένο άγχος · Ήπιο διάχυτο άγχος · Σπίτι · 15 λεπτά · Εντοπίστηκε νωρίς</div>
+            <div class="iso-entry-skill">Ριζική αποδοχή ✓ 7,0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center;color:var(--text3);font-size:12px;margin-top:20px;" class="fade-up">Δείγμα αναφοράς, μόνο ενδεικτικά δεδομένα. Άνοιξε τοπικά χωρίς σύνδεση στο διαδίκτυο. Ευθυγραμμισμένο με τον HIPAA εκ σχεδιασμού.</p>
+  </div>
+</section>
+
+<!-- AI Section -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Προαιρετικό - Μόνο για χρήση από τον ασθενή</div>
+      <h2 class="h2">Ερμηνεία με τη βοήθεια AI</h2>
+      <p class="lead">Οι αριθμοί σου λένε τι συνέβη. Η AI μπορεί να σου πει πώς μοιάζει αυτό, με απλά λόγια. Το Surfacing σου επιτρέπει να εξαγάγεις ένα ακατέργαστο αρχείο JSON με τα δεδομένα σου και να το χρησιμοποιήσεις όπως θέλεις.</p>
+    </div>
+
+    <div class="grid-2" style="gap:32px;align-items:start;">
+      <div class="fade-up fade-up-delay-1">
+        <div class="ai-highlight" style="margin-bottom:24px;">
+          <div class="label" style="margin-bottom:12px;">Τι μπορεί να κάνει η AI με τα δεδομένα σου</div>
+          <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:16px;">Ανέβασε την εξαγωγή JSON σε οποιονδήποτε βοηθό AI (ChatGPT, Claude, Gemini) και ζήτα του να εξηγήσει τις καταγραφές σου με απλά λόγια. Για παράδειγμα:</p>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--purple);">
+              «Κάνε μια σύνοψη των μοτίβων του άγχους μου τις τελευταίες έξι εβδομάδες»
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--blue);">
+              «Ποιες δεξιότητες διαχείρισης λειτούργησαν καλύτερα για εμένα και πότε;»
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--teal);">
+              «Γράψε μια σύντομη σύνοψη που μπορώ να φέρω στην επόμενη συνεδρία μου»
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--amber);">
+              «Υπάρχουν μοτίβα στα χειρότερα επεισόδιά μου που ίσως μου διαφεύγουν;»
+            </div>
+          </div>
+        </div>
+
+        <div class="callout teal">
+          <h4>Από τους αριθμούς στην αφήγηση</h4>
+          <p>Τα δεδομένα που κατέγραψες (βαθμοί έντασης, ερεθίσματα, ώρες, βαθμοί δεξιοτήτων) μπορούν να γίνουν μια ευανάγνωστη ιστορία. «Κατέγραψες 9 επεισόδια υψηλής έντασης σε έξι εβδομάδες, 7 από αυτά Κυριακή βράδυ, σχεδόν πάντα συνδεδεμένα με τη δουλειά. Τα καλύτερα αποτελέσματα ήρθαν από τη ρυθμική αναπνοή, που χρησιμοποίησες 11 φορές με μέση αποτελεσματικότητα 8,1.» Μια τέτοια απλή διαπίστωση δύσκολα φαίνεται μόνο από έναν πίνακα αριθμών.</p>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+
+          <div class="disclaimer-box">
+            <div class="icon">⚠️</div>
+            <p><strong>Αυτή ΔΕΝ είναι μεταφορά δεδομένων ευθυγραμμισμένη με τον HIPAA.</strong> Όταν ανεβάζεις το JSON σε υπηρεσία AI τρίτου (ChatGPT, Claude, Gemini κ.λπ.), τα δεδομένα σου μεταδίδονται στους διακομιστές εκείνης της εταιρείας και υποβάλλονται εκεί σε επεξεργασία σύμφωνα με τη δική της πολιτική απορρήτου, όχι του Surfacing ούτε με τη συμφωνία HIPAA του ειδικού σου. Η επιλογή είναι αποκλειστικά δική σου.</p>
+          </div>
+
+          <div class="disclaimer-box">
+            <div class="icon">ℹ️</div>
+            <p><strong>Είναι προσωπικό εργαλείο, όχι κλινικό.</strong> Οι συνόψεις που δημιουργεί η AI δεν είναι κλινικές αξιολογήσεις. Δεν ελέγχονται από αδειούχο επαγγελματία και δεν πρέπει να χρησιμοποιούνται για κλινικές αποφάσεις. Χρησιμοποίησέ τις για να κατανοήσεις τα δεδομένα σου και να προετοιμαστείς για τις συνεδρίες, όχι στη θέση της κλινικής κρίσης.</p>
+          </div>
+
+          <div class="card" style="border-color:var(--border);">
+            <h4 style="margin-bottom:16px;font-size:15px;">Τι περιέχει η εξαγωγή JSON</h4>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div class="rf" style="padding:6px 0;"><span class="k">Καταγραφές παθήσεων</span><span class="v g">✓ Περιλαμβάνεται</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Ημερομηνίες, ώρες &amp; διάρκειες</span><span class="v g">✓ Περιλαμβάνεται</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Βαθμοί έντασης</span><span class="v g">✓ Περιλαμβάνεται</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Καταγραφές &amp; βαθμοί δεξιοτήτων</span><span class="v g">✓ Περιλαμβάνεται</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Πεδία ερεθίσματος &amp; πλαισίου</span><span class="v g">✓ Περιλαμβάνεται</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Όνομα ή προσωπικά αναγνωριστικά</span><span class="v g">✗ Δεν συλλέγεται</span></div>
+              <div class="rf" style="padding:6px 0;border-bottom:none;"><span class="k">Λογαριασμός / email</span><span class="v g">✗ Δεν συλλέγεται</span></div>
+            </div>
+          </div>
+
+          <div class="card" style="border-color:var(--border);">
+            <h4 style="margin-bottom:10px;font-size:15px;">Δική σου επιλογή, εξ ολοκλήρου</h4>
+            <p style="color:var(--text2);font-size:14px;line-height:1.75;">Το Surfacing δεν στέλνει τα δεδομένα σου σε καμία υπηρεσία AI. Η εξαγωγή JSON είναι ένα αρχείο στη συσκευή σου και το τι θα κάνεις με αυτό εξαρτάται από εσένα. Αν δεν νιώθεις άνετα να μοιραστείς δεδομένα ψυχικής υγείας με AI τρίτου, μην το κάνεις. Η κλινική αναφορά HTML είναι ο δρόμος που προστατεύει την ιδιωτικότητα.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     BOTTOM - TECHNICAL / COMPLIANCE (BRIEF)
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Ιδιωτικότητα &amp; συμμόρφωση</div>
+      <h2 class="h2">Φτιαγμένο με γνώμονα τη συμμόρφωση από την πρώτη μέρα</h2>
+      <p class="lead">Η κλινική αναφορά σχεδιάστηκε για να εντάσσεται σε υπάρχουσες ροές εργασίας ευθυγραμμισμένες με το HIPAA. Χωρίς νέα υποδομή.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="card-icon">🔐</div>
+        <h3 class="h3" style="margin-bottom:10px;">Κρυπτογράφηση AES-256</h3>
+        <p style="color:var(--text2);font-size:15px;">Το περιεχόμενο της αναφοράς κρυπτογραφείται πριν γραφτεί το αρχείο. Χωρίς τον κωδικό πρόσβασης, το αρχείο είναι μη αναγνώσιμο κρυπτοκείμενο.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="card-icon" style="background:rgba(34,197,94,0.12);">📵</div>
+        <h3 class="h3" style="margin-bottom:10px;">Μηδενική δικτυακή δραστηριότητα</h3>
+        <p style="color:var(--text2);font-size:15px;">Το αρχείο της αναφοράς δεν κάνει κανένα αίτημα δικτύου όταν ανοίγει. Όλες οι βιβλιοθήκες είναι ενσωματωμένες. Λειτουργεί πλήρως σε κλινικά συστήματα απομονωμένα από δίκτυο.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="card-icon" style="background:rgba(139,92,246,0.15);">🏥</div>
+        <h3 class="h3" style="margin-bottom:10px;">Ταιριάζει στις υπάρχουσες ροές εργασίας</h3>
+        <p style="color:var(--text2);font-size:15px;">Επισύναψέ την σε EHR, στείλ' την με ασφαλές μήνυμα ή δώσ' την από κοντά. Λειτουργεί παντού μέσα στο ευθυγραμμισμένο με τον HIPAA περιβάλλον τους.</p>
+      </div>
+    </div>
+    <div class="callout amber" style="margin-top:32px;">
+      <h4>Σημείωση συμμόρφωσης</h4>
+      <p>Το Surfacing δεν είναι καλυπτόμενη οντότητα (covered entity) και η ίδια η εφαρμογή δεν μεταδίδει PHI. Η κλινική αναφορά HTML είναι σχεδιασμένη για χρήση μέσα στα υπάρχοντα κανάλια επικοινωνίας σου που είναι ευθυγραμμισμένα με τον HIPAA. Η προαιρετική εξαγωγή JSON για AI είναι εκτός αυτού του πλαισίου (δες την αποποίηση παραπάνω). Για αναλυτικές τεχνικές πληροφορίες συμμόρφωσης, δες τη <a href="/hipaa.html" style="color:var(--amber);">σελίδα μας για τον HIPAA</a>. Αυτή η σελίδα δεν αποτελεί νομική συμβουλή ή συμβουλή συμμόρφωσης. Για τις απαιτήσεις της δικαιοδοσίας σου, συμβουλεύσου τον υπεύθυνο προστασίας δεδομένων ή νομικό σύμβουλο.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Συχνές ερωτήσεις</div>
+      <h2 class="h2">Συνηθισμένες ερωτήσεις</h2>
+    </div>
+    <div class="accordion fade-up">
+      <div class="accordion-item">
+        <div class="accordion-header">Σε τι μορφή αρχείου είναι η κλινική αναφορά;<span class="icon">+</span></div>
+        <div class="accordion-body">Ένα κανονικό αρχείο .html, η ίδια μορφή με κάθε ιστοσελίδα. Οι ειδικοί το ανοίγουν με διπλό κλικ ή σύροντάς το σε παράθυρο του προγράμματος περιήγησης. Κανένα ειδικό πρόγραμμα προβολής, καμία κλειστή μορφή, κανένα λογισμικό για εγκατάσταση.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Τι γίνεται αν ο ειδικός ξεχάσει τον κωδικό πρόσβασης;<span class="icon">+</span></div>
+        <div class="accordion-body">Ο κωδικός δεν μπορεί να ανακτηθεί: δεν υπάρχει διακομιστής που τον κρατά, ούτε μηχανισμός επαναφοράς, ούτε κερκόπορτα. Αν χαθεί ο κωδικός, κάνε εξαγωγή νέας αναφοράς. Κάθε εξαγωγή φτιάχνει νέο κωδικό. Αυτό γίνεται εκ σχεδιασμού: η ασφάλεια βασίζεται στο ότι το Surfacing δεν γνωρίζει καθόλου το κλειδί αποκρυπτογράφησης.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Μπορεί η αναφορά να επισυναφθεί σε EHR;<span class="icon">+</span></div>
+        <div class="accordion-body">Ναι. Το αρχείο .html είναι ένα απλό συνημμένο, όπως ένα PDF. Κάθε EHR που δέχεται συνημμένα αρχεία μπορεί να το αποθηκεύσει. Όταν το ανοίγει ένας ειδικός, επικολλά τον κωδικό (ή ολόκληρο το μήνυμα στο οποίο ήρθε) και φορτώνει η πλήρης διαδραστική αναφορά, χωρίς διαδίκτυο. Μια αναφορά παύει να ανοίγει 30 ημέρες μετά την εξαγωγή της, οπότε για πιο μακρόχρονο αρχείο ζήτησε νέα εξαγωγή.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Είναι ασφαλής η εξαγωγή JSON για AI;<span class="icon">+</span></div>
+        <div class="accordion-body">Εξαρτάται από το τι εννοείς «ασφαλής». Τα ίδια τα δεδομένα JSON δεν περιέχουν προσωπικά αναγνωριστικά: το Surfacing δεν συλλέγει ποτέ το όνομα, το email ή τα δημογραφικά σου στοιχεία. Ωστόσο, το ανέβασμα δεδομένων ψυχικής υγείας σε υπηρεσία AI τρίτου βρίσκεται εκ φύσεως εκτός της προστασίας του HIPAA και υπόκειται στους όρους εκείνης της υπηρεσίας. Αν ο συμβιβασμός αυτός είναι αποδεκτός, το αποφασίζεις αποκλειστικά εσύ. Ο ειδικός σου δεν πρέπει να εμπλέκεται σε αυτή τη διαδικασία.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Μπορώ να στείλω αναφορά μόνο για συγκεκριμένο εύρος ημερομηνιών;<span class="icon">+</span></div>
+        <div class="accordion-body">Ναι. Όταν δημιουργείς μια εξαγωγή, επιλέγεις εύρος ημερομηνιών. Περιλαμβάνονται μόνο οι καταγραφές εκείνου του εύρους. Έτσι μπορείς να στείλεις μόνο τα δεδομένα από την τελευταία σου συνεδρία και όχι ολόκληρο το ιστορικό σου.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Πόσο μεγάλο είναι το αρχείο της αναφοράς;<span class="icon">+</span></div>
+        <div class="accordion-body">Συνήθως 450-700 KB, όσες καταγραφές κι αν περιέχει, επειδή το μεγαλύτερο μέρος είναι ο ενσωματωμένος κώδικας JavaScript (σταθερό μέγεθος). Τα ίδια τα δεδομένα καταγραφών είναι μικρά. Μια αναφορά 6 μηνών με καθημερινές καταγραφές έχει περίπου το μέγεθος μιας φωτογραφίας υψηλής ανάλυσης.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Επικοινώνησε μαζί μας</div>
+      <h2 class="h2" style="margin-bottom:16px;">Ερωτήσεις για το Surfacing;</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Το Surfacing είναι διαθέσιμο στο App Store και το Google Play. Έχεις κάποια ερώτηση; Γράψε μας.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Προτιμάς email; <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Ευχαριστούμε! Θα επικοινωνήσουμε σύντομα.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Όνομα</label>
+              <input type="text" id="fname" name="first_name" placeholder="Μαρία" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="maria@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="reporting-interest">
+          <div class="form-group">
+            <label for="message">Ερωτήσεις για τη μορφή της αναφοράς;</label>
+            <textarea id="message" name="message" placeholder="Προαιρετικό…" style="min-height:80px;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Αποστολή μηνύματος</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/el/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Ένα ιδιωτικό ημερολόγιο συμπτωμάτων και επεισοδίων ψυχικής υγείας, σχεδιασμένο πρώτα για χρήση εκτός σύνδεσης. Όλα τα δεδομένα μένουν στη συσκευή.</p><div class="footer-social" aria-label="Το Surfacing στα μέσα κοινωνικής δικτύωσης"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Το Surfacing στο Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Το Surfacing στο X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Το Surfacing στο Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>Εφαρμογή</h5><ul><li><a href="/el/patients.html">Για ασθενείς</a></li><li><a href="/el/clinicians.html">Για ειδικούς</a></li><li><a href="/el/research.html">Για έρευνα</a></li>
+          <li><a href="/feelings.html">Συναισθήματα</a></li>
+          <li><a href="/el/mcp.html">Για βοηθούς AI</a></li></ul></div>
+      <div class="footer-col"><h5>Αναφορές</h5><ul><li><a href="/el/reporting.html">Πώς λειτουργεί</a></li><li><a href="/el/reporting.html#contact">Λάβε ενημερώσεις</a></li><li><a href="/hipaa.html">Σχετικά με τον HIPAA</a></li></ul></div>
+      <div class="footer-col"><h5>Επικοινωνία</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/el/#contact">Γενικές ερωτήσεις</a></li><li><a href="/el/clinicians.html#contact">Κλινικοί συνεργάτες</a></li><li><a href="/el/research.html#contact">Ερευνητικές συνεργασίες</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Διαθέσιμο τώρα στο</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Λήψη από το</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Διαθέσιμο στο</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Με επιφύλαξη παντός δικαιώματος.</span> <span>Το Surfacing δεν είναι ιατροτεχνολογικό προϊόν · Δεν υποκαθιστά την επαγγελματική φροντίδα</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=3" defer></script>
+<script src="/js/main.js?v=8" defer></script>
+</body>
+</html>
