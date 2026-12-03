@@ -80,10 +80,10 @@
         <div class="card" style="height:100%;">
           <div class="card-icon">📱</div>
           <h3 class="h3" style="margin-bottom:12px;">Real-time ecological capture</h3>
-          <p style="color:var(--text2);font-size:15px;line-height:1.75;">EMA is the gold standard for behavioral data collection precisely because it reduces retrospective bias. Surfacing prompts participants to log episodes as they occur - in the natural environment, at the moment of occurrence.</p>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">EMA is the gold standard for behavioral data collection precisely because it reduces retrospective bias. Participants log episodes as they occur - in the natural environment, at the moment of occurrence.</p>
           <div style="margin-top:20px;" class="callout">
             <h4>Versus retrospective daily diaries</h4>
-            <p>EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing closes that gap.</p>
+            <p>EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.</p>
           </div>
         </div>
       </div>
@@ -245,7 +245,7 @@
     <div class="accordion fade-up">
       <div class="accordion-item open">
         <div class="accordion-header">Does Surfacing collect any identifiable information? <span class="icon">+</span></div>
-        <div class="accordion-body">No. Surfacing has no account system, no login, and no network connection. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. No PII is ever transmitted anywhere. In an IRB submission, you can state that no participant data passes through any third-party server.</div>
+        <div class="accordion-body">No. Surfacing has no account system, no login, and no server. Its only network request asks the app store whether a newer version is out. It collects zero data on behalf of the developer. All data is stored locally on the participant's device in an AES-256 encrypted database. Entries leave the phone only when the participant shares an export. In an IRB submission, describe how participants will send you their exports.</div>
       </div>
       <div class="accordion-item">
         <div class="accordion-header">How do participants share data with the research team? <span class="icon">+</span></div>
@@ -334,7 +334,7 @@
 
     <div class="callout teal" style="margin-top:32px;" class="fade-up">
       <h4>Not sure which standards apply to your study?</h4>
-      <p>Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them. We've worked with protocols under multiple simultaneous standards and can navigate the overlap.</p>
+      <p>Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them. </p>
     </div>
     <div style="text-align:center;margin-top:24px;" class="fade-up">
       <p style="color:var(--text3);font-size:13px;"><em>Nothing on this page constitutes legal, compliance, or IRB advice. Regulatory determinations are the responsibility of the researcher, their institution, and qualified counsel. Contact us to discuss your specific protocol requirements.</em></p>
@@ -355,7 +355,7 @@
 
       <div class="card fade-up fade-up-delay-1">
         <div class="badge badge-teal" style="margin-bottom:14px;">Pseudonymized Participant IDs</div>
-        <h3 class="h3" style="margin-bottom:10px;">No PHI on the device, ever</h3>
+        <h3 class="h3" style="margin-bottom:10px;">No names in the export</h3>
         <p style="color:var(--text2);font-size:15px;line-height:1.7;">Participants enroll under a study ID (PARTICIPANT_56465, not their name or email). The mapping between study IDs and real identities lives only in the researcher's enrollment record under IRB protocols. Every entry Surfacing exports carries the study ID and nothing else, so de-identification is structural rather than a downstream cleanup step.</p>
       </div>
 
