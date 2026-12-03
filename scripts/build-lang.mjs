@@ -12,8 +12,8 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), SITE = 'https:
 const LANGS = JSON.parse(readFileSync(join(ROOT, 'i18n/languages.json'), 'utf8')); // code -> own name
 // Legal text stays English (house rule); the sample report has its own generator; feelings pages come from the app's data.
 const PAGES = ['index.html', 'patients.html', 'clinicians.html', 'research.html', 'reporting.html', 'ai-analytics.html', 'download.html', 'mcp.html'];
-// Held in English until the operator settles their English: research (claims, HIPAA conduit line), mcp (server address shows a name).
-const HOLD = new Set(['research.html', 'mcp.html']);
+// Pages held in English for now.
+const HOLD = new Set([]);
 const INLINE = new Set(['a', 'span', 'strong', 'em', 'b', 'i', 'u', 'br', 'code', 'sup', 'sub', 'small', 'kbd', 'abbr']);
 const ATTRS = /\b(alt|aria-label|placeholder|title)="([^"]*\p{L}{2}[^"]*)"/gu;
 const META = /<meta (?:name|property)="(?:description|og:title|og:description|twitter:title|twitter:description)" content="([^"]*)"/g;
@@ -53,7 +53,7 @@ const strip = h => h.replace(/<!-- lang -->[\s\S]*?<!-- \/lang -->\n?/g, '');
 const segments = page => { const s = new Set(); mapPage(strip(readFileSync(join(ROOT, page), 'utf8')), k => (s.add(k), k)); return [...s]; };
 
 const ex = process.argv.indexOf('--extract');
-if (ex > 0) { console.log(JSON.stringify(Object.fromEntries(segments(process.argv[ex + 1]).map(k => [k, ''])), null, 1)); process.exit(0); }
+if (ex > 0) { writeFileSync(1, JSON.stringify(Object.fromEntries(segments(process.argv[ex + 1]).map(k => [k, ''])), null, 1) + '\n'); process.exit(0); }
 
 const url = (l, p) => `${SITE}/${l === 'en' ? '' : l + '/'}${p === 'index.html' ? '' : p}`;
 const cats = Object.fromEntries(Object.keys(LANGS).filter(l => l !== 'en').map(l => [l, existsSync(join(ROOT, `i18n/${l}.json`)) ? JSON.parse(readFileSync(join(ROOT, `i18n/${l}.json`), 'utf8')) : {}]));
@@ -78,7 +78,7 @@ for (const p of PAGES) {
     h = h.replace('<html lang="en">', `<html lang="${l}">`).replace(/(<link rel="canonical" href=")[^"]*/, (m, a) => a + url(l, p)).replace(/(<meta property="og:url" content=")[^"]*/, (m, a) => a + url(l, p));
     // /es/ pages: files come from the root, links go to the same language when that page exists in it
     h = h.replace(/\b(href|src)="(?!https?:|\/|#|mailto:|data:)([^"]+)"/g, (m, a, v) => { const f = v.split(/[#?]/)[0]; return `${a}="/${have[f]?.includes(l) ? l + '/' : ''}${v}"`; })
-      .replace(/href="\/"/g, have['index.html'].includes(l) ? `href="/${l}/"` : 'href="/"').replace(/\b(srcset)="(?!https?:|\/)([^"]+)"/g, (m, a, v) => `${a}="${v.replace(/(^|,\s*)(?=[a-z])/g, '$1/')}"`);
+      .replace(/href="\/(#[^"]*)?"/g, (m, a = '') => (have['index.html'].includes(l) ? `href="/${l}/${a}"` : m)).replace(/\b(srcset)="(?!https?:|\/)([^"]+)"/g, (m, a, v) => `${a}="${v.replace(/(^|,\s*)(?=[a-z])/g, '$1/')}"`);
     const f = join(ROOT, l, p); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, withBlock(h, p));
   }
 }

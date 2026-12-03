@@ -247,6 +247,18 @@ document.querySelectorAll('.filter-pill').forEach(pill => {
   const here = L.names[parts[0]] && parts[0] !== 'en' ? parts.shift() : 'en';
   const page = parts.join('/') || 'index.html';
   const url = (l, p) => `/${l === 'en' ? '' : l + '/'}${p === 'index.html' ? '' : p}`;
+
+  // A page that exists only in English must not lose the visitor's language: remember it for this tab (sessionStorage,
+  // never sent anywhere) and point the links back into it. Choosing English in the globe forgets it.
+  let keep = '';
+  try { if (here !== 'en') sessionStorage.setItem('lang', here); keep = here !== 'en' ? here : sessionStorage.getItem('lang') || ''; } catch { /* storage off: links stay as written */ }
+  if (here === 'en' && L.names[keep] && !(L.pages[page] || []).includes(keep)) {
+    for (const a of document.querySelectorAll('a[href]')) {
+      const u = new URL(a.href, location.href); if (u.origin !== location.origin) continue;
+      const p = u.pathname.replace(/^\//, '') || 'index.html';
+      if (p !== page && L.pages[p]?.includes(keep)) a.setAttribute('href', url(keep, p) + u.search + u.hash);
+    }
+  } else keep = here;
   const own = L.pages[page] || ['en'], home = L.pages['index.html'] || ['en'];
   const codes = Object.keys(L.names).filter(l => own.includes(l) || home.includes(l));
   const wants = (navigator.languages || []).map(x => x.toLowerCase());
@@ -266,6 +278,7 @@ document.querySelectorAll('.filter-pill').forEach(pill => {
     const a = document.createElement('a');
     a.href = url(l, own.includes(l) ? page : 'index.html'); a.lang = l; a.hreflang = l; a.textContent = L.names[l];
     if (l === here) a.setAttribute('aria-current', 'true');
+    if (l === 'en') a.addEventListener('click', () => { try { sessionStorage.removeItem('lang'); } catch { /* nothing stored */ } });
     const li = document.createElement('li'); li.append(a); menu.append(li);
   }
   const set = open => { menu.hidden = !open; btn.setAttribute('aria-expanded', String(open)); };

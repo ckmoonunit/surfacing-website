@@ -405,5 +405,11 @@
   <url>
     <loc>https://surfacingapp.com/nl/download.html</loc>
   </url>
+  <url>
+    <loc>https://surfacingapp.com/es/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/fil/mcp.html</loc>
+  </url>
   <!-- /lang -->
 </urlset>
