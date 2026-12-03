@@ -8,9 +8,11 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { feelingPages, feelingLangs, writeFeelings } from './build-feelings.mjs';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), SITE = 'https://surfacingapp.com';
 const LANGS = JSON.parse(readFileSync(join(ROOT, 'i18n/languages.json'), 'utf8')); // code -> own name
-// Legal text stays English (house rule); the sample report has its own generator; feelings pages come from the app's data.
+// Legal text stays English (house rule); the sample report has its own generator; the feelings pages
+// come from build-feelings.mjs, which this script runs: their words from i18n/feelings/, their text from i18n/feelings-chrome/.
 const PAGES = ['index.html', 'patients.html', 'clinicians.html', 'research.html', 'reporting.html', 'ai-analytics.html', 'download.html', 'mcp.html'];
 // Pages held in English for now.
 const HOLD = new Set([]);
@@ -67,6 +69,10 @@ for (const p of PAGES) {
     if (!miss.length) have[p].push(l); else if (miss.length < segs.length) console.log(`${l} ${p}: ${miss.length} of ${segs.length} segments missing, not published`);
   }
 }
+// feelings pages borrow the nav and footer of /<lang>/download.html, so that page must be there too
+const feelLangs = feelingLangs(Object.keys(cats)).filter(l => have['download.html'].includes(l));
+for (const p of feelingPages) have[p] = ['en', ...feelLangs];
+const ALL = [...PAGES, ...feelingPages];
 const block = p => `<!-- lang -->\n${have[p].map(l => `<link rel="alternate" hreflang="${l}" href="${url(l, p)}">`).join('\n')}\n<link rel="alternate" hreflang="x-default" href="${url('en', p)}">\n<!-- /lang -->\n`;
 const withBlock = (h, p) => (have[p].length > 1 ? h.replace(/(<link rel="canonical"[^>]*>\n)/, (m) => m + block(p)) : h);
 for (const l of Object.keys(cats)) rmSync(join(ROOT, l), { recursive: true, force: true });
@@ -82,9 +88,10 @@ for (const p of PAGES) {
     const f = join(ROOT, l, p); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, withBlock(h, p));
   }
 }
+writeFeelings(feelLangs);
 writeFileSync(join(ROOT, 'js/languages.js'), `// Written by scripts/build-lang.mjs: the languages each page exists in (the globe in js/main.js lists these).\nwindow.SURFACING_LANGS = ${JSON.stringify({ names: LANGS, pages: have })};\n`);
 let sm = readFileSync(join(ROOT, 'sitemap.xml'), 'utf8').replace(/\s*<!-- lang -->[\s\S]*?<!-- \/lang -->/g, '');
-const extra = PAGES.flatMap(p => have[p].slice(1).map(l => `  <url>\n    <loc>${url(l, p)}</loc>\n  </url>`));
+const extra = ALL.flatMap(p => have[p].slice(1).map(l => `  <url>\n    <loc>${url(l, p)}</loc>\n  </url>`));
 if (extra.length) sm = sm.replace('</urlset>', `  <!-- lang -->\n${extra.join('\n')}\n  <!-- /lang -->\n</urlset>`);
 writeFileSync(join(ROOT, 'sitemap.xml'), sm);
-console.log(Object.entries(have).map(([p, l]) => `${p}: ${l.join(' ')}`).join('\n'));
+console.log(Object.entries(have).filter(([p]) => !p.startsWith('feelings/')).map(([p, l]) => `${p}: ${l.join(' ')}`).join('\n'));

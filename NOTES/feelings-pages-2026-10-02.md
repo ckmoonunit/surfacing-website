@@ -19,3 +19,13 @@ Site stylesheet traps (each caused a bug): `.hero` = min-height 100vh + gradient
 
 Design: a reviewer subagent scored it 66 -> 77 -> 90 -> 96 -> 98% over five rounds. Colors are family identity,
 never good/bad. Family order, colors, one-line descriptions, core words and short wheel labels live in FAMILY.
+
+Languages (2026-12-02):
+  SURFACING_CATALOGS=<app>/src/i18n node scripts/export-feelings-words.mjs   words into i18n/feelings/<L>.json (generated)
+  i18n/feelings-chrome/<L>.json                                             page text, hand translated (keys: build-feelings.mjs --chrome)
+  node scripts/build-lang.mjs                                               builds everything, feelings pages included
+A language publishes only with every word, every text and its own download.html (nav and footer come from there).
+Placeholders may move. {family} and {family_lower} are interchangeable. "<key>|one", "|few", "|many" are optional plural
+forms, or word it so the number does not inflect ("Words: {n}"). "wheel|Self & Identity" overrides a wheel label.
+Word counts are per language: English synonyms that share one translation are shown once, so never hardcode 796.
+Layout test for a language without text yet: node scripts/build-feelings.mjs --preview DIR ja

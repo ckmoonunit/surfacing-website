@@ -1,39 +1,32 @@
-// Builds the Surfacing feelings pages from the app's own category data, so the site and the
-// app can never drift apart. Add a feeling in the app, rerun this, push the site.
+// Builds the Surfacing feelings pages, in English and every ready language, from the app's own category data,
+// so the site and the app can never drift apart. The words are exported from the app into i18n/feelings/
+// (scripts/export-feelings-words.mjs). Add a feeling in the app, export, build, push the site.
 //
-//   node scripts/build-feelings.mjs            (reads ../surfacing by default)
-//   SURFACING_APP=/path/to/app node scripts/build-feelings.mjs
+//   node scripts/build-lang.mjs             builds everything (runs this too; hreflang, globe, sitemap)
+//   node scripts/build-feelings.mjs         only the feelings pages
+//   node scripts/build-feelings.mjs --chrome           prints the page text a translator fills in, as JSON
+//   node scripts/build-feelings.mjs --preview DIR ja   one language into DIR, English where text is missing (layout tests)
 //
-// Writes: feelings.html, feelings/<family>.html (22), feelings-wheel.html, css/feelings.css,
-// and the feelings block of sitemap.xml. Check with scripts/check-feelings-page.mjs.
+// A language's feelings pages are published when i18n/feelings/<L>.json has every word and i18n/feelings-chrome/<L>.json
+// has every piece of page text. {placeholders} may move; {family} and {family_lower} may be swapped for each other;
+// "<key>|one", "<key>|few", "<key>|many" are optional plural forms; "wheel|<Family>" an optional short wheel label.
+//
+// Writes: feelings.html, feelings/<family>.html (22), feelings-wheel.html, the same under /<lang>/, css/feelings.css,
+// css/feelings-lang.css and the feelings block of sitemap.xml. Check with scripts/check-feelings-page.mjs.
 // Zero dependencies. Print QR codes use python3's qrcode module if present.
 
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { dirname, join } from 'node:path';
-import { fileURLToPath, pathToFileURL } from 'node:url';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { width, units, fitLabel, fitLines, shorten, wrapCount } from './feelings-fit.mjs';
 
 const SITE = join(dirname(fileURLToPath(import.meta.url)), '..');
-const APP = process.env.SURFACING_APP || join(SITE, '..', 'surfacing');
 const ORIGIN = 'https://surfacingapp.com';
-const PAGE_URL = `${ORIGIN}/feelings.html`;
-const WHEEL_URL = `${ORIGIN}/feelings-wheel.html`;
 const SUB = 'feelings';
-
-// ── Data from the app ─────────────────────────────────────────────────────────
-// Node 24 strips TypeScript types natively, so this imports the app's real exports.
-const sortWords = items => [...new Set(items)].sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base' }));
-const mod = await import(pathToFileURL(join(APP, 'src/components/feelingCategories.ts')).href);
-const load = name => {
-  const cats = mod[name];
-  if (!Array.isArray(cats) || cats.length < 5) throw new Error(`${name} missing or too small in feelingCategories.ts`);
-  return cats.map(c => ({ label: c.label, items: sortWords(c.items) }));
-};
-const feelings = load('FEELING_CATEGORIES');
-const body = load('SYMPTOM_CATEGORIES');
-const feelingCount = new Set(feelings.flatMap(c => c.items)).size;
-const bodyCount = new Set(body.flatMap(c => c.items)).size;
+const readJson = f => JSON.parse(readFileSync(join(SITE, f), 'utf8'));
+const EN = readJson('i18n/feelings/en.json');
 
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const slug = s => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -69,42 +62,130 @@ const FAMILY = {
 const SHORT = { 'Spiritual & Meaning': 'Meaning', 'Relational Hurt': 'Hurt', 'Activated & Restless': 'Restless' };
 // Wheel and page order: neighbors are related, colors flow around the circle.
 const ORDER = Object.keys(FAMILY);
-feelings.sort((a, b) => (ORDER.indexOf(a.label) + 1 || 999) - (ORDER.indexOf(b.label) + 1 || 999));
+
+// ── One language ──────────────────────────────────────────────────────────────
+const qrCache = {};
+/** Fills qrCache for all urls in one python run. */
+function qrLoad(urls) {
+  const need = urls.filter(u => !(u in qrCache));
+  if (!need.length) return;
+  let out = [];
+  try {
+    out = JSON.parse(execFileSync('python3', ['-c', `
+import qrcode, qrcode.image.svg, io, json, sys
+def svg(u):
+    img = qrcode.make(u, image_factory=qrcode.image.svg.SvgPathImage, box_size=10, border=1)
+    b = io.BytesIO(); img.save(b); return b.getvalue().decode() + "\\n"
+print(json.dumps([svg(u) for u in json.load(sys.stdin)]))`], { encoding: 'utf8', input: JSON.stringify(need), maxBuffer: 1 << 26 }));
+  } catch { /* no qrcode module: the pages print without codes */ }
+  need.forEach((u, i) => { const svg = out[i] || ''; qrCache[u] = svg.slice(Math.max(0, svg.indexOf('<svg'))); });
+}
+const wordsFor = l => (l === 'en' ? null : readJson(`i18n/feelings/${l}.json`));
+const chromeFor = l => (l !== 'en' && existsSync(join(SITE, `i18n/feelings-chrome/${l}.json`)) ? readJson(`i18n/feelings-chrome/${l}.json`) : {});
+const PLURAL = { en: { '{n} matches': { one: '{n} match' } } };
+
+/** Renders every feelings page of one language: { path: html }. opt.keys collects the page text it asked for;
+ *  opt.preview falls back to English text; opt.langs = languages that get an hreflang line. */
+function render(lang, opt = {}) {
+const english = lang === 'en', cat = chromeFor(lang), dict = wordsFor(lang), langs = opt.langs || ['en'];
+const BASE = english ? ORIGIN : `${ORIGIN}/${lang}`;
+const PAGE_URL = `${BASE}/feelings.html`, WHEEL_URL = `${BASE}/feelings-wheel.html`, PAGE_SHORT = PAGE_URL.replace('https://', '');
+const CJK = /^(ja|zh)/.test(lang), SPACED = !/^(ja|zh|th)/.test(lang), SP = CJK || lang === 'th' ? '' : ' ', COMMA = CJK ? '、' : ', ';
+const collator = new Intl.Collator(lang, { sensitivity: 'base' }), collate = (a, b) => collator.compare(a, b);
+
+// page text. t = plain, h = HTML text, a = attribute, K/J/JS = inside the page's script
+const plural = new Intl.PluralRules(lang);
+const pick = (key, n) => {
+  opt.keys?.add(key);
+  if (english) return key;
+  const v = (typeof n === 'number' && cat[`${key}|${plural.select(n)}`]) || cat[key];
+  if (!v && !opt.preview) throw new Error(`${lang}: no text for "${key}"`);
+  return v || key;
+};
+const fill = (s, vars, f = String) => s.replace(/\{(\w+)\}/g, (m, k) => (k in vars ? f(vars[k]) : m));
+const count = v => v.n ?? v.feelings ?? v.families;
+const t = (key, vars = {}) => fill(pick(key, count(vars)), vars);
+const a = (key, vars) => esc(t(key, vars));
+const text = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const h = (key, vars = {}, tags = []) => fill(text(pick(key, count(vars))), vars, esc)
+  .replace(/&lt;(\/?)(\d+)&gt;/g, (m, end, i) => { const tag = tags[i - 1]; return end ? `</${tag.match(/^<(\w+)/)[1]}>` : tag; });
+const JS = s => s.replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/</g, m => m);
+const X = x => ({ x });                              // a script expression
+const K = (key, vars = {}) => ({ key, vars });       // page text inside a script
+const pieces = (s, vars) => s.split(/(\{\w+\})/).filter(Boolean).map(p => { const v = /^\{\w+\}$/.test(p) ? vars[p.slice(1, -1)] : undefined; return v === undefined ? p : typeof v === 'object' ? v : String(v); });
+const J = (parts, plain = false) => {
+  const clean = plain ? (s => s) : text, flat = [];
+  for (const p of parts) {
+    if (!p.key) { flat.push(p); continue; }
+    const base = clean(pick(p.key)), n = p.vars.n;
+    const forms = english || !n ? [] : ['zero', 'one', 'two', 'few', 'many'].filter(f => cat[`${p.key}|${f}`]);
+    if (!forms.length) flat.push(...pieces(base, p.vars));
+    else {
+      const form = s => concat(pieces(clean(s), p.vars));
+      flat.push(X(`({${forms.map(f => `${f}:${form(cat[`${p.key}|${f}`])}`).join(',')}}[new Intl.PluralRules('${lang}').select(${n.x})] || ${form(pick(p.key))})`));
+    }
+  }
+  return concat(flat);
+};
+const concat = list => {
+  const out = [];
+  for (const p of list) { if (typeof p === 'string' && typeof out.at(-1) === 'string') out[out.length - 1] += p; else out.push(p); }
+  return out.map(p => (typeof p === 'string' ? `'${JS(p)}'` : p.x)).join(' + ');
+};
+
+// the words
+const word = w => (english ? w : dict[w]);
+const own = items => { const seen = new Set(); return items.map(word).filter(w => { const k = w.toLocaleLowerCase(lang); return !seen.has(k) && seen.add(k); }).sort(collate); };
+const load = cats => cats.map(c => ({ en: c.label, label: word(c.label), items: own(c.items) }));
+const feelings = load(EN.feelings), body = load(EN.body);
+const feelingCount = new Set(feelings.flatMap(c => c.items)).size;
+const bodyCount = new Set(body.flatMap(c => c.items)).size;
+const fam = c => ({ family: c.label, family_lower: english ? c.label.toLowerCase() : c.label.toLocaleLowerCase(lang) });
 const N = feelings.length;
+const NN = { families: N, feelings: feelingCount, sensations: bodyCount, regions: body.length };
+
+// pieces that only translated pages need
+const root = depth => (english ? depth : '/');       // css, js and images live at the site root
+const mcpHref = english || existsSync(join(SITE, lang, 'mcp.html')) || opt.preview ? 'mcp.html' : '/mcp.html';
+const hreflang = u => {
+  if (langs.length < 2) return '';
+  const p = u.slice(BASE.length + 1), at = l => `${ORIGIN}/${l === 'en' ? '' : `${l}/`}${p}`;
+  return `<!-- lang -->\n${langs.map(l => `<link rel="alternate" hreflang="${l}" href="${at(l)}">`).join('\n')}\n<link rel="alternate" hreflang="x-default" href="${at('en')}">\n<!-- /lang -->\n`;
+};
+const cssStr = s => `"${s.replace(/["\\]/g, '\\$&')}"`;
+const pageNo = cssStr(t('page {page} of {pages}')).replace('{page}', '" counter(page) "').replace('{pages}', '" counter(pages) "');
+const foot = (name, what) => `@page ${name} { @bottom-center { content: ${what}; } }`;
+const langCss = `@media print { ${foot('flist', `${cssStr(`${t('Surfacing Feelings List')}  ·  ${PAGE_SHORT}  ·  `)} ${pageNo}`)} ${foot('bmap', `${cssStr(`${t('Surfacing Body Map')}  ·  ${PAGE_SHORT}  ·  `)} ${pageNo}`)} ${foot('fam', cssStr(`${t('Surfacing Feelings List')}  ·  ${t('free to print and share')}`))} }`;
+const langHead = english ? '' : `<link rel="stylesheet" href="${root('')}css/feelings-lang.css?v=__LANGVER__">\n<style>${langCss}</style>\n`;
+const headRoom = (o, label, per, desc = '') => (english ? o : { ...o, headMm: o.headMm + (wrapCount(`${label} ${t('(cont.)')}`, per, lang) - 1) * 4.2, descMm: desc ? 1 + wrapCount(desc, 40, lang) * 3.5 : 0 });
+const hubFit = (s, size) => (english ? '' : ` style="font-size:${Math.min(size, 138 / (width(size === 13 ? s.toLocaleUpperCase(lang) : s, 1) + (size === 13 ? s.length * 0.115 : 0))).toFixed(1)}px"`);
+const hubData = c => { const f = fitLines(c.label, 18, 136, 3, lang); return ` data-hub="${esc(f.lines.join('|'))}" data-hub-size="${f.size}"`; };
+const bandFor = () => (english ? 122 : Math.round(Math.max(122, Math.min(168, 16 + 10.5 * Math.max(...feelings.flatMap(c => c.core.map(w => width(w, 1))))))));
+const wordSize = (w, band) => +Math.min(13.5, (band - 17) / width(w, 1)).toFixed(1);
+let qrSeq = 0;
+const qr = url => (opt.keys ? '' : (qrCache[url] || '').replace('id="qr-path"', `id="qr-${++qrSeq}"`));
+if (!opt.keys) qrLoad([PAGE_URL, WHEEL_URL, ...feelings.map(c => `${BASE}/${SUB}/${slug(c.en)}.html`)]);
+feelings.sort((a, b) => (ORDER.indexOf(a.en) + 1 || 999) - (ORDER.indexOf(b.en) + 1 || 999));
 feelings.forEach((c, i) => {
-  const f = FAMILY[c.label] || (console.warn(`no FAMILY entry for "${c.label}", using a neutral style`), { c: '#9AAABD', d: '', core: [] });
-  c.c = f.c; c.d = f.d; c.num = i + 1; c.slug = slug(c.label);
-  c.short = SHORT[c.label] || c.label.split(' ')[0];
-  c.core = f.core.filter(w => c.items.includes(w));
+  const f = FAMILY[c.en] || (console.warn(`no FAMILY entry for "${c.en}", using a neutral style`), { c: '#9AAABD', d: '', core: [] });
+  c.c = f.c; c.d = f.d && t(f.d); c.num = i + 1; c.slug = slug(c.en);
+  c.core = [...new Set(f.core.map(word))].filter(w => c.items.includes(w));
   if (c.core.length < 5) c.core = [...c.core, ...c.items.filter(w => !c.core.includes(w))].slice(0, 5);
 });
-const famOf = new Map(feelings.flatMap(c => c.items.map(w => [w, c])));
+if (english) feelings.forEach(c => { c.short = SHORT[c.en] || c.en.split(' ')[0]; });
+else shorten(feelings.map(c => c.label), lang, new Map(feelings.map((c, i) => [i, cat[`wheel|${c.en}`]]))).forEach((v, i) => { feelings[i].short = v; });
+const famOf = new Map(); // a word can sit in more than one family
+feelings.forEach(c => c.items.forEach(w => famOf.set(w, [...(famOf.get(w) || []), c])));
 const prevOf = c => feelings[(c.num - 2 + N) % N], nextOf = c => feelings[c.num % N];
 
 // ── Site chrome, copied from download.html so it stays in one place ──────────
-const shell = readFileSync(join(SITE, 'download.html'), 'utf8');
+const shell = readFileSync(join(SITE, english || opt.preview ? '' : lang, 'download.html'), 'utf8');
 const navHtml = shell.slice(shell.indexOf('<nav>'), shell.indexOf('</div>', shell.indexOf('<div class="mobile-menu">')) + 6).replace(/ class="active"/g, '');
 const footer = shell.slice(shell.indexOf('<footer>'), shell.indexOf('</footer>') + 9);
 const badges = footer.slice(footer.indexOf('<div class="footer-badges-row">'), footer.indexOf('<div class="footer-bottom">'));
 if (!navHtml.includes('mobile-menu') || !footer.includes('footer-bottom')) throw new Error('site chrome not found in download.html');
-const markActive = h => h.replace(/<li><a href="(\.\.\/)?feelings\.html">/, (m, u) => `<li><a href="${u || ''}feelings.html" class="active" aria-current="page">`);
+const markActive = h => h.replace(/<li><a href="((?:\.\.\/)?|\/[\w-]+\/)feelings\.html">/, (m, u) => `<li><a href="${u}feelings.html" class="active" aria-current="page">`);
 const up = h => h.replace(/(href|src)="(?!https?:|\/|#|mailto:|tel:)([^"]+)"/g, '$1="../$2"');
-
-// QR codes: one SVG per target URL, with a unique id per placement.
-const qrCache = {};
-let qrSeq = 0;
-function qr(url) {
-  if (!(url in qrCache)) {
-    try {
-      const svg = execFileSync('python3', ['-c', `
-import qrcode, qrcode.image.svg, io
-img = qrcode.make(${JSON.stringify(url)}, image_factory=qrcode.image.svg.SvgPathImage, box_size=10, border=1)
-b = io.BytesIO(); img.save(b); print(b.getvalue().decode())`], { encoding: 'utf8' });
-      qrCache[url] = svg.slice(svg.indexOf('<svg'));
-    } catch { qrCache[url] = ''; }
-  }
-  return qrCache[url].replace('id="qr-path"', `id="qr-${++qrSeq}"`);
-}
 
 // ── The wheel ─────────────────────────────────────────────────────────────────
 // mode 'hero': labels + interactive hub. 'mini': unlabeled navigator for family pages.
@@ -112,7 +193,7 @@ b = io.BytesIO(); img.save(b); print(b.getvalue().decode())`], { encoding: 'utf8
 // ring of five core words per family.
 function wheel(mode, opts = {}) {
   const poster = mode === 'poster';
-  const R = poster ? 250 : 212, r = poster ? 92 : 86, gap = 0.9;
+  const R = poster ? 250 : 212, r = poster ? 92 : 86, gap = 0.9, BAND = poster ? bandFor() : 122;
   const P = (a, rad) => [rad * Math.cos(a * Math.PI / 180), rad * Math.sin(a * Math.PI / 180)].map(v => +v.toFixed(2));
   const slices = feelings.map((c, i) => {
     const a0 = -90 + (i * 360) / N + gap / 2, a1 = -90 + ((i + 1) * 360) / N - gap / 2, mid = (a0 + a1) / 2;
@@ -120,35 +201,36 @@ function wheel(mode, opts = {}) {
     const d = `M${x0} ${y0} A${R} ${R} 0 0 1 ${x1} ${y1} L${x2} ${y2} A${r} ${r} 0 0 0 ${x3} ${y3} Z`;
     const flip = mid > 90 && mid < 270, rot = (flip ? mid + 180 : mid).toFixed(2);
     const [tx, ty] = P(mid, (R + r) / 2 + (poster ? 12 : 0));
+    const label = () => english ? `<text x="${tx}" y="${ty}" transform="rotate(${rot} ${tx} ${ty})" dy="0.35em">${esc(c.short)}</text>` : fitLabel(c.short, { x: tx, y: ty, rot, size: poster ? 15 : 13, room: poster ? 104 : 106, lang });
     let inner = '';
-    if (mode === 'hero') inner = `<text x="${tx}" y="${ty}" transform="rotate(${rot} ${tx} ${ty})" dy="0.35em">${esc(c.short)}</text>`;
+    if (mode === 'hero') inner = label();
     if (mode === 'index') inner = `<text class="w-idx" x="${tx}" y="${ty}" dy="0.36em">${c.num}</text>`;
     if (poster) {
-      const [nx, ny] = P(mid, r + 22), RO = R + 122;
+      const [nx, ny] = P(mid, r + 22), RO = R + BAND;
       const [bx0, by0] = P(a0, R + 4), [bx1, by1] = P(a1, R + 4), [bx2, by2] = P(a1, RO), [bx3, by3] = P(a0, RO);
       inner = `<path class="w-band" d="M${bx0} ${by0} A${R + 4} ${R + 4} 0 0 1 ${bx1} ${by1} L${bx2} ${by2} A${RO} ${RO} 0 0 0 ${bx3} ${by3} Z"/>`
-        + `<text x="${tx}" y="${ty}" transform="rotate(${rot} ${tx} ${ty})" dy="0.35em">${esc(c.short)}</text>`
+        + label()
         + `<text class="w-pnum" x="${nx}" y="${ny}" dy="0.36em">${c.num}</text>`
         + c.core.map((w, k) => {
           const a = a0 + ((a1 - a0) * (k + 0.5)) / c.core.length;
           const fl = a > 90 && a < 270;
-          const [wx, wy] = P(a, fl ? R + 114 : R + 12);
-          return `<text class="w-word" x="${wx}" y="${wy}" transform="rotate(${(fl ? a + 180 : a).toFixed(2)} ${wx} ${wy})" dy="0.35em">${esc(w)}</text>`;
+          const [wx, wy] = P(a, fl ? R + BAND - 8 : R + 12);
+          return `<text class="w-word" x="${wx}" y="${wy}" transform="rotate(${(fl ? a + 180 : a).toFixed(2)} ${wx} ${wy})" dy="0.35em"${english ? '' : ` style="font-size:${wordSize(w, BAND)}px"`}>${esc(w)}</text>`;
         }).join('');
     }
     const href = mode === 'mini' ? `${c.slug}.html` : poster || opts.pages ? `${SUB}/${c.slug}.html` : `#${c.slug}`;
     const here = opts.here === c.slug ? ' here' : '';
     const tag = mode === 'index' ? 'g' : 'a';
     const attrs = mode === 'index' ? `class="w-slice" style="--c:${c.c}"`
-      : `href="${href}" class="w-slice${here}" style="--c:${c.c}" data-fam="${c.slug}" aria-label="${c.num}. ${esc(c.label)}, ${c.items.length} words"`;
-    return `<${tag} ${attrs}><title>${c.num}. ${esc(c.label)}</title><path d="${d}"/>${inner}</${tag}>`;
+      : `href="${href}" class="w-slice${here}" style="--c:${c.c}" data-fam="${c.slug}" aria-label="${a('{num}. {family}, {n} words', { num: c.num, ...fam(c), n: c.items.length })}"`;
+    return `<${tag} ${attrs}><title>${h('{num}. {family}', { num: c.num, ...fam(c) })}</title><path d="${d}"/>${inner}</${tag}>`;
   }).join('\n    ');
-  const vb = poster ? 378 : 222;
+  const vb = poster ? 256 + BAND : 222;
   const hub = mode === 'hero'
-    ? `<circle class="w-hub" r="${r - 6}"/><g class="w-hub-text" aria-hidden="true"><text class="w-big" y="-6">${opts.pages ? N : feelingCount}</text><text class="w-small" y="20">${opts.pages ? 'families' : 'feelings'}</text></g>`
+    ? `<circle class="w-hub" r="${r - 6}"/><g class="w-hub-text" aria-hidden="true"><text class="w-big" y="-6">${opts.pages ? N : feelingCount}</text><text class="w-small"${hubFit(t(opts.pages ? 'families' : 'feelings'), 13)} y="20">${opts.pages ? h('families') : h('feelings')}</text></g>`
     : mode === 'mini' ? `<circle class="w-hub" r="${r - 6}"/>`
-    : `<circle class="w-hub" r="${r - 6}"/><text class="w-big" y="${poster ? 2 : -4}">${poster ? 'Feelings' : feelingCount}</text><text class="w-small" y="${poster ? 26 : 22}">${poster ? `${N} families` : 'feelings'}</text>`;
-  return `<svg class="f-wheel w-${mode}" viewBox="${-vb} ${-vb} ${vb * 2} ${vb * 2}" role="img" aria-label="Feelings wheel with ${N} families${mode === 'index' ? '' : '. Choose one to see its words.'}">
+    : `<circle class="w-hub" r="${r - 6}"/><text class="w-big"${poster ? hubFit(t('Feelings'), 30) : ''} y="${poster ? 2 : -4}">${poster ? h('Feelings') : feelingCount}</text><text class="w-small"${hubFit(poster ? t('{families} families', NN) : t('feelings'), 13)} y="${poster ? 26 : 22}">${poster ? h('{families} families', NN) : h('feelings')}</text>`;
+  return `<svg class="f-wheel w-${mode}" viewBox="${-vb} ${-vb} ${vb * 2} ${vb * 2}" role="img" aria-label="${mode === 'index' ? a('Feelings wheel with {families} families', NN) : a('Feelings wheel with {families} families. Choose one to see its words.', NN)}">
     ${slices}
     ${hub}
   </svg>`;
@@ -191,24 +273,24 @@ const ZONES = {
   'Arms & Hands':      { z: [[166, 294, 13, 18], [34, 294, 13, 18]], side: 'r' },
   'Legs & Feet':       { z: [[120, 395, 13, 52], [80, 395, 13, 52]], side: 'l' },
 };
-const located = Object.keys(ZONES).map(l => body.find(c => c.label === l)).filter(Boolean);
-const wholeBody = body.filter(c => !ZONES[c.label]);
+const located = Object.keys(ZONES).map(l => body.find(c => c.en === l)).filter(Boolean);
+const wholeBody = body.filter(c => !ZONES[c.en]);
 if (located.length !== Object.keys(ZONES).length) throw new Error('a body-map region was renamed in the app; update ZONES');
 const regions = [...located, ...wholeBody];
-regions.forEach((c, i) => { c.letter = String.fromCharCode(65 + i); c.slug = slug(c.label); });
+regions.forEach((c, i) => { c.letter = String.fromCharCode(65 + i); c.slug = slug(c.en); });
 const DEFAULT_REGION = 'Heart & Chest';
 
 const bodyFigureSvg = (pfx = '') => {
-  const zones = located.map(c => ZONES[c.label].z.map(([cx, cy, rx, ry]) =>
-    `<ellipse class="zone${c.label === DEFAULT_REGION ? ' on' : ''}" data-region="${c.slug}" cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"/>`).join('')).join('');
+  const zones = located.map(c => ZONES[c.en].z.map(([cx, cy, rx, ry]) =>
+    `<ellipse class="zone${c.en === DEFAULT_REGION ? ' on' : ''}" data-region="${c.slug}" cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"/>`).join('')).join('');
   const callouts = located.map(c => {
-    const { z: [[cx, cy, rx]], side } = ZONES[c.label];
+    const { z: [[cx, cy, rx]], side } = ZONES[c.en];
     // for the two-zone regions, the callout leaves from the outer edge of the zone on its side
-    const zx = side === 'r' ? cx + rx : (ZONES[c.label].z[1] ? ZONES[c.label].z[1][0] - ZONES[c.label].z[1][2] : cx - rx);
+    const zx = side === 'r' ? cx + rx : (ZONES[c.en].z[1] ? ZONES[c.en].z[1][0] - ZONES[c.en].z[1][2] : cx - rx);
     const lx = side === 'r' ? 236 : -36;
     return `<g class="callout" data-region="${c.slug}"><line x1="${zx}" y1="${cy}" x2="${lx}" y2="${cy}"/><circle cx="${lx}" cy="${cy}" r="10"/><text x="${lx}" y="${cy}" dy="0.36em">${c.letter}</text></g>`;
   }).join('');
-  return `<svg class="body-figure" viewBox="-52 -6 304 504" role="img" aria-label="Body map with lettered regions A to ${located.at(-1).letter}.">
+  return `<svg class="body-figure" viewBox="-52 -6 304 504" role="img" aria-label="${a('Body map with lettered regions A to {letter}.', { letter: located.at(-1).letter })}">
   <defs>
     <radialGradient id="zg"><stop offset="0" stop-color="#4ECDC4" stop-opacity="1"/><stop offset="1" stop-color="#4ECDC4" stop-opacity="0"/></radialGradient>
     <linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16305c"/><stop offset="1" stop-color="#0c1d38"/></linearGradient>
@@ -222,7 +304,7 @@ const bodyFigure = bodyFigureSvg();
 
 // ── Shared pieces ─────────────────────────────────────────────────────────────
 const head = ({ title, desc, url, depth = '', ld }) => `<!DOCTYPE html>
-<html lang="en">
+<html lang="${lang}">
 <head>
 <meta charset="UTF-8">
 <script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));document.documentElement.classList.add('js');</script>
@@ -232,30 +314,30 @@ const head = ({ title, desc, url, depth = '', ld }) => `<!DOCTYPE html>
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${url}">
-<meta property="og:type" content="website">
+${hreflang(url)}<meta property="og:type" content="website">
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:image" content="${ORIGIN}/assets/og-image.png">
 <meta property="og:site_name" content="Surfacing">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="${depth}assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
-<link rel="icon" href="${depth}assets/favicon.ico?v=4" sizes="any">
+<link rel="icon" href="${root(depth)}assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="${root(depth)}assets/favicon.ico?v=4" sizes="any">
 <meta name="theme-color" content="#050D1E">
-<link rel="apple-touch-icon" href="${depth}assets/icon-180.png?v=4">
-<link rel="stylesheet" href="${depth}css/style.css?v=15">
-<link rel="stylesheet" href="${depth}css/feelings.css?v=__CSSVER__">
-<script type="application/ld+json">${JSON.stringify(ld)}</script>
+<link rel="apple-touch-icon" href="${root(depth)}assets/icon-180.png?v=4">
+<link rel="stylesheet" href="${root(depth)}css/style.css?v=15">
+<link rel="stylesheet" href="${root(depth)}css/feelings.css?v=__CSSVER__">
+${langHead}<script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>`;
 
 const crumbsLd = items => ({ '@type': 'BreadcrumbList', itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) });
 const printHead = (name, sub, url) => `<div class="print-head"><div><p class="ph-title">${name}</p><p class="ph-sub">${sub}</p></div><div class="ph-qr">${qr(url)}<span>${url.replace('https://', '')}</span></div></div>`;
 const cta = depth => `<section class="f-cta">
     <div>
-      <h2>Track these over time</h2>
-      <p>This list comes from Surfacing, a free mental health tracker for iPhone and Android. Log what you feel and where you feel it, then see the pattern. No account, and it works offline. Your entries stay on your phone unless you choose to export them.</p>
+      <h2>${h('Track these over time')}</h2>
+      <p>${h('This list comes from Surfacing, a free mental health tracker for iPhone and Android. Log what you feel and where you feel it, then see the pattern. No account, and it works offline. Your entries stay on your phone unless you choose to export them.')}</p>
     </div>
-    <a class="btn btn-primary btn-lg" href="${depth}download.html">Get the free app</a>
+    <a class="btn btn-primary btn-lg" href="${depth}download.html">${h('Get the free app')}</a>
   </section>`;
 const toast = `<div class="toast" id="toast" role="status" aria-live="polite"></div>`;
 
@@ -267,7 +349,7 @@ const toast = `<div class="toast" id="toast" role="status" aria-live="polite"></
 // The estimates are deliberately a little pessimistic; scripts/check-feelings-page.mjs
 // verifies the real page counts.
 const MM = { pageH: 238, gap: 3.4 };
-const wordLines = (w, maxChars) => Math.ceil(w.length / maxChars);
+const wordLines = (w, maxChars) => english ? Math.ceil(w.length / maxChars) : wrapCount(w, maxChars, lang);
 const listHeight = (words, cols, rowMm, maxChars) => {
   // words fill column-major, so the tallest column decides the height
   const per = Math.ceil(words.length / cols);
@@ -314,62 +396,85 @@ function pack(blocks, colHeights) {
   }
   return cols;
 }
+// Translated lists: if the last page comes out nearly empty, shorten every column a little so the pages share the work.
+function packEven(blocks, heights) {
+  const full = pack(blocks, heights), pages = cols => Math.ceil(cols.filter(c => c.items.length).length / 3);
+  if (english) return full;
+  const last = cols => Math.max(...cols.slice((pages(cols) - 1) * 3).map(c => c.used)), n = pages(full);
+  if (n < 2 || last(full) >= MM.pageH * 0.42) return full;
+  for (let k = 0.98; k > 0.5; k -= 0.02) {
+    const c = pack(blocks, heights.map(x => x * k));
+    if (pages(c) !== n) break;
+    if (last(c) >= MM.pageH * 0.42) return c;
+  }
+  return full;
+}
 const checkLi = (w, cls = '') => `<li${cls}><i></i><span>${esc(w)}</span></li>`;
-const nwClass = w => /-/.test(w) && w.length <= 15 ? ' class="nw"' : '';
+const nwClass = w => /-/.test(w) && (english ? w.length : units(w)) <= 15 ? ' class="nw"' : '';
 const renderCol = col => `<div class="pcol">${col.items.map(({ b, words, cont }) =>
   `${b.pre && !cont ? b.preHtml : ''}<div class="pblock" style="--c:${b.color}">${b.head(cont)}${!cont && b.desc ? `<p class="pdesc">${esc(b.desc)}</p>` : ''}<ul class="plist" style="--pc:${b.opts.cols}">${words.map(w => checkLi(w, nwClass(w))).join('')}</ul></div>`).join('')}</div>`;
 
 // Feelings list pages
 const PF = { cols: 2, rowMm: 4.15, maxChars: 15, headMm: 6.6, descMm: 4.4 };
 const famBlocks = feelings.map(c => ({
-  key: c.slug, color: c.c, desc: `${c.items.length} words. ${c.d}`, words: c.items, opts: PF,
-  head: cont => `<p class="phead"><span class="fnum">${c.num}</span>${esc(c.label)}${cont ? ' <em>(cont.)</em>' : ''}</p>`,
+  key: c.slug, color: c.c, desc: `${t('{n} words.', { n: c.items.length })}${SP}${c.d}`, words: c.items, opts: headRoom(PF, c.label, 25, `${t('{n} words.', { n: c.items.length })}${SP}${c.d}`),
+  head: cont => `<p class="phead"><span class="fnum">${c.num}</span>${esc(c.label)}${cont ? ` <em>${h('(cont.)')}</em>` : ''}</p>`,
 }));
-const PF_FIRST = MM.pageH - 98; // page 1 holds the header and the wheel index
-const pfCols = pack(famBlocks, [PF_FIRST, PF_FIRST, PF_FIRST, ...Array(12).fill(MM.pageH)]);
+const PF_FIRST = MM.pageH - (english ? 98 : 112); // page 1 holds the header and the wheel index
+const pfCols = packEven(famBlocks, [PF_FIRST, PF_FIRST, PF_FIRST, ...Array(60).fill(MM.pageH)]);
 const pfUsed = pfCols.filter(c => c.items.length);
 const pfPages = [];
 for (let i = 0; i < pfUsed.length; i += 3) pfPages.push(pfUsed.slice(i, i + 3));
 // If the last page has a free column, the how-to note goes there.
-const howTo = `<div class="phow"><p class="phow-t">How to use this list</p><p>Start with the family nearest to how you feel, then read its words and check the ones that fit. Not sure where to start? Notice where you feel it in your body first. Know the word already? Find it in the A to Z index.</p><p>Free to print and share. surfacingapp.com/feelings.html</p></div>`;
+const howTo = `<div class="phow"><p class="phow-t">${h('How to use this list')}</p><p>${h('Start with the family nearest to how you feel, then read its words and check the ones that fit. Not sure where to start? Notice where you feel it in your body first. Know the word already? Find it in the A to Z index.')}</p><p>${h('Free to print and share. {url}', { url: PAGE_SHORT })}</p></div>`;
 
 // A to Z pages: every word with its family number, the number key on every page
-const AZ_ROWS = 68, AZ_COLS = 6;
-const azAll = feelings.flatMap(c => c.items).sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base' }));
+const AZ_ROWS = english ? 68 : 63, AZ_COLS = 6;
+const azAll = [...famOf.keys()].sort(collate);
 const azPages = [];
-for (let i = 0; i < azAll.length; i += AZ_ROWS * AZ_COLS) azPages.push(azAll.slice(i, i + AZ_ROWS * AZ_COLS));
+if (english) for (let i = 0; i < azAll.length; i += AZ_ROWS * AZ_COLS) azPages.push(azAll.slice(i, i + AZ_ROWS * AZ_COLS));
+else { // long words wrap, so pages are cut by lines
+  const lines = azAll.map(w => wrapCount(w, 15, lang)), total = lines.reduce((x, y) => x + y, 0);
+  const cap = total / Math.ceil(total / (AZ_ROWS * AZ_COLS - 8)) + 2;   // even pages
+  let used = Infinity;
+  for (const [i, w] of azAll.entries()) {
+    const n = lines[i];
+    if (used + n > cap) { azPages.push([]); used = 0; }
+    azPages.at(-1).push(w); used += n;
+  }
+}
 const azKey = `<p class="azkey">${feelings.map(c => `<b>${c.num}</b> ${esc(c.label)}`).join('<span> · </span>')}</p>`;
 
 const printFeelingsHtml = `<div class="print-pages pf-pages" aria-hidden="true">
   ${pfPages.map((cols, pi) => `<div class="ppage">
-    ${pi === 0 ? `${printHead('Feelings List', `${feelingCount} feeling words in ${N} numbered families. Know the word? Look it up in the A to Z index at the back. Not sure? Start from the wheel and its numbered family. Check the words that fit.`, PAGE_URL)}
+    ${pi === 0 ? `${printHead(h('Feelings List'), h('{feelings} feeling words in {families} numbered families. Know the word? Look it up in the A to Z index at the back. Not sure? Start from the wheel and its numbered family. Check the words that fit.', NN), PAGE_URL)}
     <div class="pindex">${wheel('index')}<ol class="legend">${feelings.map(c => `<li style="--c:${c.c}"><b>${c.num}</b><i></i>${esc(c.label)}</li>`).join('')}</ol></div>` : ''}
     <div class="pcols">${cols.map(renderCol).join('')}${pi === pfPages.length - 1 && cols.length < 3 ? `<div class="pcol">${howTo}</div>` : ''}</div>
   </div>`).join('')}
   ${azPages.map((words, pi) => `<div class="ppage az">
-    <p class="az-title">A to Z: every feeling and its family number${azPages.length > 1 ? ` (${pi + 1} of ${azPages.length})` : ''}</p>
+    <p class="az-title">${h('A to Z: every feeling and its family number')}${azPages.length > 1 ? ` ${h('({page} of {pages})', { page: pi + 1, pages: azPages.length })}` : ''}</p>
     ${azKey}
-    <ol class="az-list">${words.map(w => `<li><span>${esc(w)}</span><b>${famOf.get(w).num}</b></li>`).join('')}</ol>
+    <ol class="az-list">${words.map(w => `<li><span>${esc(w)}</span><b>${famOf.get(w).map(c => c.num).join(', ')}</b></li>`).join('')}</ol>
   </div>`).join('')}
 </div>`;
 
 // Body map pages: page 1 = figure + two columns, then three columns; one item per line
 const PB = { cols: 1, rowMm: 3.8, maxChars: 34, headMm: 6.4, descMm: 0 };
 const regionBlocks = regions.map(c => ({
-  key: c.slug, color: '#4ECDC4', words: c.items, opts: PB,
-  ...(c === wholeBody[0] ? { pre: 10, preHtml: `<p class="psub">Whole body and mind</p>` } : {}),
-  head: cont => `<p class="phead"><span class="fnum sq">${c.letter}</span>${esc(c.label)}${cont ? ' <em>(cont.)</em>' : ''}</p>`,
+  key: c.slug, color: '#4ECDC4', words: c.items, opts: headRoom(PB, c.label, 25),
+  ...(c === wholeBody[0] ? { pre: 10, preHtml: `<p class="psub">${h('Whole body and mind')}</p>` } : {}),
+  head: cont => `<p class="phead"><span class="fnum sq">${c.letter}</span>${esc(c.label)}${cont ? ` <em>${h('(cont.)')}</em>` : ''}</p>`,
 }));
-const PB_H = MM.pageH, PB_FIRST = PB_H - 26, PB_FIG = PB_FIRST - 126; // the figure takes about 120mm of its column
-const pbCols = pack(regionBlocks, [PB_FIG, PB_FIRST, PB_FIRST, ...Array(9).fill(PB_H)]);
+const PB_H = MM.pageH, PB_FIRST = PB_H - (english ? 26 : 32), PB_FIG = PB_FIRST - 126; // the figure takes about 120mm of its column
+const pbCols = packEven(regionBlocks, [PB_FIG, PB_FIRST, PB_FIRST, ...Array(60).fill(PB_H)]);
 const pbUsed = pbCols.filter(c => c.items.length);
 const pbPages = [pbUsed.slice(0, 3)];
 for (let i = 3; i < pbUsed.length; i += 3) pbPages.push(pbUsed.slice(i, i + 3));
 
-const bodyHowTo = `<div class="phow"><p class="phow-t">How to use the body map</p><p>Pause and notice where something shows up in your body right now. Find that spot on the figure, then check the sensations that match in its lettered list.</p><p>Then look for a feeling word that fits in the feelings list. A tight chest and racing heart often sit next to fear. Heavy limbs often sit next to sadness.</p><p>Free to print and share. surfacingapp.com/feelings.html</p></div>`;
+const bodyHowTo = `<div class="phow"><p class="phow-t">${h('How to use the body map')}</p><p>${h('Pause and notice where something shows up in your body right now. Find that spot on the figure, then check the sensations that match in its lettered list.')}</p><p>${h('Then look for a feeling word that fits in the feelings list.')}${SP}${h('A tight chest and racing heart often sit next to fear. Heavy limbs often sit next to sadness.')}</p><p>${h('Free to print and share. {url}', { url: PAGE_SHORT })}</p></div>`;
 const printBodyHtml = `<div class="print-pages pb-pages" aria-hidden="true">
   ${pbPages.map((cols, pi) => `<div class="ppage">
-    ${pi === 0 ? `${printHead('Body Map', `${bodyCount} physical sensations in ${body.length} lettered regions. Find the letter on the body, then its list. Check what you notice.`, PAGE_URL)}
+    ${pi === 0 ? `${printHead(h('Body Map'), h('{sensations} physical sensations in {regions} lettered regions. Find the letter on the body, then its list. Check what you notice.', NN), PAGE_URL)}
     <div class="pcols"><div class="pfig">${bodyFigureSvg('p')}${cols[0] ? renderCol(cols[0]) : ''}</div>${cols.slice(1).map(renderCol).join('')}</div>`
       : `<div class="pcols">${cols.map(renderCol).join('')}${pi === pbPages.length - 1 && cols.length < 3 ? `<div class="pcol">${bodyHowTo}</div>` : ''}</div>`}
   </div>`).join('')}
@@ -377,63 +482,70 @@ const printBodyHtml = `<div class="print-pages pb-pages" aria-hidden="true">
 
 // Family handout: one page
 // lines per prompt: whatever fills the page under the word list (all values in mm)
-const promptLines = (c, cols) => {
-  const rows = Math.ceil(c.items.length / cols);
-  const free = MM.pageH - 30 - rows * 6.8 - 16 - 16 - 3 * 8;
+const promptLines = (c, cols, listMm = Math.ceil(c.items.length / cols) * 6.8) => {
+  const free = MM.pageH - 30 - listMm - 16 - 16 - 3 * 8;
   return Math.max(1, Math.min(6, Math.floor(free / (3 * 7.5))));
 };
+// Translated handouts: the largest type and fewest columns whose word list still leaves room for the prompts.
+const fpFit = c => {
+  const tries = [[3, 12.5], [4, 12.5], [3, 11.5], [4, 11.5], [4, 10.5], [4, 9.5], [4, 8.5]];
+  return tries.map(([cols, pt]) => {
+    const rowMm = pt * 0.544, maxChars = ((190 - (cols - 1) * 6) / cols - 7) / (pt * 0.2);
+    return { cols, pt, mm: listHeight(c.items, cols, rowMm, maxChars) };
+  }).find(x => x.mm <= 108) || { cols: 5, pt: 8, mm: 108 };
+};
 const famPrintHtml = c => {
-  const p = prevOf(c), n = nextOf(c), url = `${ORIGIN}/${SUB}/${c.slug}.html`;
-  const cols = c.items.length > 44 ? 4 : 3;
+  const p = prevOf(c), n = nextOf(c), url = `${BASE}/${SUB}/${c.slug}.html`;
+  const fit = english ? null : fpFit(c), cols = fit ? fit.cols : c.items.length > 44 ? 4 : 3;
   return `<div class="print-pages fam-print" aria-hidden="true"><div class="ppage">
-    <div class="fp-band" style="--c:${c.c}"><span class="fnum">${c.num}</span><div><p class="fp-title">${esc(c.label)}</p><p class="fp-desc">${esc(c.d)} ${c.items.length} words. Check the ones that fit.</p></div><div class="ph-qr">${qr(url)}<span>${url.replace('https://', '')}</span></div></div>
-    <ul class="plist fp-list" style="--pc:${cols}">${c.items.map(w => checkLi(w, nwClass(w))).join('')}</ul>
-    <div class="fp-near"><span>Next to it on the wheel</span>${[p, n].map(x => `<p style="--c:${x.c}"><i></i><b>${x.num}. ${esc(x.label)}</b> ${x.core.slice(0, 4).map(esc).join(', ')}</p>`).join('')}</div>
-    <div class="fp-scale"><p>How strong is it right now?</p><div><ol>${Array.from({ length: 11 }, (_, i) => `<li>${i}</li>`).join('')}</ol><p class="fp-ends"><span>0 = barely</span><span>10 = as strong as it gets</span></p></div></div>
-    <div class="fp-prompts">${['When did I notice this?', 'Where did I feel it in my body?', 'Which word fits best, and why?'].map(q => `<div><p>${q}</p>${'<span></span>'.repeat(promptLines(c, cols))}</div>`).join('')}</div>
+    <div class="fp-band" style="--c:${c.c}"><span class="fnum">${c.num}</span><div><p class="fp-title">${esc(c.label)}</p><p class="fp-desc">${esc(c.d)}${SP}${h('{n} words. Check the ones that fit.', { n: c.items.length })}</p></div><div class="ph-qr">${qr(url)}<span>${url.replace('https://', '')}</span></div></div>
+    <ul class="plist fp-list" style="--pc:${cols}${fit ? `;--fp:${fit.pt}pt` : ''}">${c.items.map(w => checkLi(w, nwClass(w))).join('')}</ul>
+    <div class="fp-near"><span>${h('Next to it on the wheel')}</span>${[p, n].map(x => `<p style="--c:${x.c}"><i></i><b>${h('{num}. {family}', { num: x.num, ...fam(x) })}</b> ${x.core.slice(0, 4).map(esc).join(COMMA)}</p>`).join('')}</div>
+    <div class="fp-scale"><p>${h('How strong is it right now?')}</p><div><ol>${Array.from({ length: 11 }, (_, i) => `<li>${i}</li>`).join('')}</ol><p class="fp-ends"><span>${h('0 = barely')}</span><span>${h('10 = as strong as it gets')}</span></p></div></div>
+    <div class="fp-prompts">${[h('When did I notice this?'), h('Where did I feel it in my body?'), h('Which word fits best, and why?')].map(q => `<div><p>${q}</p>${'<span></span>'.repeat(fit ? promptLines(c, cols, fit.mm + 14) : promptLines(c, cols))}</div>`).join('')}</div>
   </div></div>`;
 };
 
 // ── Main page ─────────────────────────────────────────────────────────────────
 const PREVIEW = 12;
 const famCard = c => `
-      <section class="fcat" id="${c.slug}" style="--c:${c.c}" data-prev="${prevOf(c).slug}" data-next="${nextOf(c).slug}">
-        <button type="button" class="row-open" data-open="${c.slug}" aria-label="Open ${esc(c.label)}, ${c.items.length} words"></button>
+      <section class="fcat" id="${c.slug}" style="--c:${c.c}" data-prev="${prevOf(c).slug}" data-next="${nextOf(c).slug}"${english ? '' : hubData(c)}>
+        <button type="button" class="row-open" data-open="${c.slug}" aria-label="${a('Open {family}, {n} words', { ...fam(c), n: c.items.length })}"></button>
         <header>
           <h3><span class="fnum">${c.num}</span><span class="fname">${esc(c.label)}</span></h3>
-          <span class="fcount">${c.items.length} words</span>
+          <span class="fcount">${h('{n} words', { n: c.items.length })}</span>
           <span class="chev" aria-hidden="true">&rsaquo;</span>
         </header>
-        <p class="fdesc"><span class="pcount">${c.items.length} words. </span><span class="dtext">${esc(c.d)}</span></p>
+        <p class="fdesc"><span class="pcount">${h('{n} words.', { n: c.items.length })} </span><span class="dtext">${esc(c.d)}</span></p>
         <ul class="chips">${c.items.map((w, k) => `<li${k >= PREVIEW && c.items.length > PREVIEW + 2 ? ' class="extra"' : ''}>${esc(w)}</li>`).join('')}</ul>
         <div class="card-foot">
-          ${c.items.length > PREVIEW + 2 ? `<button type="button" class="more" data-open="${c.slug}">See all ${c.items.length} words</button>` : `<span class="all-shown">All ${c.items.length} words shown</span>`}
-          <a class="open-page" href="${SUB}/${c.slug}.html" aria-label="Open the ${esc(c.label)} page">Full page <span aria-hidden="true">&rarr;</span></a>
+          ${c.items.length > PREVIEW + 2 ? `<button type="button" class="more" data-open="${c.slug}">${h('See all {n} words', { n: c.items.length })}</button>` : `<span class="all-shown">${h('All {n} words shown', { n: c.items.length })}</span>`}
+          <a class="open-page" href="${SUB}/${c.slug}.html" aria-label="${a('Open the {family} page', fam(c))}">${h('Full page')} <span aria-hidden="true">&rarr;</span></a>
         </div>
       </section>`;
 
-const regionButton = c => `<button type="button" class="rb${c.label === DEFAULT_REGION ? ' on' : ''}" data-region="${c.slug}" aria-pressed="${c.label === DEFAULT_REGION}"><b>${c.letter}</b>${esc(c.label)}</button>`;
+const regionButton = c => `<button type="button" class="rb${c.en === DEFAULT_REGION ? ' on' : ''}" data-region="${c.slug}" aria-pressed="${c.en === DEFAULT_REGION}"><b>${c.letter}</b>${esc(c.label)}</button>`;
 const regionPanel = c => `
-          <section class="bm-panel${c.label === DEFAULT_REGION ? ' active' : ''}" id="body-${c.slug}" data-region="${c.slug}">
-            <header><h3><span class="fnum sq">${c.letter}</span>${esc(c.label)}</h3><span class="fcount">${c.items.length} sensations</span></header>
+          <section class="bm-panel${c.en === DEFAULT_REGION ? ' active' : ''}" id="body-${c.slug}" data-region="${c.slug}">
+            <header><h3><span class="fnum sq">${c.letter}</span>${esc(c.label)}</h3><span class="fcount">${h('{n} sensations', { n: c.items.length })}</span></header>
             <ul class="chips">${c.items.map(w => `<li>${esc(w)}</li>`).join('')}</ul>
           </section>`;
 
 const mainLd = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'WebPage', '@id': PAGE_URL, url: PAGE_URL, name: 'Feelings List and Feelings Wheel, Plus a Body Map',
-    description: `A free, printable feelings list and feelings wheel: ${feelingCount} feeling words in ${N} families, plus ${bodyCount} body sensations mapped to where people feel them.`,
-    isAccessibleForFree: true, inLanguage: 'en', isPartOf: { '@type': 'WebSite', name: 'Surfacing', url: `${ORIGIN}/` },
-    breadcrumb: crumbsLd([['Surfacing', `${ORIGIN}/`], ['Feelings List', PAGE_URL]]),
-    hasPart: feelings.map(c => ({ '@type': 'WebPage', name: `${c.label} words`, url: `${ORIGIN}/${SUB}/${c.slug}.html` })) },
-  { '@type': 'DefinedTermSet', '@id': `${PAGE_URL}#feelings`, name: 'Feelings list', description: `${feelingCount} words for emotions, grouped into ${N} families.`,
+  { '@type': 'WebPage', '@id': PAGE_URL, url: PAGE_URL, name: t('Feelings List and Feelings Wheel, Plus a Body Map'),
+    description: t('A free, printable feelings list and feelings wheel: {feelings} feeling words in {families} families, plus {sensations} body sensations mapped to where people feel them.', NN),
+    isAccessibleForFree: true, inLanguage: lang, isPartOf: { '@type': 'WebSite', name: 'Surfacing', url: `${ORIGIN}/` },
+    breadcrumb: crumbsLd([['Surfacing', `${BASE}/`], [t('Feelings List'), PAGE_URL]]),
+    hasPart: feelings.map(c => ({ '@type': 'WebPage', name: t('{family} words', fam(c)), url: `${BASE}/${SUB}/${c.slug}.html` })) },
+  { '@type': 'DefinedTermSet', '@id': `${PAGE_URL}#feelings`, name: t('Feelings list'), description: t('{feelings} words for emotions, grouped into {families} families.', NN),
     hasDefinedTerm: feelings.flatMap(c => c.items.map(i => ({ '@type': 'DefinedTerm', name: i, termCode: c.slug }))) },
-  { '@type': 'DefinedTermSet', '@id': `${PAGE_URL}#body-map`, name: 'Body map of emotional sensations', description: `${bodyCount} physical sensations people feel with emotions, grouped by body region.`,
-    hasDefinedTerm: body.flatMap(c => c.items.map(i => ({ '@type': 'DefinedTerm', name: i, termCode: slug(c.label) }))) },
+  { '@type': 'DefinedTermSet', '@id': `${PAGE_URL}#body-map`, name: t('Body map of emotional sensations'), description: t('{sensations} physical sensations people feel with emotions, grouped by body region.', NN),
+    hasDefinedTerm: body.flatMap(c => c.items.map(i => ({ '@type': 'DefinedTerm', name: i, termCode: slug(c.en) }))) },
 ] };
 
 const mainHtml = `${head({
-  title: `Feelings List and Wheel: ${feelingCount} Emotion Words + Body Map (Free Printable)`,
-  desc: `Free printable feelings list and feelings wheel: ${feelingCount} emotion words in ${N} families, plus a body map of ${bodyCount} physical sensations. Free for therapists, teachers, and you.`,
+  title: t('Feelings List and Wheel: {feelings} Emotion Words + Body Map (Free Printable)', NN),
+  desc: t('Free printable feelings list and feelings wheel: {feelings} emotion words in {families} families, plus a body map of {sensations} physical sensations. Free for therapists, teachers, and you.', NN),
   url: PAGE_URL, ld: mainLd })}
 <body class="feelings-main">
 
@@ -443,21 +555,21 @@ ${markActive(navHtml)}
 <div class="f-hero">
   <div class="f-wrap f-hero-grid">
     <div class="f-hero-copy">
-      <p class="f-eyebrow">Free printable feelings list</p>
-      <h1>Find the word for <em>what you feel.</em></h1>
-      <p class="f-lead">${feelingCount} feeling words in ${N} families, and a body map for when you feel it before you can name it. Pick a color on the wheel to start.</p>
+      <p class="f-eyebrow">${h('Free printable feelings list')}</p>
+      <h1>${h('Find the word for <1>what you feel.</1>', {}, ['<em>'])}</h1>
+      <p class="f-lead">${h('{feelings} feeling words in {families} families, and a body map for when you feel it before you can name it. Pick a color on the wheel to start.', NN)}</p>
     </div>
     <div class="f-wheel-wrap">
       ${wheel('hero')}
-      <p class="f-wheel-note">Colors group similar feelings. They never mean good or bad.</p>
+      <p class="f-wheel-note">${h('Colors group similar feelings. They never mean good or bad.')}</p>
     </div>
     <div class="f-hero-actions">
       <div class="f-actions">
-        <button class="btn btn-primary" type="button" data-print="feelings">Print the feelings list</button>
-        <a class="btn btn-ghost" href="feelings-wheel.html">Printable wheel</a>
-        <button class="btn btn-ghost" type="button" data-print="body">Print the body map</button>
+        <button class="btn btn-primary" type="button" data-print="feelings">${h('Print the feelings list')}</button>
+        <a class="btn btn-ghost" href="feelings-wheel.html">${h('Printable wheel')}</a>
+        <button class="btn btn-ghost" type="button" data-print="body">${h('Print the body map')}</button>
       </div>
-      <p class="f-free"><strong>Free to use.</strong> Print it, copy it, share it with clients or students. No sign-up.</p>
+      <p class="f-free">${h('<1>Free to use.</1> Print it, copy it, share it with clients or students. No sign-up.', {}, ['<strong>'])}</p>
     </div>
   </div>
 </div>
@@ -465,10 +577,10 @@ ${markActive(navHtml)}
 <div class="f-tools">
   <div class="f-wrap">
     <div class="f-tools-row">
-      <label class="sr-only" for="fsearch">Search feelings and body sensations</label>
-      <input id="fsearch" class="f-search" type="search" placeholder="Search ${feelingCount} feelings and ${bodyCount} body sensations" autocomplete="off">
-      <label class="sr-only" for="fjump">Go to a family</label>
-      <select id="fjump" class="f-jump"><option value="">Go to a family</option>${feelings.map(c => `<option value="${c.slug}">${c.num}. ${esc(c.label)}</option>`).join('')}<option value="body-map-section">Body map</option></select>
+      <label class="sr-only" for="fsearch">${h('Search feelings and body sensations')}</label>
+      <input id="fsearch" class="f-search" type="search" placeholder="${a('Search {feelings} feelings and {sensations} body sensations', NN)}" autocomplete="off">
+      <label class="sr-only" for="fjump">${h('Go to a family')}</label>
+      <select id="fjump" class="f-jump"><option value="">${h('Go to a family')}</option>${feelings.map(c => `<option value="${c.slug}">${h('{num}. {family}', { num: c.num, ...fam(c) })}</option>`).join('')}<option value="body-map-section">${h('Body map')}</option></select>
     </div>
     <div class="f-status" id="fstatus" aria-live="polite"></div>
   </div>
@@ -477,8 +589,8 @@ ${markActive(navHtml)}
 <div id="feelings-section">
   <div class="f-wrap">
     <div class="f-section-head">
-      <h2 class="f-section-title">The ${N} feeling families</h2>
-      <p class="f-section-sub">Each family holds feelings that sit close together, in the same order as the wheel. Start with the one nearest to how you feel, then narrow it down.</p>
+      <h2 class="f-section-title">${h('The {families} feeling families', NN)}</h2>
+      <p class="f-section-sub">${h('Each family holds feelings that sit close together, in the same order as the wheel. Start with the one nearest to how you feel, then narrow it down.')}</p>
     </div>
     <div class="fgrid">${feelings.map(famCard).join('')}
     </div>
@@ -488,22 +600,22 @@ ${markActive(navHtml)}
 <div id="body-map-section">
   <div class="f-wrap">
     <div class="f-section-head">
-      <h2 class="f-section-title">Where do you feel it?</h2>
-      <p class="f-section-sub">Feelings often show up in the body first: a tight chest, a knot in the stomach, a clenched jaw. Pick a spot to see what people report there.</p>
+      <h2 class="f-section-title">${h('Where do you feel it?')}</h2>
+      <p class="f-section-sub">${h('Feelings often show up in the body first: a tight chest, a knot in the stomach, a clenched jaw. Pick a spot to see what people report there.')}</p>
     </div>
     <div class="bodymap">
       <div class="bm-figure-wrap">
         ${bodyFigure}
-        <p class="bm-hint">Tap a glowing spot</p>
+        <p class="bm-hint">${h('Tap a glowing spot')}</p>
       </div>
       <div class="bm-side">
-        <label class="sr-only" for="fregion">Choose a body region</label>
-        <select id="fregion" class="f-jump bm-select"><optgroup label="On the body">${located.map(c => `<option value="${c.slug}"${c.label === DEFAULT_REGION ? ' selected' : ''}>${c.letter}. ${esc(c.label)}</option>`).join('')}</optgroup><optgroup label="Whole body and mind">${wholeBody.map(c => `<option value="${c.slug}">${c.letter}. ${esc(c.label)}</option>`).join('')}</optgroup></select>
-        <p class="bm-group-label">On the body</p>
+        <label class="sr-only" for="fregion">${h('Choose a body region')}</label>
+        <select id="fregion" class="f-jump bm-select"><optgroup label="${a('On the body')}">${located.map(c => `<option value="${c.slug}"${c.en === DEFAULT_REGION ? ' selected' : ''}>${c.letter}. ${esc(c.label)}</option>`).join('')}</optgroup><optgroup label="${a('Whole body and mind')}">${wholeBody.map(c => `<option value="${c.slug}">${c.letter}. ${esc(c.label)}</option>`).join('')}</optgroup></select>
+        <p class="bm-group-label">${h('On the body')}</p>
         <div class="rbs">${located.map(regionButton).join('')}</div>
         <div class="bm-panels located">${located.map(regionPanel).join('')}
         </div>
-        <p class="bm-group-label">Whole body and mind</p>
+        <p class="bm-group-label">${h('Whole body and mind')}</p>
         <div class="rbs">${wholeBody.map(regionButton).join('')}</div>
         <div class="bm-panels whole">
           ${wholeBody.map(regionPanel).join('')}
@@ -514,12 +626,12 @@ ${markActive(navHtml)}
 </div>
 
 <div class="f-wrap f-why-wrap">
-  <div class="f-section-head"><h2 class="f-section-title">How to use this list</h2></div>
+  <div class="f-section-head"><h2 class="f-section-title">${h('How to use this list')}</h2></div>
   <div class="f-why">
-    <div><h4>Name it to tame it</h4><p>Putting a feeling into words calms the brain's alarm response. A UCLA brain-imaging study (Lieberman et al., 2007) found that labeling an emotion reduced activity in the amygdala. "Bad" is hard to work with. "Resentful" or "left out" gives you somewhere to go.</p></div>
-    <div><h4>Start with the body</h4><p>If you can't find the word, start with the sensation. Find where you feel it on the body map, then look for a feeling that matches. A tight chest and racing heart often sit next to fear. Heavy limbs often sit next to sadness.</p></div>
-    <div><h4>For therapists and teachers</h4><p>Print the full list, a <a href="feelings-wheel.html">one-page wheel</a>, or a single family as a client handout. Every family is here, with nothing to unlock and nothing to buy. Copy it, adapt it, hand it out. A link back is appreciated, never required.</p></div>
-    <div><h4>Inside your AI assistant</h4><p>Add the free <a href="mcp.html">Surfacing Feelings MCP server</a> to Claude, ChatGPT, or another AI assistant, and it can look up words from this exact list when you're trying to name what you feel. No account, and it stores nothing.</p></div>
+    <div><h4>${h('Name it to tame it')}</h4><p>${h('Putting a feeling into words calms the brain\'s alarm response. A UCLA brain-imaging study (Lieberman et al., 2007) found that labeling an emotion reduced activity in the amygdala. "Bad" is hard to work with. "Resentful" or "left out" gives you somewhere to go.')}</p></div>
+    <div><h4>${h('Start with the body')}</h4><p>${h('If you can\'t find the word, start with the sensation. Find where you feel it on the body map, then look for a feeling that matches.')}${SP}${h('A tight chest and racing heart often sit next to fear. Heavy limbs often sit next to sadness.')}</p></div>
+    <div><h4>${h('For therapists and teachers')}</h4><p>${h('Print the full list, a <1>one-page wheel</1>, or a single family as a client handout. Every family is here, with nothing to unlock and nothing to buy. Copy it, adapt it, hand it out. A link back is appreciated, never required.', {}, ['<a href="feelings-wheel.html">'])}</p></div>
+    <div><h4>${h('Inside your AI assistant')}</h4><p>${h('Add the free <1>Surfacing Feelings MCP server</1> to Claude, ChatGPT, or another AI assistant, and it can look up words from this exact list when you\'re trying to name what you feel. No account, and it stores nothing.', {}, [`<a href="${mcpHref}">`])}</p></div>
   </div>
 </div>
 
@@ -534,13 +646,13 @@ ${footer}
   <div class="sheet-backdrop" data-close></div>
   <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="sheet-title" tabindex="-1">
     <div class="sheet-grip" aria-hidden="true"></div>
-    <button type="button" class="sheet-close" data-close aria-label="Close">&times;</button>
+    <button type="button" class="sheet-close" data-close aria-label="${a('Close')}">&times;</button>
     <div class="sheet-body" id="sheet-body"></div>
   </div>
 </div>
 ${toast}
-<script src="js/languages.js?v=3" defer></script>
-<script src="js/main.js?v=8" defer></script>
+<script src="${root('')}js/languages.js?v=3" defer></script>
+<script src="${root('')}js/main.js?v=8" defer></script>
 <script>
 (function () {
   var root = document.documentElement;
@@ -550,7 +662,7 @@ ${toast}
   var regionSelect = document.getElementById('fregion');
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var phone = matchMedia('(max-width: 760px)');
-  if (phone.matches) input.placeholder = 'Search feelings or sensations';
+  if (phone.matches) input.placeholder = ${J([K('Search feelings or sensations')], true)};
 
   function clearSearch() { if (input.value) { input.value = ''; run(); } }
 
@@ -567,14 +679,14 @@ ${toast}
     var wasHidden = sheet.hidden;
     panel.style.setProperty('--c', card.style.getPropertyValue('--c'));
     sheetBody.innerHTML =
-      '<p class="sheet-kicker"><span class="fnum">' + num + '</span> of ${N} feeling families</p>' +
+      ${J(['<p class="sheet-kicker"><span class="fnum">', X('num'), '</span> ', K('of {families} feeling families', NN), '</p>'])} +
       '<h2 id="sheet-title">' + name + '</h2>' +
       '<p class="sheet-desc">' + card.querySelector('.dtext').textContent + '</p>' +
-      '<p class="sheet-count">' + words.length + ' words. Tap one to copy it.</p>' +
+      ${J(['<p class="sheet-count">', K('{n} words. Tap one to copy it.', { n: X('words.length') }), '</p>'])} +
       '<ul class="chips sheet-chips">' + words.map(function (w) { return '<li><button type="button" class="word">' + w + '</button></li>'; }).join('') + '</ul>' +
-      '<div class="sheet-actions"><a class="btn btn-primary" href="${SUB}/' + id + '.html">Open the ' + name + ' page</a>' +
-      '<a class="btn btn-ghost" href="${SUB}/' + id + '.html#print">Print this family</a></div>' +
-      '<p class="sheet-nav-label">Next to it on the wheel</p><div class="sheet-nav">' +
+      ${J([`<div class="sheet-actions"><a class="btn btn-primary" href="${SUB}/`, X('id'), '.html">', K('Open the {family} page', { family: X('name'), family_lower: X('name.toLowerCase()') }), '</a>'])} +
+      '<a class="btn btn-ghost" href="${SUB}/' + id + '.html#print">${JS(h('Print this family'))}</a></div>' +
+      '<p class="sheet-nav-label">${JS(h('Next to it on the wheel'))}</p><div class="sheet-nav">' +
       [prev, next].map(function (n, k) { var c = document.getElementById(n); return '<button type="button" class="sheet-nb" data-open="' + n + '" style="--c:' + c.style.getPropertyValue('--c') + '">' + (k ? '' : '&larr; ') + '<span class="fnum">' + c.querySelector('.fnum').textContent + '</span>' + famName(n) + (k ? ' &rarr;' : '') + '</button>'; }).join('') + '</div>';
     if (wasHidden) { lockY = window.scrollY; document.body.style.top = -lockY + 'px'; }
     sheet.hidden = false; root.classList.add('sheet-open');
@@ -613,7 +725,7 @@ ${toast}
   function say(m) { toastEl.textContent = m; toastEl.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(function () { toastEl.classList.remove('show'); }, 1600); }
   function copyWord(b) {
     var w = b.textContent; b.classList.add('picked');
-    if (navigator.clipboard) navigator.clipboard.writeText(w).then(function () { say('Copied "' + w + '"'); }, function () { say(w); });
+    if (navigator.clipboard) navigator.clipboard.writeText(w).then(function () { say(${J([K('Copied "{word}"', { word: X('w') })], true)}); }, function () { say(w); });
     else say(w);
   }
 
@@ -637,11 +749,14 @@ ${toast}
   var hubDefault = hub ? hub.innerHTML : '';
   function hubShow(id) {
     var c = document.getElementById(id); if (!c || !hub) return;
-    var name = famName(id).split(' & '), n = c.querySelectorAll('.chips li').length;
+${english ? `    var name = famName(id).split(' & '), n = c.querySelectorAll('.chips li').length;
     var lines = name.length > 1 ? [name[0] + ' &amp;', name[1]] : [name[0]];
     var y = lines.length > 1 ? -22 : -8;
     hub.innerHTML = lines.map(function (l, i) { return '<text class="w-hname" y="' + (y + i * 22) + '">' + l + '</text>'; }).join('') +
-      '<text class="w-hcount" y="' + (y + lines.length * 22 + 6) + '">' + n + ' words</text>';
+      '<text class="w-hcount" y="' + (y + lines.length * 22 + 6) + '">' + n + ' words</text>';` : `    var lines = c.getAttribute('data-hub').split('|'), size = c.getAttribute('data-hub-size'), n = c.querySelectorAll('.chips li').length;
+    var step = size * 1.25, y = -8 - (lines.length - 1) * step / 2 - 4, label = ${J([K('{n} words', { n: X('n') })])};
+    hub.innerHTML = lines.map(function (l, i) { return '<text class="w-hname" style="font-size:' + size + 'px" y="' + (y + i * step) + '">' + l.replace(/&/g, '&amp;') + '</text>'; }).join('') +
+      '<text class="w-hcount" style="font-size:' + Math.min(13, 150 / (label.length * 0.8)).toFixed(1) + 'px" y="' + (y + lines.length * step + 4) + '">' + label + '</text>';`}
   }
   document.querySelectorAll('.f-hero .w-slice').forEach(function (a) {
     var id = a.getAttribute('data-fam');
@@ -667,14 +782,16 @@ ${toast}
   pick(document.querySelector('.rb.on').getAttribute('data-region'), false);
 
   // ── Search: word-start matches highlighted, inside-word matches dimmer ──
-  function run() {
-    var q = input.value.trim().toLowerCase(), total = 0, bodyHits = 0, partial = 0;
+${english ? '' : `  // accents, letter case and full-width forms never block a match
+  function fold(v) { return v.normalize('NFKC').toLocaleLowerCase('${lang}').normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').normalize('NFC').replace(/[ıłøđ]/g, function (c) { return { 'ı': 'i', 'ł': 'l', 'ø': 'o', 'đ': 'd' }[c]; }); }
+`}  function run() {
+    var q = ${english ? 'input.value.trim().toLowerCase()' : 'fold(input.value.trim())'}, total = 0, bodyHits = 0, partial = 0;
     root.classList.toggle('searching', !!q);
     cats.concat(panels).forEach(function (box) {
       var n = 0;
       box.querySelectorAll('.chips li').forEach(function (li) {
-        var t = li.textContent.toLowerCase(), i = q ? t.indexOf(q) : -1;
-        var hit = i !== -1, strong = hit && (i === 0 || /[\\s-]/.test(t.charAt(i - 1)));
+        var t = ${english ? 'li.textContent.toLowerCase()' : 'fold(li.textContent)'}, i = q ? t.indexOf(q) : -1;
+        var hit = i !== -1, strong = ${english ? 'hit && (i === 0 || /[\\s-]/.test(t.charAt(i - 1)))' : SPACED ? "hit && new RegExp('(^|[\\\\s\\\\-/(])' + q.replace(/[.*+?^${}()|[\\]\\\\]/g, '\\\\$&')).test(t)" : 'hit'};
         li.classList.toggle('miss', !!q && !hit);
         li.classList.toggle('hit', hit && strong);
         li.classList.toggle('weak', hit && !strong);
@@ -685,8 +802,8 @@ ${toast}
     });
     document.getElementById('body-map-section').classList.toggle('miss', !!q && !bodyHits);
     var full = total - partial;
-    status.textContent = !q ? '' : !total ? 'No match. Try a shorter word, or start from the body map.'
-      : full + ' match' + (full === 1 ? '' : 'es') + (partial ? ', ' + partial + ' partial' : '');
+    status.textContent = !q ? '' : !total ? ${J([K('No match. Try a shorter word, or start from the body map.')], true)}
+      : ${english ? `full + ' match' + (full === 1 ? '' : 'es') + (partial ? ', ' + partial + ' partial' : '')` : `partial ? ${J([K('{n} matches, {partial} partial', { n: X('full'), partial: X('partial') })], true)} : ${J([K('{n} matches', { n: X('full') })], true)}`};
   }
   input.addEventListener('input', run);
   var qp = new URLSearchParams(location.search).get('q');
@@ -710,28 +827,29 @@ ${toast}
 // ── Family pages ──────────────────────────────────────────────────────────────
 const famIntro = c => {
   const p = prevOf(c), n = nextOf(c);
-  const core = c.core.slice(0, -1).join(', ') + ', and ' + c.core.at(-1);
-  return `The ${c.items.length} words below run from ${c.items[0]} to ${c.items.at(-1)}. Its core words are ${core}. Some are mild and some are intense, so start with the one that feels closest and read the words around it. If nothing fits, the families on either side of it on the wheel, ${p.label} and ${n.label}, hold feelings that sit nearby.`;
+  const core = new Intl.ListFormat(lang, { type: 'conjunction' }).format(c.core);
+  return t('The {n} words below run from {first} to {last}. Its core words are {core}. Some are mild and some are intense, so start with the one that feels closest and read the words around it. If nothing fits, the families on either side of it on the wheel, {before} and {after}, hold feelings that sit nearby.',
+    { n: c.items.length, first: c.items[0], last: c.items.at(-1), core, before: p.label, after: n.label });
 };
 const neighborCard = (c, dir) => `<a class="nb-card" href="${c.slug}.html" style="--c:${c.c}">
       <span class="nb-dir">${dir}</span>
       <span class="nb-name"><span class="fnum">${c.num}</span>${esc(c.label)}</span>
-      <span class="nb-words">${c.core.map(esc).join(', ')}</span>
+      <span class="nb-words">${c.core.map(esc).join(COMMA)}</span>
     </a>`;
-const switcher = cur => `<div class="switcher" role="navigation" aria-label="All feeling families">${feelings.map(c =>
+const switcher = cur => `<div class="switcher" role="navigation" aria-label="${a('All feeling families')}">${feelings.map(c =>
   `<a href="${c.slug}.html" style="--c:${c.c}"${c.slug === cur ? ' aria-current="page" class="on"' : ''}><span class="fnum">${c.num}</span>${esc(c.label)}</a>`).join('')}</div>`;
 
 const familyPage = c => {
-  const url = `${ORIGIN}/${SUB}/${c.slug}.html`, p = prevOf(c), n = nextOf(c);
+  const url = `${BASE}/${SUB}/${c.slug}.html`, p = prevOf(c), n = nextOf(c);
   const ld = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'DefinedTermSet', '@id': url, url, name: `${c.label} words`, description: c.d, inLanguage: 'en',
+    { '@type': 'DefinedTermSet', '@id': url, url, name: t('{family} words', fam(c)), description: c.d, inLanguage: lang,
       isPartOf: { '@type': 'WebPage', '@id': PAGE_URL }, hasDefinedTerm: c.items.map(w => ({ '@type': 'DefinedTerm', name: w })) },
-    crumbsLd([['Surfacing', `${ORIGIN}/`], ['Feelings List', PAGE_URL], [c.label, url]]),
+    crumbsLd([['Surfacing', `${BASE}/`], [t('Feelings List'), PAGE_URL], [c.label, url]]),
   ] };
   return `${head({
     // Worded the way people search: "anger emotions list", "list of sad feelings", "words for conflicted".
-    title: `${c.label} Emotions List: ${c.items.length} Words (Free Printable)`,
-    desc: `List of ${c.items.length} ${c.label.toLowerCase()} feelings and emotion words: ${c.core.join(', ')}, and more. Find the word that fits. Free to print, no sign-up.`,
+    title: t('{family} Emotions List: {n} Words (Free Printable)', { ...fam(c), n: c.items.length }),
+    desc: t('List of {n} {family_lower} feelings and emotion words: {core}, and more. Find the word that fits. Free to print, no sign-up.', { ...fam(c), n: c.items.length, core: c.core.join(COMMA) }),
     url, depth: '../', ld })}
 <body class="fam-page" style="--c:${c.c}">
 
@@ -739,34 +857,34 @@ ${up(markActive(navHtml))}
 
 <main>
 <div class="f-wrap">
-  <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="../feelings.html">Feelings List</a><span aria-hidden="true">/</span><span aria-current="page">${esc(c.label)}</span></div>
+  <div class="crumbs" role="navigation" aria-label="${a('Breadcrumb')}"><a href="../feelings.html">${h('Feelings List')}</a><span aria-hidden="true">/</span><span aria-current="page">${esc(c.label)}</span></div>
   <div class="fam-hero">
     <div class="fam-hero-copy">
-      <p class="fam-kicker"><span class="fnum">${c.num}</span><span class="kl">of ${N} feeling families</span><span class="ks">of ${N}</span></p>
+      <p class="fam-kicker"><span class="fnum">${c.num}</span><span class="kl">${h('of {families} feeling families', NN)}</span><span class="ks">${h('of {families}', NN)}</span></p>
       <h1>${esc(c.label)}</h1>
       <p class="fam-desc">${esc(c.d)}</p>
       <div class="f-actions">
-        <button class="btn btn-primary" type="button" data-print="family">Print this family</button>
-        <a class="btn btn-ghost" href="../feelings.html">All ${feelingCount} feelings</a>
+        <button class="btn btn-primary" type="button" data-print="family">${h('Print this family')}</button>
+        <a class="btn btn-ghost" href="../feelings.html">${h('All {feelings} feelings', NN)}</a>
       </div>
     </div>
-    <div class="fam-wheel">${wheel('mini', { here: c.slug })}<p>Tap the wheel to visit another family</p></div>
+    <div class="fam-wheel">${wheel('mini', { here: c.slug })}<p>${h('Tap the wheel to visit another family')}</p></div>
   </div>
 
   <section class="fam-words">
-    <h2>${c.items.length} words for ${esc(c.label.toLowerCase())}</h2>
+    <h2>${h('{n} words for {family_lower}', { ...fam(c), n: c.items.length })}</h2>
     <p class="fam-intro">${esc(famIntro(c))}</p>
-    <p class="fam-tip">Tap a word to copy it.</p>
+    <p class="fam-tip">${h('Tap a word to copy it.')}</p>
     <ul class="chips big">${c.items.map(w => `<li><button type="button" class="word">${esc(w)}</button></li>`).join('')}</ul>
   </section>
 
   <section class="fam-near">
-    <h2>Families next to ${esc(c.label)}</h2>
-    <div class="nb-grid">${neighborCard(p, 'Before it on the wheel')}${neighborCard(n, 'After it on the wheel')}</div>
+    <h2>${h('Families next to {family}', fam(c))}</h2>
+    <div class="nb-grid">${neighborCard(p, h('Before it on the wheel'))}${neighborCard(n, h('After it on the wheel'))}</div>
   </section>
 
   <section class="fam-all">
-    <h2>All ${N} feeling families</h2>
+    <h2>${h('All {families} feeling families', NN)}</h2>
     ${switcher(c.slug)}
   </section>
 
@@ -778,8 +896,8 @@ ${famPrintHtml(c)}
 ${up(footer)}
 
 ${toast}
-<script src="../js/languages.js?v=3" defer></script>
-<script src="../js/main.js?v=8" defer></script>
+<script src="${root('../')}js/languages.js?v=3" defer></script>
+<script src="${root('../')}js/main.js?v=8" defer></script>
 <script>
 (function () {
   var toastEl = document.getElementById('toast'), toastT;
@@ -787,7 +905,7 @@ ${toast}
   document.querySelectorAll('.word').forEach(function (b) {
     b.addEventListener('click', function () {
       var w = b.textContent; b.classList.add('picked');
-      if (navigator.clipboard) navigator.clipboard.writeText(w).then(function () { say('Copied "' + w + '"'); }, function () { say(w); });
+      if (navigator.clipboard) navigator.clipboard.writeText(w).then(function () { say(${J([K('Copied "{word}"', { word: X('w') })], true)}); }, function () { say(w); });
       else say(w);
     });
   });
@@ -802,13 +920,13 @@ ${toast}
 
 // ── Printable wheel page ──────────────────────────────────────────────────────
 const wheelLd = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'WebPage', '@id': WHEEL_URL, url: WHEEL_URL, name: 'Printable Feelings Wheel', isAccessibleForFree: true, inLanguage: 'en',
-    description: `A free one-page feelings wheel: ${N} families of feelings with five core words each, linked to the full ${feelingCount}-word list.`,
-    breadcrumb: crumbsLd([['Surfacing', `${ORIGIN}/`], ['Feelings List', PAGE_URL], ['Feelings Wheel', WHEEL_URL]]) },
+  { '@type': 'WebPage', '@id': WHEEL_URL, url: WHEEL_URL, name: t('Printable Feelings Wheel'), isAccessibleForFree: true, inLanguage: lang,
+    description: t('A free one-page feelings wheel: {families} families of feelings with five core words each, linked to the full {feelings}-word list.', NN),
+    breadcrumb: crumbsLd([['Surfacing', `${BASE}/`], [t('Feelings List'), PAGE_URL], [t('Feelings Wheel'), WHEEL_URL]]) },
 ] };
 const wheelHtml = `${head({
-  title: `Feelings Wheel: Free Printable With ${N} Feeling Families`,
-  desc: `A free printable feelings wheel with ${N} families and five core words each, from the Surfacing feelings list of ${feelingCount} words. One page, no sign-up.`,
+  title: t('Feelings Wheel: Free Printable With {families} Feeling Families', NN),
+  desc: t('A free printable feelings wheel with {families} families and five core words each, from the Surfacing feelings list of {feelings} words. One page, no sign-up.', NN),
   url: WHEEL_URL, ld: wheelLd })}
 <body class="wheel-page">
 
@@ -816,28 +934,34 @@ ${markActive(navHtml)}
 
 <main>
 <div class="f-wrap">
-  <div class="crumbs" role="navigation" aria-label="Breadcrumb"><a href="feelings.html">Feelings List</a><span aria-hidden="true">/</span><span aria-current="page">Feelings Wheel</span></div>
+  <div class="crumbs" role="navigation" aria-label="${a('Breadcrumb')}"><a href="feelings.html">${h('Feelings List')}</a><span aria-hidden="true">/</span><span aria-current="page">${h('Feelings Wheel')}</span></div>
   <div class="wp-head">
     <div>
-      <h1>Feelings Wheel</h1>
-      <p class="wp-sub">${N} families of feelings, five core words each. Start in the middle with the family that feels closest, then read its five core words <span class="wide-only">on the outer ring</span><span class="narrow-only">in the list below the wheel</span>. Need a sharper word? Every family has more on the full list. Tap a family for all of its words.</p>
+      <h1>${h('Feelings Wheel')}</h1>
+      <p class="wp-sub">${h('{families} families of feelings, five core words each. Start in the middle with the family that feels closest, then read its five core words <1>on the outer ring</1><2>in the list below the wheel</2>. Need a sharper word? Every family has more on the full list. Tap a family for all of its words.', NN, ['<span class="wide-only">', '<span class="narrow-only">'])}</p>
     </div>
-    <div class="f-actions"><button class="btn btn-primary" type="button" id="wp-print">Print the wheel</button><a class="btn btn-ghost" href="feelings.html">All ${feelingCount} feelings</a></div>
+    <div class="f-actions"><button class="btn btn-primary" type="button" id="wp-print">${h('Print the wheel')}</button><a class="btn btn-ghost" href="feelings.html">${h('All {feelings} feelings', NN)}</a></div>
   </div>
-  ${printHead('Feelings Wheel', `Start in the middle with the family that feels closest, then read its five core words on the outer ring. Need a sharper word? All ${feelingCount} words by family: surfacingapp.com/feelings.html`, WHEEL_URL)}
+  ${printHead(h('Feelings Wheel'), h('Start in the middle with the family that feels closest, then read its five core words on the outer ring. Need a sharper word? All {feelings} words by family: {url}', { ...NN, url: PAGE_SHORT }), WHEEL_URL)}
   <div class="wp-wheel">${wheel('poster')}<div class="wp-compact">${wheel('hero', { pages: true })}</div></div>
-  <ol class="wp-list">${feelings.map(c => `<li style="--c:${c.c}"><a href="${SUB}/${c.slug}.html"><span class="fnum">${c.num}</span><b>${esc(c.label)}</b><span class="wp-core">${c.core.map(esc).join(', ')}</span></a></li>`).join('')}</ol>
-  <p class="wp-note">Colors group similar feelings. They never mean good or bad. Free to print, copy, and share.</p>
+  <ol class="wp-list">${feelings.map(c => `<li style="--c:${c.c}"><a href="${SUB}/${c.slug}.html"><span class="fnum">${c.num}</span><b>${esc(c.label)}</b><span class="wp-core">${c.core.map(esc).join(COMMA)}</span></a></li>`).join('')}</ol>
+  <p class="wp-note">${h('Colors group similar feelings. They never mean good or bad.')}${SP}${h('Free to print, copy, and share.')}</p>
 </div>
 </main>
 
 ${footer}
-<script src="js/languages.js?v=3" defer></script>
-<script src="js/main.js?v=8" defer></script>
+<script src="${root('')}js/languages.js?v=3" defer></script>
+<script src="${root('')}js/main.js?v=8" defer></script>
 <script>document.getElementById('wp-print').addEventListener('click', function () { window.print(); });</script>
 </body>
 </html>
 `;
+
+const out = { 'feelings.html': mainHtml };
+feelings.forEach(c => { out[`${SUB}/${c.slug}.html`] = familyPage(c); });
+out['feelings-wheel.html'] = wheelHtml;
+return { pages: out, summary: `${feelingCount} feelings in ${N} families, ${bodyCount} body sensations in ${body.length} regions` };
+}
 
 // ── Styles ────────────────────────────────────────────────────────────────────
 const CSS = `/* Surfacing feelings pages. GENERATED by scripts/build-feelings.mjs; edit there.
@@ -1233,25 +1357,102 @@ html.sheet-open .toast.show { transform: translate(50%, 0); }
   .w-poster .w-small { fill: #555; }
 }
 `;
-const CSS_VER = createHash('sha1').update(CSS).digest('hex').slice(0, 8);
-const withVer = h => h.replaceAll('__CSSVER__', CSS_VER);
+// Only translated pages load this one: longer words, other scripts.
+const CSS_LANG = `/* Translated feelings pages. GENERATED by scripts/build-feelings.mjs; edit there. */
+.f-hero h1, .fam-hero h1, .wp-head h1 { letter-spacing: -0.5px; line-height: 1.12; overflow-wrap: anywhere; hyphens: auto; }
+:lang(ja) :is(h1, h2, h3), :lang(zh-Hans) :is(h1, h2, h3), :lang(zh-Hant) :is(h1, h2, h3), :lang(ko) :is(h1, h2, h3), :lang(th) :is(h1, h2, h3), :lang(hi) :is(h1, h2, h3) { letter-spacing: 0 !important; line-height: 1.35 !important; }
+:lang(th) .w-slice text, :lang(hi) .w-slice text, :lang(th) .w-small, :lang(hi) .w-small, :lang(th) .w-hcount, :lang(hi) .w-hcount { letter-spacing: 0; }
+.fcat h3, .bm-panel h3, .sheet-body h2, .nb-name, .word { overflow-wrap: anywhere; }
+.fname, .nb-name, .sheet-nb { min-width: 0; }
+.word { max-width: 100%; text-align: start; }
+.f-cta .btn, .f-actions .btn { white-space: normal; text-align: center; }
+.card-foot { flex-wrap: wrap; row-gap: 0; }
+.toast { white-space: normal; text-align: center; width: max-content; }
+@media print {
+  .phead { white-space: normal; line-height: 1.2; overflow-wrap: anywhere; }
+  .phead em { white-space: nowrap; overflow-wrap: normal; }
+  .plist li { hyphens: auto; overflow-wrap: anywhere; }
+  .plist li.nw span { white-space: normal; }
+  .az-list span { overflow-wrap: anywhere; hyphens: auto; }
+  .az-list b { white-space: nowrap; }
+  .legend { line-height: 1.35; }
+  .legend li { padding-block: 0.45mm; break-inside: avoid; align-items: flex-start; }
+  .legend li i { margin-top: 0.6mm; }
+  .ph-title { font-size: 20pt; line-height: 1.15; }
+  .ph-sub { font-size: 8.5pt; }
+  .fp-title { font-size: 19pt; line-height: 1.15; letter-spacing: 0; }
+  .fp-list li { font-size: var(--fp, 12.5pt); }
+  .fp-near p { flex-wrap: wrap; }
+  .wheel-page .ph-title { font-size: 20pt; overflow-wrap: anywhere; hyphens: auto; }
+}
+`;
+const ver = s => createHash('sha1').update(s).digest('hex').slice(0, 8);
+const CSS_VER = ver(CSS), LANG_VER = ver(CSS_LANG);
+const withVer = h => h.replaceAll('__CSSVER__', CSS_VER).replaceAll('__LANGVER__', LANG_VER);
 
-// ── Write everything ──────────────────────────────────────────────────────────
-mkdirSync(join(SITE, SUB), { recursive: true });
-writeFileSync(join(SITE, 'css/feelings.css'), CSS);
-writeFileSync(join(SITE, 'feelings.html'), withVer(mainHtml));
-feelings.forEach(c => writeFileSync(join(SITE, SUB, `${c.slug}.html`), withVer(familyPage(c))));
-writeFileSync(join(SITE, 'feelings-wheel.html'), withVer(wheelHtml));
 
-{ // sitemap: keep the generated block in sync
-  const sm = join(SITE, 'sitemap.xml');
+// ── What is ready, what to write ──────────────────────────────────────────────
+export const feelingPages = ['feelings.html', 'feelings-wheel.html', ...EN.feelings.map(c => c.label).sort((a, b) => (ORDER.indexOf(a) + 1 || 999) - (ORDER.indexOf(b) + 1 || 999)).map(l => `${SUB}/${slug(l)}.html`)];
+/** Every piece of page text, in page order. "a|b" keys are optional extras, never listed. */
+export const chromeKeys = () => { const keys = new Set(); render('en', { keys }); ['{n} matches', '{n} matches, {partial} partial'].forEach(k => keys.add(k)); return [...keys]; };
+const marks = s => [...new Set((s.match(/<\/?\d+>|\{\w+\}/g) || []).map(m => m.replace('{family_lower}', '{family}')))].sort().join('');
+/** Languages whose feelings pages can be published. */
+export function feelingLangs(codes) {
+  const keys = chromeKeys(), words = [...EN.feelings, ...EN.body].flatMap(c => [c.label, ...c.items]), ready = [];
+  for (const l of codes) {
+    if (l === 'en' || !existsSync(join(SITE, `i18n/feelings/${l}.json`)) || !existsSync(join(SITE, `i18n/feelings-chrome/${l}.json`))) continue;
+    const d = wordsFor(l), c = chromeFor(l);
+    const noWord = words.filter(w => !d[w]), miss = keys.filter(k => !c[k]);
+    for (const [k, v] of Object.entries(c)) {
+      if (k.startsWith('wheel|') || !v) continue;
+      const base = k.split('|')[0];
+      if (!keys.includes(base)) { console.log(`${l} feelings: unused text "${k.slice(0, 60)}"`); continue; }
+      if (marks(base) !== marks(v)) throw new Error(`${l} feelings: placeholders differ in "${k.slice(0, 80)}"`);
+      if (/[\u2013\u2014]/.test(v)) throw new Error(`${l} feelings: dash in "${k.slice(0, 80)}"`);
+    }
+    if (noWord.length || miss.length) { console.log(`${l} feelings: ${noWord.length} words and ${miss.length} of ${keys.length} texts missing, not published`); continue; }
+    const cats = new Intl.PluralRules(l).resolvedOptions().pluralCategories.filter(x => x === 'few' || (x === 'one' && /^(es|fr|de|pt|it|nl|pl|sv|da|nb|fi|cs|hu|ro|el|ru|uk)$/.test(l)));
+    const bare = ['{n} words', '{n} matches'].flatMap(k => cats.filter(x => (x === 'few' || k === '{n} matches') && !c[`${k}|${x}`]).map(x => `${k}|${x}`));
+    if (bare.length) console.log(`${l} feelings: no plural form for ${bare.join(', ')} (fine only if the text reads right with any number)`);
+    ready.push(l);
+  }
+  return ready;
+}
+/** Writes the feelings pages of English and of every language in `langs`. */
+export function writeFeelings(langs) {
+  const write = (f, s) => { const p = join(SITE, f); if (existsSync(p) && readFileSync(p, 'utf8') === s) return false; mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, s); return true; };
+  const all = ['en', ...langs], bare = s => s.replace(/<!-- lang -->[\s\S]*?<!-- \/lang -->\n?/g, ''), fresh = new Set();
+  write('css/feelings.css', CSS);
+  if (langs.length) write('css/feelings-lang.css', CSS_LANG);
+  for (const l of all) {
+    const r = render(l, { langs: all });
+    for (const [p, html] of Object.entries(r.pages)) {
+      const f = l === 'en' ? p : `${l}/${p}`, next = withVer(html), old = existsSync(join(SITE, f)) ? readFileSync(join(SITE, f), 'utf8') : '';
+      if (l === 'en' && bare(old) !== bare(next)) fresh.add(p);
+      write(f, next);
+    }
+    console.log(`${l} feelings pages: ${r.summary}`);
+  }
+  // sitemap: keep the generated block in sync; a page keeps its date until its content changes
+  const sm = join(SITE, 'sitemap.xml'), today = new Date().toISOString().slice(0, 10);
   let x = readFileSync(sm, 'utf8');
-  const today = new Date().toISOString().slice(0, 10);
-  const urls = [[WHEEL_URL, '0.8'], ...feelings.map(c => [`${ORIGIN}/${SUB}/${c.slug}.html`, '0.6'])];
-  const block = `  <!-- feelings-families:start -->\n${urls.map(([u, p]) => `  <url>\n    <loc>${u}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${p}</priority>\n  </url>`).join('\n')}\n  <!-- feelings-families:end -->\n`;
+  const dated = p => (!fresh.has(p) && x.split(`<loc>${ORIGIN}/${p}</loc>`)[1]?.match(/^\s*<lastmod>([\d-]+)/)?.[1]) || today;
+  const urls = feelingPages.slice(1).map((p, i) => [p, i ? '0.6' : '0.8']);
+  const block = `  <!-- feelings-families:start -->\n${urls.map(([p, pr]) => `  <url>\n    <loc>${ORIGIN}/${p}</loc>\n    <lastmod>${dated(p)}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${pr}</priority>\n  </url>`).join('\n')}\n  <!-- feelings-families:end -->\n`;
   x = x.includes('feelings-families:start')
     ? x.replace(/  <!-- feelings-families:start -->[\s\S]*?<!-- feelings-families:end -->\n/, block)
     : x.replace('</urlset>', block + '</urlset>');
   writeFileSync(sm, x);
 }
-console.log(`feelings.html: ${feelingCount} feelings in ${N} families, ${bodyCount} body sensations in ${body.length} regions; ${N} family pages; feelings-wheel.html; css ${CSS_VER}`);
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const args = process.argv.slice(2);
+  if (args[0] === '--chrome') writeFileSync(1, JSON.stringify(Object.fromEntries(chromeKeys().map(k => [k, ''])), null, 1) + '\n');
+  else if (args[0] === '--preview') {
+    for (const l of args.slice(2)) for (const [p, html] of Object.entries(render(l, { preview: true }).pages)) {
+      const f = join(args[1], l, p); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, withVer(html));
+    }
+    mkdirSync(join(args[1], 'css'), { recursive: true });
+    writeFileSync(join(args[1], 'css/feelings.css'), CSS); writeFileSync(join(args[1], 'css/feelings-lang.css'), CSS_LANG);
+  } else writeFeelings(feelingLangs(Object.keys(readJson('i18n/languages.json'))).filter(l => existsSync(join(SITE, l, 'download.html'))));
+}
