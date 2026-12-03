@@ -259,7 +259,7 @@ document.querySelectorAll('.filter-pill').forEach(pill => {
   try { if (here !== 'en') sessionStorage.setItem('lang', here); keep = here !== 'en' ? here : sessionStorage.getItem('lang') || ''; } catch { /* storage off: links stay as written */ }
   if (here === 'en' && L.names[keep] && !(L.pages[page] || []).includes(keep)) {
     for (const a of document.querySelectorAll('a[href]')) {
-      const u = new URL(a.href, location.href); if (u.origin !== location.origin) continue;
+      const u = new URL(a.getAttribute('href'), location.href); // the wheel's links are SVG, where a.href is an object if (u.origin !== location.origin) continue;
       const p = u.pathname.replace(/^\//, '') || 'index.html';
       if (p !== page && L.pages[p]?.includes(keep)) a.setAttribute('href', url(keep, p) + u.search + u.hash);
     }
