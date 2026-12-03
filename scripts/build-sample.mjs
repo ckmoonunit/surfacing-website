@@ -1,0 +1,169 @@
+#!/usr/bin/env node
+// The sample report, sample-report.html and /<lang>/sample-report.html, from the app's own report builder.
+//   SURFACING_APP=~/Projects/personal/surfacing node scripts/build-sample.mjs [en es fil ...]   (no list = all languages)
+//   node scripts/build-sample.mjs --strings       prints the English strings as JSON (what i18n/sample/<lang>.json translates)
+// Run build-lang.mjs after it: it points the translated pages at the new files. Never edit the built files by hand.
+// The report's own words come from the app catalog (src/i18n/<lang>.json). The demo person's free text, the banner and the
+// file name come from i18n/sample/<lang>.json. Built-in words stay English inside the stored data, as in the app.
+// A language is built only when every string is there: no half-English samples. Output is the same on every run.
+import { register, createRequire } from 'node:module';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync } from 'node:fs';
+import { join, dirname, resolve } from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+
+process.env.TZ = 'America/Denver'; // the demo person's time zone: the labels written at build time
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), SITE = 'https://surfacingapp.com';
+const read = f => JSON.parse(readFileSync(f, 'utf8'));
+const DATA = read(join(ROOT, 'scripts/sample-data.json'));
+const BANNER = 'Sample report: invented data, not a real person. A real report opens with a password. Filter it, move the sliders, build your own charts.';
+const FILE = 'Surfacing_Log';
+const DASH = new RegExp('[' + String.fromCharCode(0x2013, 0x2014) + ']'); // barred house-wide
+const list = v => (v ? v.split(', ') : []);
+// Strings the demo person typed (the app never translates those), then the sample's own lines. Names used everywhere stay as they are.
+const KEEP = new Set(['5-4-3-2-1']), BUILTIN = new Set(DATA.builtin);
+const typed = [...new Set([
+  ...DATA.entries.map(e => e.description), ...DATA.segments.map(s => s.name), ...DATA.custom_charts.map(c => c.title),
+  ...DATA.entries.flatMap(e => [...list(e.triggers), ...list(e.numbing_behavior), e.skill_name]),
+])].filter(s => s && !KEEP.has(s) && !BUILTIN.has(s));
+const STRINGS = [BANNER, FILE, ...typed];
+if (process.argv[2] === '--strings') { writeFileSync(1, JSON.stringify(Object.fromEntries(STRINGS.map(k => [k, ''])), null, 1) + '\n'); process.exit(0); }
+
+const APP = resolve(process.env.SURFACING_APP || '');
+if (!process.env.SURFACING_APP || !existsSync(join(APP, 'src/report/buildReport.ts'))) { console.error('Set SURFACING_APP to the app repo (it needs src/report and node_modules).'); process.exit(2); }
+
+// The app's TypeScript in node. The phone and database parts are stubbed as in the app's scripts/report/make-reports.mjs;
+// so is the encryption, because the sample opens without a password.
+const STUBS = {
+  'i18n/lang': `let L='en'; export const getLang=()=>L; export const setHarnessLang=l=>{L=l}; export const dateLocale=()=>L==='en'?'en-US':L; export const useLang=()=>L;`,
+  'database/db': `export const getCustomConditionName=()=>null; export const getCustomFieldDefs=()=>[];`,
+  'utils/exportCrypto': `export const encryptExportPayloadAsync=async()=>'{}';`,
+};
+register('data:text/javascript,' + encodeURIComponent(`
+  import { createRequire } from 'node:module';
+  const req = createRequire(${JSON.stringify(join(APP, 'package.json'))});
+  const babel = req('@babel/core'), tsPlugin = req.resolve('@babel/plugin-transform-typescript');
+  import { readFileSync } from 'node:fs';
+  import { fileURLToPath } from 'node:url';
+  const STUBS = ${JSON.stringify(STUBS)};
+  export async function resolve(spec, ctx, next) {
+    for (const k of Object.keys(STUBS)) if (spec.endsWith('/' + k) || spec.endsWith('/' + k + '.ts')) return { url: 'data:text/javascript,' + encodeURIComponent(STUBS[k]), shortCircuit: true };
+    if (spec.startsWith('.') && !/\\.[a-z]+$/.test(spec)) for (const ext of ['.ts', '.tsx', '/index.ts']) { try { return await next(spec + ext, ctx); } catch {} }
+    return next(spec, ctx);
+  }
+  export async function load(url, ctx, next) {
+    if (!/\\.tsx?$/.test(url)) return next(url, ctx);
+    const f = fileURLToPath(url);
+    return { format: 'module', shortCircuit: true, source: babel.transformSync(readFileSync(f, 'utf8'), { filename: f, babelrc: false, configFile: false, plugins: [[tsPlugin, { isTSX: url.endsWith('.tsx') }]] }).code };
+  }`), import.meta.url);
+const app = p => import(pathToFileURL(join(APP, p)).href);
+const { assembleReportPayload, dateRange, safeDate } = await app('src/report/reportPayload.ts');
+const { buildReportHtml } = await app('src/report/buildReport.ts');
+const { reportUi } = await app('src/report/reportText.ts');
+const { REPORT_STRINGS } = await app('src/report/reportStrings.ts');
+const I = await app('src/i18n/i18n.ts');
+const { conditionName } = await app('src/utils/segments.ts');
+const { setHarnessLang } = await import('data:text/javascript,' + encodeURIComponent(STUBS['i18n/lang']));
+
+const LANGS = Object.keys(read(join(ROOT, 'i18n/languages.json')));
+const pick = process.argv.slice(2);
+const unknown = pick.filter(l => !LANGS.includes(l)); if (unknown.length) { console.error('Not a site language: ' + unknown.join(' ')); process.exit(2); }
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const inScript = v => JSON.stringify(v).replace(/</g, '\\u003c');
+/** Puts text in at a place that must exist exactly once. */
+const put = (html, at, fn) => { if (html.split(at).length !== 2) throw new Error(`the builder changed: expected one ${at}`); return html.replace(at, () => fn(at)); };
+
+let failed = 0;
+for (const L of LANGS) {
+  if (pick.length && !pick.includes(L)) continue;
+  const out = join(ROOT, L === 'en' ? '' : L, 'sample-report.html');
+  const trFile = join(ROOT, `i18n/sample/${L}.json`), catFile = join(APP, `src/i18n/${L}.json`);
+  const own = L === 'en' ? Object.fromEntries(STRINGS.map(k => [k, k])) : existsSync(trFile) ? read(trFile) : null;
+  const miss = own ? STRINGS.filter(k => !own[k]) : STRINGS;
+  if (miss.length || (L !== 'en' && !existsSync(catFile))) {
+    console.log(`${L}: ${!own ? 'no i18n/sample file' : miss.length ? miss.length + ' string(s) missing' : 'no app catalog'}, not published`);
+    rmSync(out, { force: true }); continue;
+  }
+  // Triggers and behaviors are stored as a comma list; a comma in one would split it.
+  const bad = STRINGS.filter(k => DASH.test(own[k]) || (!k.includes('.') && /[,\uff0c\u3001]/.test(own[k])) || (k === FILE && !/^[\p{L}\p{M}\p{N}_]+$/u.test(own[k])));
+  if (bad.length) { console.error(`${L}: dash, comma or file name problem in: ${bad.join(' | ')}`); failed = 1; continue; }
+
+  const cat = L === 'en' ? null : read(catFile);
+  if (cat) I.setCatalog(L, cat);
+  setHarnessLang(L);
+  const ui = reportUi(L, cat), my = v => (v == null ? v : own[v] ?? v), myList = v => (v ? list(v).map(my).join(', ') : null);
+  const gaps = cat ? REPORT_STRINGS.filter(k => !cat[k] && !Object.keys(cat).some(x => x.startsWith(k + '\u0004'))) : [];
+  if (gaps.length) console.log(`${L}: app catalog lacks ${gaps.length} report line(s), shown in English: ${gaps.slice(0, 5).join(' | ')}`);
+  const entries = DATA.entries.map(e => ({
+    ...e, description: my(e.description), triggers: myList(e.triggers), numbing_behavior: myList(e.numbing_behavior), skill_name: my(e.skill_name),
+    condition_data: JSON.stringify(e.condition_data),
+  }));
+  const payload = assembleReportPayload({
+    entries, segments: DATA.segments.map(s => ({ ...s, name: my(s.name) })), shipped: null,
+    conditionEvents: DATA.condition_events, trackingStarted: DATA.condition_tracking_started,
+    selectedConditions: DATA.selected_conditions, customConditions: [], customCharts: DATA.custom_charts.map(c => ({ ...c, title: my(c.title) })),
+    customFieldDefs: () => [], conditionName, includeLocations: false, tr: s => I.tr(s, L), feelLabel: s => I.feelLabel(s, L),
+  }, DATA.exported_at, DATA.time_zone, DATA.utc_offset_minutes);
+  // What the demo person typed is already in their language: the app must not translate it a second time
+  if (L !== 'en') for (const k of typed) delete payload.data_i18n[own[k]];
+  const at = new Date(DATA.exported_at);
+  let html = await buildReportHtml(payload, {
+    password: 'x', reportId: 'SAMPLE', ui, range: dateRange(entries, ui.locale, ui.t),
+    exportedLabel: safeDate(at, ui.locale, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }, true),
+    expiresLabel: safeDate(new Date(+at + 30 * 864e5), ui.locale, { month: 'short', day: 'numeric', year: 'numeric' }),
+  });
+
+  const page = p => { const own = L !== 'en' && existsSync(join(ROOT, L, p)); if (L !== 'en' && !own) console.log(`${L}: no /${L}/${p} yet, linked to the English one (run build-lang.mjs, then this again)`); return `${SITE}/${own ? L + '/' : ''}${p === 'index.html' ? '' : p}`; };
+  html = html.replaceAll(`href="${SITE}"`, () => `href="${page('index.html')}"`);
+  html = put(html, '<meta charset="utf-8">', m => m + '\n<meta name="robots" content="noindex">\n<link rel="icon" href="data:,">'); // the report's policy blocks /favicon.ico, and Firefox logs that
+  // Phones: room above the header and the filters, so the help tips there fit without covering anything
+  html = put(html, '</style>\n</head>', m => '@media screen and (max-width:640px){.wrap{padding-top:58px}.page-header{align-items:flex-start;margin-bottom:34px}}\n' + m);
+  html = put(html, '<body>\n', m => m + `<div id="sampleBanner" style="position:sticky;top:0;z-index:100000;background:#10243f;border-bottom:1px solid rgba(245,158,11,.45);color:#f3b44b;font:600 13px/1.45 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif;padding:9px 16px;text-align:center;">
+&#9888; ${esc(own[BANNER])} <a href="${page('reporting.html')}" style="color:#8fc7ff;text-decoration:underline;">&larr; surfacingapp.com</a>
+</div>
+`);
+  // What unlock() reads from the opened report must all be read here too, or a new part of the report would stay empty
+  const load = `    ALL = parsed.entries;
+    CUSTOM_CHARTS = parsed.custom_charts || [];
+    SELECTED_CONDITIONS = parsed.selected_conditions || [];
+    SEGMENTS = parsed.segments || [];
+    COND_EVENTS = parsed.condition_events || [];
+    CYCLE_DAYS = parsed.cycle_days || [];
+    CYCLE_HBC = parsed.hormonal_birth_control || [];
+    COND_NAMES_X = parsed.condition_names || {};
+    R190 = parsed.r190 || {};
+    DATA_I18N = parsed.data_i18n || {};
+    buildFieldLabels();
+    META = {
+      exported_at: parsed.exported_at, time_zone: parsed.time_zone || null,
+      utc_offset_minutes: parsed.utc_offset_minutes, shipped_segment: parsed.shipped_segment || null,
+      condition_tracking_started: parsed.condition_tracking_started || null
+    };
+    renderCondEvents();
+    if (parsed.custom_filters) { CUSTOM_FILTERS = parsed.custom_filters; }
+`;
+  const unlock = html.slice(html.indexOf('function unlock()'), html.indexOf('var INT_INK'));
+  const reads = s => [...new Set(s.match(/parsed\.\w+/g))].filter(x => x !== 'parsed.entries').sort().join();
+  if (reads(unlock) !== reads(load)) throw new Error(`unlock() in the app changed: it reads ${reads(unlock)}, this script reads ${reads(load)}`);
+  const rename = own[FILE] === FILE ? '' : `// The app names its downloads in English; the sample names them in the page's language.
+var dlNamed = dl;
+dl = function (name, content, mime) { dlNamed(name.replace('${FILE}', ${inScript(own[FILE])}), content, mime); };
+`;
+  html = put(html, '</body>', m => `<script type="application/json" id="samplePayload">${inScript(payload)}</script>
+<script>
+// Website sample only: load the illustrative payload without the password step.
+${rename}window.addEventListener('DOMContentLoaded', function () {
+  try {
+    var parsed = JSON.parse(document.getElementById('samplePayload').textContent);
+${load}    document.getElementById('lockScreen').style.display = 'none';
+    document.getElementById('appWrap').style.display = '';
+    applyTheme(); initBuilder(); initCal(); renderCfFilters(); renderAll();
+    if (typeof sfPlaceAnnos === 'function') setTimeout(sfPlaceAnnos, 60);
+  } catch (e) { if (window.console) console.error(e); }
+});
+</script>
+` + m);
+  mkdirSync(dirname(out), { recursive: true });
+  writeFileSync(out, html);
+  console.log(`${L}: ${out.slice(ROOT.length + 1)} ${Math.round(html.length / 1024)} KB`);
+}
+process.exit(failed);

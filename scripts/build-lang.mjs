@@ -12,6 +12,8 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), SITE = 'https:
 const LANGS = JSON.parse(readFileSync(join(ROOT, 'i18n/languages.json'), 'utf8')); // code -> own name
 // Legal text stays English (house rule); the sample report has its own generator; feelings pages come from the app's data.
 const PAGES = ['index.html', 'patients.html', 'clinicians.html', 'research.html', 'reporting.html', 'ai-analytics.html', 'download.html', 'mcp.html'];
+// Built by scripts/build-sample.mjs, one finished file per language: listed and linked here, never rewritten or deleted.
+const SAMPLE = 'sample-report.html';
 // Pages held in English for now.
 const HOLD = new Set([]);
 const INLINE = new Set(['a', 'span', 'strong', 'em', 'b', 'i', 'u', 'br', 'code', 'sup', 'sub', 'small', 'kbd', 'abbr']);
@@ -67,9 +69,10 @@ for (const p of PAGES) {
     if (!miss.length) have[p].push(l); else if (miss.length < segs.length) console.log(`${l} ${p}: ${miss.length} of ${segs.length} segments missing, not published`);
   }
 }
+have[SAMPLE] = ['en', ...Object.keys(cats).filter(l => existsSync(join(ROOT, l, SAMPLE)))];
 const block = p => `<!-- lang -->\n${have[p].map(l => `<link rel="alternate" hreflang="${l}" href="${url(l, p)}">`).join('\n')}\n<link rel="alternate" hreflang="x-default" href="${url('en', p)}">\n<!-- /lang -->\n`;
 const withBlock = (h, p) => (have[p].length > 1 ? h.replace(/(<link rel="canonical"[^>]*>\n)/, (m) => m + block(p)) : h);
-for (const l of Object.keys(cats)) rmSync(join(ROOT, l), { recursive: true, force: true });
+for (const l of Object.keys(cats)) for (const f of existsSync(join(ROOT, l)) ? readdirSync(join(ROOT, l)) : []) if (f !== SAMPLE) rmSync(join(ROOT, l, f), { recursive: true, force: true });
 for (const p of PAGES) {
   const en = strip(readFileSync(join(ROOT, p), 'utf8'));
   const next = withBlock(en, p); if (next !== readFileSync(join(ROOT, p), 'utf8')) writeFileSync(join(ROOT, p), next);
