@@ -212,7 +212,7 @@ document.querySelectorAll('.filter-pill').forEach(pill => {
   const PLAY = 'https://play.google.com/store/apps/details?id=com.surfacing.app';
   const path = location.pathname.replace(/\.html$/, '').replace(/^\/+|\/+$/g, '');
   const page = (path || 'home').replace(/\//g, '-');
-  const feelings = /^feelings/.test(page);
+  const feelings = /^([a-z]{2,3}(-hans|-hant)?-)?feelings/i.test(page);
   // A visitor who arrived from a tagged link (surfacingapp.com/?src=reddit) keeps that source for the visit, so a
   // social profile can carry ONE link that works for both phones and still names where people came from.
   let src = null;
