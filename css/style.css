@@ -947,7 +947,7 @@ footer {
 
 /* ─── Right to left (12/05): Arabic, Urdu, Persian pages carry dir="rtl". Flex rows and text already follow it;
    these flip the rules written with a fixed side. ─── */
-[dir="rtl"] .nav-logo img { margin-right: 0; margin-left: 10px; }
+[dir="rtl"] .nav-logo { direction: ltr; } /* the brand reads Sur|facing left to right in every language */
 [dir="rtl"] .stat-item { border-right: none; border-left: 1px solid var(--border); }
 [dir="rtl"] .stat-item:last-child { border-left: none; }
 [dir="rtl"] .timeline { padding-left: 0; padding-right: 32px; }
