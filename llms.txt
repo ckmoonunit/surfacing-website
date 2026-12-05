@@ -5,7 +5,7 @@
 When something hits, the user logs it: what happened, intensity, trigger, feelings, and the skill used and whether it helped. A check-in takes under 30 seconds. Entries show patterns over time (charts, filters, and segments that separate periods such as a run of episodes or a time of grief) and become a record a clinician can read: users export a password-protected, self-contained HTML report (charts, filters, full entry history) that opens in any browser, with CSV and AI-readable JSON downloads inside. Surfacing is a personal self-monitoring tool, not a medical device or treatment.
 
 ## Free resources
-- [Feelings List and Body Map](https://surfacingapp.com/feelings.html): 796 feeling words in 22 categories, plus 243 body sensations grouped by where they are felt. Free to print and share, no sign-up.
+- [Feelings List and Body Map](https://surfacingapp.com/feelings.html): 833 feeling words in 22 categories, plus 537 body sensations grouped by where they are felt. Free to print and share, no sign-up.
 - [Surfacing Feelings MCP server](https://surfacingapp.com/mcp.html): free remote MCP server (registry name com.surfacingapp/feelings) that gives AI assistants this same feelings list and body map. Endpoint https://surfacing-mcp.knightdevelopers.com/mcp, Streamable HTTP, no auth, read-only, stores nothing.
 - [Live sample report](https://surfacingapp.com/sample-report.html): an interactive example of the report a patient can send a clinician.
 

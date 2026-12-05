@@ -20,7 +20,8 @@ const mod = await import(pathToFileURL(join(APP, 'src/components/feelingCategori
 const load = name => {
   const cats = mod[name];
   if (!Array.isArray(cats) || cats.length < 5) throw new Error(`${name} missing or too small in feelingCategories.ts`);
-  return cats.map(c => ({ label: c.label, items: [...new Set(c.items)] }));
+  // "Relief & Ease" repeats every relief word that also sits in its body region (app 12/05): skip it, or each shows twice.
+  return cats.filter(c => c.label !== 'Relief & Ease').map(c => ({ label: c.label, items: [...new Set(c.items)] }));
 };
 const en = { feelings: load('FEELING_CATEGORIES'), body: load('SYMPTOM_CATEGORIES') };
 const save = (f, o) => writeFileSync(join(OUT, f), JSON.stringify(o, null, 1) + '\n');
