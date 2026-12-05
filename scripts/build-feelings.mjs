@@ -304,7 +304,7 @@ const bodyFigure = bodyFigureSvg();
 
 // ── Shared pieces ─────────────────────────────────────────────────────────────
 const head = ({ title, desc, url, depth = '', ld }) => `<!DOCTYPE html>
-<html lang="${lang}">
+<html lang="${lang}"${['ar', 'ur', 'fa', 'he'].includes(lang) ? ' dir="rtl"' : ''}>
 <head>
 <meta charset="UTF-8">
 <script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));document.documentElement.classList.add('js');</script>

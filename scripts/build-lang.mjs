@@ -10,6 +10,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { feelingPages, feelingLangs, writeFeelings } from './build-feelings.mjs';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), SITE = 'https://surfacingapp.com';
+const RTL = new Set(['ar', 'ur', 'fa', 'he']); // right-to-left pages get dir="rtl" (12/05)
 const LANGS = JSON.parse(readFileSync(join(ROOT, 'i18n/languages.json'), 'utf8')); // code -> own name
 // Legal text stays English (house rule); the sample report has its own generator; the feelings pages
 // come from build-feelings.mjs, which this script runs: their words from i18n/feelings/, their text from i18n/feelings-chrome/.
@@ -84,7 +85,7 @@ for (const p of PAGES) {
   const next = withBlock(en, p); if (next !== readFileSync(join(ROOT, p), 'utf8')) writeFileSync(join(ROOT, p), next);
   for (const l of have[p].slice(1)) {
     let h = mapPage(en, k => cats[l][k]);
-    h = h.replace('<html lang="en">', `<html lang="${l}">`).replace(/(<link rel="canonical" href=")[^"]*/, (m, a) => a + url(l, p)).replace(/(<meta property="og:url" content=")[^"]*/, (m, a) => a + url(l, p));
+    h = h.replace('<html lang="en">', `<html lang="${l}"${RTL.has(l) ? ' dir="rtl"' : ''}>`).replace(/(<link rel="canonical" href=")[^"]*/, (m, a) => a + url(l, p)).replace(/(<meta property="og:url" content=")[^"]*/, (m, a) => a + url(l, p));
     // /es/ pages: files come from the root, links go to the same language when that page exists in it
     h = h.replace(/\b(href|src)="(?!https?:|\/|#|mailto:|data:)([^"]+)"/g, (m, a, v) => { const f = v.split(/[#?]/)[0]; return `${a}="/${have[f]?.includes(l) ? l + '/' : ''}${v}"`; })
       .replace(/href="\/(#[^"]*)?"/g, (m, a = '') => (have['index.html'].includes(l) ? `href="/${l}/${a}"` : m)).replace(/\b(srcset)="(?!https?:|\/)([^"]+)"/g, (m, a, v) => `${a}="${v.replace(/(^|,\s*)(?=[a-z])/g, '$1/')}"`);

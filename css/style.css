@@ -944,3 +944,26 @@ footer {
 }
 /* Form fields may shrink: long labels and placeholders in other scripts pushed the phone page sideways. */
 .form-row > *, .form-group, .form-group input, .form-group select, .form-group textarea { min-width: 0; max-width: 100%; }
+
+/* ─── Right to left (12/05): Arabic, Urdu, Persian pages carry dir="rtl". Flex rows and text already follow it;
+   these flip the rules written with a fixed side. ─── */
+[dir="rtl"] .nav-logo img { margin-right: 0; margin-left: 10px; }
+[dir="rtl"] .stat-item { border-right: none; border-left: 1px solid var(--border); }
+[dir="rtl"] .stat-item:last-child { border-left: none; }
+[dir="rtl"] .timeline { padding-left: 0; padding-right: 32px; }
+[dir="rtl"] .timeline::before { left: auto; right: 8px; }
+[dir="rtl"] .timeline-item::before { left: auto; right: -28px; }
+[dir="rtl"] .callout { border-left: none; border-right: 4px solid var(--blue); }
+[dir="rtl"] .callout.teal { border-right-color: var(--teal); }
+[dir="rtl"] .callout.amber { border-right-color: var(--amber); }
+[dir="rtl"] .callout.purple { border-right-color: var(--purple); }
+[dir="rtl"] .store-badge .badge-text { text-align: right; }
+[dir="rtl"] .nav-links { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .nav-cta { margin-left: 0; margin-right: 4px; }
+[dir="rtl"] .nav-support { margin-left: 0; margin-right: 14px; }
+[dir="rtl"] .sm-close { right: auto; left: 14px; }
+[dir="rtl"] .support-modal h2 { padding-right: 0; padding-left: 36px; }
+[dir="rtl"] .sm-other a.sm-review { text-align: right; }
+[dir="rtl"] .lang-globe { margin-left: 0; margin-right: 10px; }
+[dir="rtl"] .lang-menu { right: auto; left: 0; }
+@media (max-width: 900px) { [dir="rtl"] .stat-item:nth-child(odd) { border-left: 1px solid var(--border); border-right: none; } [dir="rtl"] .stat-item:nth-child(even) { border-left: none; } }
