@@ -399,7 +399,6 @@ function pack(blocks, colHeights) {
 // Translated lists: if the last page comes out nearly empty, shorten every column a little so the pages share the work.
 function packEven(blocks, heights) {
   const full = pack(blocks, heights), pages = cols => Math.ceil(cols.filter(c => c.items.length).length / 3);
-  if (english) return full;
   const last = cols => Math.max(...cols.slice((pages(cols) - 1) * 3).map(c => c.used)), n = pages(full);
   if (n < 2 || last(full) >= MM.pageH * 0.42) return full;
   for (let k = 0.98; k > 0.5; k -= 0.02) {
@@ -432,7 +431,10 @@ const howTo = `<div class="phow"><p class="phow-t">${h('How to use this list')}<
 const AZ_ROWS = english ? 68 : 63, AZ_COLS = 6;
 const azAll = [...famOf.keys()].sort(collate);
 const azPages = [];
-if (english) for (let i = 0; i < azAll.length; i += AZ_ROWS * AZ_COLS) azPages.push(azAll.slice(i, i + AZ_ROWS * AZ_COLS));
+if (english) { // even pages, so the last one is never a near-empty stub
+  const per = Math.ceil(azAll.length / Math.ceil(azAll.length / (AZ_ROWS * AZ_COLS)));
+  for (let i = 0; i < azAll.length; i += per) azPages.push(azAll.slice(i, i + per));
+}
 else { // long words wrap, so pages are cut by lines
   const lines = azAll.map(w => wrapCount(w, 15, lang)), total = lines.reduce((x, y) => x + y, 0);
   const cap = total / Math.ceil(total / (AZ_ROWS * AZ_COLS - 8)) + 2;   // even pages
@@ -467,7 +469,9 @@ const regionBlocks = regions.map(c => ({
 }));
 const PB_H = MM.pageH, PB_FIRST = PB_H - (english ? 26 : 32), PB_FIG = PB_FIRST - 126; // the figure takes about 120mm of its column
 const pbCols = packEven(regionBlocks, [PB_FIG, PB_FIRST, PB_FIRST, ...Array(60).fill(PB_H)]);
-const pbUsed = pbCols.filter(c => c.items.length);
+// Page 1's three columns keep their places (the first sits beside the figure) even when one is empty: a region that
+// moves whole to the next column must not slide into the figure's column. Later pages drop empty columns.
+const pbUsed = [...pbCols.slice(0, 3), ...pbCols.slice(3).filter(c => c.items.length)];
 const pbPages = [pbUsed.slice(0, 3)];
 for (let i = 3; i < pbUsed.length; i += 3) pbPages.push(pbUsed.slice(i, i + 3));
 

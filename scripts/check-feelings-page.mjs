@@ -55,6 +55,8 @@ await ev(`(()=>{const i=document.getElementById('fsearch'); i.value='resent'; i.
 const hits = await ev(`[...document.querySelectorAll('.chips li.hit')].filter(l=>l.offsetParent!==null).map(l=>l.textContent)`);
 const weak = await ev(`[...document.querySelectorAll('.chips li.weak')].map(l=>l.textContent)`);
 check('search "resent": word-start hit highlighted, inside-word match dim', hits.includes('Resentful') && weak.includes('Present'), `hit ${hits.join(',')} / weak ${weak.join(',')}`);
+// "resent" now matches body words ("Present in my body", 12/05 relief words), so test the hide with a word only feelings have
+await ev(`(()=>{const i=document.getElementById('fsearch'); i.value='resentful'; i.dispatchEvent(new Event('input'));})()`);
 check('search hides the body map when it has no matches', (await ev(`getComputedStyle(document.getElementById('body-map-section')).display`)) === 'none');
 await ev(`(()=>{const i=document.getElementById('fsearch'); i.value='tight'; i.dispatchEvent(new Event('input'));})()`);
 const vis = await ev(`[...document.querySelectorAll('main .chips li')].filter(l=>l.offsetParent!==null).map(l=>l.textContent)`);
