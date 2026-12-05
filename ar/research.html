@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أداة EMA لأبحاث الصحة النفسية - Surfacing</title>
+<meta name="description" content="استخدام Surfacing في أبحاث الصحة النفسية المنظمة بأسلوب التقييم اللحظي البيئي (EMA). ملائم لمتطلبات لجان أخلاقيات البحث (IRB)، دون جمع معلومات تعريف شخصية، مع تصدير بصيغة JSON. دون أي تكلفة للبنية التحتية، ويعمل بالكامل على الجهاز.">
+<link rel="canonical" href="https://surfacingapp.com/ar/research.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/research.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/research.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/research.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/research.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/research.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/research.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/research.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/research.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/research.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/research.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/research.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/research.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/research.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/research.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/research.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/research.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/research.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/research.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/research.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/research.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/research.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/research.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/research.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/research.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/research.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/research.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/research.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/research.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/research.html">
+<link rel="alternate" hreflang="bn" href="https://surfacingapp.com/bn/research.html">
+<link rel="alternate" hreflang="ar" href="https://surfacingapp.com/ar/research.html">
+<link rel="alternate" hreflang="ur" href="https://surfacingapp.com/ur/research.html">
+<link rel="alternate" hreflang="fa" href="https://surfacingapp.com/fa/research.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/research.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/ar/research.html">
+<meta property="og:title" content="أداة EMA لأبحاث الصحة النفسية - Surfacing">
+<meta property="og:description" content="تقييم لحظي بيئي ملائم لمتطلبات لجان أخلاقيات البحث (IRB). لا جمع لمعلومات تعريف شخصية. تصدير بصيغة JSON. أداة لإنشاء حالات مخصصة. دون أي تكلفة للبنية التحتية.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="أبحاث الصحة النفسية بأسلوب EMA - Surfacing">
+<meta name="twitter:description" content="تقييم لحظي بيئي منظم. دون خادم. ملائم لمتطلبات لجان أخلاقيات البحث (IRB). تصدير بصيغة JSON لأي مسار تحليل.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=16">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "EMA Mental Health Research Tool - Ecological Momentary Assessment App",
+  "description": "Use Surfacing for structured EMA mental health research. IRB-friendly, no PII collected, JSON export, custom condition builder.",
+  "url": "https://surfacingapp.com/research.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/ar/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/ar/patients.html">للمرضى</a></li>
+      <li><a href="/ar/clinicians.html">للمعالجين</a></li>
+      <li><a href="/ar/research.html" class="active">الأبحاث</a></li>
+      <li><a href="/ar/reporting.html">التقارير</a></li>
+      <li><a href="/ar/ai-analytics.html">تحليلات الذكاء الاصطناعي</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/ar/feelings.html">قائمة المشاعر</a></li>
+      <li><a href="/ar/download.html">التنزيل</a></li>
+      <li><a href="#contact" class="nav-cta">اتصل بنا</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">ادعم المطوّر</span><span class="ns-short">الدعم</span></button>
+    <button class="hamburger" aria-label="القائمة"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/ar/">الرئيسية</a><a href="/ar/patients.html">للمرضى</a><a href="/ar/clinicians.html">للمختصين</a> <a href="/ar/research.html">الأبحاث</a><a href="/ar/reporting.html">التقارير</a><a href="/ar/ai-analytics.html">تحليلات الذكاء الاصطناعي</a><a href="/hipaa.html">HIPAA</a><a href="/ar/feelings.html">قائمة المشاعر</a><a href="/ar/download.html">التنزيل</a><a href="#contact">اتصل بنا</a>
+</div>
+
+<!-- ── Hero ──────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-amber" style="margin-bottom:20px;">🔬 للباحثين والطلاب</span>
+    <h1 class="h1">بيانات بمستوى EMA. <br>دون أي تكلفة للبنية التحتية.</h1>
+    <p class="lead" style="margin-top:16px;">يقدّم Surfacing التقييم اللحظي في البيئة الطبيعية (EMA) في تطبيق للهاتف يستخدمه المشاركون فعلًا. لا تطوير خاصًا. لا تكاليف خوادم. لا كشف لمعلومات تحديد الهوية الشخصية (PII). فقط بيانات سلوكية منظمة، قابلة للتصدير، وخاصة بكل حالة.</p>
+  </div>
+</div>
+
+<!-- ── Research value props ───────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">لماذا Surfacing للأبحاث</div>
+      <h2 class="h2">أداة EMA التي طالما انتظرها الباحثون</h2>
+    </div>
+    <div class="grid-2" style="gap:32px;">
+      <div class="fade-up fade-up-delay-1">
+        <div class="card" style="height:100%;">
+          <div class="card-icon">📱</div>
+          <h3 class="h3" style="margin-bottom:12px;">تسجيل فوري في البيئة الطبيعية</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">يُعد EMA المعيار الذهبي لجمع البيانات السلوكية، وذلك تحديدًا لأنه يقلل من تحيّز التذكّر. يسجّل المشاركون النوبات وقت حدوثها: في بيئتهم الطبيعية، وفي لحظة وقوعها.</p>
+          <div style="margin-top:20px;" class="callout">
+            <h4>مقارنةً باليوميات المكتوبة بأثر رجعي</h4>
+            <p>تُظهر دراسات EMA باستمرار تباينًا بنسبة من 40 إلى 60% بين ما يبلّغ به الشخص عن نفسه في اللحظة ذاتها وما يبلّغ به لاحقًا من الذاكرة، في الحالات الانفعالية الشديدة. وقد صُمم Surfacing لتضييق هذه الفجوة.</p>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-2">
+        <div class="card" style="height:100%;">
+          <div class="card-icon" style="background:rgba(245,158,11,0.15);">🔒</div>
+          <h3 class="h3" style="margin-bottom:12px;">بنية خصوصية تلقى استحسان لجان أخلاقيات البحث (IRB)</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">لا يستلم أي خادم بيانات المشاركين. ولا يخزّن أي حساب معلومات تحديد الهوية الشخصية (PII). لا يجمع التطبيق أي شيء يمكن لـ Surfacing الوصول إليه. تبقى البيانات على جهاز المشارك، ولا تُصدَّر إلا عندما يختار ذلك، وإلى من يختاره.</p>
+          <div style="margin-top:20px;" class="callout amber">
+            <h4>بيان أمن البيانات للجنة أخلاقيات البحث (IRB)</h4>
+            <p>تُشفَّر بيانات المشاركين أثناء تخزينها (AES-256) على الجهاز الشخصي لكل مشارك. لا تُنقل أي بيانات إلى أي خادم. يستلم فريق البحث الملفات المصدَّرة من المشاركين مباشرة، دون وسيط من طرف ثالث.</p>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-3">
+        <div class="card" style="height:100%;">
+          <div class="card-icon" style="background:rgba(139,92,246,0.15);">⚙️</div>
+          <h3 class="h3" style="margin-bottom:12px;">أداة إنشاء حالات وحقول مخصصة</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">يمكنك تحديد الحقول التي تحتاجها دراستك بدقة. مقاييس تقييم، وخيارات تصنيفية، وعجلات أرقام، ونص حر، بأي تركيبة. والنتيجة حالة تطابق بروتوكول بحثك، لا مجموعة سريرية افتراضية.</p>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;margin-top:12px;">تظهر الحالات المخصصة إلى جانب الحالات السريرية القياسية. ويمكن للمشاركين متابعة عدة حالات في الوقت نفسه، وهذا مفيد لأبحاث الاعتلال المشترك.</p>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-4">
+        <div class="card" style="height:100%;">
+          <div class="card-icon" style="background:rgba(34,197,94,0.12);">📊</div>
+          <h3 class="h3" style="margin-bottom:12px;">تصدير منظّم بصيغة JSON</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">يحتوي كل ملف مصدَّر على بيانات JSON منظمة، دون حاجة إلى تحليل جداول HTML أو استخراج البيانات من ملفات PDF. يتضمن كل إدخال الطابع الزمني، ونوع الحالة، وقيم جميع الحقول، وبيانات المهارات، والسياق المحيط. جاهز للاستخدام مع R أو Python أو SPSS أو أي مسار تحليل.</p>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;margin-top:12px;">محتوى ملف التصدير المشفّر بصيغة HTML هو JSON قياسي مضمّن في الملف، ويمكن استخراجه باستدعاء واحد لفك التشفير عند توفّر كلمة مرور المشارك.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Data schema ────────────────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">بنية البيانات</div>
+      <h2 class="h2">ما يحتويه ملف التصدير</h2>
+      <p class="lead">كل ملف يصدّره مشارك هو ملف HTML مشفّر ومكتفٍ بذاته. المحتوى بداخله بصيغة JSON منظّمة، قابلة لإعادة الإنتاج، ومحددة الإصدار، وجاهزة للتحليل.</p>
+    </div>
+    <div class="fade-up">
+      <div class="code-block">
+<span class="c-comment">// كائن الإدخال: واحد لكل نوبة مسجّلة</span> { <span class="c-teal">"id"</span>: <span class="c-amber">1</span>, <span class="c-teal">"created_at"</span>: <span class="c-green">"2026-04-14T14:32:07.000Z"</span>, <span class="c-teal">"condition_type"</span>: <span class="c-green">"ptsd"</span>, <span class="c-teal">"intensity_rating"</span>: <span class="c-amber">8</span>, <span class="c-teal">"urge_intensity"</span>: <span class="c-amber">6</span>, <span class="c-teal">"environment"</span>: <span class="c-green">"السيارة"</span>, <span class="c-teal">"description"</span>: <span class="c-green">"أثارتها أخبار في الراديو. تم الابتعاد عن الموقف."</span>, <span class="c-teal">"feelings"</span>: <span class="c-green">"خوف، خجل، غضب"</span>, <span class="c-teal">"skill_attempted"</span>: <span class="c-amber">true</span>, <span class="c-teal">"skill_name"</span>: <span class="c-green">"التأريض 5-4-3-2-1"</span>, <span class="c-teal">"skill_success"</span>: <span class="c-amber">6</span>, <span class="c-teal">"condition_data"</span>: { <span class="c-teal">"known_trigger"</span>: <span class="c-amber">true</span>, <span class="c-teal">"flashback_type"</span>: <span class="c-green">"ذكرى اقتحامية"</span> } }
+      </div>
+    </div>
+    <div class="grid-3" style="margin-top:32px;">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="label" style="margin-bottom:10px;">الحقول القياسية</div>
+        <ul class="checklist" style="font-size:14px;">
+          <li>الطابع الزمني بصيغة ISO</li>
+          <li>نوع الحالة</li>
+          <li>تقييم الشدة (من 1 إلى 10)</li>
+          <li>شدة الرغبة الملحّة (من 1 إلى 10)</li>
+          <li>المكان / البيئة المحيطة</li>
+          <li>وصف نوعي</li>
+          <li>المشاعر (اختيار متعدد)</li>
+          <li>الأعراض الجسدية</li>
+          <li>اسم المهارة وتقييم نجاحها</li>
+        </ul>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="label" style="margin-bottom:10px;">حقول خاصة بكل حالة</div>
+        <ul class="checklist" style="font-size:14px;">
+          <li>جميع الحقول في <span class="mono" style="font-size:12px;">condition_data</span></li>
+          <li>حقول التقييم (من 1 إلى 10)</li>
+          <li>الحقول الرقمية (مثل عدد الساعات)</li>
+          <li>الحقول المنطقية (نعم / لا)</li>
+          <li>حقول الفئات ذات الاختيار الواحد</li>
+          <li>قوائم الاختيار المتعدد</li>
+          <li>حقول النص الحر</li>
+          <li>حقول مخصصة يحددها الباحث</li>
+        </ul>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="label" style="margin-bottom:10px;">البيانات الوصفية للتصدير</div>
+        <ul class="checklist" style="font-size:14px;">
+          <li>تاريخ ووقت التصدير</li>
+          <li>قائمة الحالات المختارة</li>
+          <li>تعريفات الحالات المخصصة</li>
+          <li>إعدادات الرسوم البيانية المخصصة</li>
+          <li>القائمة الكاملة للإدخالات</li>
+          <li>غلاف مشفّر بمعيار AES-256</li>
+          <li>محتوى محمي بكلمة مرور</li>
+          <li>ملف HTML مكتفٍ بذاته</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Use cases ──────────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">الاستخدامات البحثية</div>
+      <h2 class="h2">ما يمكن دراسته باستخدام Surfacing</h2>
+    </div>
+    <div class="grid-2" style="gap:24px;">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">أبحاث نتائج العلاج</div>
+        <h3 class="h3" style="margin-bottom:10px;">المتابعة قبل التدخل العلاجي وبعده</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">يمكن استخدام Surfacing أداةً للقياس اليومي خلال مراحل التدخل العلاجي. توفّر بيانات تكرار النوبات وشدتها ونجاح المهارات مقاييس مستمرة للنتائج، تتجاوز التقييمات التي تلتقط لحظة واحدة مثل PHQ-9 أو GAD-7.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-purple" style="margin-bottom:14px;">دراسات فعالية العلاج السلوكي الجدلي (DBT)</div>
+        <h3 class="h3" style="margin-bottom:10px;">فائدة المهارات في الحياة اليومية</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">يرصد تسجيل المهارات في Surfacing ما يستخدمه المشاركون فعلًا من مهارات العلاج السلوكي الجدلي (DBT) والعلاج السلوكي المعرفي (CBT) وعلاج القبول والالتزام (ACT)، وفي أي سياقات، ومدى نجاحها حسب تقييمهم الذاتي. وهذا يدعم مباشرةً أبحاث تعميم المهارات في الفترات بين الجلسات.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-amber" style="margin-bottom:14px;">أبحاث تزامن الاضطرابات</div>
+        <h3 class="h3" style="margin-bottom:10px;">الأنماط الزمنية عبر حالات متعددة</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">يمكن للمشاركين متابعة عدة حالات في الوقت نفسه. ويمكن دراسة كيفية تزامن نوبات اضطراب ما بعد الصدمة (PTSD) مع نوبات اضطراب الشخصية الحدية (BPD)، أو كيفية تفاعل أعراض اضطراب فرط الحركة وتشتت الانتباه (ADHD) مع القلق، بدقة التوقيت المسجّل على مدى أسابيع وأشهر.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">التنميط الظاهري الرقمي</div>
+        <h3 class="h3" style="margin-bottom:10px;">جمع البيانات التلقائي + النشط</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">يسجّل Surfacing السياق المحيط (نوع المكان، والسياق الاجتماعي، ووقت اليوم) إلى جانب بيانات الأعراض، مما يتيح تحليل الارتباط بين العوامل الظرفية وشدة النوبات دون الوصول إلى مستشعرات الجهاز.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">الدراسات الطولية</div>
+        <h3 class="h3" style="margin-bottom:10px;">أشهر من البيانات المفصّلة لكل مشارك</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">تتراكم لدى المشاركين بيانات منظّمة عن النوبات مع مرور الوقت دون أي تكلفة اشتراك في التطبيق. يحفظ التطبيق البيانات على الجهاز دون مدة محددة. ويمكن جمع ملفات التصدير على أي فترات: أسبوعيًا، أو شهريًا، أو في نهاية الدراسة.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-amber" style="margin-bottom:14px;">أبحاث رسائل الماجستير والدكتوراه</div>
+        <h3 class="h3" style="margin-bottom:10px;">التقييم اللحظي البيئي (EMA) دون تكلفة للباحثين من الطلاب</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">قد تكلّف منصات التقييم اللحظي البيئي (EMA) التجارية آلاف المبالغ للدراسة الواحدة. Surfacing مجاني للمشاركين، وينتج بيانات منظّمة قابلة للتصدير دون حاجة الباحث إلى أي بنية خوادم، وهو ما يجعله مثاليًا لميزانيات أبحاث الرسائل الجامعية.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── IRB / Ethics section ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">اعتبارات لجنة أخلاقيات البحث (IRB)</div>
+      <h2 class="h2">ما تنبغي معرفته قبل التقديم إلى لجنة أخلاقيات البحث (IRB)</h2>
+    </div>
+    <div class="accordion fade-up">
+      <div class="accordion-item open">
+        <div class="accordion-header">هل يجمع Surfacing أي معلومات تكشف الهوية؟ <span class="icon">+</span></div>
+        <div class="accordion-body">لا. ليس في Surfacing نظام حسابات ولا تسجيل دخول ولا خادم. طلب الشبكة الوحيد الذي يرسله هو سؤال متجر التطبيقات عن توفّر إصدار أحدث. ولا يجمع أي بيانات لصالح المطوّر. تُخزَّن كل البيانات محليًا على جهاز المشارك في قاعدة بيانات مشفّرة بمعيار AES-256. ولا تخرج المدخلات من الهاتف إلا عندما يشارك المشارك ملفًا مُصدَّرًا. عند التقديم إلى لجنة أخلاقيات البحث (IRB)، ينبغي وصف الطريقة التي سيرسل بها المشاركون ملفاتهم المُصدَّرة إليك.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">كيف يشارك المشاركون البيانات مع فريق البحث؟ <span class="icon">+</span></div>
+        <div class="accordion-body">يصدّر المشاركون من التطبيق ملف HTML محميًا بكلمة مرور. يحتوي هذا الملف على بياناتهم المسجّلة خلال الفترة الزمنية التي يختارونها، وهو مشفّر بكلمة مرور تُستخدم لمرة واحدة ينشئها التطبيق لذلك الملف. ويشاركون الملف مع فريق البحث مباشرةً، عبر البريد الإلكتروني، أو نقل آمن للملفات، أو أي وسيلة توافق عليها لجنة أخلاقيات البحث (IRB). ويرسل المشارك كلمة المرور بشكل منفصل. يتوقف التقرير عن الفتح بعد 30 يومًا من التصدير، لذا ينبغي جمع البيانات خلال هذه المدة. ولا يتدخل Surfacing وسيطًا في عملية النقل هذه.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">هل يمكننا استخدام حالة مخصصة في بروتوكول دراستنا؟ <span class="icon">+</span></div>
+        <div class="accordion-body">نعم. يتضمن Surfacing أداة لإنشاء الحالات المخصصة تتيح لك تحديد مجموعة الحقول الخاصة بك. يمكنك إنشاء مقاييس تقييم، وعجلات أرقام، وقوائم اختيار للفئات، ومربعات اختيار (نعم / لا)، وحقول نص حر. يمكنك التواصل معنا لمناقشة إعداد حالة مخصصة لبروتوكول دراستك يستطيع المشاركون تفعيلها في التطبيق.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">كيف يمكن التحقق من التزام المشاركين؟ <span class="icon">+</span></div>
+        <div class="accordion-body">تتضمن بيانات JSON المصدَّرة ختمًا زمنيًا بصيغة ISO لكل إدخال. يمكنك التحقق من عدد الإدخالات وتوزيعها عبر الزمن، والتأكد من أن عددها يستوفي الحد الأدنى المطلوب للتسجيل في دراستك. ويمكنك أيضًا الاستعانة بالنطاق الزمني للملف المصدَّر للتأكد من أن المشارك غطّى فترة الدراسة.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">هل توجد طريقة لمنع المشاركين من تعديل الإدخالات السابقة؟ <span class="icon">+</span></div>
+        <div class="accordion-body">يتيح Surfacing تعديل الإدخالات السابقة. لأغراض البحث، نوصي بأن يحرص بروتوكولك على أن يفهم المشاركون أن التعديل يضعف جودة البيانات، ويمكنك النظر في استخدام الأختام الزمنية في الملف المصدَّر لتحديد التعديلات مقارنةً بالأختام الزمنية الأصلية للإدخالات (يحتفظ التطبيق بقيم created_at الأصلية). وإذا كان منع تعديل الإدخالات شرطًا أساسيًا، فيمكنك التواصل معنا لمناقشة إصدار مخصص للبحث.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">هل يمكننا الحصول على دعم في طلبنا إلى لجنة المراجعة المؤسسية (IRB)؟ <span class="icon">+</span></div>
+        <div class="accordion-body">نعم. يمكنك التواصل معنا عبر النموذج أدناه ووصف دراستك. يمكننا تقديم ملخص تقني عن بنية البيانات في Surfacing ونموذج الخصوصية ومواصفات التشفير، بصيغة مناسبة لإدراجه في طلب IRB.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Researcher compliance standards ───────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">توافق قابل للتخصيص</div>
+      <h2 class="h2">نحن نتكيّف مع معايير بحثك، لا العكس</h2>
+      <p class="lead">لكل سياق بحثي متطلباته التنظيمية والأخلاقية. نقدّم طرقًا قابلة للتخصيص للعمل مع الباحثين من أجل مراعاة المعايير المحددة التي تحكم دراستك وتطبيقها. فيما يلي الأطر التي يمكننا مساعدتك على التوافق معها.</p>
+    </div>
+
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-amber" style="margin-bottom:14px;">45 CFR § 46: القاعدة المشتركة (Common Rule)</div>
+        <h3 class="h3" style="margin-bottom:10px;">الحماية الفيدرالية للمشاركين من البشر في الأبحاث</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">تنظّم القاعدة المشتركة (Common Rule) الأبحاث الممولة فيدراليًا التي يشارك فيها بشر. ولأن Surfacing لا يجمع معلومات تعريف شخصية (PII) ولا يخزّن البيانات إلا على أجهزة المشاركين، يمكن لطلبات IRB أن تذكر بدقة أن البيانات لا تمر عبر خادم تابع لطرف ثالث. ويمكننا تقديم وثيقة ملخص تقني مناسبة لإدراجها في طلبك إلى IRB.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-teal" style="margin-bottom:14px;">HIPAA § 164.512(i): استثناء البحث</div>
+        <h3 class="h3" style="margin-bottom:10px;">استخدام المعلومات الصحية المحمية (PHI) دون تفويض فردي</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">يسمح استثناء البحث في HIPAA للجهات الخاضعة له باستخدام المعلومات الصحية المحمية (PHI) أو الإفصاح عنها لأغراض البحث بشروط محددة، منها الحصول على إعفاء من IRB أو توثيق الأعمال التحضيرية للبحث. ولأن عمليات التصدير في Surfacing يتحكم فيها المشارك وتنتقل مباشرة من طرف إلى طرف، فإن الإطار المعتاد للجهة الخاضعة وشريك العمل يصبح أبسط، ويمكننا مساعدتك على توثيق ذلك بشكل صحيح.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-purple" style="margin-bottom:14px;">FDA 21 CFR Part 11: السجلات الإلكترونية</div>
+        <h3 class="h3" style="margin-bottom:10px;">متطلبات سلامة بيانات التجارب السريرية</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">تشترط الدراسات الخاضعة لتنظيم FDA أن تكون السجلات الإلكترونية جديرة بالثقة وموثوقة ولها مسار تدقيق. يسجّل سجل التدقيق في Surfacing، المحفوظ على الجهاز، جميع عمليات إنشاء الإدخالات وتعديلها وتصديرها مع أختام زمنية بصيغة ISO. وللدراسات التي تتطلب مطابقة صارمة لـ Part 11، نقدّم إصدارًا مخصصًا للبحث بميزات معززة للتدقيق ومنع التعديل.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">سياسة مشاركة البيانات لدى NIH</div>
+        <h3 class="h3" style="margin-bottom:10px;">بيانات منظمة لإيداعها في مستودعات البيانات</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">تشترط سياسة إدارة البيانات ومشاركتها الصادرة عن NIH لعام 2023 إتاحة البيانات العلمية الناتجة عن الأبحاث التي تمولها NIH. يصدّر Surfacing بيانات منظمة بصيغة JSON متوافقة مع توثيق قواميس البيانات، ويمكننا مساعدتك على إعداد مجموعات بيانات منزوعة الهوية تطابق متطلبات NIMH Data Archive أو مستودعات مشابهة.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">GDPR: اللائحة العامة لحماية البيانات في الاتحاد الأوروبي</div>
+        <h3 class="h3" style="margin-bottom:10px;">الحماية الدولية للمشاركين في الأبحاث</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">في الدراسات التي تشمل مشاركين من الاتحاد الأوروبي، تنطبق استثناءات البحث في GDPR (المادة 89) على معالجة البيانات الشخصية لأغراض البحث العلمي مع توفير ضمانات مناسبة. بنية Surfacing (بلا خادم، وبلا جمع للبيانات، وجميع البيانات على جهاز المشارك) ملائمة لتصاميم الأبحاث المتوافقة مع GDPR. ويمكننا تقديم المشورة بشأن تقليل البيانات إلى الحد الأدنى وتوثيق حقوق المشاركين.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-amber" style="margin-bottom:14px;">ICH E6(R2): الممارسة السريرية الجيدة</div>
+        <h3 class="h3" style="margin-bottom:10px;">معيار دولي للتجارب السريرية</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">تضع إرشادات ICH GCP معايير لتصميم التجارب السريرية وإجرائها وتسجيلها وإعداد تقاريرها، بما يضمن سلامة البيانات وحماية المشاركين. ولاستخدامات التجارب السريرية، نقدّم عمليات تصدير معززة لمسار التدقيق ووثائق لموقع الباحث، ويمكننا العمل مع الجهة الراعية لدراستك أو منظمة الأبحاث التعاقدية (CRO) للتحقق من صلاحية أداة جمع البيانات في Surfacing للاستخدام في التجربة.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-purple" style="margin-bottom:14px;">ميثاق أخلاقيات APA § 8: البحث والنشر</div>
+        <h3 class="h3" style="margin-bottom:10px;">المعايير الأخلاقية للأبحاث النفسية</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">تشترط معايير APA الأخلاقية للبحث موافقة مستنيرة مناسبة، وحماية للبيانات، وضمانات لسلامة المشاركين ورفاههم. يدعم Surfacing هذه المعايير بعدم جمع أي معلومات تعرّف بالهوية دون مبادرة من المشارك، وبمنح المشاركين تحكمًا كاملًا في بياناتهم، وبعدم إرسال البيانات النفسية إلى أي طرف ثالث دون إجراء صريح من المستخدم.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">معايير المنهجية لدى PCORI</div>
+        <h3 class="h3" style="margin-bottom:10px;">أبحاث النتائج التي تتمحور حول المريض</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">تتطلب أبحاث الفعالية المقارنة الممولة من PCORI إشراك المرضى ومنهجية صارمة. يتماشى أسلوب التقييم اللحظي البيئي (EMA) في Surfacing مع معايير PCORI لرصد النتائج التي يبلّغ عنها المرضى في بيئاتهم الطبيعية. يمكننا المساعدة في تخصيص مجموعات الحقول الخاصة بكل حالة لتتوافق مع مقاييس النتائج المستخدمة في دراستك، وفي تيسير تصميم دراسة يشارك فيها المرضى.</p>
+      </div>
+
+    </div>
+
+    <div class="callout teal" style="margin-top:32px;" class="fade-up">
+      <h4>هل لديك شك في المعايير التي تنطبق على دراستك؟</h4>
+      <p>تختلف المتطلبات التنظيمية بحسب مصدر التمويل، وفئة المشاركين، والمؤسسة، وبلد العمل. يمكنك وصف دراستك عبر نموذج التواصل أدناه، وسنساعدك في تحديد الأطر ذات الصلة وكيف يمكن إعداد Surfacing لتلبيتها. </p>
+    </div>
+    <div style="text-align:center;margin-top:24px;" class="fade-up">
+      <p style="color:var(--text3);font-size:13px;"><em>لا يُعد أي محتوى في هذه الصفحة مشورة قانونية أو مشورة بشأن الامتثال أو IRB. القرارات التنظيمية مسؤولية الباحث ومؤسسته ومستشار قانوني مؤهل. يمكنك التواصل معنا لمناقشة متطلبات البروتوكول الخاص بك.</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Custom research tooling ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">أدوات بحثية مخصصة</div>
+      <h2 class="h2">مصممة وفق بروتوكولك، لا العكس</h2>
+      <p class="lead">يوفّر التطبيق العام التتبع الذاتي للأفراد بشكل جاهز للاستخدام. أما الدراسات الرسمية التي تحتاج إلى تنبيهات وفق البروتوكول، أو تسجيل بأسماء مستعارة، أو مسارات بيانات خاصة بالمؤسسة، فنبني لها أدوات مخصصة على أساس Surfacing. مجانًا لدراسات الطلاب والدراسات الأكاديمية الصغيرة. وبرسوم للأعمال الأكبر أو الممولة من القطاع الصناعي أو الطولية، ويُحدد نطاقها لكل مشروع.</p>
+    </div>
+
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">معرّفات مستعارة للمشاركين</div>
+        <h3 class="h3" style="margin-bottom:10px;">لا أسماء في الملف المُصدَّر</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">يسجّل المشاركون بمعرّف خاص بالدراسة (PARTICIPANT_56465، وليس الاسم أو البريد الإلكتروني). ولا يوجد الربط بين معرّفات الدراسة والهويات الحقيقية إلا في سجل التسجيل لدى الباحث وفق بروتوكولات IRB. كل إدخال يصدّره Surfacing يحمل معرّف الدراسة دون أي معرّف آخر، وبذلك يكون نزع الهوية جزءًا من البنية نفسها لا خطوة تنقية لاحقة.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-amber" style="margin-bottom:14px;">إعدادات بروتوكول مستضافة</div>
+        <h3 class="h3" style="margin-bottom:10px;">تعريف دراستك على استضافتك</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">يمكنك نشر ملف إعدادات الدراسة بصيغة JSON على أي رابط ثابت تتحكم فيه (GitHub Pages أو مساحة الويب في جامعتك أو S3). يلصق المشارك الرابط أو يمسح رمز QR، فيجلب Surfacing الإعدادات ويضبط التطبيق نفسه: جدول التنبيهات، ومجموعة الأسئلة، والمقاييس المعتمدة، ومدة الدراسة، ونص الموافقة. لا وساطة من Surfacing، ولا رسوم إعداد من جانبنا لكل دراسة.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-purple" style="margin-bottom:14px;">تدفق البيانات مباشرة إلى الباحث</div>
+        <h3 class="h3" style="margin-bottom:10px;">بياناتك تصل إليك مباشرة</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">تنتقل الملفات المصدّرة المشفّرة من جهاز المشارك مباشرةً إلى نقطة الاستقبال لدى مؤسستك عبر HTTPS، بموافقة صريحة عند كل رفع. لا تستقبل البنية التحتية لـ Surfacing بيانات المشاركين ولا تخزّنها ولا تعالجها أبدًا. تحدد مؤسستك بنفسها مسؤولياتها بموجب HIPAA، بما في ذلك مدى حاجتها إلى اتفاقية شريك أعمال (Business Associate Agreement).</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">إصدارات مخصصة لاحتياجات البروتوكول</div>
+        <h3 class="h3" style="margin-bottom:10px;">مقاييس معتمدة، وإدخالات غير قابلة للتعديل، وتكامل مع مسارات البيانات</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">إذا كان بروتوكولك يحتاج إلى مقاييس معيارية (PANAS وPHQ-9 وGAD-7 وBrief Pain Inventory)، أو منع تعديل الإدخالات لمطابقة Part 11، أو أخذ عينات EMA بتنبيهات متعددة مجدولة، أو تكامل مباشر مع REDCap ومسارات البيانات المؤسسية المشابهة، فنحن نبني نسخًا من التطبيق مخصصة للبحث. يعتمد السعر على نطاق العمل وحجم الدراسة، وعلى كون عملك أكاديميًا أو ممولًا حكوميًا أو ممولًا من القطاع الصناعي.</p>
+      </div>
+
+    </div>
+
+    <div class="callout teal" style="margin-top:32px;" class="fade-up">
+      <h4>مجانًا لدراسات الطلاب والدراسات الأكاديمية الصغيرة</h4>
+      <p>إذا كنت من طلاب الدراسات العليا أو تعمل على أطروحة دكتوراه، أو كنت من أعضاء هيئة التدريس وتجري دراسة صغيرة غير ممولة أو ممولة بمنحة أطروحة، فنحن نبني إعدادات البروتوكول وأي تخصيصات صغيرة دون تكلفة. ونطلب ذكرنا بالشكر في أي منشور ينتج عن الدراسة، وكذلك، حيثما كان ذلك مناسبًا، اطلاعًا مبكرًا على النتائج التي قد تفيد في تطوير المنتج. أما الدراسات الأكبر، أو الأعمال متعددة المواقع، أو الأبحاث الممولة من القطاع الصناعي، أو التجارب المحورية، فيمكنك التواصل معنا مع بيان نطاق العمل وسنرسل لك الأسعار.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ────────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">التعاون البحثي</div>
+      <h2 class="h2">لنصمم دراستك معًا</h2>
+      <p class="lead">سواء كنت من طلاب الدراسات العليا وتكتب بروتوكولك الأول، أو باحثًا رئيسيًا في هيئة التدريس لديه منحة جارية، فنحن نرغب في مساعدتك على استخدام Surfacing بفعالية.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">هل تفضّل البريد الإلكتروني؟ <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+    </div>
+    <div style="max-width:600px;margin:0 auto;" class="fade-up">
+      <div id="form-success" class="form-success">✓ وصلت رسالتك. سيتواصل معك فريق البحث لدينا.</div>
+      <form class="form" id="contact-form">
+        <div class="form-row">
+          <div class="form-group"><label>الاسم الأول</label><input type="text" name="first_name" placeholder="سارة" required></div>
+          <div class="form-group"><label>اسم العائلة</label><input type="text" name="last_name" placeholder="الأحمد" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>البريد الإلكتروني</label><input type="email" name="email" placeholder="j.smith@university.edu" required></div>
+          <div class="form-group"><label>المؤسسة</label><input type="text" name="institution" placeholder="الجامعة الحكومية"></div>
+        </div>
+        <div class="form-group">
+          <label>الصفة</label>
+          <select name="role">
+            <option value="">اختر…</option>
+            <option>طالب بكالوريوس</option>
+            <option>طالب ماجستير (MS/MA)</option>
+            <option>مرشح للدكتوراه</option>
+            <option>باحث ما بعد الدكتوراه</option>
+            <option>عضو هيئة تدريس / باحث رئيسي</option>
+            <option>باحث في القطاع الخاص</option>
+          </select>
+        </div>
+        <div class="form-group"><label>أخبرنا عن دراستك</label><textarea name="message" placeholder="تصميم الدراسة، الفئة المستهدفة، الحالات محل الاهتمام، الجدول الزمني، وهل حصلت على موافقة لجنة أخلاقيات البحث (IRB) أم ليس بعد…" required></textarea></div>
+        <input type="hidden" name="source" value="research_page">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">ما الجهاز المستخدم؟</label>
+              <select id="device" name="device">
+                <option value="Not said">اختيار واحد (اختياري)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">هاتف Android</option>
+                <option value="Computer or tablet">كمبيوتر أو جهاز لوحي</option>
+                <option value="Opening a report someone sent me">فتح تقرير أرسله شخص ما إليّ</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">إصدار التطبيق (اختياري)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">التواصل مع فريق البحث</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/ar/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a><p>تطبيق خاص لتتبّع أعراض ونوبات الصحة النفسية، مصمم للعمل دون اتصال بالإنترنت في المقام الأول. تبقى جميع البيانات على الجهاز.</p><div class="footer-social" aria-label="Surfacing على وسائل التواصل الاجتماعي"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing على Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing على X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing على Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div></div>
+      <div class="footer-col"><h5>التطبيق</h5><ul><li><a href="/ar/patients.html">للمرضى</a></li><li><a href="/ar/clinicians.html">للأطباء والمعالجين</a></li><li><a href="/ar/research.html">للبحث العلمي</a></li>
+          <li><a href="/ar/feelings.html">قائمة المشاعر</a></li>
+          <li><a href="/ar/mcp.html">لمساعدات الذكاء الاصطناعي</a></li></ul></div>
+      <div class="footer-col"><h5>الامتثال</h5><ul><li><a href="/hipaa.html">نظرة عامة حول HIPAA</a></li><li><a href="/hipaa.html#architecture">البنية التقنية</a></li><li><a href="/hipaa.html#faq">الأسئلة الشائعة</a></li></ul></div>
+      <div class="footer-col"><h5>اتصل بنا</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/ar/#contact">استفسار عام</a></li><li><a href="/ar/clinicians.html#contact">الشركاء في المجال العلاجي</a></li><li><a href="/ar/research.html#contact">التعاون البحثي</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">متوفر الآن على</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">تنزيل من</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">احصل عليه من</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Surfacing. جميع الحقوق محفوظة.</span><span>الخصوصية جزء من التصميم · لا نجمع أي بيانات · أبدًا.</span></div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=10" defer></script>
+</body>
+</html>

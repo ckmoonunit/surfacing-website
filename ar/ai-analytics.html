@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تحليل أنماط الصحة النفسية بالذكاء الاصطناعي - Surfacing</title>
+<meta name="description" content="يمكنك تصدير بياناتك من Surfacing بصيغة JSON وأن تطلب من ChatGPT أو Claude أو Gemini إظهار الأنماط. بياناتك، وسؤالك، وجهازك. لا شيء يُرسل تلقائيًا.">
+<link rel="canonical" href="https://surfacingapp.com/ar/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/ai-analytics.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/ai-analytics.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/ai-analytics.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/ai-analytics.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/ai-analytics.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/ai-analytics.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/ai-analytics.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/ai-analytics.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/ai-analytics.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/ai-analytics.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/ai-analytics.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/ai-analytics.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/ai-analytics.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/ai-analytics.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/ai-analytics.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/ai-analytics.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="bn" href="https://surfacingapp.com/bn/ai-analytics.html">
+<link rel="alternate" hreflang="ar" href="https://surfacingapp.com/ar/ai-analytics.html">
+<link rel="alternate" hreflang="ur" href="https://surfacingapp.com/ur/ai-analytics.html">
+<link rel="alternate" hreflang="fa" href="https://surfacingapp.com/fa/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/ar/ai-analytics.html">
+<meta property="og:title" content="تحليل أنماط الصحة النفسية بالذكاء الاصطناعي | تحليلات Surfacing">
+<meta property="og:description" content="ارفع ملف JSON المُصدَّر إلى ChatGPT أو Claude أو Gemini واحصل على ملاحظات بلغة بسيطة لا تستطيع رسومك البيانية إظهارها. ميزة اختيارية، والتحكم فيها بيد المريض.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="رؤى الصحة النفسية بالذكاء الاصطناعي | Surfacing">
+<meta name="twitter:description" content="اطلب من ChatGPT أو Claude تفسير بيانات صحتك النفسية بلغة بسيطة. أنماط لن تُظهرها رسومك البيانية أبدًا.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=16">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/ar/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/ar/patients.html">للمرضى</a></li>
+      <li><a href="/ar/clinicians.html">للمعالجين</a></li>
+      <li><a href="/ar/research.html">الأبحاث</a></li>
+      <li><a href="/ar/reporting.html">التقارير</a></li>
+      <li><a href="/ar/ai-analytics.html" class="active">تحليلات الذكاء الاصطناعي</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/ar/feelings.html">قائمة المشاعر</a></li>
+      <li><a href="/ar/download.html">التنزيل</a></li>
+      <li><a href="#contact" class="nav-cta">اتصل بنا</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">ادعم المطوّر</span><span class="ns-short">الدعم</span></button>
+    <button class="hamburger" aria-label="القائمة"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/ar/">الرئيسية</a><a href="/ar/patients.html">للمرضى</a><a href="/ar/clinicians.html">للمختصين</a> <a href="/ar/research.html">الأبحاث</a><a href="/ar/reporting.html">التقارير</a><a href="/ar/ai-analytics.html">تحليلات الذكاء الاصطناعي</a><a href="/hipaa.html">HIPAA</a><a href="/ar/feelings.html">قائمة المشاعر</a><a href="/ar/download.html">التنزيل</a><a href="#contact">اتصل بنا</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 تحليلات الذكاء الاصطناعي</span>
+    <h1 class="h1">بياناتك أرقام. <br>والذكاء الاصطناعي يحوّلها إلى قصة.</h1>
+    <p class="lead" style="margin-top:16px;">إذا كانت مشاركة بياناتك الشخصية عن صحتك النفسية مع مساعد ذكاء اصطناعي أمرًا مريحًا لك بهدف فهمها بعمق أكبر، فيمكنك تصدير ملف JSON وطلب شرح نوباتك وتقييماتك ودرجات مهاراتك بلغة بسيطة من أي مساعد: أنماط وروابط وملاحظات لا تُظهرها الرسوم البيانية والأرقام وحدها.</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>نقل البيانات هذا لا يتماشى مع HIPAA.</strong> رفع البيانات الصحية إلى أي خدمة ذكاء اصطناعي تابعة لطرف ثالث يقع خارج إطار HIPAA. هذه الميزة اختيارية تمامًا والتحكم فيها بيد المريض. لا يرسل Surfacing بياناتك إلى أي مكان، وأنت من يقرر استخدامها ومتى.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>صدّر ملف JSON</h4>
+          <p>في تطبيق Surfacing، اضغط على «تصدير» → اختر JSON. سيُنزَّل إلى جهازك ملف نصي عادي يضم جميع مدخلاتك.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>ارفعه إلى أي مساعد ذكاء اصطناعي</h4>
+          <p>افتح ChatGPT أو Claude أو Gemini. أرفق ملف JSON أو الصق محتواه، ثم اطرح سؤالك بلغة بسيطة.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>اقرأ القصة</h4>
+          <p>يحوّل الذكاء الاصطناعي أرقامك إلى أنماط وملخصات بلغة بسيطة وملاحظات لا يستطيع الجدول إظهارها.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">الأدوات المتوافقة</div>
+      <h2 class="h2">يعمل مع أي من مساعدي الذكاء الاصطناعي الرئيسيين</h2>
+      <p class="lead">ارفع ملف JSON كمرفق، أو الصق محتواه مباشرةً. لا حاجة إلى إعداد خاص.</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>أرفق JSON كملف. ممتاز في تحليل البيانات وصياغتها في سرد. استخدم وضع محلل البيانات للحصول على رسوم بيانية.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>الصق JSON مباشرةً أو ارفعه كملف. قوي في التقاط الأنماط الدقيقة وفي كتابة ملخصات واضحة ومتعاطفة.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>ارفع JSON كملف مرفق. جيد في تحليل الأنماط الزمنية عبر مجموعات كبيرة من المدخلات.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>الصق المحتوى أو أرفق الملف. مناسب لإعداد ملخصات منظمة يمكنك نقلها مباشرةً إلى مستند أو إلى ملاحظات الجلسة.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">نماذج من المحادثات</div>
+      <h2 class="h2">ما يمكن أن يراه الذكاء الاصطناعي ولا تُظهره رسومك البيانية</h2>
+      <p class="lead">هذه إجابات نموذجية، لتوضيح نوع الملاحظات التي يمكن أن يقدّمها الذكاء الاصطناعي من بيانات Surfacing بصيغة JSON. يصعب رصد أنماط كهذه في جدول من الأرقام.</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">اضطراب القلق العام (GAD) - بيانات 6 أسابيع</div>
+        <div style="font-size:13px;color:var(--text3);">42 مدخلًا · worry_topic، وintensity، وسجلات المهارات</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">أنت</div>
+          هذه بياناتي من تطبيق Surfacing خلال الأسابيع الـ 6 الماضية. ما الأنماط التي تراها في نوبات القلق لدي؟ وماذا ينبغي أن أخبر معالجي النفسي؟
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">رد الذكاء الاصطناعي</div>
+          <p>بالنظر إلى بياناتك، لا يبدو قلقك عشوائيًا، بل هو <span class="highlight-warn">مرتبط ارتباطًا وثيقًا بأمسيات الأحد والانتقال إلى أسبوع العمل.</span> من بين 42 نوبة سجلتها، حدثت 28 في أيام الأسبوع، و<span class="highlight-warn">9 من أعلى 12 مدخلًا من حيث الشدة (بتقييم 8 أو أكثر) كانت يوم الأحد بين الساعة 4 و8 مساءً.</span> أما صباحات السبت فتُظهر أدنى متوسط للشدة لديك (3.1)، حتى حين كان نومك سيئًا في الليلة السابقة.</p>
+          <br>
+          <p>مواضيع القلق لديك ترسم صورة متسقة: ظهر موضوع <span class="highlight-phrase">«الأداء في العمل»</span> في 67% من مدخلاتك عالية الشدة، وتركّز موضوع <span class="highlight-phrase">«الأمور المالية»</span> تحديدًا في الأسبوع الأخير من كل شهر. واجتماعهما لافت، فأصعب مدخلاتك تميل إلى الجمع بين الموضوعين في المرة نفسها.</p>
+          <br>
+          <p>أما من جهة المهارات، فمن الواضح أن <span class="highlight-insight">التنفس المنتظم هو أقوى أدواتك (متوسط الفعالية 8.1 في 11 مرة استخدام).</span> لكن هناك نمط يتعلق بالتوقيت: يكون أثره أفضل بكثير حين تسجله خلال 10 دقائق من بداية النوبة. ثلاث من أدنى أربع درجات فعالية جاءت من مدخلات ذكرت فيها أن النوبة كانت مستمرة منذ أكثر من 30 دقيقة. <span class="highlight-insight">يبدو أن الانتباه إليها مبكرًا مهم جدًا في حالتك.</span></p>
+          <br>
+          <p>هناك نمط لا يمكن لأي رسم بياني أن ينبّه إليه: <span class="highlight-insight">في 5 من أصل 6 أيام دوّنت فيها تواصلًا ذا معنى مع أصدقاء مقرّبين أو مع العائلة، كان متوسط شدة النوبات في ذلك اليوم 3.6، مقارنةً بـ 7.1 في أيام مشابهة قضيتها وحدك أو مع زملاء العمل.</span> ثلاثة من تدويناتك الأقل شدة في أيام السبت ذكرت كلها وقتًا مع أشخاص وصفتهم بأنهم يبعثون على الهدوء أو يساعدونك على الاتزان. ربما تخبرك بياناتك بهدوء أن علاقات بعينها ليست ممتعة فحسب، بل قد تكون جزءًا مما يساعدك على الشعور بهدوء أكبر.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>هذا نوع من الاستنتاجات لا يظهر في رسم بياني بالأعمدة، فهو يكمن في العلاقة بين المحيط الاجتماعي ووقت اليوم والشدة عبر عشرات المدخلات. وقد تطلّب إظهاره أن يقارن الذكاء الاصطناعي بين هذه الحقول الثلاثة.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">اضطراب الشخصية الحدية (BPD) - تتبع مهارات العلاج الجدلي السلوكي (DBT)</div>
+        <div style="font-size:13px;color:var(--text3);">31 مدخلًا · سجلات المهارات، وأنواع المثيرات، ومستويات الندم</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">أنت</div>
+          أتتبع مهارات DBT باستخدام Surfacing منذ شهرين. ما الذي ينفعني فعلًا وما الذي لا ينفع؟ أشعر بأن لا شيء ينفع، لكن ربما تقول البيانات غير ذلك.
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">رد الذكاء الاصطناعي</div>
+          <p>بيانات مهاراتك ترسم صورة أدق من «لا شيء ينفع»، ويجدر النظر عن قرب إلى السياق، لا إلى المتوسطات وحدها.</p>
+          <br>
+          <p><span class="highlight-insight">حققت مهارة TIPP «بعض الارتياح» بنسبة 100% في مرات استخدامها الـ 3 كلها</span>، وكانت المرات الثلاث نوبات شديدة (بتقييم 8 أو أعلى) سُجّلت في المساء. هي أقل مهاراتك استخدامًا، لكنها قد تكون مناسبة تحديدًا للحظات التي يبلغ فيها اختلال التوازن الانفعالي ذروته.</p>
+          <br>
+          <p>التنفس المنتظم، وهو المهارة الأكثر استخدامًا لديك (11 مرة)، يُظهر <span class="highlight-warn">أكبر تفاوت بين كل المهارات في بياناتك:</span> فعالية بدرجة 9 عند استخدامه صباحًا أو في منتصف النهار، تنخفض إلى متوسط 5 بعد الساعة 7 مساءً. تدوينات آخر المساء التي كان فيها أقل فعالية يجمعها خيط مشترك: <span class="highlight-warn">معظمها سجّل «إشارة توحي بالهجر» بوصفها نوع المحفّز.</span> وهذه حالة تختلف جسديًا وعاطفيًا عن التوتر العام، وقد لا تكون تقنيات التنفس بالفعالية نفسها بعد أن يكون هذا الاضطراب في التوازن قد بدأ بالفعل.</p>
+          <br>
+          <p>التسجيلات التي تصرفت فيها بدافع من شعور ما (7 من 31) تستحق النظر أيضًا. في ستة من هذه السبعة سُجّل ندم شديد بعد 20 إلى 40 دقيقة. أما التسجيل الوحيد المختلف، وكان مساء يوم ثلاثاء، فقد استُخدمت فيه مهارة التقبّل الجذري وقُيّمت فاعليتها بـ 7/10. <span class="highlight-insight">العينة صغيرة، لكنه التسجيل الوحيد من هذا النوع الذي لم يتبعه ندم شديد.</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>أمر يمكن بحثه مع معالجك المختص في DBT: استخدام TIPP في حالات الاختلال الشديد في التوازن الانفعالي آخر المساء، والنظر عن قرب في ما يميّز النوبات المرتبطة بإشارات الهجر عن غيرها من المحفّزات.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">اضطراب ما بعد الصدمة + الألم المزمن: متابعة حالتين متزامنتين</div>
+        <div style="font-size:13px;color:var(--text3);">58 تسجيلًا لحالتين · 9 أسابيع</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">أنت</div>
+          أتابع في Surfacing نوبات اضطراب ما بعد الصدمة ونوبات اشتداد الألم المزمن. هل توجد في بياناتي أي صلة بينهما؟
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">رد الذكاء الاصطناعي</div>
+          <p>نعم، وهي صلة واضحة. <span class="highlight-warn">في 7 من الأسابيع الـ 9 التي سجّلت فيها بيانات، حدثت أشد نوبات اضطراب ما بعد الصدمة لديك في غضون 48 ساعة من نوبة ألم مزمن بتقييم 7 أو أعلى.</span> ويبدو أن التأثير يسير في الاتجاهين: يبدو أن نوبات الألم تسبق اشتداد أعراض ما بعد الصدمة، لكن ثلاثة من أشد تسجيلات الألم لديك جاءت أيضًا في غضون 24 ساعة بعد نوبة شديدة من اضطراب ما بعد الصدمة.</p>
+          <br>
+          <p>وبالتحديد: يبلغ متوسط شدة أسوأ نوبات الألم لديك (من 8 إلى 10) 4.1 في الأيام التي لم يُسجّل فيها أي نشاط لاضطراب ما بعد الصدمة. أما في الأيام الواقعة ضمن 24 ساعة من نوبة لهذا الاضطراب، فيقفز المتوسط إلى <span class="highlight-warn">7.8.</span> هذا ليس تفاوتًا عشوائيًا، بل نمط ثابت في الاتجاهين على امتداد بياناتك كلها.</p>
+          <br>
+          <p>وهناك أيضًا خيط يتعلق بالنوم: <span class="highlight-phrase">كل مرة سجّلت فيها نومًا أقل من 4 ساعات تبعها خلال 36 ساعة تسجيل واحد على الأقل في كلتا الحالتين.</span> يبدو أن قلة النوم هي العامل المشترك السابق الذي يتكرر قبل الأيام التي تشتد فيها أكثر من حالة.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>هذا تحديدًا نوع الأنماط المشتركة بين الحالات الذي لا يظهر عند متابعة الأعراض في أدوات منفصلة. يمكنك التفكير في مشاركته مع معالجك النفسي وطبيب الألم معًا، فقد يغيّر طريقة تنسيقهما لرعايتك.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>هذه الردود للتوضيح فقط.</strong> استُخدمت بيانات تجريبية لإنشاء هذه الأمثلة. ردود الذكاء الاصطناعي التي ستحصل عليها ستعكس بياناتك الفعلية المسجّلة. مخرجات الذكاء الاصطناعي ليست تقييمات سريرية، ولا ينبغي استخدامها لاتخاذ قرارات طبية أو علاجية. من المهم دائمًا مناقشة الأنماط مع مختص مرخّص.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">أفكار للأسئلة</div>
+      <h2 class="h2">ماذا تسأل فعليًا</h2>
+      <p class="lead">بعد رفع ملف JSON، يمكنك نسخ هذه الأسئلة مباشرة إلى أي مساعد ذكاء اصطناعي.</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">التحضير للجلسة</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«اكتب ملخصًا بلغة بسيطة من 3 فقرات لبيانات صحتي النفسية خلال الأسابيع الـ 4 الماضية: ما الأنماط التي بدأت تظهر، وما المهارات التي تنفع، وما الذي يبدو أنه يقف وراء أسوأ نوباتي.»</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">اكتشاف الأنماط</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«هل في أسوأ نوباتي أنماط قد لا ألاحظها؟ انظر إلى الوقت من اليوم، واليوم من الأسبوع، ونوع المحفّز، وما كنت أفعله قبلها.»</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">تحليل المهارات</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«بحسب بياناتي، ما مهارات التأقلم الأنفع لي؟ متى تنفع ومتى لا تنفع؟ وما الذي ينبغي أن أستخدمه أكثر؟»</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">التقدم مع الوقت</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«قارن بيانات أول 3 أسابيع لي ببيانات آخر 3 أسابيع. هل حالتي تتحسن أم تسوء أم تبقى كما هي؟ ما الذي يتغير؟»</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">رصد المحفّزات</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«ما أبرز 5 محفّزات لدي من حيث التكرار وشدة النوبات؟ هل يمكن تجنّب أي منها أو تعديله؟»</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">النجاحات ونقاط القوة</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">«بالنظر إلى بياناتي، ما الذي يسير على ما يرام؟ ما القاسم المشترك بين أيامي الجيدة؟ وما الذي ينبغي أن أكثر منه؟»</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">إفصاحات مهمة</div>
+      <h2 class="h2">ما ينبغي أن تعرفه قبل استخدام هذه الميزة</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>لا يتماشى مع HIPAA.</strong> رفع بيانات الصحة النفسية إلى ChatGPT أو Claude أو Gemini أو أي خدمة ذكاء اصطناعي أخرى تابعة لطرف ثالث ليس نقلًا للبيانات يتماشى مع HIPAA. تعمل هذه الخدمات وفق سياسات الخصوصية وشروط الخدمة الخاصة بها، وليس بموجب اتفاقية شريك أعمال (Business Associate Agreement). لا تستخدم هذه الميزة إذا كانت بياناتك تتضمن معلومات عن أشخاص آخرين، أو إذا كنت جهة خاضعة لأحكام HIPAA (covered entity) وتشارك بيانات مرضى.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>ليس تقييمًا سريريًا.</strong> تحليل الذكاء الاصطناعي لبياناتك في Surfacing ليس تشخيصًا ولا تقييمًا للمخاطر ولا توصية سريرية. تستطيع نماذج الذكاء الاصطناعي رصد أنماط في البيانات، لكنها لا تستطيع تقييم السياق السريري، أو الميل إلى الانتحار، أو التدهور الشديد في الحالة النفسية، أو الصورة الكاملة لصحتك النفسية. شارك ملخصات الذكاء الاصطناعي مع طبيبك أو معالجك، ولا تتصرف بناءً عليها بمفردك.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>لا علاقة لـ Surfacing ببياناتك لدى الذكاء الاصطناعي.</strong> ملف JSON المُصدَّر هو ملف على جهازك. لا يشارك Surfacing في أي بيانات ترفعها إلى ذكاء اصطناعي تابع لطرف ثالث، ولا يراها، ولا يمكنه الوصول إليها. ما تشاركه مع خدمة ذكاء اصطناعي يخضع بالكامل لشروط تلك الخدمة، فاقرأها قبل رفع أي معلومات صحية.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>القرار لك بالكامل.</strong> هذه الميزة اختيارية. يجد كثير من المستخدمين فائدة كبيرة في ملخصات الذكاء الاصطناعي لفهم أنفسهم والتحضير للجلسات. ويفضّل كثيرون غيرهم إبقاء بياناتهم خاصة تمامًا. كلا الخيارين مقبول. ويبقى التقرير السريري بصيغة HTML هو الطريق الذي يحفظ الخصوصية ويتماشى مع HIPAA لمشاركة بياناتك مع طبيبك أو معالجك. اطّلع على <a href="/ar/reporting.html">طريقة عمل التقارير</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">تواصل معنا</div>
+      <h2 class="h2" style="margin-bottom:16px;">هل لديك أسئلة عن Surfacing؟</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing متاح الآن على App Store و Google Play. هل لديك سؤال؟ راسلنا.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">هل تفضّل البريد الإلكتروني؟ <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ شكرًا لك! سنتواصل معك.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">الاسم الأول</label>
+              <input type="text" id="fname" name="first_name" placeholder="سارة" required>
+            </div>
+            <div class="form-group">
+              <label for="email">البريد الإلكتروني</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">هل لديك أسئلة عن ميزة التصدير للذكاء الاصطناعي؟</label>
+            <textarea id="message" name="message" placeholder="اختياري…" style="min-height:80px;"></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">ما الجهاز المستخدم؟</label>
+              <select id="device" name="device">
+                <option value="Not said">اختيار واحد (اختياري)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">هاتف Android</option>
+                <option value="Computer or tablet">كمبيوتر أو جهاز لوحي</option>
+                <option value="Opening a report someone sent me">فتح تقرير أرسله شخص ما إليّ</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">إصدار التطبيق (اختياري)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">إرسال الرسالة</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/ar/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>تطبيق خاص لتتبّع أعراض ونوبات الصحة النفسية، مصمم للعمل دون اتصال بالإنترنت في المقام الأول. تبقى جميع البيانات على الجهاز.</p><div class="footer-social" aria-label="Surfacing على وسائل التواصل الاجتماعي"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing على Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing على X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing على Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>التطبيق</h5><ul><li><a href="/ar/patients.html">للمرضى</a></li><li><a href="/ar/clinicians.html">للأطباء والمعالجين</a></li><li><a href="/ar/research.html">للبحث العلمي</a></li>
+          <li><a href="/ar/feelings.html">قائمة المشاعر</a></li>
+          <li><a href="/ar/mcp.html">لمساعدات الذكاء الاصطناعي</a></li></ul></div>
+      <div class="footer-col"><h5>التحليلات</h5><ul><li><a href="/ar/reporting.html">التقارير السريرية</a></li><li><a href="/ar/ai-analytics.html">تحليلات الذكاء الاصطناعي</a></li><li><a href="/hipaa.html">نظرة عامة حول HIPAA</a></li></ul></div>
+      <div class="footer-col"><h5>اتصل بنا</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/ar/#contact">استفسار عام</a></li><li><a href="/ar/clinicians.html#contact">الشركاء في المجال العلاجي</a></li><li><a href="/ar/research.html#contact">التعاون البحثي</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">متوفر الآن على</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">تنزيل من</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">احصل عليه من</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. جميع الحقوق محفوظة.</span> <span>Surfacing ليس جهازًا طبيًا · ولا يغني عن الرعاية المتخصصة</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=10" defer></script>
+</body>
+</html>
