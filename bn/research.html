@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>মানসিক স্বাস্থ্য গবেষণার EMA টুল - Surfacing</title>
+<meta name="description" content="কাঠামোবদ্ধ EMA মানসিক স্বাস্থ্য গবেষণায় Surfacing ব্যবহার করুন। IRB-এর জন্য সুবিধাজনক, ব্যক্তি শনাক্ত করার মতো তথ্য (PII) সংগ্রহ করা হয় না, JSON এক্সপোর্ট। পরিকাঠামোর কোনো খরচ নেই, সবকিছু ডিভাইসেই থাকে।">
+<link rel="canonical" href="https://surfacingapp.com/bn/research.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/research.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/research.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/research.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/research.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/research.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/research.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/research.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/research.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/research.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/research.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/research.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/research.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/research.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/research.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/research.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/research.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/research.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/research.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/research.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/research.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/research.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/research.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/research.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/research.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/research.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/research.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/research.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/research.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/research.html">
+<link rel="alternate" hreflang="bn" href="https://surfacingapp.com/bn/research.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/research.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/bn/research.html">
+<meta property="og:title" content="মানসিক স্বাস্থ্য গবেষণার EMA টুল - Surfacing">
+<meta property="og:description" content="IRB-এর জন্য সুবিধাজনক ইকোলজিক্যাল মোমেন্টারি অ্যাসেসমেন্ট (দৈনন্দিন জীবনে তাৎক্ষণিক মূল্যায়ন)। PII সংগ্রহ করা হয় না। JSON এক্সপোর্ট। নিজের মতো করে রোগ বা সমস্যার ধরন তৈরির সুবিধা। পরিকাঠামোর কোনো খরচ নেই।">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EMA মানসিক স্বাস্থ্য গবেষণা | Surfacing">
+<meta name="twitter:description" content="কাঠামোবদ্ধ ইকোলজিক্যাল মোমেন্টারি অ্যাসেসমেন্ট। কোনো সার্ভার নেই। IRB-এর জন্য সুবিধাজনক। যেকোনো বিশ্লেষণ পাইপলাইনের জন্য JSON এক্সপোর্ট।">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=16">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "EMA Mental Health Research Tool - Ecological Momentary Assessment App",
+  "description": "Use Surfacing for structured EMA mental health research. IRB-friendly, no PII collected, JSON export, custom condition builder.",
+  "url": "https://surfacingapp.com/research.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/bn/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/bn/patients.html">রোগীদের জন্য</a></li>
+      <li><a href="/bn/clinicians.html">চিকিৎসক ও থেরাপিস্ট</a></li>
+      <li><a href="/bn/research.html" class="active">গবেষণা</a></li>
+      <li><a href="/bn/reporting.html">রিপোর্ট</a></li>
+      <li><a href="/bn/ai-analytics.html">AI বিশ্লেষণ</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/bn/feelings.html">অনুভূতির তালিকা</a></li>
+      <li><a href="/bn/download.html">ডাউনলোড</a></li>
+      <li><a href="#contact" class="nav-cta">যোগাযোগ করুন</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">ডেভেলপারকে সহায়তা করুন</span><span class="ns-short">সহায়তা</span></button>
+    <button class="hamburger" aria-label="মেনু"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/bn/">হোম</a><a href="/bn/patients.html">রোগী</a><a href="/bn/clinicians.html">চিকিৎসক</a> <a href="/bn/research.html">গবেষণা</a><a href="/bn/reporting.html">রিপোর্ট</a><a href="/bn/ai-analytics.html">AI বিশ্লেষণ</a><a href="/hipaa.html">HIPAA</a><a href="/bn/feelings.html">অনুভূতির তালিকা</a><a href="/bn/download.html">ডাউনলোড</a><a href="#contact">যোগাযোগ করুন</a>
+</div>
+
+<!-- ── Hero ──────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-amber" style="margin-bottom:20px;">🔬 গবেষক &amp; শিক্ষার্থীদের জন্য</span>
+    <h1 class="h1">EMA মানের তথ্য। <br>অবকাঠামোর কোনো খরচ নেই।</h1>
+    <p class="lead" style="margin-top:16px;">Surfacing এমন একটি মোবাইল অ্যাপে ইকোলজিক্যাল মোমেন্টারি অ্যাসেসমেন্ট (EMA) নিয়ে আসে, যা অংশগ্রহণকারীরা সত্যিই ব্যবহার করেন। আলাদা করে অ্যাপ বানাতে হয় না। সার্ভারের খরচ নেই। PII প্রকাশ হয় না। শুধু গোছানো, এক্সপোর্টযোগ্য, কন্ডিশন-ভিত্তিক আচরণগত তথ্য।</p>
+  </div>
+</div>
+
+<!-- ── Research value props ───────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">গবেষণায় কেন Surfacing</div>
+      <h2 class="h2">যে EMA টুলের অপেক্ষায় ছিলেন গবেষকেরা</h2>
+    </div>
+    <div class="grid-2" style="gap:32px;">
+      <div class="fade-up fade-up-delay-1">
+        <div class="card" style="height:100%;">
+          <div class="card-icon">📱</div>
+          <h3 class="h3" style="margin-bottom:12px;">দৈনন্দিন পরিবেশে তাৎক্ষণিক তথ্য সংগ্রহ</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">আচরণগত তথ্য সংগ্রহে EMA-কে সবচেয়ে নির্ভরযোগ্য মানদণ্ড ধরা হয় ঠিক এই কারণে যে এটি পরে মনে করে বলার পক্ষপাত কমায়। অংশগ্রহণকারীরা ঘটনা ঘটার সাথে সাথেই তা লিখে রাখেন: নিজের স্বাভাবিক পরিবেশে, ঘটনার মুহূর্তেই।</p>
+          <div style="margin-top:20px;" class="callout">
+            <h4>পরে মনে করে লেখা দৈনিক ডায়েরির তুলনায়</h4>
+            <p>EMA গবেষণাগুলোতে ধারাবাহিকভাবে দেখা যায়, তীব্র আবেগের অবস্থায় তাৎক্ষণিকভাবে জানানো তথ্য আর পরে মনে করে জানানো তথ্যের মধ্যে 40 থেকে 60% অমিল থাকে। Surfacing তৈরি করা হয়েছে এই ব্যবধান কমানোর জন্য।</p>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-2">
+        <div class="card" style="height:100%;">
+          <div class="card-icon" style="background:rgba(245,158,11,0.15);">🔒</div>
+          <h3 class="h3" style="margin-bottom:12px;">IRB-এর পছন্দের গোপনীয়তা কাঠামো</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">কোনো সার্ভার অংশগ্রহণকারীর তথ্য পায় না। কোনো অ্যাকাউন্টে PII জমা থাকে না। অ্যাপটি এমন কিছুই সংগ্রহ করে না যা Surfacing দেখতে পারে। তথ্য থাকে অংশগ্রহণকারীর ডিভাইসে, এবং শুধু তিনি যখন চান ও যাঁকে চান, তাঁর কাছেই এক্সপোর্ট হয়।</p>
+          <div style="margin-top:20px;" class="callout amber">
+            <h4>IRB-এর জন্য তথ্য নিরাপত্তা বিবৃতি</h4>
+            <p>অংশগ্রহণকারীর তথ্য তাঁর ব্যক্তিগত ডিভাইসে সংরক্ষিত অবস্থায় এনক্রিপ্ট করা থাকে (AES-256)। কোনো সার্ভারে কোনো তথ্য পাঠানো হয় না। গবেষক দল কোনো তৃতীয় পক্ষের মধ্যস্থতা ছাড়াই সরাসরি অংশগ্রহণকারীদের কাছ থেকে এক্সপোর্ট করা ফাইল পায়।</p>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-3">
+        <div class="card" style="height:100%;">
+          <div class="card-icon" style="background:rgba(139,92,246,0.15);">⚙️</div>
+          <h3 class="h3" style="margin-bottom:12px;">নিজের মতো কন্ডিশন &amp; ফিল্ড তৈরির ব্যবস্থা</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">আপনার গবেষণায় ঠিক যে ফিল্ডগুলো দরকার, সেগুলোই নির্ধারণ করুন। রেটিং স্কেল, শ্রেণি বাছাই, নম্বর হুইল, নিজের ভাষায় লেখা: যেকোনোভাবে মিলিয়ে নিন। আগে থেকে ঠিক করা ক্লিনিক্যাল সেট নয়, আপনার প্রোটোকলের সাথে মানানসই কন্ডিশন তৈরি করুন।</p>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;margin-top:12px;">নিজের তৈরি কন্ডিশনগুলো প্রচলিত ক্লিনিক্যাল কন্ডিশনের পাশেই দেখা যায়। অংশগ্রহণকারীরা একসাথে একাধিক কন্ডিশন ট্র্যাক করতে পারেন, যা একাধিক রোগ একসাথে থাকা (কোমর্বিডিটি) নিয়ে গবেষণায় কাজে লাগে।</p>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-4">
+        <div class="card" style="height:100%;">
+          <div class="card-icon" style="background:rgba(34,197,94,0.12);">📊</div>
+          <h3 class="h3" style="margin-bottom:12px;">গোছানো JSON এক্সপোর্ট</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">প্রতিটি এক্সপোর্টে গোছানো JSON থাকে: HTML টেবিল পার্স করা বা PDF থেকে তথ্য তুলে আনার ঝামেলা নেই। প্রতিটি এন্ট্রিতে থাকে সময়, কন্ডিশনের ধরন, সব ফিল্ডের মান, স্কিলের তথ্য এবং পারিপার্শ্বিক পরিস্থিতি। R, Python, SPSS বা যেকোনো বিশ্লেষণ পাইপলাইনের জন্য প্রস্তুত।</p>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;margin-top:12px;">এনক্রিপ্ট করা HTML এক্সপোর্ট ফাইলের ভেতরের ডেটা হলো ফাইলে যুক্ত সাধারণ JSON। অংশগ্রহণকারীর পাসওয়ার্ড আপনার কাছে থাকলে একটিমাত্র ডিক্রিপশন কলেই তা বের করা যায়।</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Data schema ────────────────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">ডেটার গঠন</div>
+      <h2 class="h2">এক্সপোর্টে যা যা পাবেন</h2>
+      <p class="lead">প্রত্যেক অংশগ্রহণকারীর এক্সপোর্ট একটি স্বয়ংসম্পূর্ণ, এনক্রিপ্ট করা HTML ফাইল। ভেতরের ডেটা সুবিন্যস্ত JSON: পুনরুৎপাদনযোগ্য, ভার্সনযুক্ত এবং বিশ্লেষণের জন্য প্রস্তুত।</p>
+    </div>
+    <div class="fade-up">
+      <div class="code-block">
+<span class="c-comment">// এন্ট্রি অবজেক্ট: লগ করা প্রতিটি এপিসোডের জন্য একটি</span> { <span class="c-teal">"id"</span>: <span class="c-amber">1</span>, <span class="c-teal">"created_at"</span>: <span class="c-green">"2026-04-14T14:32:07.000Z"</span>, <span class="c-teal">"condition_type"</span>: <span class="c-green">"ptsd"</span>, <span class="c-teal">"intensity_rating"</span>: <span class="c-amber">8</span>, <span class="c-teal">"urge_intensity"</span>: <span class="c-amber">6</span>, <span class="c-teal">"environment"</span>: <span class="c-green">"গাড়ি"</span>, <span class="c-teal">"description"</span>: <span class="c-green">"রেডিওর খবর শুনে ট্রিগার হয়েছিল। পরিস্থিতি থেকে সরে এসেছি।"</span>, <span class="c-teal">"feelings"</span>: <span class="c-green">"ভয়, লজ্জা, রাগ"</span>, <span class="c-teal">"skill_attempted"</span>: <span class="c-amber">true</span>, <span class="c-teal">"skill_name"</span>: <span class="c-green">"গ্রাউন্ডিং 5-4-3-2-1"</span>, <span class="c-teal">"skill_success"</span>: <span class="c-amber">6</span>, <span class="c-teal">"condition_data"</span>: { <span class="c-teal">"known_trigger"</span>: <span class="c-amber">true</span>, <span class="c-teal">"flashback_type"</span>: <span class="c-green">"অনাহূত স্মৃতি"</span> } }
+      </div>
+    </div>
+    <div class="grid-3" style="margin-top:32px;">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="label" style="margin-bottom:10px;">সাধারণ ফিল্ড</div>
+        <ul class="checklist" style="font-size:14px;">
+          <li>ISO টাইমস্ট্যাম্প</li>
+          <li>সমস্যার ধরন</li>
+          <li>তীব্রতার রেটিং (1 থেকে 10)</li>
+          <li>তাড়নার তীব্রতা (1 থেকে 10)</li>
+          <li>জায়গা / পরিবেশ</li>
+          <li>নিজের ভাষায় বর্ণনা</li>
+          <li>অনুভূতি (একাধিক বাছাই)</li>
+          <li>শারীরিক লক্ষণ</li>
+          <li>দক্ষতার নাম &amp; সাফল্যের রেটিং</li>
+        </ul>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="label" style="margin-bottom:10px;">সমস্যা অনুযায়ী আলাদা ঘর</div>
+        <ul class="checklist" style="font-size:14px;">
+          <li><span class="mono" style="font-size:12px;">condition_data</span>-এর সব ফিল্ড</li>
+          <li>রেটিং ফিল্ড (1 থেকে 10)</li>
+          <li>সংখ্যার ফিল্ড (যেমন ঘণ্টা)</li>
+          <li>হ্যাঁ/না ফিল্ড</li>
+          <li>শ্রেণি থেকে একটি বাছাই</li>
+          <li>একাধিক বাছাইয়ের তালিকা</li>
+          <li>মুক্ত লেখার ফিল্ড</li>
+          <li>গবেষকের নির্ধারিত কাস্টম ফিল্ড</li>
+        </ul>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="label" style="margin-bottom:10px;">এক্সপোর্টের মেটাডেটা</div>
+        <ul class="checklist" style="font-size:14px;">
+          <li>এক্সপোর্টের তারিখ ও সময়</li>
+          <li>বাছাই করা সমস্যার তালিকা</li>
+          <li>কাস্টম সমস্যার সংজ্ঞা</li>
+          <li>কাস্টম চার্টের সেটিংস</li>
+          <li>সব এন্ট্রির সম্পূর্ণ তালিকা</li>
+          <li>AES-256 এনক্রিপ্ট করা আবরণ</li>
+          <li>পাসওয়ার্ড দিয়ে সুরক্ষিত ডেটা</li>
+          <li>স্বয়ংসম্পূর্ণ HTML ফাইল</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Use cases ──────────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">গবেষণায় ব্যবহার</div>
+      <h2 class="h2">Surfacing দিয়ে যা নিয়ে গবেষণা করতে পারেন</h2>
+    </div>
+    <div class="grid-2" style="gap:24px;">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">চিকিৎসার ফলাফল নিয়ে গবেষণা</div>
+        <h3 class="h3" style="margin-bottom:10px;">ইন্টারভেনশনের আগে ও পরে ট্র্যাকিং</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ইন্টারভেনশনের বিভিন্ন পর্যায়ে প্রতিদিনের পরিমাপের মাধ্যম হিসেবে Surfacing ব্যবহার করুন। এপিসোড কত ঘন ঘন হয়, কতটা তীব্র হয় এবং দক্ষতা কতটা কাজে আসে, এই ডেটা PHQ-9 বা GAD-7 এর মতো নির্দিষ্ট মুহূর্তের মূল্যায়নের বাইরেও ফলাফলের ধারাবাহিক পরিমাপ দেয়।</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-purple" style="margin-bottom:14px;">DBT-এর কার্যকারিতা নিয়ে গবেষণা</div>
+        <h3 class="h3" style="margin-bottom:10px;">স্বাভাবিক পরিবেশে দক্ষতার উপযোগিতা</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Surfacing-এর দক্ষতা লগে ধরা থাকে অংশগ্রহণকারীরা আসলে কোন DBT, CBT ও ACT দক্ষতা কাজে লাগান, কোন পরিস্থিতিতে, এবং নিজেদের বিচারে কতটা সফলভাবে। দুই সেশনের মাঝের সময়ে দক্ষতা দৈনন্দিন জীবনে কীভাবে ছড়িয়ে পড়ে, সেই গবেষণায় এটি সরাসরি সহায়তা করে।</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-amber" style="margin-bottom:14px;">একসাথে থাকা একাধিক সমস্যা (কোমরবিডিটি) নিয়ে গবেষণা</div>
+        <h3 class="h3" style="margin-bottom:10px;">সময়ের সাথে একাধিক সমস্যার ধরণ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">অংশগ্রহণকারীরা একই সাথে একাধিক সমস্যা ট্র্যাক করতে পারেন। PTSD ও BPD-এর এপিসোড কীভাবে একসাথে ঘটে, বা ADHD-এর লক্ষণ ও উদ্বেগ কীভাবে একে অপরকে প্রভাবিত করে, তা সপ্তাহ ও মাস জুড়ে সময়ের নির্ভুল হিসাবসহ পর্যবেক্ষণ করুন।</p>
+      </div>
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">ডিজিটাল ফেনোটাইপিং</div>
+        <h3 class="h3" style="margin-bottom:10px;">প্যাসিভ + অ্যাকটিভ ডেটা সংগ্রহ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Surfacing লক্ষণের ডেটার পাশাপাশি পারিপার্শ্বিক প্রেক্ষাপটও (জায়গার ধরন, সামাজিক পরিস্থিতি, দিনের সময়) ধরে রাখে। ফলে ডিভাইসের সেন্সরে প্রবেশাধিকার ছাড়াই পরিস্থিতিগত বিষয় ও এপিসোডের তীব্রতার মধ্যে পারস্পরিক সম্পর্ক বিশ্লেষণ করা যায়।</p>
+      </div>
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">দীর্ঘমেয়াদি গবেষণা</div>
+        <h3 class="h3" style="margin-bottom:10px;">প্রত্যেক অংশগ্রহণকারীর কয়েক মাসের বিস্তারিত ডেটা</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">অ্যাপের কোনো সাবস্ক্রিপশন খরচ ছাড়াই অংশগ্রহণকারীদের এপিসোডের সুবিন্যস্ত ডেটা সময়ের সাথে জমা হয়। অ্যাপ অনির্দিষ্টকাল ডিভাইসেই ডেটা রাখে। যেকোনো বিরতিতে এক্সপোর্ট সংগ্রহ করা যায়: সাপ্তাহিক, মাসিক বা গবেষণার শেষে।</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-amber" style="margin-bottom:14px;">থিসিস &amp; ডিসার্টেশন গবেষণা</div>
+        <h3 class="h3" style="margin-bottom:10px;">শিক্ষার্থী গবেষকদের জন্য বিনা খরচে EMA</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">বাণিজ্যিক EMA প্ল্যাটফর্মে প্রতি গবেষণায় হাজার হাজার টাকা বা ডলার খরচ হতে পারে। Surfacing অংশগ্রহণকারীদের জন্য ফ্রি, এবং গবেষকের দিকে কোনো সার্ভার ব্যবস্থা ছাড়াই এক্সপোর্টযোগ্য সুবিন্যস্ত ডেটা তৈরি করে। থিসিস পর্যায়ের গবেষণা বাজেটের জন্য এটি খুবই উপযোগী।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── IRB / Ethics section ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">IRB &amp; নৈতিকতা সংক্রান্ত বিবেচনা</div>
+      <h2 class="h2">IRB-তে জমা দেওয়ার আগে যা জানা দরকার</h2>
+    </div>
+    <div class="accordion fade-up">
+      <div class="accordion-item open">
+        <div class="accordion-header">Surfacing কি পরিচয় শনাক্ত করা যায় এমন কোনো তথ্য সংগ্রহ করে? <span class="icon">+</span></div>
+        <div class="accordion-body">না। Surfacing-এ কোনো অ্যাকাউন্ট ব্যবস্থা নেই, লগইন নেই, সার্ভারও নেই। এটি নেটওয়ার্কে একটিমাত্র অনুরোধ পাঠায়: অ্যাপ স্টোরের কাছে জানতে চায় নতুন কোনো ভার্সন এসেছে কি না। এটি ডেভেলপারের জন্য কোনো তথ্যই সংগ্রহ করে না। সব তথ্য অংশগ্রহণকারীর নিজের ডিভাইসে AES-256 এনক্রিপ্ট করা ডেটাবেসে জমা থাকে। অংশগ্রহণকারী কোনো এক্সপোর্ট শেয়ার করলে তবেই এন্ট্রিগুলো ফোনের বাইরে যায়। IRB-তে আবেদন জমা দেওয়ার সময় উল্লেখ করুন, অংশগ্রহণকারীরা কীভাবে আপনাকে তাঁদের এক্সপোর্ট পাঠাবেন।</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">অংশগ্রহণকারীরা গবেষক দলের সাথে কীভাবে ডেটা শেয়ার করেন? <span class="icon">+</span></div>
+        <div class="accordion-body">অংশগ্রহণকারীরা অ্যাপ থেকে পাসওয়ার্ড দিয়ে সুরক্ষিত একটি HTML ফাইল এক্সপোর্ট করেন। এই ফাইলে তাঁদের বেছে নেওয়া তারিখের সীমার মধ্যে লগ করা ডেটা থাকে, যা সেই ফাইলের জন্য অ্যাপের তৈরি করা একবার ব্যবহারের পাসওয়ার্ড দিয়ে এনক্রিপ্ট করা। তাঁরা ফাইলটি সরাসরি গবেষক দলের সাথে শেয়ার করেন: ইমেল, নিরাপদ ফাইল ট্রান্সফার বা আপনার IRB অনুমোদিত যেকোনো মাধ্যমে। অংশগ্রহণকারী পাসওয়ার্ডটি আলাদাভাবে পাঠান। এক্সপোর্টের 30 দিন পর রিপোর্ট আর খোলে না, তাই এই সময়ের মধ্যেই ডেটা সংগ্রহ করুন। এই আদান-প্রদানে মাঝখানে Surfacing-এর কোনো ভূমিকা থাকে না।</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">আমাদের প্রোটোকলের জন্য কি কাস্টম সমস্যা ব্যবহার করা যাবে? <span class="icon">+</span></div>
+        <div class="accordion-body">হ্যাঁ। Surfacing-এ একটি কাস্টম কন্ডিশন বিল্ডার আছে, যা দিয়ে আপনি নিজের মতো ফিল্ডের সেট নির্ধারণ করতে পারেন। আপনি রেটিং স্কেল, সংখ্যা বাছাইয়ের হুইল, শ্রেণি বাছাইয়ের অপশন, হ্যাঁ/না চেকবক্স এবং মুক্ত লেখার ফিল্ড তৈরি করতে পারেন। আপনার প্রোটোকলের উপযোগী এমন একটি কন্ডিশন কনফিগারেশন তৈরি নিয়ে আলোচনা করতে আমাদের সাথে যোগাযোগ করুন, যা অংশগ্রহণকারীরা অ্যাপে চালু করতে পারবেন।</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">অংশগ্রহণকারীরা নিয়ম মেনে তথ্য লিখছেন কি না, তা আমরা কীভাবে যাচাই করব? <span class="icon">+</span></div>
+        <div class="accordion-body">এক্সপোর্ট করা JSON ডেটায় প্রতিটি এন্ট্রির জন্য একটি ISO টাইমস্ট্যাম্প থাকে। আপনি এন্ট্রির সংখ্যা ও সময়ের সঙ্গে এন্ট্রিগুলো কীভাবে ছড়িয়ে আছে তা যাচাই করতে পারেন, এবং এন্ট্রির সংখ্যা আপনার ন্যূনতম লগিং শর্ত পূরণ করছে কি না তা দেখতে পারেন। অংশগ্রহণকারী গবেষণার পুরো সময়কাল জুড়ে তথ্য দিয়েছেন কি না, তা নিশ্চিত করতে আপনি এক্সপোর্টের তারিখের পরিসরও ব্যবহার করতে পারেন।</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">অংশগ্রহণকারীরা যাতে আগের এন্ট্রি সম্পাদনা করতে না পারেন, তার কোনো উপায় আছে কি? <span class="icon">+</span></div>
+        <div class="accordion-body">Surfacing-এ আগের এন্ট্রি সম্পাদনা করা যায়। গবেষণার ক্ষেত্রে আমাদের পরামর্শ হলো, আপনার প্রোটোকলে এমন ব্যবস্থা রাখুন যাতে অংশগ্রহণকারীরা বোঝেন যে সম্পাদনা করলে তথ্যের মান কমে যায়। মূল এন্ট্রির টাইমস্ট্যাম্পের তুলনায় কোথায় সম্পাদনা হয়েছে তা শনাক্ত করতে আপনি এক্সপোর্টের টাইমস্ট্যাম্প ব্যবহার করার কথা ভাবতে পারেন (অ্যাপটি মূল created_at মান রেখে দেয়)। এন্ট্রি অপরিবর্তনীয় থাকা যদি আবশ্যিক শর্ত হয়, তাহলে গবেষণার জন্য আলাদা বিল্ড নিয়ে আলোচনা করতে আমাদের সঙ্গে যোগাযোগ করুন।</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">আমাদের IRB আবেদনের জন্য কি সহায়তা পাওয়া যাবে? <span class="icon">+</span></div>
+        <div class="accordion-body">হ্যাঁ। নিচের ফর্মটি ব্যবহার করে আমাদের সঙ্গে যোগাযোগ করুন এবং আপনার গবেষণার বিবরণ দিন। আমরা Surfacing-এর ডেটা আর্কিটেকচার, গোপনীয়তার মডেল এবং এনক্রিপশনের বিবরণ নিয়ে একটি কারিগরি সারসংক্ষেপ দিতে পারি, যা IRB আবেদনে যুক্ত করার উপযোগী।</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Researcher compliance standards ───────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">প্রয়োজন অনুযায়ী নিয়ম মানার ব্যবস্থা</div>
+      <h2 class="h2">আমরা আপনার গবেষণার মানদণ্ডের সঙ্গে মানিয়ে নিই, উল্টোটা নয়</h2>
+      <p class="lead">প্রতিটি গবেষণার ক্ষেত্রে নিজস্ব আইনি ও নৈতিক শর্ত থাকে। আপনার গবেষণায় যে নির্দিষ্ট মানদণ্ডগুলো প্রযোজ্য, সেগুলো মেনে চলা ও প্রয়োগ করার জন্য আমরা গবেষকদের সঙ্গে প্রয়োজন অনুযায়ী বিভিন্নভাবে কাজ করি। যেসব কাঠামোর সঙ্গে সামঞ্জস্য রাখতে আমরা আপনাকে সাহায্য করতে পারি, সেগুলো নিচে দেওয়া হলো।</p>
+    </div>
+
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-amber" style="margin-bottom:14px;">45 CFR § 46: The Common Rule</div>
+        <h3 class="h3" style="margin-bottom:10px;">গবেষণায় অংশ নেওয়া মানুষের জন্য ফেডারেল সুরক্ষা</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ফেডারেল অর্থায়নে মানুষকে নিয়ে করা গবেষণা The Common Rule দ্বারা নিয়ন্ত্রিত হয়। Surfacing কোনো PII (ব্যক্তি শনাক্ত করার মতো তথ্য) সংগ্রহ করে না এবং তথ্য শুধু অংশগ্রহণকারীর ডিভাইসেই রাখে, তাই IRB আবেদনে সঠিকভাবেই লেখা যায় যে কোনো তথ্য তৃতীয় পক্ষের সার্ভারের মধ্য দিয়ে যায় না। আমরা একটি কারিগরি সারসংক্ষেপ নথি দিতে পারি, যা আপনার IRB জমাদানে যুক্ত করার উপযোগী।</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-teal" style="margin-bottom:14px;">HIPAA § 164.512(i): গবেষণার জন্য ব্যতিক্রম</div>
+        <h3 class="h3" style="margin-bottom:10px;">ব্যক্তির আলাদা অনুমোদন ছাড়া PHI ব্যবহার</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">HIPAA-র গবেষণা ব্যতিক্রম অনুযায়ী, covered entity-গুলো নির্দিষ্ট শর্তে গবেষণার জন্য PHI (সুরক্ষিত স্বাস্থ্য তথ্য) ব্যবহার বা প্রকাশ করতে পারে, যেমন IRB-র ছাড়পত্র বা গবেষণা প্রস্তুতির নথিপত্র সাপেক্ষে। Surfacing-এর এক্সপোর্ট অংশগ্রহণকারীর নিয়ন্ত্রণে থাকে এবং সরাসরি এক পক্ষ থেকে অন্য পক্ষে যায়, তাই প্রচলিত covered entity / business associate কাঠামোটি সহজ হয়ে যায়। বিষয়টি সঠিকভাবে নথিভুক্ত করতে আমরা আপনাকে সাহায্য করতে পারি।</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-purple" style="margin-bottom:14px;">FDA 21 CFR Part 11: ইলেকট্রনিক রেকর্ড</div>
+        <h3 class="h3" style="margin-bottom:10px;">ক্লিনিক্যাল ট্রায়ালের তথ্যের অখণ্ডতা সংক্রান্ত শর্ত</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">FDA-নিয়ন্ত্রিত গবেষণায় ইলেকট্রনিক রেকর্ড বিশ্বাসযোগ্য ও নির্ভরযোগ্য হতে হয় এবং তার অডিট ট্রেইল থাকতে হয়। Surfacing-এর ডিভাইসে থাকা অডিট লগ এন্ট্রি তৈরি, পরিবর্তন ও এক্সপোর্টের সব ঘটনা ISO টাইমস্ট্যাম্পসহ লিখে রাখে। যেসব গবেষণায় Part 11 কঠোরভাবে মেনে চলা দরকার, তাদের জন্য আমরা গবেষণা-নির্দিষ্ট একটি বিল্ড দিই, যাতে অপরিবর্তনীয়তা ও অডিটের উন্নত সুবিধা থাকে।</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">NIH-এর তথ্য শেয়ার করার নীতি</div>
+        <h3 class="h3" style="margin-bottom:10px;">রিপোজিটরিতে জমা দেওয়ার জন্য সুবিন্যস্ত তথ্য</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">NIH-এর 2023 সালের Data Management and Sharing Policy অনুযায়ী, NIH-এর অর্থায়নে করা গবেষণার বৈজ্ঞানিক তথ্য সহজলভ্য করতে হয়। Surfacing সুবিন্যস্ত JSON এক্সপোর্ট করে, যা ডেটা ডিকশনারি নথির সঙ্গে সামঞ্জস্যপূর্ণ। NIMH Data Archive বা এ ধরনের রিপোজিটরির শর্ত অনুযায়ী পরিচয় মুছে ফেলা ডেটাসেট তৈরি করতেও আমরা আপনাকে সাহায্য করতে পারি।</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">GDPR: EU General Data Protection Regulation</div>
+        <h3 class="h3" style="margin-bottom:10px;">আন্তর্জাতিক গবেষণায় অংশগ্রহণকারীদের সুরক্ষা</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">যেসব গবেষণায় EU-র অংশগ্রহণকারী থাকেন, সেখানে উপযুক্ত সুরক্ষা ব্যবস্থা সাপেক্ষে বৈজ্ঞানিক গবেষণার জন্য ব্যক্তিগত তথ্য প্রক্রিয়াকরণে GDPR-এর গবেষণা সংক্রান্ত ছাড় (Art. 89) প্রযোজ্য হয়। Surfacing-এর গঠন (কোনো সার্ভার নেই, কোনো তথ্য সংগ্রহ নেই, সব তথ্য অংশগ্রহণকারীর ডিভাইসে) GDPR মেনে চলা গবেষণা নকশার জন্য বেশ উপযোগী। তথ্য যতটা সম্ভব কম রাখা এবং অংশগ্রহণকারীর অধিকার নথিভুক্ত করার বিষয়ে আমরা পরামর্শ দিতে পারি।</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-amber" style="margin-bottom:14px;">ICH E6(R2): Good Clinical Practice</div>
+        <h3 class="h3" style="margin-bottom:10px;">ক্লিনিক্যাল ট্রায়ালের আন্তর্জাতিক মানদণ্ড</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">তথ্যের অখণ্ডতা ও অংশগ্রহণকারীর সুরক্ষা নিশ্চিত করতে ICH GCP ক্লিনিক্যাল ট্রায়ালের নকশা, পরিচালনা, তথ্য লিপিবদ্ধ করা ও প্রতিবেদন তৈরির মানদণ্ড ঠিক করে। ক্লিনিক্যাল ট্রায়ালে ব্যবহারের জন্য আমরা উন্নত অডিট ট্রেইল এক্সপোর্ট ও ইনভেস্টিগেটর সাইটের নথিপত্র দিই, এবং ট্রায়ালে ব্যবহারের জন্য Surfacing-এর তথ্য সংগ্রহের টুলটি যাচাই করতে আপনার স্পনসর বা CRO-র সঙ্গে কাজ করতে পারি।</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-purple" style="margin-bottom:14px;">APA Ethics Code § 8: গবেষণা &amp; প্রকাশনা</div>
+        <h3 class="h3" style="margin-bottom:10px;">মনোবিজ্ঞান গবেষণার নৈতিক মানদণ্ড</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">গবেষণার জন্য APA-র নৈতিক মানদণ্ডে যথাযথভাবে জেনে-বুঝে দেওয়া সম্মতি, তথ্য সুরক্ষা এবং অংশগ্রহণকারীর কল্যাণ রক্ষার ব্যবস্থা থাকা দরকার। Surfacing এই মানদণ্ডগুলোকে সমর্থন করে: অংশগ্রহণকারী নিজে উদ্যোগ না নিলে শনাক্ত করার মতো কোনো তথ্য সংগ্রহ করা হয় না, নিজের তথ্যের ওপর অংশগ্রহণকারীর পূর্ণ নিয়ন্ত্রণ থাকে, এবং ব্যবহারকারী স্পষ্টভাবে কোনো পদক্ষেপ না নিলে মনস্তাত্ত্বিক তথ্য কখনো কোনো তৃতীয় পক্ষের কাছে পাঠানো হয় না।</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">PCORI-র গবেষণা পদ্ধতির মানদণ্ড</div>
+        <h3 class="h3" style="margin-bottom:10px;">রোগী-কেন্দ্রিক ফলাফল গবেষণা</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">PCORI-এর অর্থায়নে পরিচালিত তুলনামূলক কার্যকারিতা গবেষণায় রোগীদের সম্পৃক্ততা এবং কঠোর গবেষণা পদ্ধতি প্রয়োজন। স্বাভাবিক পরিবেশে রোগীদের নিজেদের জানানো ফলাফল সংগ্রহের ক্ষেত্রে Surfacing-এর EMA পদ্ধতি PCORI-এর মানদণ্ডের সঙ্গে সামঞ্জস্যপূর্ণ। আপনার গবেষণায় ব্যবহৃত ফলাফল পরিমাপকের সঙ্গে মিলিয়ে সমস্যাভিত্তিক ফিল্ড সেট সাজাতে এবং রোগীদের সম্পৃক্ত করে গবেষণার নকশা তৈরিতে আমরা সাহায্য করতে পারি।</p>
+      </div>
+
+    </div>
+
+    <div class="callout teal" style="margin-top:32px;" class="fade-up">
+      <h4>আপনার গবেষণায় কোন মানদণ্ডগুলো প্রযোজ্য, তা নিয়ে নিশ্চিত নন?</h4>
+      <p>আপনার অর্থায়নের উৎস, অংশগ্রহণকারী জনগোষ্ঠী, প্রতিষ্ঠান এবং যে দেশে কাজ করছেন, সেই অনুযায়ী নিয়ন্ত্রক শর্তগুলো ভিন্ন হয়। নিচের যোগাযোগ ফর্মে আপনার গবেষণার বিবরণ দিন। প্রাসঙ্গিক কাঠামোগুলো কী এবং সেগুলো পূরণ করতে Surfacing কীভাবে কনফিগার করা যেতে পারে, তা বের করতে আমরা আপনাকে সাহায্য করব। </p>
+    </div>
+    <div style="text-align:center;margin-top:24px;" class="fade-up">
+      <p style="color:var(--text3);font-size:13px;"><em>এই পাতার কোনো কিছুই আইনি, নিয়ম মেনে চলা সংক্রান্ত বা IRB পরামর্শ নয়। নিয়ন্ত্রক বিষয়ে সিদ্ধান্ত নেওয়ার দায়িত্ব গবেষক, তাঁর প্রতিষ্ঠান এবং যোগ্য আইন পরামর্শদাতার। আপনার প্রোটোকলের নির্দিষ্ট শর্ত নিয়ে আলোচনা করতে আমাদের সঙ্গে যোগাযোগ করুন।</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Custom research tooling ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">গবেষণার জন্য বিশেষভাবে তৈরি টুল</div>
+      <h2 class="h2">আপনার প্রোটোকল অনুযায়ী তৈরি, উল্টোটা নয়</h2>
+      <p class="lead">সাধারণ ব্যবহারকারীদের অ্যাপটি কোনো বাড়তি ব্যবস্থা ছাড়াই ব্যক্তিগত সেলফ-ট্র্যাকিংয়ের কাজ করে। যেসব আনুষ্ঠানিক গবেষণায় প্রোটোকল অনুযায়ী প্রম্পট, ছদ্ম পরিচয়ে নাম নথিভুক্তি বা প্রতিষ্ঠান-নির্দিষ্ট ডেটা পাইপলাইন দরকার, তাদের জন্য আমরা Surfacing-এর মূল কাঠামোর ওপর বিশেষ টুল তৈরি করি। শিক্ষার্থী ও ছোট একাডেমিক গবেষণার জন্য বিনামূল্যে। বড়, শিল্পখাতের অর্থায়নে করা বা দীর্ঘমেয়াদি কাজের জন্য ফি প্রযোজ্য, যা প্রতিটি প্রকল্পের পরিধি অনুযায়ী ঠিক হয়।</p>
+    </div>
+
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">অংশগ্রহণকারীদের ছদ্ম পরিচয় ID</div>
+        <h3 class="h3" style="margin-bottom:10px;">এক্সপোর্টে কোনো নাম থাকে না</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">অংশগ্রহণকারীরা একটি স্টাডি ID দিয়ে নাম নথিভুক্ত করেন (PARTICIPANT_56465, তাঁদের নাম বা ইমেল নয়)। কোন স্টাডি ID কোন আসল ব্যক্তির, সেই তথ্য শুধু IRB প্রোটোকল অনুযায়ী গবেষকের নথিভুক্তির রেকর্ডে থাকে। Surfacing থেকে এক্সপোর্ট করা প্রতিটি এন্ট্রিতে শুধু স্টাডি ID থাকে, অন্য কিছু নয়। ফলে পরিচয় গোপন রাখা পরে তথ্য পরিষ্কার করার কোনো ধাপ নয়, বরং গঠনেরই অংশ।</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-amber" style="margin-bottom:14px;">হোস্ট করা প্রোটোকল কনফিগারেশন</div>
+        <h3 class="h3" style="margin-bottom:10px;">আপনার গবেষণার সংজ্ঞা, আপনার হোস্টিং</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">আপনার নিয়ন্ত্রণে থাকা যেকোনো স্ট্যাটিক URL-এ (GitHub Pages, আপনার বিশ্ববিদ্যালয়ের ওয়েব স্পেস, S3) একটি JSON স্টাডি কনফিগ প্রকাশ করুন। অংশগ্রহণকারী URL-টি পেস্ট করেন বা একটি QR কোড স্ক্যান করেন, Surfacing কনফিগটি নিয়ে আসে, আর অ্যাপ নিজেই সব সাজিয়ে নেয়: প্রম্পটের সময়সূচি, প্রশ্নগুচ্ছ, যাচাইকৃত স্কেল, গবেষণার সময়কাল ও সম্মতিপত্রের লেখা। মাঝখানে Surfacing থাকে না, এবং আমাদের পক্ষ থেকে প্রতি গবেষণার জন্য কোনো সেটআপ ফি নেই।</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-purple" style="margin-bottom:14px;">তথ্য সরাসরি গবেষকের কাছে যায়</div>
+        <h3 class="h3" style="margin-bottom:10px;">আপনার ডেটা সরাসরি আপনার কাছেই যায়</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">প্রতিটি আপলোডে স্পষ্ট সম্মতি নিয়ে, এনক্রিপ্টেড এক্সপোর্ট HTTPS-এর মাধ্যমে অংশগ্রহণকারীর ডিভাইস থেকে সরাসরি আপনার প্রতিষ্ঠানের এন্ডপয়েন্টে যায়। Surfacing-এর অবকাঠামো কখনোই অংশগ্রহণকারীর ডেটা গ্রহণ, সংরক্ষণ বা প্রক্রিয়া করে না। HIPAA-এর অধীনে নিজের দায়িত্ব কী, Business Associate Agreement প্রয়োজন কি না তা-সহ, আপনার প্রতিষ্ঠান নিজেই নির্ধারণ করে।</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">প্রোটোকলের প্রয়োজনে বিশেষ বিল্ড</div>
+        <h3 class="h3" style="margin-bottom:10px;">যাচাইকৃত স্কেল, অপরিবর্তনীয় এন্ট্রি, পাইপলাইন সংযোগ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">আপনার প্রোটোকলে যদি প্রমিত স্কেল (PANAS, PHQ-9, GAD-7, Brief Pain Inventory), Part 11 মেনে চলার জন্য অপরিবর্তনীয় এন্ট্রি, সময়সূচি অনুযায়ী একাধিক প্রম্পটের EMA স্যাম্পলিং, অথবা REDCap ও এ ধরনের প্রাতিষ্ঠানিক পাইপলাইনের সঙ্গে সরাসরি সংযোগ দরকার হয়, তাহলে আমরা অ্যাপের গবেষণা-নির্দিষ্ট সংস্করণ তৈরি করি। খরচ নির্ভর করে কাজের পরিধি, গবেষণার আকার এবং কাজটি একাডেমিক, সরকারি অর্থায়নের নাকি শিল্পখাতের অর্থায়নের, তার ওপর।</p>
+      </div>
+
+    </div>
+
+    <div class="callout teal" style="margin-top:32px;" class="fade-up">
+      <h4>শিক্ষার্থী ও ছোট একাডেমিক গবেষণার জন্য বিনামূল্যে</h4>
+      <p>আপনি যদি স্নাতকোত্তর শিক্ষার্থী, গবেষণা অভিসন্দর্ভ লিখছেন এমন কেউ, অথবা অর্থায়ন ছাড়া বা থিসিস অনুদানে ছোট গবেষণা চালাচ্ছেন এমন শিক্ষক-গবেষক হন, তাহলে আমরা বিনা খরচে প্রোটোকল কনফিগ ও ছোটখাটো পরিবর্তনগুলো করে দিই। এর ফলে কোনো প্রকাশনা হলে আমরা সেখানে প্রাপ্তিস্বীকার চাই, এবং যেখানে উপযুক্ত, পণ্যের উন্নতিতে কাজে লাগতে পারে এমন ফলাফল আগেভাগে দেখার সুযোগ চাই। বড় গবেষণা, একাধিক কেন্দ্রের কাজ, শিল্পখাতের অর্থায়নে গবেষণা বা পিভোটাল ট্রায়ালের ক্ষেত্রে কাজের পরিধি জানিয়ে আমাদের সঙ্গে যোগাযোগ করুন, আমরা খরচের হিসাব পাঠাব।</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ────────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">গবেষণায় সহযোগিতা</div>
+      <h2 class="h2">আসুন, একসঙ্গে আপনার গবেষণার নকশা করি</h2>
+      <p class="lead">আপনি প্রথম প্রোটোকল লিখছেন এমন স্নাতকোত্তর শিক্ষার্থী হোন বা চলমান অনুদান আছে এমন শিক্ষক PI (প্রধান গবেষক), আমরা আপনাকে Surfacing কার্যকরভাবে ব্যবহার করতে সাহায্য করতে চাই।</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">ইমেইল করতে চান? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+    </div>
+    <div style="max-width:600px;margin:0 auto;" class="fade-up">
+      <div id="form-success" class="form-success">✓ আপনার বার্তা পেয়েছি। আমাদের গবেষণা দল আপনার সঙ্গে যোগাযোগ করবে।</div>
+      <form class="form" id="contact-form">
+        <div class="form-row">
+          <div class="form-group"><label>নামের প্রথম অংশ</label><input type="text" name="first_name" placeholder="জেন" required></div>
+          <div class="form-group"><label>পদবি</label><input type="text" name="last_name" placeholder="স্মিথ" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>ইমেইল</label><input type="email" name="email" placeholder="j.smith@university.edu" required></div>
+          <div class="form-group"><label>প্রতিষ্ঠান</label><input type="text" name="institution" placeholder="স্টেট ইউনিভার্সিটি"></div>
+        </div>
+        <div class="form-group">
+          <label>ভূমিকা</label>
+          <select name="role">
+            <option value="">বেছে নিন…</option>
+            <option>স্নাতক পর্যায়ের শিক্ষার্থী</option>
+            <option>স্নাতকোত্তর শিক্ষার্থী (MS/MA)</option>
+            <option>PhD গবেষক</option>
+            <option>পোস্টডক্টরাল গবেষক</option>
+            <option>শিক্ষক / PI (প্রধান গবেষক)</option>
+            <option>ইন্ডাস্ট্রি গবেষক</option>
+          </select>
+        </div>
+        <div class="form-group"><label>আপনার গবেষণা সম্পর্কে আমাদের জানান</label><textarea name="message" placeholder="গবেষণার নকশা, লক্ষ্য জনগোষ্ঠী, যেসব রোগ বা সমস্যা নিয়ে আগ্রহী, সময়সীমা, IRB অনুমোদন পেয়েছেন কি না…" required></textarea></div>
+        <input type="hidden" name="source" value="research_page">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">আপনি কী ব্যবহার করছেন?</label>
+              <select id="device" name="device">
+                <option value="Not said">একটি বেছে নিন (ঐচ্ছিক)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Android ফোন</option>
+                <option value="Computer or tablet">কম্পিউটার বা ট্যাবলেট</option>
+                <option value="Opening a report someone sent me">কারও পাঠানো একটি রিপোর্ট খুলছি</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">অ্যাপ ভার্সন (ঐচ্ছিক)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">গবেষণা টিমের সাথে যোগাযোগ করুন</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/bn/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a><p>মানসিক স্বাস্থ্যের লক্ষণ ও এপিসোড লিখে রাখার একটি ব্যক্তিগত অ্যাপ, যা মূলত অফলাইনে কাজ করার জন্য তৈরি। সব তথ্য ডিভাইসেই থাকে।</p><div class="footer-social" aria-label="সোশ্যাল মিডিয়ায় Surfacing"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Instagram-এ Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="X-এ Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Reddit-এ Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div></div>
+      <div class="footer-col"><h5>অ্যাপ</h5><ul><li><a href="/bn/patients.html">রোগীদের জন্য</a></li><li><a href="/bn/clinicians.html">চিকিৎসকদের জন্য</a></li><li><a href="/bn/research.html">গবেষণার জন্য</a></li>
+          <li><a href="/bn/feelings.html">অনুভূতির তালিকা</a></li>
+          <li><a href="/bn/mcp.html">AI অ্যাসিস্ট্যান্টদের জন্য</a></li></ul></div>
+      <div class="footer-col"><h5>বিধিবিধান</h5><ul><li><a href="/hipaa.html">HIPAA সংক্রান্ত সংক্ষিপ্ত বিবরণ</a></li><li><a href="/hipaa.html#architecture">প্রযুক্তিগত কাঠামো</a></li><li><a href="/hipaa.html#faq">সাধারণ প্রশ্নোত্তর</a></li></ul></div>
+      <div class="footer-col"><h5>যোগাযোগ</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/bn/#contact">সাধারণ জিজ্ঞাসা</a></li><li><a href="/bn/clinicians.html#contact">ক্লিনিক্যাল অংশীদার</a></li><li><a href="/bn/research.html#contact">গবেষণায় সহযোগিতা</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">এখন পাওয়া যাচ্ছে</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">ডাউনলোড করুন এখান থেকে</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">পাবেন এখানে</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Surfacing. সর্বস্বত্ব সংরক্ষিত।</span><span>শুরু থেকেই গোপনীয়তা মাথায় রেখে তৈরি · কোনো তথ্য সংগ্রহ করা হয় না · কখনোই না।</span></div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=10" defer></script>
+</body>
+</html>

@@ -69,7 +69,7 @@
   <!-- feelings-families:start -->
   <url>
     <loc>https://surfacingapp.com/feelings-wheel.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -292,6 +292,9 @@
     <loc>https://surfacingapp.com/zh-Hant/</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/bn/</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/patients.html</loc>
   </url>
   <url>
@@ -374,6 +377,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bn/patients.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/clinicians.html</loc>
@@ -460,6 +466,9 @@
     <loc>https://surfacingapp.com/zh-Hant/clinicians.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/bn/clinicians.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/research.html</loc>
   </url>
   <url>
@@ -542,6 +551,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bn/research.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/reporting.html</loc>
@@ -628,6 +640,9 @@
     <loc>https://surfacingapp.com/zh-Hant/reporting.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/bn/reporting.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/ai-analytics.html</loc>
   </url>
   <url>
@@ -710,6 +725,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bn/ai-analytics.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/download.html</loc>
@@ -796,6 +814,9 @@
     <loc>https://surfacingapp.com/zh-Hant/download.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/bn/download.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/mcp.html</loc>
   </url>
   <url>
@@ -878,6 +899,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bn/mcp.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/feelings.html</loc>
@@ -964,6 +988,9 @@
     <loc>https://surfacingapp.com/zh-Hant/feelings.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/bn/feelings.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/feelings-wheel.html</loc>
   </url>
   <url>
@@ -1046,6 +1073,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/feelings-wheel.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bn/feelings-wheel.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/feelings/joy-and-energy.html</loc>
@@ -1132,6 +1162,9 @@
     <loc>https://surfacingapp.com/zh-Hant/feelings/joy-and-energy.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/bn/feelings/joy-and-energy.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/feelings/playful-and-light.html</loc>
   </url>
   <url>
@@ -1214,6 +1247,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/feelings/playful-and-light.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bn/feelings/playful-and-light.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/feelings/self-and-identity.html</loc>
@@ -1300,6 +1336,9 @@
     <loc>https://surfacingapp.com/zh-Hant/feelings/self-and-identity.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/bn/feelings/self-and-identity.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/feelings/strong-and-capable.html</loc>
   </url>
   <url>
@@ -1382,6 +1421,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/feelings/strong-and-capable.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bn/feelings/strong-and-capable.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/feelings/calm-and-grounded.html</loc>
@@ -1468,6 +1510,9 @@
     <loc>https://surfacingapp.com/zh-Hant/feelings/calm-and-grounded.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/bn/feelings/calm-and-grounded.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/feelings/seen-and-valued.html</loc>
   </url>
   <url>
@@ -1550,6 +1595,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/feelings/seen-and-valued.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bn/feelings/seen-and-valued.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/feelings/connection-and-intimacy.html</loc>
@@ -1636,6 +1684,9 @@
     <loc>https://surfacingapp.com/zh-Hant/feelings/connection-and-intimacy.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/bn/feelings/connection-and-intimacy.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/feelings/spiritual-and-meaning.html</loc>
   </url>
   <url>
@@ -1718,6 +1769,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/feelings/spiritual-and-meaning.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bn/feelings/spiritual-and-meaning.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/feelings/conflicted-and-uncertain.html</loc>
@@ -1804,6 +1858,9 @@
     <loc>https://surfacingapp.com/zh-Hant/feelings/conflicted-and-uncertain.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/bn/feelings/conflicted-and-uncertain.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/feelings/fear-and-anxiety.html</loc>
   </url>
   <url>
@@ -1886,6 +1943,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/feelings/fear-and-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bn/feelings/fear-and-anxiety.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/feelings/surprise-and-shock.html</loc>
@@ -1972,6 +2032,9 @@
     <loc>https://surfacingapp.com/zh-Hant/feelings/surprise-and-shock.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/bn/feelings/surprise-and-shock.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/feelings/shame-and-guilt.html</loc>
   </url>
   <url>
@@ -2054,6 +2117,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/feelings/shame-and-guilt.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bn/feelings/shame-and-guilt.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/feelings/relational-hurt.html</loc>
@@ -2140,6 +2206,9 @@
     <loc>https://surfacingapp.com/zh-Hant/feelings/relational-hurt.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/bn/feelings/relational-hurt.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/feelings/contempt-and-malice.html</loc>
   </url>
   <url>
@@ -2222,6 +2291,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/feelings/contempt-and-malice.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bn/feelings/contempt-and-malice.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/feelings/anger.html</loc>
@@ -2308,6 +2380,9 @@
     <loc>https://surfacingapp.com/zh-Hant/feelings/anger.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/bn/feelings/anger.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/feelings/disgust.html</loc>
   </url>
   <url>
@@ -2390,6 +2465,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/feelings/disgust.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bn/feelings/disgust.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/feelings/activated-and-restless.html</loc>
@@ -2476,6 +2554,9 @@
     <loc>https://surfacingapp.com/zh-Hant/feelings/activated-and-restless.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/bn/feelings/activated-and-restless.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/feelings/overwhelmed.html</loc>
   </url>
   <url>
@@ -2558,6 +2639,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/feelings/overwhelmed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bn/feelings/overwhelmed.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/feelings/tired-and-depleted.html</loc>
@@ -2644,6 +2728,9 @@
     <loc>https://surfacingapp.com/zh-Hant/feelings/tired-and-depleted.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/bn/feelings/tired-and-depleted.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/feelings/numb-and-disconnected.html</loc>
   </url>
   <url>
@@ -2726,6 +2813,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/feelings/numb-and-disconnected.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bn/feelings/numb-and-disconnected.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/feelings/sadness.html</loc>
@@ -2812,6 +2902,9 @@
     <loc>https://surfacingapp.com/zh-Hant/feelings/sadness.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/bn/feelings/sadness.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/feelings/grief-and-longing.html</loc>
   </url>
   <url>
@@ -2894,6 +2987,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/zh-Hant/feelings/grief-and-longing.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bn/feelings/grief-and-longing.html</loc>
   </url>
   <!-- /lang -->
 </urlset>

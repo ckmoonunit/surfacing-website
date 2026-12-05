@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>দুই সেশনের মাঝে বিনামূল্যে উপসর্গের হিসাব রাখা - Surfacing</title>
+<meta name="description" content="দুই সেশনের মাঝের সময়ে ক্লায়েন্টদের নিজের অবস্থা খেয়াল রাখার একটি টুল: সেই মুহূর্তে গোছানো চেক-ইন, আর আপনার পড়ার জন্য একটি এনক্রিপ্ট করা রিপোর্ট। HIPAA-এর সাথে সামঞ্জস্যপূর্ণ, বিনামূল্যে।">
+<link rel="canonical" href="https://surfacingapp.com/bn/clinicians.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/clinicians.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/clinicians.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/clinicians.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/clinicians.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/clinicians.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/clinicians.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/clinicians.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/clinicians.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/clinicians.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/clinicians.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/clinicians.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/clinicians.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/clinicians.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/clinicians.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/clinicians.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/clinicians.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/clinicians.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/clinicians.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/clinicians.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/clinicians.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/clinicians.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/clinicians.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/clinicians.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/clinicians.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/clinicians.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/clinicians.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/clinicians.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/clinicians.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/clinicians.html">
+<link rel="alternate" hreflang="bn" href="https://surfacingapp.com/bn/clinicians.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/clinicians.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/bn/clinicians.html">
+<meta property="og:title" content="থেরাপিস্টদের জন্য বিনামূল্যে HIPAA-এর সাথে সামঞ্জস্যপূর্ণ পেশেন্ট ট্র্যাকিং - Surfacing">
+<meta property="og:description" content="ক্লায়েন্টদের Surfacing ব্যবহারের পরামর্শ দিন। বিনামূল্যে, HIPAA-এর সাথে সামঞ্জস্যপূর্ণ, কোনো সার্ভার নেই। দুই সেশনের মাঝে এনক্রিপ্ট করা DBT/CBT/ACT স্কিলের তথ্য ও ক্লিনিক্যাল রিপোর্ট পর্যালোচনা করুন।">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="থেরাপিস্টদের জন্য HIPAA-এর সাথে সামঞ্জস্যপূর্ণ পেশেন্ট ট্র্যাকিং - Surfacing">
+<meta name="twitter:description" content="বিনামূল্যে। HIPAA-এর সাথে সামঞ্জস্যপূর্ণ। কোনো সার্ভার বা অ্যাকাউন্ট লাগে না। দুই সেশনের মাঝে ট্র্যাক করার এমন একটি টুল, যা আপনার ক্লায়েন্টরা সত্যিই ব্যবহার করবেন।">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=16">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.filter-pill {
+  padding: 7px 18px; border-radius: 100px; font-size: 13px; font-weight: 600;
+  background: var(--surface2); border: 1.5px solid var(--border); color: var(--text2);
+  cursor: pointer; transition: all 0.18s;
+}
+.filter-pill.active, .filter-pill:hover {
+  background: var(--teal-dim); border-color: var(--teal); color: var(--teal);
+}
+.condition-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 24px; transition: all 0.18s;
+}
+.condition-card:hover { border-color: rgba(78,205,196,0.3); transform: translateY(-2px); }
+.condition-card h4 { font-weight: 700; margin-bottom: 8px; }
+.condition-card p { color: var(--text2); font-size: 14px; line-height: 1.6; }
+.field-tag {
+  display: inline-block; padding: 3px 10px; border-radius: 100px; font-size: 11px;
+  font-weight: 600; background: var(--surface3); color: var(--text3); margin: 2px;
+}
+.free-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 8px 18px; border-radius: 100px; font-size: 14px; font-weight: 600;
+  background: rgba(78,205,196,0.1); border: 1.5px solid rgba(78,205,196,0.3); color: var(--teal);
+}
+.free-badge .check { font-style: normal; }
+.iso-wrapper { perspective:1400px; display:flex; justify-content:center; padding:48px 24px 64px; overflow:hidden; }
+.iso-frame { width:min(700px,100%); background:#091929; border-radius:10px; border:1px solid rgba(255,255,255,0.1); transform:rotateX(18deg) rotateY(-16deg); transform-style:preserve-3d; box-shadow:-52px 52px 110px rgba(0,0,0,0.75),0 0 0 1px rgba(255,255,255,0.04),inset 0 1px 0 rgba(255,255,255,0.07); }
+.iso-chrome { background:#0C1F3A; padding:8px 14px; display:flex; align-items:center; gap:6px; border-bottom:1px solid rgba(255,255,255,0.06); }
+.iso-dot { width:9px; height:9px; border-radius:50%; }
+.iso-url-bar { flex:1; background:rgba(255,255,255,0.05); border-radius:4px; height:20px; margin:0 8px; display:flex; align-items:center; padding:0 10px; font-size:10px; color:rgba(255,255,255,0.3); font-family:monospace; }
+.iso-rpt-header { padding:10px 16px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,0.06); }
+.iso-filters { padding:8px 16px; display:flex; gap:6px; flex-wrap:wrap; background:rgba(255,255,255,0.02); border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-filter-chip { padding:3px 10px; border-radius:100px; font-size:9px; font-weight:600; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.1); color:rgba(255,255,255,0.4); }
+.iso-filter-chip.active { background:rgba(59,142,240,0.2); border-color:rgba(59,142,240,0.5); color:#7AAED5; }
+.iso-stats { display:flex; border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-stat { flex:1; padding:10px; text-align:center; border-right:1px solid rgba(255,255,255,0.05); }
+.iso-stat:last-child { border-right:none; }
+.iso-stat-num { font-size:18px; font-weight:900; color:#3B8EF0; line-height:1; }
+.iso-stat-label { font-size:8px; color:rgba(255,255,255,0.3); margin-top:3px; letter-spacing:.5px; text-transform:uppercase; }
+.iso-chart { padding:10px 16px; border-bottom:1px solid rgba(255,255,255,0.05); }
+.iso-chart-bars { display:flex; align-items:flex-end; gap:3px; height:56px; margin-top:6px; }
+.iso-bar { flex:1; border-radius:2px 2px 0 0; background:linear-gradient(to top,#1A5CC0,#3B8EF0); min-height:4px; }
+.iso-entry { display:flex; align-items:center; gap:8px; padding:8px 16px; border-bottom:1px solid rgba(255,255,255,0.04); font-size:10px; }
+.iso-entry-dot { width:6px; height:6px; border-radius:50%; flex-shrink:0; }
+.iso-entry-time { color:rgba(255,255,255,0.3); width:80px; flex-shrink:0; }
+.iso-entry-text { flex:1; color:rgba(255,255,255,0.7); }
+.iso-entry-score { font-weight:700; color:#3B8EF0; }
+/* extra iso graph panels (same isometric format) */
+.iso-grid { display:grid; grid-template-columns:1fr 1fr; gap:56px; perspective:1700px; max-width:1040px; margin:0 auto; }
+.iso-grid .iso-frame { width:100%; transform:rotateX(15deg) rotateY(-13deg); }
+.iso-chart-title { font-size:9px; color:rgba(255,255,255,0.35); font-weight:700; letter-spacing:.6px; }
+.iso-hbar { display:flex; align-items:center; gap:8px; padding:6px 16px; font-size:10px; }
+.iso-hbar-label { width:78px; flex-shrink:0; color:rgba(255,255,255,0.6); }
+.iso-hbar-track { flex:1; height:9px; background:rgba(255,255,255,0.06); border-radius:100px; overflow:hidden; }
+.iso-hbar-fill { height:100%; border-radius:100px; }
+.iso-hbar-val { width:22px; flex-shrink:0; text-align:right; font-weight:700; color:rgba(255,255,255,0.85); }
+@media (max-width:820px){ .iso-grid{ grid-template-columns:1fr; gap:72px; } .iso-grid .iso-frame{ width:min(440px,100%); margin:0 auto; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalWebPage",
+  "name": "Surfacing - Free HIPAA-Aligned Patient Symptom Tracking for Therapists",
+  "description": "Recommend Surfacing to clients as a free, HIPAA-aligned between-session tracker. DBT, CBT & ACT skill data and clinical reports.",
+  "url": "https://surfacingapp.com/clinicians.html",
+  "audience": { "@type": "MedicalAudience", "audienceType": "Clinician" }
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/bn/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/bn/patients.html">রোগীদের জন্য</a></li>
+      <li><a href="/bn/clinicians.html" class="active">চিকিৎসক ও থেরাপিস্ট</a></li>
+      <li><a href="/bn/research.html">গবেষণা</a></li>
+      <li><a href="/bn/reporting.html">রিপোর্ট</a></li>
+      <li><a href="/bn/ai-analytics.html">AI বিশ্লেষণ</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/bn/feelings.html">অনুভূতির তালিকা</a></li>
+      <li><a href="/bn/download.html">ডাউনলোড</a></li>
+      <li><a href="#contact" class="nav-cta">যোগাযোগ করুন</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">ডেভেলপারকে সহায়তা করুন</span><span class="ns-short">সহায়তা</span></button>
+    <button class="hamburger" aria-label="মেনু"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/bn/">হোম</a><a href="/bn/patients.html">রোগী</a><a href="/bn/clinicians.html">চিকিৎসক</a> <a href="/bn/research.html">গবেষণা</a><a href="/bn/reporting.html">রিপোর্ট</a><a href="/bn/ai-analytics.html">AI বিশ্লেষণ</a><a href="/hipaa.html">HIPAA</a><a href="/bn/feelings.html">অনুভূতির তালিকা</a><a href="/bn/download.html">ডাউনলোড</a><a href="#contact">যোগাযোগ করুন</a>
+</div>
+
+<!-- ── Hero ──────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:5px"><path d="M4 3v6a5 5 0 0 0 10 0V3"/><path d="M9 18a4 4 0 0 0 8 0v-1"/><circle cx="19" cy="14" r="2"/></svg>চিকিৎসক &amp; থেরাপিস্টদের জন্য</span>
+    <h1 class="h1">দুই সেশনের মাঝের তথ্য, <br>যা সত্যিই কাজে লাগে।</h1>
+    <p class="lead" style="margin-top:16px;">ক্লায়েন্টরা ঘটনা ঘটার মুহূর্তেই একটি ছোট, গোছানো চেক-ইনের মাধ্যমে তা লিখে রাখেন। ডায়েরি কার্ডে যেভাবে নিজেকে পর্যবেক্ষণ করতে হয়, এটিও তেমনই, আর এতে ট্রিগার ও প্রতিক্রিয়ার মাঝে তাঁরা একটু থামার সুযোগ পান। সেশনের সময় আসতে আসতে সপ্তাহটা কেমন গেছে তা আপনারা দুজনেই জানেন।</p>
+    <div style="margin-top:28px;display:inline-flex;gap:10px;flex-wrap:wrap;justify-content:center;">
+      <span class="free-badge"><span class="check">✓</span> সম্পূর্ণ বিনামূল্যে</span> <span class="free-badge"><span class="check">✓</span> HIPAA-এর সাথে সঙ্গতিপূর্ণ ডিজাইন</span> <span class="free-badge"><span class="check">✓</span> আপনার কোনো অ্যাকাউন্ট বা অ্যাপ লাগবে না</span>
+    </div>
+    <div style="margin-top:30px;">
+      <a href="/bn/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">একটি লাইভ নমুনা রিপোর্ট খুলুন →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:12px;">নতুন ট্যাবে খুলবে &middot; উদাহরণ হিসেবে দেওয়া তথ্য, কোনো বাস্তব ব্যক্তির নয়</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── No app required (self-contained) ──────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">ইনস্টল লাগে না &middot; অ্যাকাউন্ট লাগে না</div>
+      <h2 class="h2">আপনার অ্যাপটির দরকার নেই। তথ্য আপনার কাছেই আসে।</h2>
+      <p class="lead">হিসাব রাখেন আপনার ক্লায়েন্ট। আপনার কাছে পৌঁছায় একটিমাত্র স্বয়ংসম্পূর্ণ ফাইল: একটি এনক্রিপ্ট করা HTML রিপোর্ট, যা আপনার ব্যবহার করা যেকোনো ব্রাউজারে খোলে এবং কখনও ওয়েবে সংযোগ করে না। কিছু ইনস্টল করতে হয় না, লগইন নেই, পোর্টাল নেই, নতুন কোনো সিস্টেম শিখতে হয় না।</p>
+    </div>
+    <div class="grid-3 fade-up" style="gap:24px;">
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon teal" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20"/><circle cx="5" cy="6.5" r="0.5" fill="#4ECDC4"/><circle cx="7.5" cy="6.5" r="0.5" fill="#4ECDC4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">যেকোনো ব্রাউজারে খোলে</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">Chrome, Safari, Firefox, Edge। ফাইলে ডাবল-ক্লিক করুন, পাসওয়ার্ডটি (বা যে মেসেজে সেটি এসেছে তার পুরোটা) পেস্ট করুন, আর আপনার কাছে থাকা HIPAA-এর সাথে সঙ্গতিপূর্ণ ওয়ার্কস্টেশনেই পুরো ড্যাশবোর্ড খুলে যাবে।</p>
+      </div>
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3B8EF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">পুরোপুরি স্বয়ংসম্পূর্ণ</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">চার্ট, ফিল্টার এবং সব এন্ট্রির পুরো তালিকা এই একটি ফাইলের ভেতরেই থাকে। ইন্টারনেট সংযোগ কখনও লাগে না, ব্যবহারও হয় না। কোনো সার্ভার থেকে কিছু লোড হয় না, কোথাও কিছু পাঠানো হয় না।</p>
+      </div>
+      <div class="card" style="padding:28px;text-align:center;">
+        <div class="card-icon purple" style="margin:0 auto 16px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="17" y1="8" x2="22" y2="13"/><line x1="22" y1="8" x2="17" y2="13"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">আপনার দিকে কিছুই করতে হয় না</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">কোনো অ্যাপ ইনস্টল করতে হয় না, অ্যাকাউন্ট খুলতে হয় না, সাবস্ক্রিপশন নেই। Surfacing ইনস্টল করেন আপনার ক্লায়েন্ট; আপনি শুধু তাঁর দেওয়া ফাইলটি খোলেন।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Export workflow ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">এটি যেভাবে কাজ করে</div>
+      <h2 class="h2">ঘটনা থেকে সেশন পর্যন্ত 3টি ধাপে</h2>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2.5"/><path d="M12 18h.01"/><path d="M9 6h6"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">ধাপ 1</div>
+        <h3 class="h3" style="margin-bottom:12px;">ক্লায়েন্ট তখনই লিখে রাখেন</h3>
+        <p style="color:var(--text2);font-size:15px;">ঘটনা ঘটার কয়েক সেকেন্ডের মধ্যেই সমস্যা অনুযায়ী নির্দিষ্ট ঘরগুলো পূরণ করে তা লিখে রাখা হয়। সব তথ্য এনক্রিপ্ট করা অবস্থায় তাঁদের ডিভাইসেই থাকে।</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">ধাপ 2</div>
+        <h3 class="h3" style="margin-bottom:12px;">ক্লায়েন্ট সেশনের জন্য ফাইল এক্সপোর্ট করেন</h3>
+        <p style="color:var(--text2);font-size:15px;">অ্যাপয়েন্টমেন্টের আগে তাঁরা নিজেদের বেছে নেওয়া সময়সীমার একটি পাসওয়ার্ড-সুরক্ষিত HTML ফাইল এক্সপোর্ট করেন। পছন্দমতো যেকোনো উপায়ে তাঁরা সেটি শেয়ার করেন, আর পাসওয়ার্ড আসে আলাদা মেসেজে।</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3" style="text-align:center;">
+        <div style="margin-bottom:16px;"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+        <div style="font-size:11px;font-weight:700;color:var(--teal);letter-spacing:1px;text-transform:uppercase;margin-bottom:8px;">ধাপ 3</div>
+        <h3 class="h3" style="margin-bottom:12px;">আপনি যেকোনো ব্রাউজারে তা দেখে নেন</h3>
+        <p style="color:var(--text2);font-size:15px;">আপনার HIPAA-এর সাথে সঙ্গতিপূর্ণ ওয়ার্কস্টেশনের যেকোনো ব্রাউজারে ফাইলটি খুলুন এবং রিপোর্টের পাসওয়ার্ড দিন। এটি পুরোপুরি আপনার কম্পিউটারেই ডিক্রিপ্ট হয়ে একটি সম্পূর্ণ ইতিহাস দেখায়, যা ফিল্টার করা ও চার্টে দেখা যায়। ইন্টারনেট লাগে না, অ্যাপ লাগে না, বাইরের সার্ভারে কোনো PHI যায় না।</p>
+      </div>
+    </div>
+    <div class="callout" style="margin-top:32px;" class="fade-up">
+      <h4>⚠️ গুরুত্বপূর্ণ: কোনো তৃতীয় পক্ষ কখনও এই তথ্য হাতে পায় না</h4>
+      <p>রিপোর্টটি আপনার ক্লায়েন্টের কাছ থেকে সরাসরি আপনার কাছে আসে (পিয়ার-টু-পিয়ার), ঠিক যেমন সেশনে একজন রোগী আপনার হাতে কোনো কাগজ দেন। এটি PHI, এবং আপনি আগে থেকেই যেসব HIPAA বাধ্যবাধকতা মেনে কাজ করেন, সেগুলোর অধীনেই এটি সামলাবেন। তবে কোনো Surfacing সার্ভার বা ক্লাউড ভেন্ডর কখনও এটি পায় না, তাই নতুন কোনো বিজনেস অ্যাসোসিয়েট যুক্ত হয় না, তথ্য ফাঁসের বাড়তি কোনো জায়গাও তৈরি হয় না, আর ফাইলটি রেখে দেবেন কি না তা আপনিই ঠিক করেন। দেখুন <a href="/hipaa.html">কমপ্লায়েন্স সংক্রান্ত আমাদের সম্পূর্ণ নথি।</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ── The report: mockup + charts + live sample ────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">রিপোর্ট</div>
+      <h2 class="h2">আপনার ব্রাউজারে যা খুলবে</h2>
+      <p class="lead">ইন্টার‌্যাক্টিভ, ফিল্টার করা যায় এবং পুরোপুরি অফলাইন। রিপোর্টের পাসওয়ার্ড দিয়ে এটি ডিক্রিপ্ট হয় ও সাথে সাথে খুলে যায়, ইন্টারনেট, অ্যাপ বা অ্যাকাউন্ট ছাড়াই। সময়ের সাথে গড় ও সর্বোচ্চ তীব্রতা, সারা বছরের ক্যালেন্ডার, অনুভূতি ও অনুভূতির জোড়া, ট্রিগার, কৌশল এবং সমস্যা সম্পর্কিত প্রতিটি প্রশ্নের চার্ট খোলার সাথে সাথেই তৈরি থাকে। বাকি যা দরকার, তা ক্লিক করে চার্ট বানানোর টুল দিয়ে করা যায়।</p>
+    </div>
+    <div class="iso-wrapper fade-up">
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div>
+          <div class="iso-dot" style="background:#ffbd2e"></div>
+          <div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">surfacing-report-dec2026.html &nbsp;·&nbsp; <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2.5" style="vertical-align:-1px"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> এই ডিভাইসেই ডিক্রিপ্ট করা</div>
+        </div>
+        <div class="iso-rpt-header">
+          <div>
+            <div style="font-size:11px;font-weight:800;color:rgba(255,255,255,0.9);">Surfacing ক্লিনিক্যাল রিপোর্ট</div>
+            <div style="font-size:9px;color:rgba(255,255,255,0.3);margin-top:2px;">1 নভেম্বর থেকে 15 ডিসেম্বর, 2026 &nbsp;·&nbsp; GAD + PTSD &nbsp;·&nbsp; 42টি এন্ট্রি</div>
+          </div>
+          <div style="font-size:9px;color:#3B8EF0;font-weight:600;">ফিল্টার ▾</div>
+        </div>
+        <div class="iso-filters">
+          <div class="iso-filter-chip active">সব সমস্যা</div>
+          <div class="iso-filter-chip">GAD</div>
+          <div class="iso-filter-chip">PTSD</div>
+          <div class="iso-filter-chip">শুধু কৌশল</div>
+          <div class="iso-filter-chip" style="margin-left:auto;">1 নভে থেকে 15 ডিসে ▾</div>
+        </div>
+        <div class="iso-stats">
+          <div class="iso-stat"><div class="iso-stat-num">42</div><div class="iso-stat-label">ঘটনা</div></div>
+          <div class="iso-stat"><div class="iso-stat-num" style="color:#f59e0b;">7.4</div><div class="iso-stat-label">গড় তীব্রতা</div></div>
+          <div class="iso-stat"><div class="iso-stat-num" style="color:#4ade80;">7.2</div><div class="iso-stat-label">কৌশলের স্কোর</div></div>
+          <div class="iso-stat"><div class="iso-stat-num">18</div><div class="iso-stat-label">লেখা কৌশল</div></div>
+        </div>
+        <div class="iso-chart">
+          <div style="font-size:9px;color:rgba(255,255,255,0.3);font-weight:600;letter-spacing:.5px;">সপ্তাহ অনুযায়ী ঘটনা</div>
+          <div class="iso-chart-bars">
+            <div class="iso-bar" style="height:30%"></div><div class="iso-bar" style="height:65%"></div>
+            <div class="iso-bar" style="height:42%"></div><div class="iso-bar" style="height:88%"></div>
+            <div class="iso-bar" style="height:55%"></div><div class="iso-bar" style="height:72%"></div>
+            <div class="iso-bar" style="height:38%"></div><div class="iso-bar" style="height:95%"></div>
+            <div class="iso-bar" style="height:60%"></div><div class="iso-bar" style="height:78%"></div>
+            <div class="iso-bar" style="height:48%"></div><div class="iso-bar" style="height:85%"></div>
+            <div class="iso-bar" style="height:66%"></div><div class="iso-bar" style="height:52%"></div>
+          </div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#e05555"></div>
+          <div class="iso-entry-time">রবি 8 নভে · বিকেল 5:12</div>
+          <div class="iso-entry-text">PTSD · অনাহূত স্মৃতি · হাইওয়ে · গ্রাউন্ডিং করা হয়েছে</div>
+          <div class="iso-entry-score">8/10</div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#f59e0b"></div>
+          <div class="iso-entry-time">সোম 9 নভে · দুপুর 2:30</div>
+          <div class="iso-entry-text">GAD · কাজ/টাকাপয়সা · হোম অফিস · ধীর ছন্দে শ্বাস</div>
+          <div class="iso-entry-score">5/10</div>
+        </div>
+        <div class="iso-entry">
+          <div class="iso-entry-dot" style="background:#4ade80"></div>
+          <div class="iso-entry-time">বুধ 11 নভে · সকাল 10:15</div>
+          <div class="iso-entry-text">GAD · তীব্রতা 3 · কৌশল কতটা কাজ করেছে 9/10 · পুরো স্বস্তি</div>
+          <div class="iso-entry-score">3/10</div>
+        </div>
+        <div class="iso-entry" style="opacity:0.45">
+          <div class="iso-entry-dot" style="background:rgba(255,255,255,0.2)"></div>
+          <div class="iso-entry-time">+ আরও 39টি</div>
+          <div class="iso-entry-text" style="color:rgba(255,255,255,0.3);">সব এন্ট্রির সময়রেখা দেখতে স্ক্রল করুন ···</div>
+          <div class="iso-entry-score" style="color:rgba(255,255,255,0.2);">···</div>
+        </div>
+      </div>
+    </div>
+    <div class="iso-grid fade-up">
+
+      <!-- Panel: intensity over time -->
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div><div class="iso-dot" style="background:#ffbd2e"></div><div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">সময়ের সাথে তীব্রতা</div>
+        </div>
+        <div class="iso-chart" style="border-bottom:none;padding:14px 16px 16px;">
+          <div class="iso-chart-title">উপসর্গের তীব্রতা · 12 সপ্তাহ</div>
+          <svg viewBox="0 0 280 96" width="100%" style="margin-top:8px;display:block;height:auto;" role="img" aria-label="বারো সপ্তাহে উপসর্গের তীব্রতা ধীরে ধীরে কমে আসার লাইন চার্ট">
+            <defs><linearGradient id="isoLine" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#e05555"/><stop offset="0.55" stop-color="#f59e0b"/><stop offset="1" stop-color="#facc15"/>
+            </linearGradient></defs>
+            <line x1="0" y1="22" x2="280" y2="22" stroke="rgba(255,255,255,0.05)"/>
+            <line x1="0" y1="59" x2="280" y2="59" stroke="rgba(255,255,255,0.05)"/>
+            <polyline fill="none" stroke="url(#isoLine)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+              points="6,20 30,12 54,28 78,18 102,40 126,33 150,52 174,45 198,66 222,57 246,76 270,70"/>
+            <g fill="#0C1F3A" stroke="#facc15" stroke-width="2">
+              <circle cx="6" cy="20" r="2.6"/><circle cx="30" cy="12" r="2.6"/><circle cx="54" cy="28" r="2.6"/><circle cx="78" cy="18" r="2.6"/>
+              <circle cx="102" cy="40" r="2.6"/><circle cx="126" cy="33" r="2.6"/><circle cx="150" cy="52" r="2.6"/><circle cx="174" cy="45" r="2.6"/>
+              <circle cx="198" cy="66" r="2.6"/><circle cx="222" cy="57" r="2.6"/><circle cx="246" cy="76" r="2.6"/><circle cx="270" cy="70" r="2.6"/>
+            </g>
+          </svg>
+          <div style="display:flex;justify-content:space-between;font-size:7px;color:rgba(255,255,255,0.25);margin-top:5px;"><span>সপ্তাহ 1</span><span>সপ্তাহ 6</span><span>সপ্তাহ 12</span></div>
+        </div>
+      </div>
+
+      <!-- Panel: skill effectiveness -->
+      <div class="iso-frame">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#ff5f56"></div><div class="iso-dot" style="background:#ffbd2e"></div><div class="iso-dot" style="background:#27c93f"></div>
+          <div class="iso-url-bar">কৌশলের কার্যকারিতা</div>
+        </div>
+        <div class="iso-chart" style="border-bottom:none;padding:14px 0 16px;">
+          <div class="iso-chart-title" style="padding:0 16px 6px;">কৌশলের কার্যকারিতা · গড় /10</div>
+          <div class="iso-hbar"><div class="iso-hbar-label">বক্স ব্রিদিং</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:70%;background:linear-gradient(90deg,#1A5CC0,#4ade80)"></div></div><div class="iso-hbar-val">7.0</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">গ্রাউন্ডিং</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:68%;background:linear-gradient(90deg,#1A5CC0,#4ade80)"></div></div><div class="iso-hbar-val">6.8</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">ঠান্ডা পানি</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:57%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">5.7</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">5-4-3-2-1</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:50%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">5.0</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">বডি স্ক্যান</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:48%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">4.8</div></div>
+          <div class="iso-hbar"><div class="iso-hbar-label">চারপাশ খেয়াল করা</div><div class="iso-hbar-track"><div class="iso-hbar-fill" style="width:47%;background:linear-gradient(90deg,#b45309,#f59e0b)"></div></div><div class="iso-hbar-val">4.7</div></div>
+        </div>
+      </div>
+
+    </div>
+    <p style="text-align:center;font-size:13px;color:var(--text3);margin-top:44px;">
+      <em>এগুলো বোঝানোর জন্য বানানো নমুনা। আসল রিপোর্টের সবকিছু তৈরি হয় ক্লায়েন্টের নিজের করা এন্ট্রি থেকে।</em>
+    </p>
+    <div class="fade-up" style="text-align:center;margin-top:36px;">
+      <a href="/bn/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">একটি লাইভ নমুনা রিপোর্ট খুলুন →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:14px;">নতুন ট্যাবে খুলবে &middot; উদাহরণ হিসেবে দেওয়া তথ্য, কোনো বাস্তব ব্যক্তির নয়</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Clinical value prop ────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;">
+      <div class="fade-up">
+        <div class="label" style="margin-bottom:14px;">চিকিৎসায় তথ্যের ফাঁক</div>
+        <h2 class="h2" style="margin-bottom:20px;">আপনার ক্লায়েন্টরা অনুমান করে বলছেন। আপনি কাজ করছেন একটি খসড়া ছবি নিয়ে।</h2>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:24px;">
+          আউটপেশেন্ট চিকিৎসায় সাধারণত পরে মনে করে বলা বিবরণের ওপরই ভরসা করা হয়। কিন্তু স্মৃতি নতুন করে গড়ে ওঠে, ট্রমা সময়ের হিসাবকে সংকুচিত করে দেয়, আর তীব্র আবেগের মুহূর্তগুলোই বেশি মনে থাকে। ফলে চিকিৎসার সিদ্ধান্ত নিতে হয় অসম্পূর্ণ তথ্যের ভিত্তিতে।
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          Surfacing তথ্যের ধরনটাই বদলে দেয়। ক্লায়েন্টরা ঘটনার সময়েই লিখে রাখেন (তীব্রতা, ট্রিগার, স্থান, কৌশল, ফলাফল), তাই প্রতিটি এন্ট্রি কার্যত একটি ছোট চেইন অ্যানালাইসিস: আগের ঘটনা, প্রতিক্রিয়া, কৌশল, ফলাফল। আসলে কী ঘটেছিল তার একটি গোছানো রেকর্ড নিয়ে সেশন শুরু হয়।
+        </p>
+        <div class="callout">
+          <h4>গবেষণার আয়োজন ছাড়াই EMA মানের তথ্য</h4>
+          <p>মানসিক স্বাস্থ্যের তথ্যের ক্ষেত্রে Ecological Momentary Assessment (দৈনন্দিন জীবনে সেই মুহূর্তের মূল্যায়ন) হলো গোল্ড স্ট্যান্ডার্ড। Surfacing তা নিয়ে আসে সাধারণ ব্যবহারকারীর একটি অ্যাপে: কোনো IRB নেই, গবেষণার খরচ নেই, প্রযুক্তিগত বাধা নেই।</p>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-2">
+        <div class="card">
+          <div class="label" style="margin-bottom:16px;">আপনার ক্লিনিক্যাল পর্যালোচনায় যা আসে</div>
+          <div class="ep-entries" style="display:flex;flex-direction:column;gap:12px;">
+
+            <!-- Entry 1: PTSD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">সোম · 11:34 AM · তীব্রতা 8/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">PTSD এপিসোড: গাড়ি চালিয়ে কাজে যাওয়ার পথে, হাইওয়ে (একা)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">ফ্ল্যাশব্যাকের ধরন: অনাহূত স্মৃতি · জানা ট্রিগার: হ্যাঁ · অনুভূতি: ভয়, লজ্জা, অতিরিক্ত সতর্কতা</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">শারীরিক উপসর্গ: বুক ধড়ফড়, ঘাম, বিচ্ছিন্ন লাগা (dissociation) · স্থায়িত্ব: ~25 মিনিট</div>
+              <div style="font-size:13px;color:var(--teal);">কৌশল: গ্রাউন্ডিং (5-4-3-2-1) · কার্যকারিতা: 6/10 · পরিস্থিতি থেকে সরে গেছেন: হ্যাঁ</div>
+            </div>
+
+            <!-- Entry 2: GAD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">বুধ · 7:12 PM · তীব্রতা 5/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">GAD এপিসোড: বাড়ির অফিস (কাছে অন্যরা ছিলেন)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">দুশ্চিন্তার বিষয়: কাজের পারফরম্যান্স, টাকাপয়সা · এড়িয়ে চলা: না · শারীরিক: টানটান ভাব, অস্থিরতা</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">সামাজিক পরিস্থিতি: অন্যদের সাথে · স্থায়িত্ব: ~40 মিনিট · অনুভূতি: আতঙ্ক, অসহায়তা</div>
+              <div style="font-size:13px;color:var(--teal);">কৌশল: ছন্দ মেনে শ্বাস নেওয়া · কার্যকারিতা: 9/10 · স্বস্তি: পুরোপুরি</div>
+            </div>
+
+            <!-- Entry 3: MDD -->
+            <div style="padding:14px;background:var(--surface2);border-radius:var(--radius-sm);">
+              <div style="font-size:12px;color:var(--text3);margin-bottom:6px;font-weight:600;">শুক্র · 3:48 AM · তীব্রতা 9/10</div>
+              <div style="font-weight:600;color:var(--text);margin-bottom:6px;">MDD এপিসোড: শোবার ঘর (একা, 1 AM থেকে জেগে)</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">শক্তি: 2/10 · ঘুম: 3 ঘণ্টা · নিজের যত্ন নেওয়া হয়েছে: না · নিজেকে গুটিয়ে রাখছেন: হ্যাঁ</div>
+              <div style="font-size:13px;color:var(--text2);margin-bottom:3px;">অনুভূতি: হতাশা, শূন্যতা, লজ্জা · শারীরিক: ক্লান্তি, শরীর ভারী লাগা</div>
+              <div style="font-size:13px;color:#f59e0b;">কোনো কৌশল চেষ্টা করা হয়নি · টানা মন খারাপের দিন: 4</div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Low-friction capture ───────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;">
+
+      <div class="fade-up">
+        <div class="label" style="margin-bottom:14px;">সবচেয়ে কঠিন মুহূর্তগুলোর জন্য তৈরি</div>
+        <h2 class="h2" style="margin-bottom:20px;">Surfacing ক্লায়েন্টদের দেয় ক্লিনিক্যাল জ্ঞান বিবেচনায় রেখে তৈরি, তথ্য লিখে রাখার একটি মাধ্যম, যা কাজ করে তখনও, যখন তাঁরা নিজেরা পেরে ওঠেন না।</h2>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:20px;">
+          বেশিরভাগ জার্নাল লেখার মাধ্যম সবার আগে ব্যর্থ হয় সেই ক্লায়েন্টদের ক্ষেত্রে, যাঁদের সহায়তা সবচেয়ে বেশি দরকার। প্যানিক বা শাটডাউনের মাঝখানে লগইন স্ক্রিন আর ফাঁকা লেখার ঘর বাধা হয়ে দাঁড়ায়। Surfacing-এর মূল ভাবনা: একটি এপিসোড 30 সেকেন্ডের কম সময়ে, প্রায় কোনো মানসিক চাপ ছাড়াই লিখে রাখতে পারতে হবে।
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          ADHD আছে এমন ক্লায়েন্ট ভুলে যান কারণ চাপের মুখে পরিকল্পনা ও কাজ সামলানোর মানসিক ক্ষমতা (executive function) ভেঙে পড়ে, তাঁদের আগ্রহ নেই বলে নয়। ধাপে ধাপে ট্যাপ করে এন্ট্রি দিতে একটি মেসেজ লেখার চেয়েও কম কষ্ট হয়, আর যেকোনো মুক্তভাবে লেখার ডায়েরির চেয়ে বেশি তথ্য ধরা থাকে।
+        </p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:28px;">
+          কী থেকে শুরু হলো, কতটা তীব্র, আর কোন কৌশল কাজে লাগানোর চেষ্টা করলেন, এসবের উত্তর দেওয়া হলো সেই মুহূর্তে নিজেকে পর্যবেক্ষণ করার একটি ছোট, গোছানো কাজ। এর ফলে যে এন্ট্রি থেকে যায়, সেটিই আপনি সেশনে পর্যালোচনা করেন।
+        </p>
+        <div class="callout teal">
+          <h4>যে তথ্য আপনার কাছে পৌঁছায় না, তা সবচেয়ে খারাপ মুহূর্তগুলোর তথ্য</h4>
+          <p>সাধারণ জার্নালে সেই এপিসোডগুলোই থাকে, যেগুলোর কথা ক্লায়েন্টরা পরে মনে করে লেখেন। Surfacing এপিসোড চলার সময়েই তা ধরে রাখে, আর ঠিক এই খুঁটিনাটিই সাধারণত পরের সেশনের আগে হারিয়ে যায়।</p>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>30 সেকেন্ডের কম সময়ে এপিসোড লগ করুন</h4>
+              <p>প্রতিটি অবস্থার জন্য আলাদা ট্যাপ, স্লাইডার ও দ্রুত বাছাইয়ের অপশন। তীব্র আবেগের মধ্যেও তাড়াতাড়ি লিখে রাখার জন্য তৈরি।</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>ADHD, ASD এবং executive function-এর সমস্যা আছে এমন ক্লায়েন্টদের জন্য সহজ</h4>
+              <p>কোনো ফাঁকা পাতা নেই, "কোথা থেকে শুরু করব?" ভাবনাও নেই। প্রতিটি ঘর একটি নির্দিষ্ট, সহজে উত্তর দেওয়ার মতো প্রশ্ন, তাই মুক্তভাবে জার্নাল লেখার মানসিক চাপ নিতে হয় না।</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M2 8.5a15 15 0 0 1 20 0"/><path d="M5 12.5a10 10 0 0 1 14 0"/><path d="M8.5 16a5 5 0 0 1 7 0"/><line x1="2" y1="2" x2="22" y2="22"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>পুরোপুরি অফলাইন: যেকোনো জায়গায়, সঙ্গে সঙ্গে লগ করুন</h4>
+              <p>WiFi লাগে না, সিগন্যাল লাগে না, অ্যাকাউন্টও লাগে না। এপিসোড হতে পারে গাড়িতে বা রাত 11 PM-এ কোনো পার্কিং লটে, আর Surfacing সব ক্ষেত্রেই পাশে থাকে।</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>কষ্টের মুহূর্ত আর তথ্য লেখার মাঝে শুধু একটি বায়োমেট্রিক ট্যাপ</h4>
+              <p>Face ID বা ফিঙ্গারপ্রিন্টে অ্যাপ সঙ্গে সঙ্গে খুলে যায়। কষ্টের মুহূর্তে লিখে রাখার আগে কোনো লগইনের ধাপ পেরোতে হয় না, তাই অনুভূতি টাটকা থাকতেই তা লগ করা যায়।</p>
+            </div>
+          </div>
+
+          <div class="feature-strip">
+            <div class="feature-strip-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-top:2px"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg></div>
+            <div class="feature-strip-body">
+              <h4>ঝামেলাহীন, গোছানো রিপোর্ট: হাতে লিখে তৈরি করতে হয় না</h4>
+              <p>প্রতিটি এপিসোড নিজে থেকেই একটি সাজানো, ফিল্টার করা যায় এমন রিপোর্টের অংশ হয়ে যায়। ক্লায়েন্টকে বিবরণ লিখতে হয় না, আপনাকেও সারসংক্ষেপ করতে হয় না।</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Condition scenarios ─────────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">ক্লিনিক্যাল ব্যবহারের পরিস্থিতি</div>
+      <h2 class="h2">প্রতিটি অবস্থার জন্য আলাদা লগিং, অ্যাপেই রয়েছে</h2>
+      <p class="lead">Surfacing-এ 40টিরও বেশি সমস্যার জন্য গবেষণালব্ধ প্রমাণের আলোকে তৈরি ফিল্ড সেট রয়েছে। প্রতিটি সেট রোগনির্ণয়ের দিক থেকে যা গুরুত্বপূর্ণ তার সঙ্গে মানিয়ে নেয়, এটি শুধু সাধারণ "মুড" ট্র্যাকিং নয়।</p>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px;justify-content:center;" class="fade-up">
+      <button class="filter-pill active" data-filter="all">সব সমস্যা</button>
+      <button class="filter-pill" data-filter="anxiety">উদ্বেগ &amp; ট্রমা</button>
+      <button class="filter-pill" data-filter="mood">মুড ডিসঅর্ডার</button>
+      <button class="filter-pill" data-filter="neuro">স্নায়ুবিকাশজনিত</button>
+      <button class="filter-pill" data-filter="ocd">OCD স্পেকট্রাম</button>
+      <button class="filter-pill" data-filter="other">অন্যান্য</button>
+    </div>
+    <div class="grid-3 fade-up" style="gap:16px;" id="condition-grid">
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">PTSD</div>
+        <h4>ট্রমা-পরবর্তী মানসিক চাপ</h4>
+        <p>জানা ট্রিগার ছিল কিনা (হ্যাঁ/না), ফ্ল্যাশব্যাকের ধরন এবং আশেপাশের পরিস্থিতি লিখে রাখে। নির্দিষ্ট ট্রিগার বা সময়ের আশেপাশে ঘটনাগুলো বেশি ঘটছে কিনা, তা খেয়াল রাখতে সাহায্য করে।</p>
+        <div style="margin-top:12px;"><span class="field-tag">known_trigger</span><span class="field-tag">flashback_type</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">GAD</div>
+        <h4>সার্বিক উদ্বেগ</h4>
+        <p>নিজের মতো সাজানো যায় এমন বিভাগে দুশ্চিন্তার বিষয়, এড়িয়ে চলার আচরণ এবং কৌশল ব্যবহারের ফলাফল লিখে রাখে। উদ্বেগের ভাবনায় কোন বিষয়গুলো বারবার আসে, তা সামনে আনে।</p>
+        <div style="margin-top:12px;"><span class="field-tag">worry_topic</span><span class="field-tag">did_avoid</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">সামাজিক উদ্বেগ</div>
+        <h4>সোশ্যাল অ্যাংজাইটি ডিসঅর্ডার</h4>
+        <p>আগাম উদ্বেগ আর ঘটনার প্রতিক্রিয়ায় হওয়া উদ্বেগ আলাদা করে, পরিস্থিতির ধরন এবং ক্লায়েন্ট পুরোপুরি এড়িয়ে গেছেন কিনা তা লিখে রাখে। এক্সপোজার হায়ারার্কির কাজে এটি খুব গুরুত্বপূর্ণ।</p>
+        <div style="margin-top:12px;"><span class="field-tag">anticipatory_reactive</span><span class="field-tag">situation_type</span><span class="field-tag">avoided_entirely</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">নির্দিষ্ট ফোবিয়া</div>
+        <h4>নির্দিষ্ট ফোবিয়া</h4>
+        <p>ফোবিয়ার ধরন, ভয়ের বিষয়ের মুখোমুখি হওয়া হয়েছে কিনা এবং এড়িয়ে চলার আচরণ লিখে রাখে। দুই সেশনের মাঝে এক্সপোজারের বাড়ির কাজ কতটা করা হচ্ছে, তা খেয়াল রাখতে সাহায্য করে।</p>
+        <div style="margin-top:12px;"><span class="field-tag">phobia_type</span><span class="field-tag">exposure_occurred</span><span class="field-tag">avoided</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">প্যানিক ডিসঅর্ডার</div>
+        <h4>প্যানিক ডিসঅর্ডার</h4>
+        <p>ঘটনাটি কতক্ষণ ছিল, ক্লায়েন্ট সেই পরিস্থিতি ছেড়ে চলে গেছেন কিনা এবং পরিবেশের ধরন লিখে রাখে। শরীরের অনুভূতি ও বাস্তব পরিস্থিতি, দুই ধরনের এক্সপোজার ট্র্যাক করতেই সাহায্য করে।</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_duration</span><span class="field-tag">left_situation</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="anxiety">
+        <div class="badge badge-teal" style="margin-bottom:12px;">অ্যাগোরাফোবিয়া</div>
+        <h4>অ্যাগোরাফোবিয়া</h4>
+        <p>ভয় লাগে এমন নির্দিষ্ট পরিস্থিতি (যানবাহন, ভিড়, খোলা জায়গা), এড়িয়ে চলা এবং নিরাপদ বোধ করার জন্য করা আচরণ ট্র্যাক করে। ধাপে ধাপে এক্সপোজারের পরিকল্পনার জন্য এটি জরুরি।</p>
+        <div style="margin-top:12px;"><span class="field-tag">situation_type</span><span class="field-tag">avoided_entirely</span><span class="field-tag">safety_behavior</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">MDD</div>
+        <h4>মেজর ডিপ্রেসিভ ডিসঅর্ডার</h4>
+        <p>শক্তির মাত্রা (উল্টো স্কেল: বেশি = সবুজ), ঘুমের ঘণ্টা, নিজের যত্ন নেওয়া হয়েছে কিনা এবং মানুষের থেকে দূরে থাকা ট্র্যাক করে। এগুলো ডিপ্রেশনের পর্বের আচরণগত লক্ষণ।</p>
+        <div style="margin-top:12px;"><span class="field-tag">energy_level</span><span class="field-tag">sleep_hours</span><span class="field-tag">self_care</span><span class="field-tag">isolated</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">বাইপোলার ডিসঅর্ডার</div>
+        <h4>বাইপোলার I &amp; II</h4>
+        <p>পুরো পরিসর জুড়ে মনের অবস্থা (ডিপ্রেসিভ → ম্যানিক), শক্তির মাত্রা, দ্রুত ছুটতে থাকা চিন্তা এবং ঝোঁকের বশে করা আচরণ লিখে রাখে। কোন পর্ব চলছে তা ট্র্যাক করতে এটি খুব গুরুত্বপূর্ণ।</p>
+        <div style="margin-top:12px;"><span class="field-tag">mood_state</span><span class="field-tag">energy_level</span><span class="field-tag">racing_thoughts</span><span class="field-tag">impulsive_behavior</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">BPD</div>
+        <h4>বর্ডারলাইন পার্সোনালিটি</h4>
+        <p>ট্রিগারের ধরন (পরিত্যক্ত হওয়ার ইঙ্গিত, প্রত্যাখ্যান, অনুভূতিকে গুরুত্ব না দেওয়া), ক্লায়েন্ট আবেগের বশে কিছু করেছেন কিনা এবং অনুশোচনার মাত্রা লিখে রাখে। DBT চেইন অ্যানালাইসিসের জন্য খুব উপযোগী।</p>
+        <div style="margin-top:12px;"><span class="field-tag">trigger_type</span><span class="field-tag">acted_on_emotion</span><span class="field-tag">action_taken</span><span class="field-tag">regret_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="mood">
+        <div class="badge badge-purple" style="margin-bottom:12px;">PMDD</div>
+        <h4>প্রিমেনস্ট্রুয়াল ডিসফোরিক</h4>
+        <p>মাসিক চক্রের পর্যায়, উপসর্গের ধরন (খিটখিটে ভাব, বিষণ্নতা, উদ্বেগ, ক্লান্তি) এবং দৈনন্দিন কাজে এর প্রভাব লিখে রাখে। কয়েক মাস ধরে লুটিয়াল পর্যায়ের প্যাটার্ন সামনে আনে।</p>
+        <div style="margin-top:12px;"><span class="field-tag">cycle_phase</span><span class="field-tag">symptom_type</span><span class="field-tag">functioning_impact</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">ADHD</div>
+        <h4>ADHD</h4>
+        <p>ঘটনার ধরন (হাইপারফোকাস, শাটডাউন, RSD, ঝোঁকের বশে কাজ করা) এবং নিয়মিত ওষুধ খাওয়া হচ্ছে কিনা তা লিখে রাখে। ওষুধ খাওয়া ও না খাওয়ার দিনের সাথে মিলিয়ে প্যাটার্ন খুঁজে পেতে সাহায্য করে।</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_type</span><span class="field-tag">medication_taken</span><span class="field-tag">social_context</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">অটিজম স্পেকট্রাম</div>
+        <h4>অটিজম স্পেকট্রাম ডিসঅর্ডার</h4>
+        <p>ঘটনার ধরন (মেল্টডাউন নাকি শাটডাউন), ইন্দ্রিয়ঘটিত ট্রিগার এবং সামলে উঠতে আনুমানিক কত সময় লাগে তা লিখে রাখে। সামর্থ্য এবং কী ধরনের সহায়ক ব্যবস্থা দরকার তা বুঝতে কাজে লাগে।</p>
+        <div style="margin-top:12px;"><span class="field-tag">episode_type</span><span class="field-tag">sensory_trigger</span><span class="field-tag">recovery_time</span></div>
+      </div>
+
+      <div class="condition-card" data-category="neuro">
+        <div class="badge badge-amber" style="margin-bottom:12px;">RSD</div>
+        <h4>রিজেকশন সেনসিটিভ ডিসফোরিয়া</h4>
+        <p>ট্রিগারটি কোথা থেকে এসেছে বলে মনে হয়েছে, ঘটনাটি কতক্ষণ ছিল এবং ক্লায়েন্ট আবেগের বশে কিছু করেছেন কিনা তা ট্র্যাক করে। RSD-কে BPD-র আবেগীয় প্রতিক্রিয়া থেকে আলাদা করে চিনতে সাহায্য করে।</p>
+        <div style="margin-top:12px;"><span class="field-tag">trigger_source</span><span class="field-tag">episode_duration</span><span class="field-tag">acted_on_it</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">ট্রাইকোটিলোম্যানিয়া (চুল টানা)</div>
+        <h4>ট্রাইকোটিলোম্যানিয়া (চুল টানা)</h4>
+        <p>তাড়না অনুযায়ী কাজটি করা হয়েছে কিনা, কতক্ষণ, শরীরের কোন জায়গায় এবং সচেতনতার মাত্রা (নিজের অজান্তে নাকি মনোযোগ দিয়ে) লিখে রাখে। HRT/ACT-এর অগ্রগতি ট্র্যাক করতে সাহায্য করে।</p>
+        <div style="margin-top:12px;"><span class="field-tag">acted_on_urge</span><span class="field-tag">duration</span><span class="field-tag">awareness_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">এক্সকোরিয়েশন (ত্বক খোঁটা)</div>
+        <h4>এক্সকোরিয়েশন (স্কিন পিকিং) ডিসঅর্ডার</h4>
+        <p>তাড়না, কতক্ষণ, শরীরের কোন জায়গায়, সচেতনতা এবং ট্রিগার (আয়না, মানসিক চাপ, একঘেয়েমি) লিখে রাখে। ERP ও HRT-এর জন্য আচরণের প্যাটার্ন বিশ্লেষণ করা সম্ভব হয়।</p>
+        <div style="margin-top:12px;"><span class="field-tag">acted_on_urge</span><span class="field-tag">trigger</span><span class="field-tag">awareness_level</span></div>
+      </div>
+
+      <div class="condition-card" data-category="ocd">
+        <div class="badge badge-green" style="margin-bottom:12px;">BDD</div>
+        <h4>বডি ডিসমরফিক ডিসঅর্ডার</h4>
+        <p>বারবার যাচাই করার ধরন (আয়না, ছবি, তুলনা), এড়িয়ে চলার আচরণ এবং চেহারা নিয়ে দুশ্চিন্তায় কত সময় যায় তা ট্র্যাক করে। এগুলো ERP-র মূল লক্ষ্য।</p>
+        <div style="margin-top:12px;"><span class="field-tag">checking_behavior</span><span class="field-tag">avoidance_behavior</span><span class="field-tag">appearance_time</span></div>
+      </div>
+
+      <div class="condition-card" data-category="other">
+        <div class="badge" style="margin-bottom:12px;background:rgba(224,85,85,0.1);color:var(--danger);border:1px solid rgba(224,85,85,0.25);">দীর্ঘমেয়াদি ব্যথা</div>
+        <h4>দীর্ঘমেয়াদি ব্যথা</h4>
+        <p>কত ঘণ্টা বেশ ব্যথা ছিল এবং দৈনন্দিন কাজকর্মে এর প্রভাব লিখে রাখে। ব্যথার চিকিৎসায় মনস্তাত্ত্বিক সহায়তা যুক্ত করতে এবং ডাক্তারদের সাথে মিলে যত্ন নিতে সাহায্য করে।</p>
+        <div style="margin-top:12px;"><span class="field-tag">duration</span><span class="field-tag">affected_function</span></div>
+      </div>
+
+      <div class="condition-card" data-category="other">
+        <div class="badge badge-teal" style="margin-bottom:12px;">+ কাস্টম</div>
+        <h4>নিজের মতো কন্ডিশন তৈরি করুন</h4>
+        <p>তালিকায় আপনার কন্ডিশনটি নেই? নিজের পছন্দের ফিল্ড দিয়ে তৈরি করে নিন: রেটিং, নম্বর হুইল, একটি বাছাই, একাধিক বাছাই এবং নিজের ভাষায় লেখা। যেসব লক্ষণের ধরন কম দেখা যায়, সেগুলোর জন্য বিশেষ উপযোগী।</p>
+        <div style="margin-top:12px;"><span class="field-tag">যেকোনো ধরনের ফিল্ড</span><span class="field-tag">চিকিৎসকের নকশা করা</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── Patient Safety & Data Integrity ───────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">রোগীর নিরাপত্তা &amp; তথ্যের অখণ্ডতা</div>
+      <h2 class="h2">আপনার HIPAA-এর সাথে সামঞ্জস্যপূর্ণ ব্যবস্থার ভেতরেই উপসর্গের তথ্য নিরাপদে পৌঁছায়</h2>
+      <p class="lead">ক্লায়েন্ট শেয়ার না করা পর্যন্ত তথ্য তাঁর ডিভাইসেই থাকে। শেয়ার করলে তা পাসওয়ার্ড-সুরক্ষিত, AES-256 এনক্রিপ্ট করা ফাইল হিসেবে আসে, যা আপনার বর্তমান নিরাপদ টুলেই খোলে। কোনো তৃতীয় পক্ষ এটি স্পর্শ করে না। Surfacing-এর কোনো সার্ভার এটি পায় না।</p>
+    </div>
+
+    <div class="grid-3 fade-up" style="gap:24px;margin-bottom:40px;">
+      <div class="card" style="padding:28px;">
+        <div class="card-icon" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3B8EF0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">প্রতিটি ধাপে এনক্রিপ্ট করা</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">ক্লায়েন্টের ডিভাইসে তথ্য AES-256 দিয়ে এনক্রিপ্ট করা থাকে, এক্সপোর্ট ফাইলেও এনক্রিপ্ট করা থাকে, এবং আপনি রিপোর্টের পাসওয়ার্ড দিলে শুধু আপনার কম্পিউটারেই ডিক্রিপ্ট হয়। এটি কখনও কোনো সার্ভারের মধ্য দিয়ে যায় না।</p>
+      </div>
+      <div class="card" style="padding:28px;">
+        <div class="card-icon teal" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">আপনার বর্তমান HIPAA কাজের ধারাতেই চলে</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">আপনার বর্তমান HIPAA-এর সাথে সামঞ্জস্যপূর্ণ ওয়ার্কস্টেশনের যেকোনো ব্রাউজারে রিপোর্টটি খুলুন। এটি আপনার বর্তমান ব্যবস্থার সাথেই মানিয়ে যায়: নতুন কোনো সফটওয়্যার নেই, কমপ্লায়েন্সের নতুন কোনো ক্ষেত্র নেই, কোনো ব্যতিক্রমের আবেদন করতে হয় না।</p>
+      </div>
+      <div class="card" style="padding:28px;">
+        <div class="card-icon purple" style="margin-bottom:14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h4 style="font-weight:700;margin-bottom:10px;">চিকিৎসক পর্যালোচনা করেন, সংরক্ষণ নয়</h4>
+        <p style="color:var(--text2);font-size:14px;line-height:1.7;">আপনি সরাসরি আপনার ক্লায়েন্টের কাছ থেকে একটি ফাইল পান, সেশনে তাঁর আনা অন্য যেকোনো কাগজের মতোই। এটি PHI, যা আপনি আপনার বর্তমান HIPAA বাধ্যবাধকতা অনুযায়ী পরিচালনা করবেন, তবে এটি নতুন কোনো সিস্টেমে ঢোকে না: পর্যালোচনার পর আপনি সংরক্ষণ না করলে এটি আপনার রেকর্ডে যোগ হয় না। আপনার এলাকার আইনে তথ্য রাখার বাধ্যবাধকতা সম্পর্কে সবসময় আপনার প্রাইভেসি অফিসারের পরামর্শ নিন।</p>
+      </div>
+    </div>
+
+    <div class="fade-up" style="max-width:820px;margin:0 auto;background:rgba(245,158,11,0.08);border:1.5px solid rgba(245,158,11,0.35);border-radius:var(--radius);padding:24px 28px;">
+      <p style="color:#f59e0b;font-size:13px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;margin:0 0 12px;">⚠️ কীভাবে দায়িত্বের সাথে ব্যবহার করবেন</p>
+      <ul style="color:var(--text2);font-size:14px;line-height:1.8;margin:0;padding-left:20px;">
+        <li><strong style="color:var(--text);">এটি যাচাইকৃত পরিমাপ পদ্ধতির পরিপূরক,</strong> বিকল্প নয়। Surfacing আপনার PHQ-9, GAD-7, PCL-5 এবং ক্লিনিক্যাল বিচারবুদ্ধির পাশাপাশি দৈনন্দিন পরিবেশে, সেই মুহূর্তের তথ্য যোগ করে। এটি কোনো মানক-নির্ধারিত মূল্যায়ন স্কেল নয়।</li>
+        <li><strong style="color:var(--text);">এটি সেশনে পর্যালোচনার জন্য, তাৎক্ষণিক নজরদারি বা সংকটে সাড়া দেওয়ার জন্য নয়।</strong> ক্লায়েন্ট তথ্য নিয়ে এলে তবেই আপনি তা দেখেন। সংকটে থাকা ক্লায়েন্টের উচিত অ্যাপে এন্ট্রি লেখা নয়, বরং 988 বা জরুরি সেবায় যোগাযোগ করা।</li>
+        <li><strong style="color:var(--text);">এটি রোগীর নিজের দেওয়া বিবরণ।</strong> লিখে রাখা তথ্যে রোগীর নিজের অনুভব ও উপলব্ধি প্রতিফলিত হয়। চিকিৎসার সিদ্ধান্ত কখনোই শুধু অ্যাপের তথ্যের ওপর নির্ভর করা উচিত নয়। Surfacing কোনো মেডিকেল ডিভাইস নয় এবং রোগ নির্ণয় বা চিকিৎসার কোনো দাবি করে না।</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ────────────────────────────────────────────────────────────────── -->
+<section id="contact" style="background:var(--surface);border-top:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">আমাদের সাথে যুক্ত হোন</div>
+      <h2 class="h2">আপনার প্র্যাকটিসে Surfacing যুক্ত করুন</h2>
+      <p class="lead">আমরা ব্যক্তিগত চেম্বারের চিকিৎসক, গ্রুপ প্র্যাকটিস এবং আউটপেশেন্ট প্রোগ্রামের সাথে কাজ করি। আপনার ব্যবস্থা নিয়ে কথা বলতে যোগাযোগ করুন।</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">ইমেইল করতে চান? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+    </div>
+    <div style="max-width:600px;margin:0 auto;" class="fade-up">
+      <div id="form-success" class="form-success">✓ আপনার বার্তা পেয়েছি। আমরা 48 ঘণ্টার মধ্যে যোগাযোগ করব।</div>
+      <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+        <div class="form-row">
+          <div class="form-group"><label>নামের প্রথম অংশ</label><input type="text" name="first_name" placeholder="ডা. জেন" required></div>
+          <div class="form-group"><label>পদবি</label><input type="text" name="last_name" placeholder="স্মিথ" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>ইমেইল</label><input type="email" name="email" placeholder="jane@practice.com" required></div>
+          <div class="form-group"><label>প্র্যাকটিস / প্রতিষ্ঠান</label><input type="text" name="organization" placeholder="স্মিথ থেরাপি গ্রুপ"></div>
+        </div>
+        <div class="form-group">
+          <label>প্রধান চিকিৎসা ক্ষেত্র</label>
+          <select name="specialty">
+            <option value="">বিশেষত্ব বেছে নিন</option>
+            <option>ট্রমা &amp; PTSD</option><option>অ্যাংজাইটি ডিসঅর্ডার (উদ্বেগজনিত সমস্যা)</option>
+            <option>মুড ডিসঅর্ডার</option><option>DBT প্রোগ্রাম</option>
+            <option>ইটিং ডিসঅর্ডার (খাওয়াদাওয়া সংক্রান্ত সমস্যা)</option><option>মাদক বা নেশাদ্রব্য ব্যবহার</option>
+            <option>স্নায়ুবিকাশজনিত</option><option>সাধারণ আউটপেশেন্ট</option>
+            <option>অন্যান্য</option>
+          </select>
+        </div>
+        <div class="form-group"><label>আমরা কীভাবে সাহায্য করতে পারি?</label><textarea name="message" placeholder="আপনার প্র্যাকটিস সম্পর্কে এবং আপনি কীভাবে Surfacing ব্যবহার করতে চান তা আমাদের জানান…" required></textarea></div>
+        <input type="hidden" name="role" value="clinician">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">আপনি কী ব্যবহার করছেন?</label>
+              <select id="device" name="device">
+                <option value="Not said">একটি বেছে নিন (ঐচ্ছিক)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Android ফোন</option>
+                <option value="Computer or tablet">কম্পিউটার বা ট্যাবলেট</option>
+                <option value="Opening a report someone sent me">কারও পাঠানো একটি রিপোর্ট খুলছি</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">অ্যাপ ভার্সন (ঐচ্ছিক)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">ক্লিনিক্যাল টিমের কাছে পাঠান</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/bn/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a><p>মানসিক স্বাস্থ্যের লক্ষণ ও এপিসোড লিখে রাখার একটি ব্যক্তিগত অ্যাপ, যা মূলত অফলাইনে কাজ করার জন্য তৈরি। সব তথ্য ডিভাইসেই থাকে।</p><div class="footer-social" aria-label="সোশ্যাল মিডিয়ায় Surfacing"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Instagram-এ Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="X-এ Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Reddit-এ Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div></div>
+      <div class="footer-col"><h5>অ্যাপ</h5><ul><li><a href="/bn/patients.html">রোগীদের জন্য</a></li><li><a href="/bn/clinicians.html">চিকিৎসকদের জন্য</a></li><li><a href="/bn/research.html">গবেষণার জন্য</a></li>
+          <li><a href="/bn/feelings.html">অনুভূতির তালিকা</a></li>
+          <li><a href="/bn/mcp.html">AI অ্যাসিস্ট্যান্টদের জন্য</a></li></ul></div>
+      <div class="footer-col"><h5>বিধিবিধান</h5><ul><li><a href="/hipaa.html">HIPAA সংক্রান্ত সংক্ষিপ্ত বিবরণ</a></li><li><a href="/hipaa.html#architecture">প্রযুক্তিগত কাঠামো</a></li><li><a href="/hipaa.html#faq">সাধারণ প্রশ্নোত্তর</a></li></ul></div>
+      <div class="footer-col"><h5>যোগাযোগ</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/bn/#contact">সাধারণ জিজ্ঞাসা</a></li><li><a href="/bn/clinicians.html#contact">ক্লিনিক্যাল অংশীদার</a></li><li><a href="/bn/research.html#contact">গবেষণায় সহযোগিতা</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">এখন পাওয়া যাচ্ছে</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">ডাউনলোড করুন এখান থেকে</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">পাবেন এখানে</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Surfacing. সর্বস্বত্ব সংরক্ষিত।</span><span>শুরু থেকেই গোপনীয়তা মাথায় রেখে তৈরি · কোনো তথ্য সংগ্রহ করা হয় না · কখনোই না।</span></div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=10" defer></script>
+</body>
+</html>
