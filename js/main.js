@@ -291,5 +291,5 @@ document.querySelectorAll('.filter-pill').forEach(pill => {
   document.addEventListener('click', e => { if (!wrap.contains(e.target)) set(false); });
   wrap.addEventListener('focusout', e => { if (e.relatedTarget && !wrap.contains(e.relatedTarget)) set(false); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { set(false); btn.focus(); } });
-  wrap.append(btn, menu); bar.append(wrap);
+  wrap.append(btn, menu); bar.insertBefore(wrap, bar.querySelector('.hamburger')); // before the hamburger, so phones show it too
 })();

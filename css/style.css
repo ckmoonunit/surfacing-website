@@ -904,7 +904,7 @@ footer {
   .hero-title.display { font-size: clamp(1.6rem, 7.6vw, 2.1rem); letter-spacing: -1px; }
 }
 
-/* ─── Language globe: upper right, desktop nav only (the operator's call: not on phones) ─── */
+/* ─── Language globe: upper right; on phones it sits between Support and the menu button (operator's call 2026-12-07) ─── */
 .lang-globe { position: relative; flex-shrink: 0; margin-left: 10px; }
 .lang-btn {
   display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px;
@@ -922,7 +922,7 @@ footer {
 .lang-menu a { display: block; padding: 9px 12px; border-radius: 8px; color: var(--text2); font-size: 14.5px; text-decoration: none; }
 .lang-menu a:hover { color: var(--text); background: var(--surface2); }
 .lang-menu a[aria-current] { color: var(--teal); font-weight: 600; }
-@media (max-width: 1080px) { .lang-globe { display: none; } }
+@media (max-width: 1080px) { .lang-globe { margin-left: 0; margin-right: 2px; } }
 /* Room for the globe: the logo never shrinks, the bar is a little wider, the long Support label needs a wide screen. */
 .nav-logo { flex-shrink: 0; }
 @media (min-width: 1081px) { .nav-inner { max-width: 1280px; } }
