@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>דוחות מוצפנים על בריאות הנפש - Surfacing</title>
+<meta name="description" content="Surfacing יוצרת עבור המטפל שלך דוחות קליניים בקובץ HTML עצמאי, בהצפנת AES-256. תרשימים, מסננים והיסטוריה מלאה, בשיתוף רק לפי בחירתך.">
+<link rel="canonical" href="https://surfacingapp.com/he/reporting.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/reporting.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/reporting.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/reporting.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/reporting.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/reporting.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/reporting.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/reporting.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/reporting.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/reporting.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/reporting.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/reporting.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/reporting.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/reporting.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/reporting.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/reporting.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/reporting.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/reporting.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/reporting.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/reporting.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/reporting.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/reporting.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/reporting.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/reporting.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/reporting.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/reporting.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/reporting.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/reporting.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/reporting.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/reporting.html">
+<link rel="alternate" hreflang="bn" href="https://surfacingapp.com/bn/reporting.html">
+<link rel="alternate" hreflang="ar" href="https://surfacingapp.com/ar/reporting.html">
+<link rel="alternate" hreflang="ur" href="https://surfacingapp.com/ur/reporting.html">
+<link rel="alternate" hreflang="fa" href="https://surfacingapp.com/fa/reporting.html">
+<link rel="alternate" hreflang="he" href="https://surfacingapp.com/he/reporting.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/reporting.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/he/reporting.html">
+<meta property="og:title" content="דוחות קליניים מוצפנים על בריאות הנפש - Surfacing">
+<meta property="og:description" content="דוחות HTML עצמאיים בהצפנת AES-256. אפס פעילות רשת. עובדים בלי אינטרנט. תכנון בהתאם לעקרונות HIPAA. לשיתוף ישירות עם המטפל שלך.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="דוחות קליניים מוצפנים - Surfacing">
+<meta name="twitter:description" content="דוחות HTML עצמאיים ומוצפנים עבור המטפל שלך. נפתחים בלי אינטרנט. בלי חשבון, בלי העלאה, בלי ענן.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=18">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.step-pill {
+  display: flex; align-items: center; gap: 20px;
+  padding: 24px 28px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-pill-num {
+  width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 16px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-pill h4 { font-weight: 700; margin-bottom: 4px; }
+.step-pill p  { color: var(--text2); font-size: 14px; }
+
+.report-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.report-card-header {
+  display: flex; align-items: center; gap: 14px;
+  padding: 18px 24px; border-bottom: 1px solid var(--border);
+  background: var(--surface2);
+}
+.report-card-header .icon { font-size: 20px; }
+.report-card-header h4 { font-weight: 700; font-size: 15px; margin-bottom: 2px; }
+.report-card-header p { font-size: 12px; color: var(--text3); }
+.report-card-body { padding: 16px 24px; }
+.rf { display: flex; justify-content: space-between; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--border2); font-size: 14px; }
+.rf:last-child { border-bottom: none; }
+.rf .k { color: var(--text2); }
+.rf .v { font-weight: 600; }
+.rf .v.g { color: #4ade80; }
+.rf .v.w { color: var(--amber); }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box .icon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; }
+.disclaimer-box strong { color: var(--amber); }
+
+.ai-highlight {
+  background: linear-gradient(135deg, rgba(139,92,246,0.08) 0%, rgba(59,142,240,0.06) 100%);
+  border: 1px solid rgba(139,92,246,0.2); border-radius: var(--radius-lg);
+  padding: 28px 32px;
+}
+
+/* ── Isometric report graphic ─────────────────────────── */
+.iso-wrapper { perspective: 1200px; display: flex; justify-content: center; margin: 48px 0 16px; }
+.iso-box {
+  width: 580px; max-width: 100%;
+  background: #0C1F36; border: 1px solid rgba(59,142,240,0.25);
+  border-radius: 10px; overflow: hidden;
+  transform: rotateX(18deg) rotateY(-16deg);
+  box-shadow: -52px 52px 110px rgba(0,0,0,0.75);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 9px; line-height: 1.4; color: #cdd6e0;
+}
+.iso-chrome {
+  background: #0A1628; padding: 9px 14px;
+  display: flex; align-items: center; gap: 10px;
+  border-bottom: 1px solid rgba(59,142,240,0.2);
+}
+.iso-dot { width: 8px; height: 8px; border-radius: 50%; }
+.iso-url {
+  background: #0D1F35; border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 4px; padding: 3px 10px; font-size: 8px;
+  color: #6b7a8d; flex: 1;
+}
+.iso-filters {
+  display: flex; gap: 6px; padding: 8px 14px;
+  background: rgba(59,142,240,0.06);
+  border-bottom: 1px solid rgba(59,142,240,0.12);
+  flex-wrap: wrap;
+}
+.iso-chip {
+  background: rgba(59,142,240,0.18); border: 1px solid rgba(59,142,240,0.35);
+  border-radius: 20px; padding: 2px 8px; font-size: 8px; color: #3B8EF0;
+}
+.iso-chip.active { background: #3B8EF0; color: #fff; }
+.iso-stats { display: flex; border-bottom: 1px solid rgba(59,142,240,0.12); }
+.iso-stat {
+  flex: 1; padding: 8px 12px;
+  border-right: 1px solid rgba(59,142,240,0.12);
+}
+.iso-stat:last-child { border-right: none; }
+.iso-stat-num { font-size: 14px; font-weight: 700; color: #3B8EF0; }
+.iso-stat-lbl { font-size: 7px; color: #6b7a8d; margin-top: 1px; }
+.iso-chart { padding: 10px 14px; border-bottom: 1px solid rgba(59,142,240,0.12); }
+.iso-chart-lbl { font-size: 7px; color: #6b7a8d; margin-bottom: 6px; text-transform: uppercase; letter-spacing: .5px; }
+.iso-bars { display: flex; align-items: flex-end; gap: 3px; height: 44px; }
+.iso-bar { flex: 1; background: rgba(59,142,240,0.22); border-radius: 2px 2px 0 0; }
+.iso-bar.hi { background: rgba(59,142,240,0.6); }
+.iso-bar.peak { background: #3B8EF0; }
+.iso-entries { padding: 4px 0; }
+.iso-entry {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 14px; border-bottom: 1px solid rgba(255,255,255,0.04);
+  font-size: 8px;
+}
+.iso-entry:last-child { border-bottom: none; }
+.iso-badge {
+  width: 20px; height: 20px; border-radius: 4px; flex-shrink: 0;
+  font-size: 9px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+}
+.iso-badge.red   { background: rgba(239,68,68,0.2);  color: #f87171; }
+.iso-badge.amber { background: rgba(245,158,11,0.2); color: #fbbf24; }
+.iso-badge.green { background: rgba(74,222,128,0.15);color: #4ade80; }
+.iso-entry-detail { flex: 1; color: #8a99a8; }
+.iso-entry-skill { color: #4ECDC4; font-size: 7px; flex-shrink: 0; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Encrypted Mental Health Clinical Reports - How Surfacing Reporting Works",
+  "description": "AES-256 encrypted, self-contained HTML clinical reports for your therapist. Zero network activity, HIPAA-aligned design.",
+  "url": "https://surfacingapp.com/reporting.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/he/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/he/patients.html">מטופלים</a></li>
+      <li><a href="/he/clinicians.html">מטפלים</a></li>
+      <li><a href="/he/research.html">מחקר</a></li>
+      <li><a href="/he/reporting.html" class="active">דוחות</a></li>
+      <li><a href="/he/ai-analytics.html">ניתוח עם AI</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/he/feelings.html">רשימת רגשות</a></li>
+      <li><a href="/he/download.html">הורדה</a></li>
+      <li><a href="#contact" class="nav-cta">יצירת קשר</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">לתמוך במפתח</span><span class="ns-short">תמיכה</span></button>
+    <button class="hamburger" aria-label="תפריט"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/he/">בית</a><a href="/he/patients.html">מטופלים</a><a href="/he/clinicians.html">מטפלים</a> <a href="/he/research.html">מחקר</a><a href="/he/reporting.html">דוחות</a><a href="/he/ai-analytics.html">ניתוח AI</a><a href="/hipaa.html">HIPAA</a><a href="/he/feelings.html">רשימת רגשות</a><a href="/he/download.html">הורדה</a><a href="#contact">יצירת קשר</a>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     TOP - BRIEF SUMMARY
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-blue" style="margin-bottom:20px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:5px"><line x1="3" y1="20" x2="21" y2="20"/><line x1="6" y1="20" x2="6" y2="13"/><line x1="12" y1="20" x2="12" y2="7"/><line x1="18" y1="20" x2="18" y2="10"/></svg>דוחות</span>
+    <h1 class="h1">המידע שלכם, בצורה ברורה לקריאה. <br>בדרך שלכם.</h1>
+    <p class="lead" style="margin-top:16px;">Surfacing הופך את הרישומים שלכם לדוח קליני מוצפן במלואו: קובץ אחד, שנפתח מקומית, וכל מטפל יכול לקרוא אותו בכל דפדפן. אפשר גם, לפי בחירה, לייצא JSON גולמי כדי לבחון את הדפוסים שלכם בעזרת כלי AI, בתנאים שלכם.</p>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px;">
+      <span class="free-badge"><span class="check">✓</span> אין צורך באינטרנט לצפייה</span> <span class="free-badge"><span class="check">✓</span> עובד בכל דפדפן</span> <span class="free-badge"><span class="check">✓</span> תוכנן מתוך מחשבה על עמידה בדרישות HIPAA</span>
+    </div>
+    <div style="margin-top:30px;">
+      <a href="/he/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">לפתוח דוח לדוגמה חי ←</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:12px;">נפתח בלשונית חדשה &middot; נתונים להמחשה, לא של אדם אמיתי</p>
+    </div>
+  </div>
+</div>
+
+<!-- Quick 3-step -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-pill fade-up fade-up-delay-1">
+        <div class="step-pill-num">1</div>
+        <div>
+          <h4>לרשום בזמן אמת</h4>
+          <p>רישומים של 30 שניות, ברגע שהדברים קורים, שנשמרים מוצפנים במכשיר שלכם.</p>
+        </div>
+      </div>
+      <div class="step-pill fade-up fade-up-delay-2">
+        <div class="step-pill-num">2</div>
+        <div>
+          <h4>לייצא ולהגן בסיסמה</h4>
+          <p>ליצור קובץ HTML מוצפן ועצמאי, באנגלית או בשפה של ה-app. כל דוח מקבל סיסמה חדשה משלו באורך 21 תווים, שנוצרת בטלפון שלכם ונשלחת בהודעה נפרדת. Surfacing אף פעם לא רואה אותה.</p>
+        </div>
+      </div>
+      <div class="step-pill fade-up fade-up-delay-3">
+        <div class="step-pill-num">3</div>
+        <div>
+          <h4>נפתח בסביבה המותאמת ל-HIPAA</h4>
+          <p>הקובץ המוצפן נפתח באופן מקומי, בלי שום פעילות רשת ובלי שום העלאה. האפשרויות כוללות העברה דרך מסוף הודעות המותאם ל-HIPAA ישירות לתיבה הקלינית, אימייל מוצפן בתוך מערכת רשומה רפואית (EHR), או העברת קבצים מאובטחת. כל שלב שומר על סודיות ובטיחות בתוך הסביבה של איש הטיפול, המותאמת ל-HIPAA. <em style="color:var(--text3);font-size:12px;">גילוי נאות: Surfacing לא שולטת בערוץ ההעברה. על מטופלים ואנשי טיפול להשתמש בדרך מאובטחת המותאמת ל-HIPAA, בהתאם למדיניות הארגון שלהם.</em></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     MIDDLE - IN DEPTH
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<!-- What's in the report -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">הדוח הקליני</div>
+      <h2 class="h2">מה המטפל שלכם רואה בפועל</h2>
+      <p class="lead">לוח נתונים אינטראקטיבי, לא PDF סטטי. מטפלים יכולים לסנן לפי תאריך, עוצמה, שעה ביום ופלח, לשנות את מרווח הזמן בכל הגרפים בעזרת מחוון אחד, וללחוץ על כל שורה כדי לקרוא את הרישום המלא. הכול מתוך קובץ מקומי אחד.</p>
+    </div>
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="report-card fade-up fade-up-delay-1">
+        <div class="report-card-header">
+          <div class="icon">📈</div>
+          <div><h4>לוח סקירה כללית</h4><p>סיכום תקופת הדוח במבט אחד</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">סך כל האירועים שנרשמו</span><span class="v">42</span></div>
+          <div class="rf"><span class="k">תקופת הדוח</span><span class="v">6 שבועות</span></div>
+          <div class="rf"><span class="k">היום עם הכי הרבה אירועים</span><span class="v w">יום ראשון</span></div>
+          <div class="rf"><span class="k">השעות עם הכי הרבה אירועים</span><span class="v w">בין 4 ל-7 אחר הצהריים</span></div>
+          <div class="rf"><span class="k">שימוש במיומנויות</span><span class="v">18 רישומים</span></div>
+          <div class="rf"><span class="k">יעילות ממוצעת של מיומנויות</span><span class="v g">7.2 מתוך 10</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-2">
+        <div class="report-card-header">
+          <div class="icon">🧠</div>
+          <div><h4>נתונים לפי מצב</h4><p>כל שדה שנרשם, בדיוק כפי שהוזן</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">מצב</span><span class="v">חרדה כללית (GAD)</span></div>
+          <div class="rf"><span class="k">עוצמה (ממוצע)</span><span class="v w">6.8 מתוך 10</span></div>
+          <div class="rf"><span class="k">נושא הדאגה העיקרי</span><span class="v">עבודה / ביצועים</span></div>
+          <div class="rf"><span class="k">הקשר חברתי</span><span class="v">לבד: 61%</span></div>
+          <div class="rf"><span class="k">טווח משך הזמן</span><span class="v">15 עד 90 דקות</span></div>
+          <div class="rf"><span class="k">הקלה שהושגה</span><span class="v g">חלקית: 48%</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-3">
+        <div class="report-card-header">
+          <div class="icon">🧰</div>
+          <div><h4>טבלת יעילות המיומנויות</h4><p>מה המטופל ניסה וכמה זה עזר</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">נשימה בקצב מווסת</span><span class="v g">8.1 מתוך 10 · 11 שימושים</span></div>
+          <div class="rf"><span class="k">קרקוע (5-4-3-2-1)</span><span class="v g">7.4 מתוך 10 · 6 שימושים</span></div>
+          <div class="rf"><span class="k">הבניה קוגניטיבית מחדש</span><span class="v w">5.2 מתוך 10 · 4 שימושים</span></div>
+          <div class="rf"><span class="k">TIPP</span><span class="v">6.8 מתוך 10 · 3 שימושים</span></div>
+          <div class="rf"><span class="k">הרגעה עצמית</span><span class="v w">4.0 מתוך 10 · 2 שימושים</span></div>
+          <div class="rf"><span class="k">קבלה רדיקלית</span><span class="v">7.0 מתוך 10 · שימוש 1</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-4">
+        <div class="report-card-header">
+          <div class="icon">📅</div>
+          <div><h4>ציר הזמן המלא של הרישומים</h4><p>כל הרישומים, לפי סדר כרונולוגי</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">3 בנובמבר · 5:12 אחר הצהריים</span><span class="v w">עוצמה 8 - טריגר מהעבודה</span></div>
+          <div class="rf"><span class="k">4 בנובמבר · 2:30 בצהריים</span><span class="v">עוצמה 4 - נעשה שימוש בנשימה</span></div>
+          <div class="rf"><span class="k">6 בנוב׳ · 6:00 בערב</span><span class="v w">עוצמה 9, התחלה בערב</span></div>
+          <div class="rf"><span class="k">8 בנובמבר · 10:15 בבוקר</span><span class="v g">עוצמה 3 - המיומנות עזרה</span></div>
+          <div class="rf"><span class="k">9 בנובמבר · 4:45 אחר הצהריים</span><span class="v w">עוצמה 7 - טריגר מפגישה</span></div>
+          <div class="rf" style="justify-content:center;color:var(--text3);font-size:13px;border-bottom:none;">+ עוד 37 רשומות</div>
+        </div>
+      </div>
+
+    </div>
+    <div class="callout" style="margin-top:28px;" class="fade-up">
+      <h4>📊 הגרפים שמתאימים למצבים</h4>
+      <p>עוצמה ממוצעת ועוצמה מרבית לאורך זמן, לוח שנה של השנה כולה, רגשות והרגשות שצוינו יחד, אזורים בגוף, טריגרים, מיומנויות (עם אפשרות לסמן בגרפים של ציר הזמן מתי נעשה בהן שימוש), וגרף לכל שאלה של המצבים שנמצאים במעקב. גרפים שנבנו בבונה הגרפים של ה-app מצטרפים לדוח, ולדוח יש גם בונה גרפים משלו. אפשר לפתוח כל גרף במסך מלא או כטבלה פשוטה. בפעם הראשונה חצים צהובים מצביעים על הפקדים, ובהקשה אחת אפשר להסתיר אותם.</p>
+    </div>
+    <div class="disclaimer-box" style="margin-top:16px;">
+      <div class="icon">ℹ️</div>
+      <p><strong>למטרות מידע בלבד.</strong> הדוחות של Surfacing הם כלי עזר קליניים שנועדו לתמוך בהערכה מקצועית, לא להחליף אותה. הנתונים בדוח משקפים דיווח עצמי של המטופל, ויש לפרש אותם בהקשר של קשר טיפולי. Surfacing אינה מכשיר רפואי ואינה מספקת אבחון או המלצות לטיפול.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Isometric Report Visual -->
+<section style="background:var(--bg);border-top:1px solid var(--border);overflow:hidden;">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">לראות איך זה עובד</div>
+      <h2 class="h2">איך הדוח נראה בפועל</h2>
+      <p class="lead">לוח נתונים אינטראקטיבי עם אפשרות סינון, ולא PDF סטטי. כל גרף הוא פעיל ויש לו גם תצוגת טבלה, ואפשר לייצא את הנתונים ל-CSV או ל-JSON מאותו קובץ עצמאי.</p>
+    </div>
+    <div class="iso-wrapper fade-up">
+      <div class="iso-box">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#f87171;"></div>
+          <div class="iso-dot" style="background:#fbbf24;"></div>
+          <div class="iso-dot" style="background:#4ade80;"></div>
+          <div class="iso-url">surfacing-report_nov2026.html - 🔓 פוענח · מקומי · ללא רשת</div>
+        </div>
+        <div class="iso-filters">
+          <span class="iso-chip active">6 השבועות האחרונים</span> <span class="iso-chip">GAD</span> <span class="iso-chip">כל המיומנויות</span> <span class="iso-chip">עוצמה ≥ 5</span> <span class="iso-chip">מיון: תאריך ↓</span>
+        </div>
+        <div class="iso-stats">
+          <div class="iso-stat">
+            <div class="iso-stat-num">42</div>
+            <div class="iso-stat-lbl">אירועים</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#fbbf24;">6.8</div>
+            <div class="iso-stat-lbl">עוצמה ממוצעת</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#4ade80;">8.1</div>
+            <div class="iso-stat-lbl">הציון הגבוה ביותר למיומנות</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#4ECDC4;">18</div>
+            <div class="iso-stat-lbl">מיומנויות שהיו בשימוש</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#f87171;">יום א׳</div>
+            <div class="iso-stat-lbl">יום השיא</div>
+          </div>
+        </div>
+        <div class="iso-chart">
+          <div class="iso-chart-lbl">תדירות האירועים: 6 השבועות האחרונים לפי יום</div>
+          <div class="iso-bars">
+            <div class="iso-bar" style="height:28%;"></div>
+            <div class="iso-bar" style="height:42%;"></div>
+            <div class="iso-bar hi" style="height:58%;"></div>
+            <div class="iso-bar" style="height:32%;"></div>
+            <div class="iso-bar" style="height:48%;"></div>
+            <div class="iso-bar hi" style="height:72%;"></div>
+            <div class="iso-bar peak" style="height:100%;"></div>
+            <div class="iso-bar" style="height:38%;"></div>
+            <div class="iso-bar hi" style="height:64%;"></div>
+            <div class="iso-bar" style="height:30%;"></div>
+            <div class="iso-bar" style="height:52%;"></div>
+            <div class="iso-bar peak" style="height:88%;"></div>
+            <div class="iso-bar" style="height:44%;"></div>
+            <div class="iso-bar hi" style="height:76%;"></div>
+          </div>
+        </div>
+        <div class="iso-entries">
+          <div class="iso-entry">
+            <div class="iso-badge red">8</div>
+            <div class="iso-entry-detail">6 בנוב׳ · 6:00 בערב · GAD · מחשבות טורדניות על העבודה · לבד בבית · 90 דק׳ · ניסיון של נשימה בקצב איטי</div>
+            <div class="iso-entry-skill">נשימה בקצב איטי ✓ 8.5</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge amber">6</div>
+            <div class="iso-entry-detail">8 בנוב׳ · 2:15 בצהריים · GAD · דאגה לגבי ביצועים · במשרד · בנוכחות עמיתים · 45 דק׳</div>
+            <div class="iso-entry-skill">קרקוע ✓ 7.0</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge red">9</div>
+            <div class="iso-entry-detail">10 בנוב׳ · 5:45 אחה״צ · חרדה כללית · התחלה בערב · כסף + עבודה · לבד בבית · 120 דק׳</div>
+            <div class="iso-entry-skill">TIPP ✓ 6.8</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge green">3</div>
+            <div class="iso-entry-detail">12 בנוב׳ · 10:00 בבוקר · GAD · חרדה קלה ברקע · בבית · 15 דק׳ · זוהתה מוקדם</div>
+            <div class="iso-entry-skill">קבלה רדיקלית ✓ 7.0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center;color:var(--text3);font-size:12px;margin-top:20px;" class="fade-up">דוח לדוגמה, נתונים להמחשה בלבד. נפתח מקומית ללא חיבור לאינטרנט. תוכנן בהתאמה ל-HIPAA.</p>
+  </div>
+</section>
+
+<!-- AI Section -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">אופציונלי, לשימוש המטופל בלבד</div>
+      <h2 class="h2">פירוש בעזרת AI</h2>
+      <p class="lead">המספרים מראים מה קרה. AI יכול לתאר איך זה נראה, בשפה פשוטה. ב-Surfacing אפשר לייצא קובץ JSON גולמי של הנתונים שלך ולהשתמש בו בכל דרך שתרצו.</p>
+    </div>
+
+    <div class="grid-2" style="gap:32px;align-items:start;">
+      <div class="fade-up fade-up-delay-1">
+        <div class="ai-highlight" style="margin-bottom:24px;">
+          <div class="label" style="margin-bottom:12px;">מה AI יכול לעשות עם הנתונים שלך</div>
+          <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:16px;">אפשר להעלות את קובץ ה-JSON שייצאתם לכל עוזר AI, כמו ChatGPT, Claude או Gemini, ולבקש ממנו להסביר בשפה פשוטה את מה שתיעדתם. לדוגמה:</p>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--purple);">
+              "נא לסכם את דפוסי החרדה שלי בששת השבועות האחרונים"
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--blue);">
+              "אילו מיומנויות התמודדות עזרו לי הכי הרבה, ומתי?"
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--teal);">
+              "נא לכתוב סיכום קצר שאפשר להביא לפגישה הבאה בטיפול"
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--amber);">
+              "האם יש דפוסים באירועים הקשים ביותר שלי שאולי חומקים ממני?"
+            </div>
+          </div>
+        </div>
+
+        <div class="callout teal">
+          <h4>ממספרים לסיפור</h4>
+          <p>הנתונים שתיעדתם (דירוגי עוצמה, טריגרים, מועדים וציוני מיומנויות) יכולים להפוך לסיפור שקל לקרוא. "בששת השבועות האחרונים תיעדת 9 אירועים בעוצמה גבוהה, 7 מהם בערבי יום ראשון, וכמעט תמיד בקשר לעבודה. התוצאות הטובות ביותר הגיעו מנשימה בקצב איטי, שהייתה בשימוש 11 פעמים עם יעילות ממוצעת של 8.1." קשה לראות תובנה כזו, בשפה פשוטה, רק מתוך טבלה של מספרים.</p>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+
+          <div class="disclaimer-box">
+            <div class="icon">⚠️</div>
+            <p><strong>זו אינה העברת נתונים בהתאמה ל-HIPAA.</strong> כשמעלים את קובץ ה-JSON לשירות AI של צד שלישי (ChatGPT, Claude, Gemini וכדומה), הנתונים נשלחים לשרתים של אותה חברה ומעובדים בהם לפי מדיניות הפרטיות שלה, ולא לפי זו של Surfacing או לפי הסכם ה-HIPAA של המטפל שלך. ההחלטה הזו היא לגמרי שלך.</p>
+          </div>
+
+          <div class="disclaimer-box">
+            <div class="icon">ℹ️</div>
+            <p><strong>זה כלי אישי, לא כלי קליני.</strong> סיכומים שנוצרו על ידי AI אינם הערכות קליניות. איש מקצוע מוסמך לא בודק אותם, ואין להשתמש בהם לקבלת החלטות קליניות. אפשר להיעזר בהם כדי להבין את הנתונים שלך ולהתכונן לפגישות, אבל לא כתחליף לשיקול דעת קליני.</p>
+          </div>
+
+          <div class="card" style="border-color:var(--border);">
+            <h4 style="margin-bottom:16px;font-size:15px;">מה כולל ייצוא ה-JSON</h4>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div class="rf" style="padding:6px 0;"><span class="k">רשומות לפי מצב</span><span class="v g">✓ כלול</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">מועדים ומשכי זמן</span><span class="v g">✓ כלול</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">דירוגי עוצמה</span><span class="v g">✓ כלול</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">תיעוד מיומנויות וציונים</span><span class="v g">✓ כלול</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">שדות של טריגרים והקשר</span><span class="v g">✓ כלול</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">שם או פרטים מזהים</span><span class="v g">✗ לא נאסף</span></div>
+              <div class="rf" style="padding:6px 0;border-bottom:none;"><span class="k">חשבון / אימייל</span><span class="v g">✗ לא נאסף</span></div>
+            </div>
+          </div>
+
+          <div class="card" style="border-color:var(--border);">
+            <h4 style="margin-bottom:10px;font-size:15px;">הבחירה היא לגמרי שלך</h4>
+            <p style="color:var(--text2);font-size:14px;line-height:1.75;">Surfacing לא שולחת את הנתונים שלך לשום שירות AI. ייצוא ה-JSON הוא קובץ במכשיר שלך, ומה לעשות איתו זו החלטה שלך. אם לא נוח לך לשתף מידע על בריאות הנפש עם AI של צד שלישי, אין צורך לעשות זאת. דוח ה-HTML הקליני הוא הדרך ששומרת על הפרטיות.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     BOTTOM - TECHNICAL / COMPLIANCE (BRIEF)
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">פרטיות ועמידה בדרישות</div>
+      <h2 class="h2">נבנה מהיום הראשון מתוך מחשבה על דרישות הרגולציה</h2>
+      <p class="lead">הדוח הקליני תוכנן להשתלב בתהליכי עבודה קיימים המותאמים ל-HIPAA. בלי תשתית חדשה.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="card-icon">🔐</div>
+        <h3 class="h3" style="margin-bottom:10px;">הצפנת AES-256</h3>
+        <p style="color:var(--text2);font-size:15px;">תוכן הדוח מוצפן לפני שהקובץ נכתב. בלי הסיסמה, הקובץ הוא טקסט מוצפן שאי אפשר לקרוא.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="card-icon" style="background:rgba(34,197,94,0.12);">📵</div>
+        <h3 class="h3" style="margin-bottom:10px;">אפס פעילות רשת</h3>
+        <p style="color:var(--text2);font-size:15px;">קובץ הדוח לא שולח שום בקשות רשת כשפותחים אותו. כל הספריות מוטמעות בתוכו. הוא עובד באופן מלא גם במערכות קליניות שמנותקות מכל רשת.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="card-icon" style="background:rgba(139,92,246,0.15);">🏥</div>
+        <h3 class="h3" style="margin-bottom:10px;">משתלב בתהליכי עבודה קיימים</h3>
+        <p style="color:var(--text2);font-size:15px;">אפשר לצרף אותו לתיק הרפואי הממוחשב (EHR), לשלוח בהודעה מאובטחת או למסור באופן אישי. עובד בכל מקום בתוך המערכת שלהם שמותאמת ל-HIPAA.</p>
+      </div>
+    </div>
+    <div class="callout amber" style="margin-top:32px;">
+      <h4>הערה לגבי עמידה בדרישות</h4>
+      <p>Surfacing אינה גוף מכוסה (covered entity), וה-app עצמה לא משדרת מידע בריאותי מוגן (PHI). דוח ה-HTML הקליני מיועד לשימוש בערוצי התקשורת הקיימים שלכם שמותאמים ל-HIPAA. ייצוא ה-JSON האופציונלי עבור AI נמצא מחוץ למסגרת הזו, ראו את ההבהרה למעלה. למידע טכני מפורט על עמידה בדרישות, ראו את <a href="/hipaa.html" style="color:var(--amber);">סקירת ה-HIPAA</a> שלנו. עמוד זה אינו מהווה ייעוץ משפטי או ייעוץ בנושא עמידה בדרישות. לגבי דרישות החלות באזור השיפוט שלכם, יש להתייעץ עם ממונה הפרטיות או עם ייעוץ משפטי.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">שאלות ותשובות</div>
+      <h2 class="h2">שאלות נפוצות</h2>
+    </div>
+    <div class="accordion fade-up">
+      <div class="accordion-item">
+        <div class="accordion-header">באיזה פורמט קובץ הדוח הקליני?<span class="icon">+</span></div>
+        <div class="accordion-body">קובץ .html רגיל, באותו פורמט כמו כל דף אינטרנט. המטפלים פותחים אותו בלחיצה כפולה או בגרירה לחלון הדפדפן. אין צורך בתוכנת צפייה מיוחדת, אין פורמט קנייני ואין מה להתקין.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">מה אם המטפל שוכח את הסיסמה?<span class="icon">+</span></div>
+        <div class="accordion-body">אי אפשר לשחזר את הסיסמה: אין שרת ששומר אותה, אין מנגנון איפוס ואין דלת אחורית. אם הסיסמה אבדה, יש לייצא דוח חדש. כל ייצוא יוצר סיסמה חדשה. כך זה תוכנן: האבטחה תלויה בכך של-Surfacing אין שום ידיעה על מפתח הפענוח.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">אפשר לצרף את הדוח לתיק רפואי ממוחשב (EHR)?<span class="icon">+</span></div>
+        <div class="accordion-body">כן. קובץ ה-.html הוא קובץ מצורף אחד, כמו PDF. כל מערכת EHR שתומכת בצירוף קבצים יכולה לשמור אותו. כשהמטפל פותח אותו, מדביקים את הסיסמה (או את כל ההודעה שבה היא הגיעה) והדוח האינטראקטיבי המלא נטען, בלי צורך באינטרנט. דוח מפסיק להיפתח 30 ימים אחרי שיוצא, ולכן לתיעוד לטווח ארוך יותר כדאי לבקש ייצוא חדש.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">האם בטוח להשתמש בייצוא ה-JSON עבור AI?<span class="icon">+</span></div>
+        <div class="accordion-body">זה תלוי בהגדרה שלך ל"בטוח". נתוני ה-JSON עצמם לא כוללים פרטים מזהים: Surfacing אף פעם לא אוספת את השם, כתובת האימייל או מידע דמוגרפי שלך. עם זאת, העלאה של נתוני בריאות הנפש לכל שירות AI של צד שלישי היא מעצם טבעה מחוץ להגנה של HIPAA, וכפופה לתנאים של אותו שירות. ההחלטה אם הפשרה הזו מקובלת היא לגמרי שלך. המטפל שלך לא אמור להיות מעורב בתהליך הזה.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">אפשר לשתף דוח שמכסה רק טווח תאריכים מסוים?<span class="icon">+</span></div>
+        <div class="accordion-body">כן. בזמן יצירת הייצוא בוחרים טווח תאריכים. רק רשומות מהטווח הזה נכללות. כך אפשר לשתף רק את הנתונים מאז הפגישה האחרונה, ולא את כל ההיסטוריה.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">מה הגודל של קובץ הדוח?<span class="icon">+</span></div>
+        <div class="accordion-body">בדרך כלל 450-700 KB, בלי קשר למספר הרשומות, כי החלק הגדול ביותר הוא קוד ה-JavaScript שמוטמע בקובץ (תוספת בגודל קבוע). נתוני הרשומות עצמם קטנים. דוח של 6 חודשים עם רשומות יומיות הוא בערך בגודל של תמונה ברזולוציה גבוהה.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">נשמח לשמוע מכם</div>
+      <h2 class="h2" style="margin-bottom:16px;">שאלות על Surfacing?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">האפליקציה Surfacing זמינה ב-App Store וב-Google Play. יש שאלה? אפשר לכתוב לנו.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">מעדיפים אימייל? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ תודה. ניצור קשר.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">שם פרטי</label>
+              <input type="text" id="fname" name="first_name" placeholder="דנה" required>
+            </div>
+            <div class="form-group">
+              <label for="email">אימייל</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="reporting-interest">
+          <div class="form-group">
+            <label for="message">יש שאלות על פורמט הדוח?</label>
+            <textarea id="message" name="message" placeholder="לא חובה…" style="min-height:80px;"></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">במה משתמשים?</label>
+              <select id="device" name="device">
+                <option value="Not said">לבחור אפשרות אחת (לא חובה)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">טלפון Android</option>
+                <option value="Computer or tablet">מחשב או טאבלט</option>
+                <option value="Opening a report someone sent me">פתיחת דוח שקיבלתי ממישהו</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">גרסת האפליקציה (לא חובה)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">שליחת הודעה</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/he/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>אפליקציה פרטית למעקב אחרי תסמינים ואפיזודות של בריאות הנפש, שעובדת קודם כול ללא חיבור לאינטרנט. כל המידע נשאר במכשיר.</p><div class="footer-social" aria-label="Surfacing ברשתות החברתיות"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing באינסטגרם"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing ב-X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing ב-Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>האפליקציה</h5><ul><li><a href="/he/patients.html">למטופלים</a></li><li><a href="/he/clinicians.html">לקלינאים</a></li><li><a href="/he/research.html">למחקר</a></li>
+          <li><a href="/he/feelings.html">רשימת רגשות</a></li>
+          <li><a href="/he/mcp.html">לעוזרי בינה מלאכותית</a></li></ul></div>
+      <div class="footer-col"><h5>דוחות</h5><ul><li><a href="/he/reporting.html">איך זה עובד</a></li><li><a href="/he/reporting.html#contact">לקבל עדכון</a></li><li><a href="/hipaa.html">סקירת HIPAA</a></li></ul></div>
+      <div class="footer-col"><h5>יצירת קשר</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/he/#contact">פנייה כללית</a></li><li><a href="/he/clinicians.html#contact">שותפים קליניים</a></li><li><a href="/he/research.html#contact">שיתוף פעולה מחקרי</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">זמינה עכשיו ב-</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">להורדה ב-</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">להורדה ב-</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. כל הזכויות שמורות.</span> <span>Surfacing אינה מכשיר רפואי · אינה תחליף לטיפול מקצועי</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=10" defer></script>
+</body>
+</html>

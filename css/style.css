@@ -945,7 +945,7 @@ footer {
 /* Form fields may shrink: long labels and placeholders in other scripts pushed the phone page sideways. */
 .form-row > *, .form-group, .form-group input, .form-group select, .form-group textarea { min-width: 0; max-width: 100%; }
 
-/* ─── Right to left (12/05): Arabic, Urdu, Persian pages carry dir="rtl". Flex rows and text already follow it;
+/* ─── Right to left (12/05; Hebrew 12/06): Arabic, Urdu, Persian, Hebrew pages carry dir="rtl". Flex rows and text already follow it;
    these flip the rules written with a fixed side. ─── */
 [dir="rtl"] .nav-logo { direction: ltr; } /* the brand reads Sur|facing left to right in every language */
 [dir="rtl"] .stat-item { border-right: none; border-left: 1px solid var(--border); }
