@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Šifrirana poročila o duševnem zdravju - Surfacing</title>
+<meta name="description" content="Surfacing za tvojega terapevta pripravi samostojna klinična poročila HTML, šifrirana z AES-256. Grafi, filtri in celotna zgodovina, ki jih deliš le, ko se tako odločiš.">
+<link rel="canonical" href="https://surfacingapp.com/sl/reporting.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/reporting.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/reporting.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/reporting.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/reporting.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/reporting.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/reporting.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/reporting.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/reporting.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/reporting.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/reporting.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/reporting.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/reporting.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/reporting.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/reporting.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/reporting.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/reporting.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/reporting.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/reporting.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/reporting.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/reporting.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/reporting.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/reporting.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/reporting.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/reporting.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/reporting.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/reporting.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/reporting.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/reporting.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/reporting.html">
+<link rel="alternate" hreflang="bn" href="https://surfacingapp.com/bn/reporting.html">
+<link rel="alternate" hreflang="ar" href="https://surfacingapp.com/ar/reporting.html">
+<link rel="alternate" hreflang="ur" href="https://surfacingapp.com/ur/reporting.html">
+<link rel="alternate" hreflang="fa" href="https://surfacingapp.com/fa/reporting.html">
+<link rel="alternate" hreflang="he" href="https://surfacingapp.com/he/reporting.html">
+<link rel="alternate" hreflang="ta" href="https://surfacingapp.com/ta/reporting.html">
+<link rel="alternate" hreflang="te" href="https://surfacingapp.com/te/reporting.html">
+<link rel="alternate" hreflang="kn" href="https://surfacingapp.com/kn/reporting.html">
+<link rel="alternate" hreflang="ml" href="https://surfacingapp.com/ml/reporting.html">
+<link rel="alternate" hreflang="mr" href="https://surfacingapp.com/mr/reporting.html">
+<link rel="alternate" hreflang="gu" href="https://surfacingapp.com/gu/reporting.html">
+<link rel="alternate" hreflang="pa" href="https://surfacingapp.com/pa/reporting.html">
+<link rel="alternate" hreflang="or" href="https://surfacingapp.com/or/reporting.html">
+<link rel="alternate" hreflang="ca" href="https://surfacingapp.com/ca/reporting.html">
+<link rel="alternate" hreflang="hr" href="https://surfacingapp.com/hr/reporting.html">
+<link rel="alternate" hreflang="sk" href="https://surfacingapp.com/sk/reporting.html">
+<link rel="alternate" hreflang="sl" href="https://surfacingapp.com/sl/reporting.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/reporting.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/sl/reporting.html">
+<meta property="og:title" content="Šifrirana klinična poročila o duševnem zdravju - Surfacing">
+<meta property="og:description" content="Samostojna poročila HTML, šifrirana z AES-256. Brez omrežne dejavnosti. Delujejo brez povezave. Zasnova po načelih HIPAA. Deli jih neposredno s svojim terapevtom.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Šifrirana klinična poročila - Surfacing">
+<meta name="twitter:description" content="Samostojna šifrirana poročila HTML za tvojega terapevta. Odprejo se brez povezave. Brez računa, brez nalaganja, brez oblaka.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=20">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.step-pill {
+  display: flex; align-items: center; gap: 20px;
+  padding: 24px 28px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-pill-num {
+  width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 16px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-pill h4 { font-weight: 700; margin-bottom: 4px; }
+.step-pill p  { color: var(--text2); font-size: 14px; }
+
+.report-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.report-card-header {
+  display: flex; align-items: center; gap: 14px;
+  padding: 18px 24px; border-bottom: 1px solid var(--border);
+  background: var(--surface2);
+}
+.report-card-header .icon { font-size: 20px; }
+.report-card-header h4 { font-weight: 700; font-size: 15px; margin-bottom: 2px; }
+.report-card-header p { font-size: 12px; color: var(--text3); }
+.report-card-body { padding: 16px 24px; }
+.rf { display: flex; justify-content: space-between; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--border2); font-size: 14px; }
+.rf:last-child { border-bottom: none; }
+.rf .k { color: var(--text2); }
+.rf .v { font-weight: 600; }
+.rf .v.g { color: #4ade80; }
+.rf .v.w { color: var(--amber); }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box .icon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; }
+.disclaimer-box strong { color: var(--amber); }
+
+.ai-highlight {
+  background: linear-gradient(135deg, rgba(139,92,246,0.08) 0%, rgba(59,142,240,0.06) 100%);
+  border: 1px solid rgba(139,92,246,0.2); border-radius: var(--radius-lg);
+  padding: 28px 32px;
+}
+
+/* ── Isometric report graphic ─────────────────────────── */
+.iso-wrapper { perspective: 1200px; display: flex; justify-content: center; margin: 48px 0 16px; }
+.iso-box {
+  width: 580px; max-width: 100%;
+  background: #0C1F36; border: 1px solid rgba(59,142,240,0.25);
+  border-radius: 10px; overflow: hidden;
+  transform: rotateX(18deg) rotateY(-16deg);
+  box-shadow: -52px 52px 110px rgba(0,0,0,0.75);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 9px; line-height: 1.4; color: #cdd6e0;
+}
+.iso-chrome {
+  background: #0A1628; padding: 9px 14px;
+  display: flex; align-items: center; gap: 10px;
+  border-bottom: 1px solid rgba(59,142,240,0.2);
+}
+.iso-dot { width: 8px; height: 8px; border-radius: 50%; }
+.iso-url {
+  background: #0D1F35; border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 4px; padding: 3px 10px; font-size: 8px;
+  color: #6b7a8d; flex: 1;
+}
+.iso-filters {
+  display: flex; gap: 6px; padding: 8px 14px;
+  background: rgba(59,142,240,0.06);
+  border-bottom: 1px solid rgba(59,142,240,0.12);
+  flex-wrap: wrap;
+}
+.iso-chip {
+  background: rgba(59,142,240,0.18); border: 1px solid rgba(59,142,240,0.35);
+  border-radius: 20px; padding: 2px 8px; font-size: 8px; color: #3B8EF0;
+}
+.iso-chip.active { background: #3B8EF0; color: #fff; }
+.iso-stats { display: flex; border-bottom: 1px solid rgba(59,142,240,0.12); }
+.iso-stat {
+  flex: 1; padding: 8px 12px;
+  border-right: 1px solid rgba(59,142,240,0.12);
+}
+.iso-stat:last-child { border-right: none; }
+.iso-stat-num { font-size: 14px; font-weight: 700; color: #3B8EF0; }
+.iso-stat-lbl { font-size: 7px; color: #6b7a8d; margin-top: 1px; }
+.iso-chart { padding: 10px 14px; border-bottom: 1px solid rgba(59,142,240,0.12); }
+.iso-chart-lbl { font-size: 7px; color: #6b7a8d; margin-bottom: 6px; text-transform: uppercase; letter-spacing: .5px; }
+.iso-bars { display: flex; align-items: flex-end; gap: 3px; height: 44px; }
+.iso-bar { flex: 1; background: rgba(59,142,240,0.22); border-radius: 2px 2px 0 0; }
+.iso-bar.hi { background: rgba(59,142,240,0.6); }
+.iso-bar.peak { background: #3B8EF0; }
+.iso-entries { padding: 4px 0; }
+.iso-entry {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 14px; border-bottom: 1px solid rgba(255,255,255,0.04);
+  font-size: 8px;
+}
+.iso-entry:last-child { border-bottom: none; }
+.iso-badge {
+  width: 20px; height: 20px; border-radius: 4px; flex-shrink: 0;
+  font-size: 9px; font-weight: 700; display: flex; align-items: center; justify-content: center;
+}
+.iso-badge.red   { background: rgba(239,68,68,0.2);  color: #f87171; }
+.iso-badge.amber { background: rgba(245,158,11,0.2); color: #fbbf24; }
+.iso-badge.green { background: rgba(74,222,128,0.15);color: #4ade80; }
+.iso-entry-detail { flex: 1; color: #8a99a8; }
+.iso-entry-skill { color: #4ECDC4; font-size: 7px; flex-shrink: 0; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Encrypted Mental Health Clinical Reports - How Surfacing Reporting Works",
+  "description": "AES-256 encrypted, self-contained HTML clinical reports for your therapist. Zero network activity, HIPAA-aligned design.",
+  "url": "https://surfacingapp.com/reporting.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/sl/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/sl/patients.html">Pacienti</a></li>
+      <li><a href="/sl/clinicians.html">Strokovnjaki</a></li>
+      <li><a href="/sl/research.html">Raziskave</a></li>
+      <li><a href="/sl/reporting.html" class="active">Poročila</a></li>
+      <li><a href="/sl/ai-analytics.html">Analiza z UI</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/sl/feelings.html">Seznam občutkov</a></li>
+      <li><a href="/sl/download.html">Prenos</a></li>
+      <li><a href="#contact" class="nav-cta">Kontakt</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Podpri razvijalca</span><span class="ns-short">Podpri</span></button>
+    <button class="hamburger" aria-label="Meni"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/sl/">Domov</a><a href="/sl/patients.html">Pacienti</a><a href="/sl/clinicians.html">Strokovnjaki</a> <a href="/sl/research.html">Raziskave</a><a href="/sl/reporting.html">Poročila</a><a href="/sl/ai-analytics.html">Analitika z UI</a><a href="/hipaa.html">HIPAA</a><a href="/sl/feelings.html">Seznam občutij</a><a href="/sl/download.html">Prenos</a><a href="#contact">Kontakt</a>
+</div>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     TOP - BRIEF SUMMARY
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-blue" style="margin-bottom:20px;"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-2px;margin-right:5px"><line x1="3" y1="20" x2="21" y2="20"/><line x1="6" y1="20" x2="6" y2="13"/><line x1="12" y1="20" x2="12" y2="7"/><line x1="18" y1="20" x2="18" y2="10"/></svg>Poročanje</span>
+    <h1 class="h1">Tvoji podatki v berljivi obliki. <br>Po tvoje.</h1>
+    <p class="lead" style="margin-top:16px;">Surfacing tvoje zapise spremeni v v celoti šifrirano klinično poročilo: ena sama datoteka, ki se odpre lokalno in jo lahko vsak zdravnik ali terapevt prebere v katerem koli brskalniku. Če želiš, lahko izvoziš tudi neobdelane podatke v JSON in svoje vzorce raziščeš z orodji umetne inteligence, pod svojimi pogoji.</p>
+    <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px;">
+      <span class="free-badge"><span class="check">✓</span> Za ogled ne potrebuješ interneta</span> <span class="free-badge"><span class="check">✓</span> Deluje v vsakem brskalniku</span> <span class="free-badge"><span class="check">✓</span> Zasnovano z mislijo na skladnost s HIPAA</span>
+    </div>
+    <div style="margin-top:30px;">
+      <a href="/sl/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Odpri delujoč vzorčni primer poročila →</a>
+      <p style="font-size:12.5px;color:var(--text3);margin-top:12px;">Odpre se v novem zavihku &middot; ponazoritveni podatki, ne resnična oseba</p>
+    </div>
+  </div>
+</div>
+
+<!-- Quick 3-step -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-pill fade-up fade-up-delay-1">
+        <div class="step-pill-num">1</div>
+        <div>
+          <h4>Beleži sproti</h4>
+          <p>30-sekundni vnosi, zabeleženi v trenutku, ko se nekaj zgodi, in šifrirano shranjeni na tvoji napravi.</p>
+        </div>
+      </div>
+      <div class="step-pill fade-up fade-up-delay-2">
+        <div class="step-pill-num">2</div>
+        <div>
+          <h4>Izvozi in zaščiti z geslom</h4>
+          <p>Ustvari samostojno šifrirano datoteko HTML v angleščini ali v jeziku, ki ga uporabljaš v appu. Vsako poročilo dobi svoje novo geslo z 21 znaki, ki nastane na tvojem telefonu in se pošlje v ločenem sporočilu. Surfacing ga nikoli ne vidi.</p>
+        </div>
+      </div>
+      <div class="step-pill fade-up fade-up-delay-3">
+        <div class="step-pill-num">3</div>
+        <div>
+          <h4>Odprto v okolju, usklajenem z načeli HIPAA</h4>
+          <p>Šifrirana datoteka se odpre lokalno, brez omrežne dejavnosti in brez nalaganja na splet. Možnosti vključujejo prenos prek sporočilnega terminala, ki sledi načelom HIPAA, neposredno v klinični nabiralnik, šifrirano e-pošto znotraj sistema elektronskega zdravstvenega kartona (EHR) ali varen prenos datotek. Vsak korak ohranja zaupnost in varnost znotraj zdravnikovega okolja, ki sledi načelom HIPAA. <em style="color:var(--text3);font-size:12px;">Pojasnilo: Surfacing ne nadzoruje kanala za prenos. Pacienti in zdravstveni strokovnjaki naj uporabijo varen način, ki sledi načelom HIPAA in ustreza pravilom njihove organizacije.</em></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     MIDDLE - IN DEPTH
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<!-- What's in the report -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Klinično poročilo</div>
+      <h2 class="h2">Kaj tvoj zdravnik ali terapevt dejansko vidi</h2>
+      <p class="lead">Interaktivna nadzorna plošča namesto statičnega PDF. Zdravnik ali terapevt lahko filtrira po datumu, intenzivnosti, delu dneva in segmentu, z enim drsnikom spremeni časovni korak vseh grafov in s klikom na katero koli vrstico prebere celoten vnos. Vse iz ene same lokalne datoteke.</p>
+    </div>
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="report-card fade-up fade-up-delay-1">
+        <div class="report-card-header">
+          <div class="icon">📈</div>
+          <div><h4>Pregledna plošča</h4><p>Povzetek obdobja poročanja na prvi pogled</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Vseh zabeleženih epizod</span><span class="v">42</span></div>
+          <div class="rf"><span class="k">Obdobje poročanja</span><span class="v">6 tednov</span></div>
+          <div class="rf"><span class="k">Dan z največ epizodami</span><span class="v w">Nedelja</span></div>
+          <div class="rf"><span class="k">Čas z največ epizodami</span><span class="v w">Od 4 do 7 popoldne</span></div>
+          <div class="rf"><span class="k">Uporabljene veščine</span><span class="v">18 vnosov</span></div>
+          <div class="rf"><span class="k">Povpr. učinkovitost veščin</span><span class="v g">7.2 / 10</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-2">
+        <div class="report-card-header">
+          <div class="icon">🧠</div>
+          <div><h4>Podatki glede na stanje</h4><p>Vsako izpolnjeno polje, točno tako, kot je bilo vneseno</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Stanje</span><span class="v">GAM</span></div>
+          <div class="rf"><span class="k">Intenzivnost (povpr.)</span><span class="v w">6.8 / 10</span></div>
+          <div class="rf"><span class="k">Najpogostejša skrb</span><span class="v">Služba / uspešnost</span></div>
+          <div class="rf"><span class="k">Družba</span><span class="v">Brez družbe: 61%</span></div>
+          <div class="rf"><span class="k">Razpon trajanja</span><span class="v">Od 15 do 90 min</span></div>
+          <div class="rf"><span class="k">Doseženo olajšanje</span><span class="v g">Delno: 48%</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-3">
+        <div class="report-card-header">
+          <div class="icon">🧰</div>
+          <div><h4>Tabela učinkovitosti veščin</h4><p>Kaj je pacient preizkusil in kako dobro je delovalo</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">Dihanje v umirjenem ritmu</span><span class="v g">8.1 / 10 · 11 uporab</span></div>
+          <div class="rf"><span class="k">Prizemljitev (5-4-3-2-1)</span><span class="v g">7.4 / 10 · 6 uporab</span></div>
+          <div class="rf"><span class="k">Preoblikovanje misli</span><span class="v w">5.2 / 10 · 4 uporabe</span></div>
+          <div class="rf"><span class="k">TIPP</span><span class="v">6.8 / 10 · 3 uporabe</span></div>
+          <div class="rf"><span class="k">Samopomirjanje</span><span class="v w">4.0 / 10 · 2 uporabi</span></div>
+          <div class="rf"><span class="k">Radikalno sprejemanje</span><span class="v">7.0 / 10 · 1 uporaba</span></div>
+        </div>
+      </div>
+
+      <div class="report-card fade-up fade-up-delay-4">
+        <div class="report-card-header">
+          <div class="icon">📅</div>
+          <div><h4>Celotna časovnica vnosov</h4><p>Vsi zapisi v časovnem zaporedju</p></div>
+        </div>
+        <div class="report-card-body">
+          <div class="rf"><span class="k">3. nov. · 5:12 pop.</span><span class="v w">Intenzivnost 8 - sprožilec: služba</span></div>
+          <div class="rf"><span class="k">4. nov. · 2:30 pop.</span><span class="v">Intenzivnost 4 - uporabljeno dihanje</span></div>
+          <div class="rf"><span class="k">6. nov. · 18:00</span><span class="v w">Intenzivnost 9, začetek zvečer</span></div>
+          <div class="rf"><span class="k">8. nov. · 10:15 dop.</span><span class="v g">Intenzivnost 3 - veščina je pomagala</span></div>
+          <div class="rf"><span class="k">9. nov. · 4:45 pop.</span><span class="v w">Intenzivnost 7 - sprožilec: sestanek</span></div>
+          <div class="rf" style="justify-content:center;color:var(--text3);font-size:13px;border-bottom:none;">+ še 37 vnosov</div>
+        </div>
+      </div>
+
+    </div>
+    <div class="callout" style="margin-top:28px;" class="fade-up">
+      <h4>📊 Grafi, ki ustrezajo stanjem</h4>
+      <p>Povprečna in najvišja intenzivnost skozi čas, koledar celega leta, občutja in občutja, ki so bila navedena skupaj, predeli telesa, sprožilci, veščine (z možnostjo, da na časovnih grafih označiš, kdaj so bile uporabljene) in graf za vsako vprašanje pri stanjih, ki jih spremljaš. Zraven so tudi grafi, sestavljeni v Sestavljalniku grafov v app, poročilo pa ima tudi svoj Sestavljalnik grafov. Vsak graf se lahko odpre čez cel zaslon ali kot preprosta tabela. Rumene puščice ti prvič pokažejo, kje so kontrolniki, z enim dotikom pa jih skriješ.</p>
+    </div>
+    <div class="disclaimer-box" style="margin-top:16px;">
+      <div class="icon">ℹ️</div>
+      <p><strong>Samo v informativne namene.</strong> Poročila Surfacing so referenčni pripomočki za klinično delo, namenjeni temu, da podpirajo strokovno oceno, ne pa da jo nadomestijo. Podatki v poročilu izhajajo iz pacientovega lastnega poročanja in jih je treba razumeti v okviru terapevtskega odnosa. Surfacing ni medicinski pripomoček ter ne postavlja diagnoz in ne daje priporočil za zdravljenje.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Isometric Report Visual -->
+<section style="background:var(--bg);border-top:1px solid var(--border);overflow:hidden;">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Poglej, kako deluje</div>
+      <h2 class="h2">Kako je poročilo v resnici videti</h2>
+      <p class="lead">Interaktivna nadzorna plošča s filtri, ne le statičen PDF. Vsak graf je odziven in ima tudi tabelarni prikaz, podatke pa lahko iz iste samostojne datoteke izvoziš v CSV ali JSON.</p>
+    </div>
+    <div class="iso-wrapper fade-up">
+      <div class="iso-box">
+        <div class="iso-chrome">
+          <div class="iso-dot" style="background:#f87171;"></div>
+          <div class="iso-dot" style="background:#fbbf24;"></div>
+          <div class="iso-dot" style="background:#4ade80;"></div>
+          <div class="iso-url">surfacing-report_nov2026.html - 🔓 Dešifrirano · Lokalno · Brez omrežja</div>
+        </div>
+        <div class="iso-filters">
+          <span class="iso-chip active">Zadnjih 6 tednov</span> <span class="iso-chip">GAD</span> <span class="iso-chip">Vse veščine</span> <span class="iso-chip">Intenzivnost ≥ 5</span> <span class="iso-chip">Razvrsti: datum ↓</span>
+        </div>
+        <div class="iso-stats">
+          <div class="iso-stat">
+            <div class="iso-stat-num">42</div>
+            <div class="iso-stat-lbl">Epizode</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#fbbf24;">6.8</div>
+            <div class="iso-stat-lbl">Povpr. jakost</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#4ade80;">8.1</div>
+            <div class="iso-stat-lbl">Najvišja ocena veščine</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#4ECDC4;">18</div>
+            <div class="iso-stat-lbl">Uporabljene veščine</div>
+          </div>
+          <div class="iso-stat">
+            <div class="iso-stat-num" style="color:#f87171;">Ned</div>
+            <div class="iso-stat-lbl">Dan z vrhom</div>
+          </div>
+        </div>
+        <div class="iso-chart">
+          <div class="iso-chart-lbl">Pogostost epizod: zadnjih 6 tednov po dnevih</div>
+          <div class="iso-bars">
+            <div class="iso-bar" style="height:28%;"></div>
+            <div class="iso-bar" style="height:42%;"></div>
+            <div class="iso-bar hi" style="height:58%;"></div>
+            <div class="iso-bar" style="height:32%;"></div>
+            <div class="iso-bar" style="height:48%;"></div>
+            <div class="iso-bar hi" style="height:72%;"></div>
+            <div class="iso-bar peak" style="height:100%;"></div>
+            <div class="iso-bar" style="height:38%;"></div>
+            <div class="iso-bar hi" style="height:64%;"></div>
+            <div class="iso-bar" style="height:30%;"></div>
+            <div class="iso-bar" style="height:52%;"></div>
+            <div class="iso-bar peak" style="height:88%;"></div>
+            <div class="iso-bar" style="height:44%;"></div>
+            <div class="iso-bar hi" style="height:76%;"></div>
+          </div>
+        </div>
+        <div class="iso-entries">
+          <div class="iso-entry">
+            <div class="iso-badge red">8</div>
+            <div class="iso-entry-detail">6. nov. · 6:00 pop. · GAD · Premlevanje o službi · Brez družbe doma · 90 min · Poskus umirjenega dihanja</div>
+            <div class="iso-entry-skill">Umirjeno dihanje ✓ 8.5</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge amber">6</div>
+            <div class="iso-entry-detail">8. nov. · 2:15 pop. · GAD · Skrb glede uspešnosti · Pisarna · V družbi sodelavcev · 45 min</div>
+            <div class="iso-entry-skill">Prizemljitev ✓ 7.0</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge red">9</div>
+            <div class="iso-entry-detail">10. nov. · 17:45 · GAM · Začetek zvečer · Finance + služba · Brez družbe doma · 120 min</div>
+            <div class="iso-entry-skill">TIPP ✓ 6.8</div>
+          </div>
+          <div class="iso-entry">
+            <div class="iso-badge green">3</div>
+            <div class="iso-entry-detail">12. nov. · 10:00 dop. · GAD · Blaga tesnoba v ozadju · Doma · 15 min · Zgodaj opaženo</div>
+            <div class="iso-entry-skill">Radik. sprejemanje ✓ 7.0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center;color:var(--text3);font-size:12px;margin-top:20px;" class="fade-up">Vzorčno poročilo s podatki, ki so le za ponazoritev. Odprto lokalno, brez internetne povezave. Zasnovano po načelih HIPAA.</p>
+  </div>
+</section>
+
+<!-- AI Section -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Neobvezno: samo za paciente</div>
+      <h2 class="h2">Razlaga s pomočjo umetne inteligence</h2>
+      <p class="lead">Številke povedo, kaj se je zgodilo. Umetna inteligenca ti lahko v preprostem jeziku pove, kako je to videti. V Surfacing lahko izvoziš surovo datoteko JSON s svojimi podatki in jo uporabiš, kakor želiš.</p>
+    </div>
+
+    <div class="grid-2" style="gap:32px;align-items:start;">
+      <div class="fade-up fade-up-delay-1">
+        <div class="ai-highlight" style="margin-bottom:24px;">
+          <div class="label" style="margin-bottom:12px;">Kaj lahko umetna inteligenca naredi s tvojimi podatki</div>
+          <p style="color:var(--text2);font-size:15px;line-height:1.8;margin-bottom:16px;">Izvoženo datoteko JSON naloži v katerega koli pomočnika z umetno inteligenco (ChatGPT, Claude, Gemini) in ga prosi, naj tvoje zapise razloži v preprostem jeziku. Na primer:</p>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--purple);">
+              »Povzemi vzorce moje tesnobe v zadnjih šestih tednih«
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--blue);">
+              »Katere veščine spoprijemanja so mi najbolj pomagale in kdaj?«
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--teal);">
+              »Napiši kratek povzetek, ki ga lahko prinesem na naslednjo terapijo«
+            </div>
+            <div style="background:var(--surface);border-radius:var(--radius);padding:14px 18px;font-size:14px;color:var(--text2);border-left:3px solid var(--amber);">
+              »Ali so v mojih najhujših epizodah vzorci, ki jih morda ne opazim?«
+            </div>
+          </div>
+        </div>
+
+        <div class="callout teal">
+          <h4>Od številk do zgodbe</h4>
+          <p>Tvoji zabeleženi podatki (ocene intenzivnosti, sprožilci, časovni žigi, ocene veščin) lahko postanejo berljiva zgodba. »V šestih tednih je zabeleženih 9 zelo intenzivnih epizod, od tega 7 ob nedeljah zvečer, skoraj vedno povezanih s službo. Najboljše rezultate je dalo umirjeno dihanje, uporabljeno 11-krat, s povprečno učinkovitostjo 8.1.« Takšen vpogled v preprostem jeziku je težko razbrati samo iz tabele s številkami.</p>
+        </div>
+      </div>
+
+      <div class="fade-up fade-up-delay-2">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+
+          <div class="disclaimer-box">
+            <div class="icon">⚠️</div>
+            <p><strong>To NI prenos podatkov, usklajen s HIPAA.</strong> Ko svojo datoteko JSON naložiš v storitev umetne inteligence drugega ponudnika (ChatGPT, Claude, Gemini itd.), se tvoji podatki prenesejo na strežnike tega podjetja in se tam obdelujejo po njihovih pravilnikih o zasebnosti. Zanje ne velja pravilnik Surfacing in tudi ne dogovor HIPAA tvojega terapevta ali zdravnika. Ta odločitev je povsem tvoja.</p>
+          </div>
+
+          <div class="disclaimer-box">
+            <div class="icon">ℹ️</div>
+            <p><strong>To je osebni pripomoček, ne klinični.</strong> Povzetki, ki jih ustvari umetna inteligenca, niso klinične ocene. Ne pregleda jih strokovnjak z licenco in se ne smejo uporabljati za klinične odločitve. Uporabi jih za razumevanje svojih podatkov in pripravo na srečanja, ne kot nadomestilo za strokovno presojo.</p>
+          </div>
+
+          <div class="card" style="border-color:var(--border);">
+            <h4 style="margin-bottom:16px;font-size:15px;">Kaj vsebuje izvoz JSON</h4>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div class="rf" style="padding:6px 0;"><span class="k">Vnosi o stanjih</span><span class="v g">✓ Vključeno</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Časovni žigi in trajanje</span><span class="v g">✓ Vključeno</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Ocene intenzivnosti</span><span class="v g">✓ Vključeno</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Zapisi in ocene veščin</span><span class="v g">✓ Vključeno</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Polja za sprožilce in okoliščine</span><span class="v g">✓ Vključeno</span></div>
+              <div class="rf" style="padding:6px 0;"><span class="k">Ime ali osebni identifikatorji</span><span class="v g">✗ Se ne zbira</span></div>
+              <div class="rf" style="padding:6px 0;border-bottom:none;"><span class="k">Račun / e-pošta</span><span class="v g">✗ Se ne zbira</span></div>
+            </div>
+          </div>
+
+          <div class="card" style="border-color:var(--border);">
+            <h4 style="margin-bottom:10px;font-size:15px;">Povsem tvoja izbira</h4>
+            <p style="color:var(--text2);font-size:14px;line-height:1.75;">Surfacing tvojih podatkov ne pošilja nobeni storitvi umetne inteligence. Izvoz JSON je datoteka v tvoji napravi in sam_a odločaš, kaj boš z njo. Če ti deljenje podatkov o duševnem zdravju z umetno inteligenco drugega ponudnika ni prijetno, jih ne deli. Klinično poročilo HTML je pot, ki varuje zasebnost.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════════════════════════
+     BOTTOM - TECHNICAL / COMPLIANCE (BRIEF)
+     ══════════════════════════════════════════════════════════════════════════ -->
+
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Zasebnost in skladnost</div>
+      <h2 class="h2">Od prvega dne zasnovano z mislijo na skladnost</h2>
+      <p class="lead">Klinično poročilo je zasnovano tako, da se vključi v obstoječe delovne postopke, ki sledijo načelom HIPAA. Brez nove infrastrukture.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="card-icon">🔐</div>
+        <h3 class="h3" style="margin-bottom:10px;">Šifrirano z AES-256</h3>
+        <p style="color:var(--text2);font-size:15px;">Vsebina poročila se šifrira, preden se datoteka zapiše. Brez gesla je datoteka le neberljivo šifrirano besedilo.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="card-icon" style="background:rgba(34,197,94,0.12);">📵</div>
+        <h3 class="h3" style="margin-bottom:10px;">Nič omrežne dejavnosti</h3>
+        <p style="color:var(--text2);font-size:15px;">Datoteka s poročilom ob odpiranju ne pošilja nobenih omrežnih zahtev. Vse knjižnice so vgrajene v datoteko. V celoti deluje tudi v kliničnih sistemih, ki so fizično ločeni od omrežja.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="card-icon" style="background:rgba(139,92,246,0.15);">🏥</div>
+        <h3 class="h3" style="margin-bottom:10px;">Ustreza obstoječim načinom dela</h3>
+        <p style="color:var(--text2);font-size:15px;">Priloži ga v elektronski zdravstveni karton, pošlji po varnem sporočilu ali ga predaj osebno. Deluje povsod v njihovem okolju, usklajenem s HIPAA.</p>
+      </div>
+    </div>
+    <div class="callout amber" style="margin-top:32px;">
+      <h4>Opomba o skladnosti</h4>
+      <p>Surfacing ni zavezanec po HIPAA (covered entity) in app sama ne prenaša zaščitenih zdravstvenih podatkov (PHI). Klinično poročilo HTML je zasnovano za uporabo v tvojih obstoječih komunikacijskih kanalih, usklajenih s HIPAA. Neobvezni izvoz JSON za umetno inteligenco je zunaj tega okvira (glej opozorilo zgoraj). Za podrobne tehnične informacije o skladnosti glej naš <a href="/hipaa.html" style="color:var(--amber);">pregled HIPAA</a>. Ta stran ni pravni nasvet ali nasvet o skladnosti. Glede zahtev, ki veljajo v tvoji pravni ureditvi, se posvetuj s pooblaščeno osebo za varstvo podatkov ali pravnim svetovalcem.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Pogosta vprašanja</div>
+      <h2 class="h2">Vprašanja, ki se pogosto pojavijo</h2>
+    </div>
+    <div class="accordion fade-up">
+      <div class="accordion-item">
+        <div class="accordion-header">V kakšni obliki datoteke je klinično poročilo?<span class="icon">+</span></div>
+        <div class="accordion-body">Navadna datoteka .html, v enakem formatu kot vsaka spletna stran. Strokovnjak jo odpre z dvoklikom ali tako, da jo povleče v okno brskalnika. Brez posebnega pregledovalnika, brez lastniškega formata in brez nameščanja programov.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Kaj če strokovnjak pozabi geslo?<span class="icon">+</span></div>
+        <div class="accordion-body">Gesla ni mogoče obnoviti: ni strežnika, ki bi ga hranil, ni možnosti ponastavitve in ni stranskih vrat. Če se geslo izgubi, izvozi novo poročilo. Vsak izvoz ustvari novo geslo. Tako je zasnovano namenoma: varnost temelji na tem, da Surfacing ključa za dešifriranje sploh ne pozna.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Ali je poročilo mogoče priložiti elektronskemu zdravstvenemu kartonu?<span class="icon">+</span></div>
+        <div class="accordion-body">Da. Datoteka .html je ena sama priponka, tako kot PDF. Shrani jo lahko vsak elektronski zdravstveni karton, ki podpira priponke. Ko jo strokovnjak odpre, prilepi geslo (ali celotno sporočilo, v katerem ga je prejel) in naloži se celotno interaktivno poročilo, brez internetne povezave. Poročilo se 30 dni po izvozu ne odpre več, zato za daljšo evidenco prosi za nov izvoz.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Ali je izvoz JSON za umetno inteligenco varen?<span class="icon">+</span></div>
+        <div class="accordion-body">To je odvisno od tega, kaj ti pomeni »varno«. Podatki JSON sami po sebi ne vsebujejo osebnih identifikatorjev: Surfacing nikoli ne zbira tvojega imena, e-naslova ali demografskih podatkov. Kljub temu je nalaganje podatkov o duševnem zdravju v katero koli zunanjo storitev umetne inteligence že samo po sebi zunaj zaščite HIPAA in zanj veljajo pogoji te storitve. Ali je ta kompromis zate sprejemljiv, se odločiš izključno ti. Strokovnjak, ki te obravnava, pri tem postopku ne sme sodelovati.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Ali lahko delim poročilo samo za določeno obdobje?<span class="icon">+</span></div>
+        <div class="accordion-body">Da. Ob pripravi izvoza izbereš časovno obdobje. Vključeni so samo vnosi iz tega obdobja. Tako lahko namesto celotne zgodovine deliš le podatke od zadnjega srečanja.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Kako velika je datoteka s poročilom?<span class="icon">+</span></div>
+        <div class="accordion-body">Običajno od 450 do 700 KB, ne glede na število vnosov, saj največji del zavzame vgrajeni JavaScript (stalen delež). Sami podatki vnosov so majhni. Poročilo za 6 mesecev z vsakodnevnimi vnosi je približno tako veliko kot fotografija visoke ločljivosti.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Stopi v stik z nami</div>
+      <h2 class="h2" style="margin-bottom:16px;">Imaš vprašanja o Surfacingu?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing je na voljo v trgovinah App Store in Google Play. Imaš vprašanje? Piši nam.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Raje po e-pošti? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Hvala! Oglasimo se ti.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Ime</label>
+              <input type="text" id="fname" name="first_name" placeholder="Ana" required>
+            </div>
+            <div class="form-group">
+              <label for="email">E-pošta</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="reporting-interest">
+          <div class="form-group">
+            <label for="message">Imaš vprašanja o formatu poročila?</label>
+            <textarea id="message" name="message" placeholder="Neobvezno…" style="min-height:80px;"></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">Kaj uporabljaš?</label>
+              <select id="device" name="device">
+                <option value="Not said">Izberi eno možnost (neobvezno)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Telefon Android</option>
+                <option value="Computer or tablet">Računalnik ali tablica</option>
+                <option value="Opening a report someone sent me">Odpiram poročilo, ki mi ga je nekdo poslal</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">Različica aplikacije (neobvezno)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Pošlji sporočilo</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/sl/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Zasebna aplikacija za beleženje simptomov in epizod na področju duševnega zdravja, zasnovana za delo brez povezave. Vsi podatki ostanejo v napravi.</p><div class="footer-social" aria-label="Surfacing na družbenih omrežjih"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing na Instagramu"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing na X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing na Redditu"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>Aplikacija</h5><ul><li><a href="/sl/patients.html">Za paciente</a></li><li><a href="/sl/clinicians.html">Za zdravstvene delavce</a></li><li><a href="/sl/research.html">Za raziskave</a></li>
+          <li><a href="/sl/feelings.html">Seznam občutkov</a></li>
+          <li><a href="/sl/mcp.html">Za pomočnike z umetno inteligenco</a></li></ul></div>
+      <div class="footer-col"><h5>Poročila</h5><ul><li><a href="/sl/reporting.html">Kako deluje</a></li><li><a href="/sl/reporting.html#contact">Obvesti me</a></li><li><a href="/hipaa.html">Pregled HIPAA</a></li></ul></div>
+      <div class="footer-col"><h5>Kontakt</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/sl/#contact">Splošna vprašanja</a></li><li><a href="/sl/clinicians.html#contact">Klinični partnerji</a></li><li><a href="/sl/research.html#contact">Raziskovalno sodelovanje</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Zdaj na voljo v</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Prenesi iz trgovine</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Na voljo v</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Vse pravice pridržane.</span> <span>Surfacing ni medicinski pripomoček · Ne nadomešča strokovne pomoči</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=10" defer></script>
+</body>
+</html>

@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analiza vzorcev duševnega zdravja z umetno inteligenco - Surfacing</title>
+<meta name="description" content="Izvozi svoje podatke iz aplikacije Surfacing v obliki JSON in prosi ChatGPT, Claude ali Gemini, naj poišče vzorce. Tvoji podatki, tvoje vprašanje, tvoja naprava. Nič se ne pošlje samodejno.">
+<link rel="canonical" href="https://surfacingapp.com/sl/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/ai-analytics.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/ai-analytics.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/ai-analytics.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/ai-analytics.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/ai-analytics.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/ai-analytics.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/ai-analytics.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/ai-analytics.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/ai-analytics.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/ai-analytics.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/ai-analytics.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/ai-analytics.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/ai-analytics.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/ai-analytics.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/ai-analytics.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/ai-analytics.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="bn" href="https://surfacingapp.com/bn/ai-analytics.html">
+<link rel="alternate" hreflang="ar" href="https://surfacingapp.com/ar/ai-analytics.html">
+<link rel="alternate" hreflang="ur" href="https://surfacingapp.com/ur/ai-analytics.html">
+<link rel="alternate" hreflang="fa" href="https://surfacingapp.com/fa/ai-analytics.html">
+<link rel="alternate" hreflang="he" href="https://surfacingapp.com/he/ai-analytics.html">
+<link rel="alternate" hreflang="ta" href="https://surfacingapp.com/ta/ai-analytics.html">
+<link rel="alternate" hreflang="te" href="https://surfacingapp.com/te/ai-analytics.html">
+<link rel="alternate" hreflang="kn" href="https://surfacingapp.com/kn/ai-analytics.html">
+<link rel="alternate" hreflang="ml" href="https://surfacingapp.com/ml/ai-analytics.html">
+<link rel="alternate" hreflang="mr" href="https://surfacingapp.com/mr/ai-analytics.html">
+<link rel="alternate" hreflang="gu" href="https://surfacingapp.com/gu/ai-analytics.html">
+<link rel="alternate" hreflang="pa" href="https://surfacingapp.com/pa/ai-analytics.html">
+<link rel="alternate" hreflang="or" href="https://surfacingapp.com/or/ai-analytics.html">
+<link rel="alternate" hreflang="ca" href="https://surfacingapp.com/ca/ai-analytics.html">
+<link rel="alternate" hreflang="hr" href="https://surfacingapp.com/hr/ai-analytics.html">
+<link rel="alternate" hreflang="sk" href="https://surfacingapp.com/sk/ai-analytics.html">
+<link rel="alternate" hreflang="sl" href="https://surfacingapp.com/sl/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/sl/ai-analytics.html">
+<meta property="og:title" content="Analiza vzorcev duševnega zdravja z UI | Surfacing UI analitika">
+<meta property="og:description" content="Naloži izvoz JSON v ChatGPT, Claude ali Gemini in v preprostem jeziku dobi vpoglede, ki jih grafi ne pokažejo. Neobvezno in pod tvojim nadzorom.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vpogledi UI v duševno zdravje | Surfacing">
+<meta name="twitter:description" content="Prosi ChatGPT ali Claude, naj tvoje podatke o duševnem zdravju razloži v preprostem jeziku. Vzorci, ki jih grafi nikoli ne pokažejo.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=20">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/sl/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/sl/patients.html">Pacienti</a></li>
+      <li><a href="/sl/clinicians.html">Strokovnjaki</a></li>
+      <li><a href="/sl/research.html">Raziskave</a></li>
+      <li><a href="/sl/reporting.html">Poročila</a></li>
+      <li><a href="/sl/ai-analytics.html" class="active">Analiza z UI</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/sl/feelings.html">Seznam občutkov</a></li>
+      <li><a href="/sl/download.html">Prenos</a></li>
+      <li><a href="#contact" class="nav-cta">Kontakt</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Podpri razvijalca</span><span class="ns-short">Podpri</span></button>
+    <button class="hamburger" aria-label="Meni"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/sl/">Domov</a><a href="/sl/patients.html">Pacienti</a><a href="/sl/clinicians.html">Strokovnjaki</a> <a href="/sl/research.html">Raziskave</a><a href="/sl/reporting.html">Poročila</a><a href="/sl/ai-analytics.html">Analitika z UI</a><a href="/hipaa.html">HIPAA</a><a href="/sl/feelings.html">Seznam občutij</a><a href="/sl/download.html">Prenos</a><a href="#contact">Kontakt</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 Analitika z umetno inteligenco</span>
+    <h1 class="h1">Tvoji podatki so številke. <br>Umetna inteligenca jih spremeni v zgodbo.</h1>
+    <p class="lead" style="margin-top:16px;">Če ti ustreza, da za boljši vpogled svoje osebne podatke o duševnem zdravju deliš s pomočnikom z umetno inteligenco, lahko izvoziš JSON in katerega koli takega pomočnika prosiš, naj tvoje epizode, ocene in rezultate veščin prevede v preprost jezik: v vzorce, povezave in opažanja, ki jih sami grafi in številke ne bodo nikoli pokazali.</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>To NI prenos podatkov po načelih HIPAA.</strong> Nalaganje zdravstvenih podatkov v katero koli zunanjo storitev umetne inteligence je zunaj okvira HIPAA. Ta funkcija je povsem neobvezna in pod nadzorom pacienta. Surfacing tvojih podatkov ne pošilja nikamor. Ti se odločiš, ali in kdaj jo uporabiš.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>Izvozi svoj JSON</h4>
+          <p>V aplikaciji Surfacing tapni Izvozi → izberi JSON. Na tvojo napravo se prenese besedilna datoteka z vsemi tvojimi vnosi.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>Naloži v katero koli umetno inteligenco</h4>
+          <p>Odpri ChatGPT, Claude ali Gemini. Priloži datoteko JSON ali prilepi njeno vsebino, nato pa s preprostimi besedami postavi vprašanje.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>Preberi zgodbo</h4>
+          <p>Umetna inteligenca tvoje številke prevede v vzorce, razumljive povzetke in opažanja, ki jih tabela preprosto ne more pokazati.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Združljiva orodja</div>
+      <h2 class="h2">Deluje z vsemi večjimi pomočniki z umetno inteligenco</h2>
+      <p class="lead">Naloži JSON kot priponko ali neposredno prilepi vsebino. Posebne nastavitve niso potrebne.</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>Priloži JSON kot datoteko. Odličen je pri analizi podatkov in pisanju razlag. Za grafe uporabi način za analizo podatkov.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>Prilepi JSON neposredno ali ga naloži kot datoteko. Dobro prepoznava tudi bolj subtilne vzorce in piše jasne, sočutne povzetke.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>Naloži JSON kot priponko. Dober je pri analizi časovnih vzorcev v velikem številu vnosov.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>Prilepi ali priloži. Primeren je za pregledne povzetke, ki jih lahko neposredno preneseš v dokument ali zapiske s srečanj.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Primeri pogovorov</div>
+      <h2 class="h2">Kaj lahko umetna inteligenca opazi, česar grafi ne pokažejo</h2>
+      <p class="lead">To so vzorčni odgovori, ki kažejo, kakšne uvide lahko UI poda na podlagi podatkov Surfacing v obliki JSON. Takšne vzorce je v tabeli številk težko opaziti.</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">Generalizirana anksiozna motnja - podatki za 6 tednov</div>
+        <div style="font-size:13px;color:var(--text3);">42 vnosov · worry_topic, intenzivnost, zapisi o veščinah</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Ti</div>
+          Tukaj so moji podatki iz aplikacije Surfacing za zadnjih 6 tednov. Katere vzorce opaziš pri mojih epizodah tesnobe? Kaj naj povem terapevtu?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Odgovor umetne inteligence</div>
+          <p>Če pogledam tvoje podatke, tvoja tesnoba ni naključna: <span class="highlight-warn">močno je povezana z nedeljskimi večeri in prehodom v delovni teden.</span> Od 42 zabeleženih epizod se jih je 28 zgodilo med delovnim tednom, <span class="highlight-warn">9 od 12 najintenzivnejših vnosov (z oceno 8 ali več) pa je nastalo v nedeljo med 4. in 8. uro popoldne.</span> Ob sobotah dopoldne je povprečna intenzivnost najnižja (3.1), tudi po slabo prespani noči.</p>
+          <br>
+          <p>Teme tvojih skrbi kažejo dosledno sliko: <span class="highlight-phrase">»uspešnost v službi«</span> se pojavi v 67% zelo intenzivnih vnosov, <span class="highlight-phrase">»finance«</span> pa se kopičijo prav v zadnjem tednu vsakega meseca. Opazno je, da se pojavljata skupaj: v najtežjih vnosih sta pogosto obe temi hkrati.</p>
+          <br>
+          <p>Pri veščinah je <span class="highlight-insight">umirjeno dihanje v enakomernem ritmu očitno tvoje najmočnejše orodje (povprečna učinkovitost 8.1, 11 uporab).</span> Kaže pa se časovni vzorec: deluje precej bolje, kadar ga zabeležiš v 10 minutah od začetka epizode. Tri od štirih najnižjih ocen učinkovitosti so iz vnosov z opombo, da je epizoda trajala že več kot 30 minut. <span class="highlight-insight">Videti je, da ti zgodnje ukrepanje precej pomaga.</span></p>
+          <br>
+          <p>Vzorec, ki ga noben graf ne bi izpostavil: <span class="highlight-insight">pri 5 od 6 dni z zabeleženim pomembnim druženjem z bližnjimi prijatelji ali družino je bila povprečna intenzivnost epizod tisti dan 3,6, na primerljive dneve, preživete brez družbe ali s sodelavci, pa 7,1.</span> Trije od tvojih sobotnih zapisov z najnižjo intenzivnostjo omenjajo čas z ljudmi, ob katerih po tvojem opisu najdeš mir ali trdna tla. Tvoji podatki ti morda potiho sporočajo, da določeni odnosi niso le prijetni, temveč so morda del tega, kar ti pomaga, da se umiriš.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Takšnega vpogleda v stolpčnem grafu ni videti. Skriva se v povezavi med družbo, delom dneva in intenzivnostjo skozi več deset vnosov. Pokazal se je šele, ko je umetna inteligenca primerjala vsa tri polja.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">Mejna osebnostna motnja - spremljanje veščin DBT</div>
+        <div style="font-size:13px;color:var(--text3);">31 vnosov · zapisi o veščinah, vrste sprožilcev, stopnje obžalovanja</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Ti</div>
+          Že dva meseca v aplikaciji Surfacing spremljam svoje veščine DBT. Kaj mi v resnici pomaga in kaj ne? Zdi se mi, da nič ne deluje, a podatki morda kažejo drugače.
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Odgovor umetne inteligence</div>
+          <p>Podatki o tvojih veščinah kažejo bolj raznoliko sliko kot »nič ne deluje«, zato se splača pozorno pogledati okoliščine, ne le povprečij.</p>
+          <br>
+          <p><span class="highlight-insight">TIPP ima pri vseh 3 uporabah 100% delež z oceno »nekaj olajšanja«</span>, in vse tri so bile zelo intenzivne epizode (ocena 8 ali več), zabeležene zvečer. To je tvoja najredkeje uporabljena veščina, a morda je še posebej primerna za trenutke, ko te najbolj preplavi.</p>
+          <br>
+          <p>Umerjeno dihanje, tvoja najpogosteje uporabljena veščina (11-krat), kaže <span class="highlight-warn">največja nihanja med vsemi veščinami v tvojih podatkih:</span> učinkovitost 9 ob uporabi zjutraj ali sredi dneva, po 19:00 pa pade na povprečno 5. Poznovečerne zapise, pri katerih je delovalo slabše, nekaj povezuje: <span class="highlight-warn">pri večini je kot vrsta sprožilca zabeležen »občutek zapuščenosti«.</span> To je telesno in čustveno drugačno stanje kot splošen stres in dihalne tehnike morda niso tako učinkovite, ko je ta notranji nemir že sprožen.</p>
+          <br>
+          <p>Vredno si je ogledati tudi vnose, pri katerih je čustvo prešlo v dejanje (7 od 31). Pri šestih od teh sedmih je bilo 20 do 40 minut pozneje zabeleženo močno obžalovanje. Pri edinem vnosu brez tega, iz torka zvečer, pa je bilo uporabljeno radikalno sprejemanje z oceno učinkovitosti 7/10. <span class="highlight-insight">Vzorec je majhen, a to je edini vnos z dejanjem, ki mu ni sledilo močno obžalovanje.</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Nekaj, kar lahko raziščeš s svojim DBT terapevtom: TIPP za pozne večere, ko te močno preplavi, in podrobnejši pogled na to, po čem se epizode ob občutku zapuščenosti razlikujejo od tistih z drugimi sprožilci.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">PTSD + kronična bolečina: sočasno spremljanje</div>
+        <div style="font-size:13px;color:var(--text3);">58 vnosov za 2 stanji · 9 tednov</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Ti</div>
+          V aplikaciji Surfacing spremljam epizode PTSD in poslabšanja kronične bolečine. Ali je v mojih podatkih kakšna povezava med njimi?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">Odgovor umetne inteligence</div>
+          <p>Da, in to jasna. <span class="highlight-warn">V 7 od 9 tednov z zabeleženimi podatki so se tvoje najintenzivnejše epizode PTSD pojavile v 48 urah od poslabšanja kronične bolečine z oceno 7 ali več.</span> Kaže, da povezava deluje v obe smeri: poslabšanja bolečine se zdijo pogosto pred izbruhi PTSD, vendar so tudi trije od tvojih vnosov z najmočnejšo bolečino sledili v 24 urah po zelo intenzivni epizodi PTSD.</p>
+          <br>
+          <p>Natančneje: tvoja najhujša poslabšanja bolečine (od 8 do 10) imajo v dneh brez zabeleženih težav s PTSD povprečno jakost 4.1. V dneh znotraj 24 ur od epizode PTSD to povprečje skoči na <span class="highlight-warn">7.8.</span> To ni naključno nihanje, temveč dosleden dvosmerni vzorec v vseh tvojih podatkih.</p>
+          <br>
+          <p>Vidna je tudi povezava s spanjem: <span class="highlight-phrase">vsakič, ko je bilo zabeleženih manj kot 4 ure spanja, je v 36 urah sledil vsaj en vnos pri obeh stanjih.</span> Kaže, da je slab spanec skupni dejavnik v ozadju, ki se zanesljivo pojavi pred dnevi, ko sta obe stanji zelo izraziti.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Prav takšen vzorec med različnimi stanji ostane neviden, če simptome spremljaš v ločenih aplikacijah. Razmisli, da to pokažeš terapevtu in specialistu za bolečino. Morda bo to vplivalo na to, kako usklajujeta tvojo obravnavo.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>Ti odgovori so zgolj ponazoritev.</strong> Za te primere so bili uporabljeni vzorčni podatki. Odgovori UI, ki jih dobiš ti, bodo temeljili na tvojih dejansko zabeleženih podatkih. Odgovori UI niso klinična ocena in naj ne bodo podlaga za odločitve o zdravju ali zdravljenju. O vzorcih se vedno pogovori z usposobljenim strokovnjakom.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Ideje za vprašanja</div>
+      <h2 class="h2">Kaj sploh vprašati</h2>
+      <p class="lead">Ko naložiš svojo datoteko JSON, ta vprašanja preprosto prekopiraj v katerega koli pomočnika UI.</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">Priprava na srečanje</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">»V 3 odstavkih in v preprostem jeziku povzemi moje podatke o duševnem zdravju za zadnje 4 tedne: kateri vzorci se kažejo, katere veščine pomagajo in kaj se zdi, da povzroča moje najhujše epizode.«</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">Iskanje vzorcev</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">»Ali so v mojih najhujših epizodah vzorci, ki jih morda spregledam? Poglej uro v dnevu, dan v tednu, vrsto sprožilca in moje dejavnosti pred tem.«</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">Pregled veščin</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">»Katere veščine spoprijemanja mi glede na moje podatke najbolj pomagajo? Kdaj delujejo in kdaj ne? Katere bi bilo dobro uporabljati pogosteje?«</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">Napredek skozi čas</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">»Primerjaj moje podatke iz prvih 3 tednov s podatki iz zadnjih 3 tednov. Mi gre na bolje, na slabše ali ostaja enako? Kaj se spreminja?«</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">Pregled sprožilcev</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">»Katerih je mojih 5 glavnih sprožilcev glede na pogostost in intenzivnost epizod? Se je kateremu od njih mogoče izogniti ali ga spremeniti?«</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">Uspehi in močne točke</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">»Če pogledaš moje podatke, kaj gre dobro? Kaj je skupnega mojim dobrim dnevom? Česa naj počnem več?«</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Pomembna pojasnila</div>
+      <h2 class="h2">Kaj je dobro vedeti pred uporabo</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>NE sledi načelom HIPAA.</strong> Nalaganje podatkov o duševnem zdravju v ChatGPT, Claude, Gemini ali katero koli drugo zunanjo storitev UI ni prenos podatkov, ki bi sledil načelom HIPAA. Te storitve delujejo po svojih pravilnikih o zasebnosti in pogojih uporabe, ne po pogodbi o poslovnem sodelovanju (Business Associate Agreement). Te funkcije ne uporabljaj, če tvoji podatki vsebujejo informacije o drugih ljudeh ali če si subjekt, za katerega velja HIPAA, in bi s tem delil podatke pacientov.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>To ni klinična ocena.</strong> Analiza tvojih podatkov iz aplikacije Surfacing, ki jo pripravi UI, ni diagnoza, ocena tveganja ali strokovno priporočilo. Modeli UI lahko prepoznajo vzorce v podatkih, ne morejo pa presoditi kliničnega konteksta, samomorilne ogroženosti, resnega poslabšanja stanja ali celotne slike tvojega duševnega zdravja. Povzetke UI pokaži strokovnjaku, ki te obravnava, in ne ukrepaj samo na njihovi podlagi.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>Surfacing se ne dotika podatkov, ki jih deliš z UI.</strong> Izvoz JSON je datoteka na tvoji napravi. Surfacing ne sodeluje pri podatkih, ki jih naložiš v zunanjo storitev UI, jih ne vidi in nima dostopa do njih. Za vse, kar deliš s storitvijo UI, veljajo izključno njeni pogoji. Preberi jih, preden naložiš zdravstvene podatke.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>Odločitev je v celoti tvoja.</strong> Ta funkcija ni obvezna. Mnogim povzetki UI zelo pomagajo pri razumevanju sebe in pripravi na srečanja. Mnogi drugi pa svoje podatke raje ohranijo povsem zasebne. Oboje je v redu. Klinično poročilo HTML ostaja pot za deljenje s strokovnjakom, ki varuje zasebnost in sledi načelom HIPAA. Poglej, <a href="/sl/reporting.html">kako delujejo poročila</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Stopi v stik z nami</div>
+      <h2 class="h2" style="margin-bottom:16px;">Imaš vprašanja o Surfacingu?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing je na voljo v trgovinah App Store in Google Play. Imaš vprašanje? Piši nam.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Raje po e-pošti? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Hvala! Oglasimo se ti.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Ime</label>
+              <input type="text" id="fname" name="first_name" placeholder="Ana" required>
+            </div>
+            <div class="form-group">
+              <label for="email">E-pošta</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">Imaš vprašanja o izvozu za UI?</label>
+            <textarea id="message" name="message" placeholder="Neobvezno…" style="min-height:80px;"></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">Kaj uporabljaš?</label>
+              <select id="device" name="device">
+                <option value="Not said">Izberi eno možnost (neobvezno)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Telefon Android</option>
+                <option value="Computer or tablet">Računalnik ali tablica</option>
+                <option value="Opening a report someone sent me">Odpiram poročilo, ki mi ga je nekdo poslal</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">Različica aplikacije (neobvezno)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Pošlji sporočilo</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/sl/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Zasebna aplikacija za beleženje simptomov in epizod na področju duševnega zdravja, zasnovana za delo brez povezave. Vsi podatki ostanejo v napravi.</p><div class="footer-social" aria-label="Surfacing na družbenih omrežjih"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing na Instagramu"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing na X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing na Redditu"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>Aplikacija</h5><ul><li><a href="/sl/patients.html">Za paciente</a></li><li><a href="/sl/clinicians.html">Za zdravstvene delavce</a></li><li><a href="/sl/research.html">Za raziskave</a></li>
+          <li><a href="/sl/feelings.html">Seznam občutkov</a></li>
+          <li><a href="/sl/mcp.html">Za pomočnike z umetno inteligenco</a></li></ul></div>
+      <div class="footer-col"><h5>Analitika</h5><ul><li><a href="/sl/reporting.html">Klinična poročila</a></li><li><a href="/sl/ai-analytics.html">Analiza z UI</a></li><li><a href="/hipaa.html">Pregled HIPAA</a></li></ul></div>
+      <div class="footer-col"><h5>Kontakt</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/sl/#contact">Splošna vprašanja</a></li><li><a href="/sl/clinicians.html#contact">Klinični partnerji</a></li><li><a href="/sl/research.html#contact">Raziskovalno sodelovanje</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Zdaj na voljo v</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">Prenesi iz trgovine</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">Na voljo v</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. Vse pravice pridržane.</span> <span>Surfacing ni medicinski pripomoček · Ne nadomešča strokovne pomoči</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=10" defer></script>
+</body>
+</html>

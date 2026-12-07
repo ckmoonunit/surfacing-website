@@ -1,6 +1,6 @@
 /* ── Surfacing Website: Global Stylesheet ─────────────────────────────────── */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Tamil:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Tamil:wght@400;500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Noto+Sans+Kannada:wght@400;500;600;700;800&family=Noto+Sans+Malayalam:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Gujarati:wght@400;500;600;700;800&family=Noto+Sans+Gurmukhi:wght@400;500;600;700;800&family=Noto+Sans+Oriya:wght@400;500;600;700;800&display=swap');
 
 /* ── Reset & Tokens ─────────────────────────────────────────────────────────── */
 :root {
@@ -981,3 +981,22 @@ html[lang="ta"] .h1 { font-size: clamp(1.6rem, 3vw, 2.5rem); }
 html[lang="ta"] .h2 { font-size: clamp(1.3rem, 2.4vw, 2rem); }
 html[lang="ta"] .f-hero h1 { font-size: clamp(1.8rem, 4.2vw, 3rem); }
 html[lang="ta"] .fam-hero h1, html[lang="ta"] .wp-head h1 { font-size: clamp(1.7rem, 4vw, 2.8rem); }
+
+/* Indic scripts (12/07: te kn ml mr gu pa or): same treatment as Tamil. Each page names its Noto font (unicode-range,
+   so a page only downloads the script it uses), drops the negative letter-spacing, gets more heading line height, and the
+   big headings run about 70% size so long words do not break mid-word on phones. */
+html[lang="te"] { --font: 'Inter', 'Noto Sans Telugu', system-ui, -apple-system, sans-serif; }
+html[lang="kn"] { --font: 'Inter', 'Noto Sans Kannada', system-ui, -apple-system, sans-serif; }
+html[lang="ml"] { --font: 'Inter', 'Noto Sans Malayalam', system-ui, -apple-system, sans-serif; }
+html[lang="mr"] { --font: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif; }
+html[lang="gu"] { --font: 'Inter', 'Noto Sans Gujarati', system-ui, -apple-system, sans-serif; }
+html[lang="pa"] { --font: 'Inter', 'Noto Sans Gurmukhi', system-ui, -apple-system, sans-serif; }
+html[lang="or"] { --font: 'Inter', 'Noto Sans Oriya', system-ui, -apple-system, sans-serif; }
+html[lang="te"] body *:not(.nav-logo):not(.nav-logo *), html[lang="kn"] body *:not(.nav-logo):not(.nav-logo *), html[lang="ml"] body *:not(.nav-logo):not(.nav-logo *), html[lang="mr"] body *:not(.nav-logo):not(.nav-logo *), html[lang="gu"] body *:not(.nav-logo):not(.nav-logo *), html[lang="pa"] body *:not(.nav-logo):not(.nav-logo *), html[lang="or"] body *:not(.nav-logo):not(.nav-logo *) { letter-spacing: 0 !important; }
+html[lang="te"] .display, html[lang="te"] .h1, html[lang="te"] .h2, html[lang="te"] .h3, html[lang="te"] .hero-title, html[lang="kn"] .display, html[lang="kn"] .h1, html[lang="kn"] .h2, html[lang="kn"] .h3, html[lang="kn"] .hero-title, html[lang="ml"] .display, html[lang="ml"] .h1, html[lang="ml"] .h2, html[lang="ml"] .h3, html[lang="ml"] .hero-title, html[lang="mr"] .display, html[lang="mr"] .h1, html[lang="mr"] .h2, html[lang="mr"] .h3, html[lang="mr"] .hero-title, html[lang="gu"] .display, html[lang="gu"] .h1, html[lang="gu"] .h2, html[lang="gu"] .h3, html[lang="gu"] .hero-title, html[lang="pa"] .display, html[lang="pa"] .h1, html[lang="pa"] .h2, html[lang="pa"] .h3, html[lang="pa"] .hero-title, html[lang="or"] .display, html[lang="or"] .h1, html[lang="or"] .h2, html[lang="or"] .h3, html[lang="or"] .hero-title { line-height: 1.35; }
+html[lang="te"] .display, html[lang="kn"] .display, html[lang="ml"] .display, html[lang="mr"] .display, html[lang="gu"] .display, html[lang="pa"] .display, html[lang="or"] .display { font-size: clamp(1.9rem, 4.4vw, 3.4rem); }
+html[lang="te"] .hero-title, html[lang="kn"] .hero-title, html[lang="ml"] .hero-title, html[lang="mr"] .hero-title, html[lang="gu"] .hero-title, html[lang="pa"] .hero-title, html[lang="or"] .hero-title { font-size: clamp(1.7rem, 3.4vw, 2.3rem); }
+html[lang="te"] .h1, html[lang="kn"] .h1, html[lang="ml"] .h1, html[lang="mr"] .h1, html[lang="gu"] .h1, html[lang="pa"] .h1, html[lang="or"] .h1 { font-size: clamp(1.6rem, 3vw, 2.5rem); }
+html[lang="te"] .h2, html[lang="kn"] .h2, html[lang="ml"] .h2, html[lang="mr"] .h2, html[lang="gu"] .h2, html[lang="pa"] .h2, html[lang="or"] .h2 { font-size: clamp(1.3rem, 2.4vw, 2rem); }
+html[lang="te"] .f-hero h1, html[lang="kn"] .f-hero h1, html[lang="ml"] .f-hero h1, html[lang="mr"] .f-hero h1, html[lang="gu"] .f-hero h1, html[lang="pa"] .f-hero h1, html[lang="or"] .f-hero h1 { font-size: clamp(1.8rem, 4.2vw, 3rem); }
+html[lang="te"] .fam-hero h1, html[lang="te"] .wp-head h1, html[lang="kn"] .fam-hero h1, html[lang="kn"] .wp-head h1, html[lang="ml"] .fam-hero h1, html[lang="ml"] .wp-head h1, html[lang="mr"] .fam-hero h1, html[lang="mr"] .wp-head h1, html[lang="gu"] .fam-hero h1, html[lang="gu"] .wp-head h1, html[lang="pa"] .fam-hero h1, html[lang="pa"] .wp-head h1, html[lang="or"] .fam-hero h1, html[lang="or"] .wp-head h1 { font-size: clamp(1.7rem, 4vw, 2.8rem); }

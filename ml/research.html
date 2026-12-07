@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>മാനസികാരോഗ്യ ഗവേഷണത്തിനുള്ള EMA ടൂൾ - Surfacing</title>
+<meta name="description" content="ചിട്ടയായ EMA മാനസികാരോഗ്യ ഗവേഷണത്തിന് Surfacing ഉപയോഗിക്കാം. IRB-ക്ക് അനുയോജ്യം, വ്യക്തിയെ തിരിച്ചറിയുന്ന വിവരങ്ങൾ (PII) ശേഖരിക്കുന്നില്ല, JSON എക്സ്പോർട്ട്. ഇൻഫ്രാസ്ട്രക്ചർ ചെലവില്ല, പൂർണ്ണമായും ഉപകരണത്തിൽ തന്നെ.">
+<link rel="canonical" href="https://surfacingapp.com/ml/research.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/research.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/research.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/research.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/research.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/research.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/research.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/research.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/research.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/research.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/research.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/research.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/research.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/research.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/research.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/research.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/research.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/research.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/research.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/research.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/research.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/research.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/research.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/research.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/research.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/research.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/research.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/research.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/research.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/research.html">
+<link rel="alternate" hreflang="bn" href="https://surfacingapp.com/bn/research.html">
+<link rel="alternate" hreflang="ar" href="https://surfacingapp.com/ar/research.html">
+<link rel="alternate" hreflang="ur" href="https://surfacingapp.com/ur/research.html">
+<link rel="alternate" hreflang="fa" href="https://surfacingapp.com/fa/research.html">
+<link rel="alternate" hreflang="he" href="https://surfacingapp.com/he/research.html">
+<link rel="alternate" hreflang="ta" href="https://surfacingapp.com/ta/research.html">
+<link rel="alternate" hreflang="te" href="https://surfacingapp.com/te/research.html">
+<link rel="alternate" hreflang="kn" href="https://surfacingapp.com/kn/research.html">
+<link rel="alternate" hreflang="ml" href="https://surfacingapp.com/ml/research.html">
+<link rel="alternate" hreflang="mr" href="https://surfacingapp.com/mr/research.html">
+<link rel="alternate" hreflang="gu" href="https://surfacingapp.com/gu/research.html">
+<link rel="alternate" hreflang="pa" href="https://surfacingapp.com/pa/research.html">
+<link rel="alternate" hreflang="or" href="https://surfacingapp.com/or/research.html">
+<link rel="alternate" hreflang="ca" href="https://surfacingapp.com/ca/research.html">
+<link rel="alternate" hreflang="hr" href="https://surfacingapp.com/hr/research.html">
+<link rel="alternate" hreflang="sk" href="https://surfacingapp.com/sk/research.html">
+<link rel="alternate" hreflang="sl" href="https://surfacingapp.com/sl/research.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/research.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/ml/research.html">
+<meta property="og:title" content="മാനസികാരോഗ്യ ഗവേഷണത്തിനുള്ള EMA ടൂൾ - Surfacing">
+<meta property="og:description" content="IRB-ക്ക് അനുയോജ്യമായ ഇക്കോളജിക്കൽ മൊമെന്ററി അസസ്മെന്റ്. PII ശേഖരിക്കുന്നില്ല. JSON എക്സ്പോർട്ട്. സ്വന്തമായി രോഗാവസ്ഥകൾ ചേർക്കാം. ഇൻഫ്രാസ്ട്രക്ചർ ചെലവില്ല.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EMA മാനസികാരോഗ്യ ഗവേഷണം - Surfacing">
+<meta name="twitter:description" content="ചിട്ടയായ ഇക്കോളജിക്കൽ മൊമെന്ററി അസസ്മെന്റ്. സെർവർ ഇല്ല. IRB-ക്ക് അനുയോജ്യം. ഏത് വിശകലന രീതിക്കും JSON എക്സ്പോർട്ട്.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=20">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "EMA Mental Health Research Tool - Ecological Momentary Assessment App",
+  "description": "Use Surfacing for structured EMA mental health research. IRB-friendly, no PII collected, JSON export, custom condition builder.",
+  "url": "https://surfacingapp.com/research.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/ml/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/ml/patients.html">രോഗികൾ</a></li>
+      <li><a href="/ml/clinicians.html">ചികിത്സകർ</a></li>
+      <li><a href="/ml/research.html" class="active">ഗവേഷണം</a></li>
+      <li><a href="/ml/reporting.html">റിപ്പോർട്ടുകൾ</a></li>
+      <li><a href="/ml/ai-analytics.html">AI വിശകലനം</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/ml/feelings.html">വികാരപ്പട്ടിക</a></li>
+      <li><a href="/ml/download.html">ഡൗൺലോഡ്</a></li>
+      <li><a href="#contact" class="nav-cta">ബന്ധപ്പെടുക</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">ഡെവലപ്പറെ പിന്തുണയ്ക്കൂ</span><span class="ns-short">പിന്തുണ</span></button>
+    <button class="hamburger" aria-label="മെനു"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/ml/">ഹോം</a><a href="/ml/patients.html">രോഗികൾ</a><a href="/ml/clinicians.html">ചികിത്സകർ</a> <a href="/ml/research.html">ഗവേഷണം</a><a href="/ml/reporting.html">റിപ്പോർട്ടുകൾ</a><a href="/ml/ai-analytics.html">AI വിശകലനം</a><a href="/hipaa.html">HIPAA</a><a href="/ml/feelings.html">വികാരങ്ങൾ</a><a href="/ml/download.html">ഡൗൺലോഡ്</a><a href="#contact">ബന്ധപ്പെടുക</a>
+</div>
+
+<!-- ── Hero ──────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-amber" style="margin-bottom:20px;">🔬 ഗവേഷകർക്കും വിദ്യാർത്ഥികൾക്കും</span>
+    <h1 class="h1">EMA നിലവാരമുള്ള ഡാറ്റ. <br>അടിസ്ഥാനസൗകര്യ ചെലവില്ല.</h1>
+    <p class="lead" style="margin-top:16px;">പങ്കെടുക്കുന്നവർ ശരിക്കും ഉപയോഗിക്കുന്ന ഒരു മൊബൈൽ ആപ്പിലൂടെ Surfacing ഇക്കോളജിക്കൽ മൊമെന്ററി അസസ്മെന്റ് (EMA) സാധ്യമാക്കുന്നു. പ്രത്യേകം ആപ്പ് നിർമ്മിക്കേണ്ട. സെർവർ ചെലവില്ല. വ്യക്തിയെ തിരിച്ചറിയുന്ന വിവരങ്ങൾ (PII) വെളിപ്പെടുന്നില്ല. ചിട്ടയായ, എക്സ്പോർട്ട് ചെയ്യാവുന്ന, ഓരോ അവസ്ഥയ്ക്കും യോജിച്ച പെരുമാറ്റ ഡാറ്റ മാത്രം.</p>
+  </div>
+</div>
+
+<!-- ── Research value props ───────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">ഗവേഷണത്തിന് എന്തുകൊണ്ട് Surfacing</div>
+      <h2 class="h2">ഗവേഷകർ കാത്തിരുന്ന EMA ടൂൾ</h2>
+    </div>
+    <div class="grid-2" style="gap:32px;">
+      <div class="fade-up fade-up-delay-1">
+        <div class="card" style="height:100%;">
+          <div class="card-icon">📱</div>
+          <h3 class="h3" style="margin-bottom:12px;">ദൈനംദിന ജീവിതത്തിൽ തത്സമയ രേഖപ്പെടുത്തൽ</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">പിന്നീട് ഓർത്തെടുക്കുമ്പോൾ വരുന്ന പിഴവ് കുറയ്ക്കുന്നതുകൊണ്ടാണ് പെരുമാറ്റ സംബന്ധമായ വിവരശേഖരണത്തിൽ EMA ഏറ്റവും മികച്ച രീതിയായി കണക്കാക്കപ്പെടുന്നത്. പങ്കെടുക്കുന്നവർ ഓരോ അനുഭവവും സംഭവിക്കുമ്പോൾ തന്നെ രേഖപ്പെടുത്തുന്നു: സ്വാഭാവിക ചുറ്റുപാടിൽ, അതേ നിമിഷത്തിൽ.</p>
+          <div style="margin-top:20px;" class="callout">
+            <h4>പിന്നീട് എഴുതുന്ന ദിനക്കുറിപ്പുകളുമായി താരതമ്യം</h4>
+            <p>തീവ്രമായ വികാരാവസ്ഥകളിൽ, അപ്പപ്പോൾ പറയുന്നതും പിന്നീട് ഓർത്ത് പറയുന്നതും തമ്മിൽ 40 മുതൽ 60% വരെ വ്യത്യാസമുണ്ടെന്ന് EMA പഠനങ്ങൾ സ്ഥിരമായി കാണിക്കുന്നു. ആ അകലം കുറയ്ക്കാനാണ് Surfacing ഉണ്ടാക്കിയിരിക്കുന്നത്.</p>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-2">
+        <div class="card" style="height:100%;">
+          <div class="card-icon" style="background:rgba(245,158,11,0.15);">🔒</div>
+          <h3 class="h3" style="margin-bottom:12px;">IRB-കൾക്ക് ഇഷ്ടപ്പെടുന്ന സ്വകാര്യതാ ഘടന</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">പങ്കെടുക്കുന്നവരുടെ ഡാറ്റ ഒരു സെർവറിലും എത്തുന്നില്ല. ഒരു അക്കൗണ്ടിലും PII സൂക്ഷിക്കുന്നില്ല. Surfacing-ന് കാണാൻ കഴിയുന്ന ഒന്നും ആപ്പ് ശേഖരിക്കുന്നില്ല. ഡാറ്റ അവരുടെ ഉപകരണത്തിലാണ്. അവർ തീരുമാനിക്കുമ്പോൾ, അവർ തിരഞ്ഞെടുക്കുന്നവർക്ക് മാത്രം അത് എക്സ്പോർട്ട് ചെയ്യുന്നു.</p>
+          <div style="margin-top:20px;" class="callout amber">
+            <h4>IRB-ക്കുള്ള ഡാറ്റ സുരക്ഷാ പ്രസ്താവന</h4>
+            <p>പങ്കെടുക്കുന്നവരുടെ ഡാറ്റ അവരുടെ സ്വന്തം ഉപകരണത്തിൽ എൻക്രിപ്റ്റ് ചെയ്ത് (AES-256) സൂക്ഷിക്കുന്നു. ഒരു സെർവറിലേക്കും ഡാറ്റ അയയ്ക്കുന്നില്ല. ഇടനിലക്കാരായ മൂന്നാം കക്ഷിയില്ലാതെ, ഗവേഷണ ടീമിന് എക്സ്പോർട്ടുകൾ പങ്കെടുക്കുന്നവരിൽ നിന്ന് നേരിട്ട് ലഭിക്കുന്നു.</p>
+          </div>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-3">
+        <div class="card" style="height:100%;">
+          <div class="card-icon" style="background:rgba(139,92,246,0.15);">⚙️</div>
+          <h3 class="h3" style="margin-bottom:12px;">സ്വന്തം അവസ്ഥയും ഫീൽഡും ചേർക്കാം</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">നിങ്ങളുടെ പഠനത്തിന് വേണ്ട ഫീൽഡുകൾ കൃത്യമായി നിശ്ചയിക്കാം. റേറ്റിങ് സ്കെയിൽ, വിഭാഗം തിരഞ്ഞെടുക്കൽ, നമ്പർ വീൽ, ഇഷ്ടം പോലെ എഴുതൽ: ഏത് രീതിയിലും ചേർക്കാം. മുൻകൂട്ടി തയ്യാറാക്കിയ ക്ലിനിക്കൽ സെറ്റിന് പകരം, നിങ്ങളുടെ പ്രോട്ടോക്കോളിന് യോജിച്ച അവസ്ഥ ഉണ്ടാക്കൂ.</p>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;margin-top:12px;">സ്വന്തമായി ചേർത്ത അവസ്ഥകൾ സാധാരണ ക്ലിനിക്കൽ അവസ്ഥകൾക്കൊപ്പം കാണാം. പങ്കെടുക്കുന്നവർക്ക് ഒരേ സമയം പല അവസ്ഥകൾ ട്രാക്ക് ചെയ്യാം. ഒന്നിലധികം രോഗാവസ്ഥകൾ ഒരുമിച്ചുള്ളതിനെക്കുറിച്ചുള്ള (comorbidity) ഗവേഷണത്തിന് ഉപകാരപ്രദം.</p>
+        </div>
+      </div>
+      <div class="fade-up fade-up-delay-4">
+        <div class="card" style="height:100%;">
+          <div class="card-icon" style="background:rgba(34,197,94,0.12);">📊</div>
+          <h3 class="h3" style="margin-bottom:12px;">ചിട്ടയായ JSON എക്സ്പോർട്ട്</h3>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">ഓരോ എക്സ്പോർട്ടിലും ചിട്ടയായ JSON ഉണ്ട്. HTML പട്ടികകൾ പാഴ്സ് ചെയ്യേണ്ട, PDF-ൽ നിന്ന് ഡാറ്റ ചുരണ്ടിയെടുക്കേണ്ട. ഓരോ എൻട്രിയിലും സമയം, അവസ്ഥയുടെ തരം, എല്ലാ ഫീൽഡ് മൂല്യങ്ങളും, സ്കിൽ ഡാറ്റ, ചുറ്റുപാടിന്റെ വിവരം എന്നിവയുണ്ട്. R, Python, SPSS, അല്ലെങ്കിൽ ഏത് വിശകലന സംവിധാനത്തിലും ഉപയോഗിക്കാൻ തയ്യാർ.</p>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;margin-top:12px;">എൻക്രിപ്റ്റ് ചെയ്ത HTML എക്സ്പോർട്ട് ഫയലിലെ ഡാറ്റ, ഫയലിനുള്ളിൽ ചേർത്ത സാധാരണ JSON ആണ്. പങ്കെടുക്കുന്നയാളുടെ പാസ്‌വേഡ് ഉണ്ടെങ്കിൽ ഒറ്റ ഡിക്രിപ്ഷൻ കോൾ കൊണ്ട് അത് പുറത്തെടുക്കാം.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Data schema ────────────────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">ഡാറ്റയുടെ ഘടന</div>
+      <h2 class="h2">എക്സ്പോർട്ടിൽ എന്തെല്ലാം കിട്ടും</h2>
+      <p class="lead">പങ്കെടുക്കുന്ന ഓരോരുത്തരുടെയും എക്സ്പോർട്ട്, എല്ലാം ഉള്ളിൽത്തന്നെയുള്ള ഒരു എൻക്രിപ്റ്റഡ് HTML ഫയലാണ്. ഉള്ളിലെ ഡാറ്റ ചിട്ടപ്പെടുത്തിയ JSON ആണ്: പുനരാവർത്തിക്കാവുന്നത്, പതിപ്പ് രേഖപ്പെടുത്തിയത്, വിശകലനത്തിന് തയ്യാറായത്.</p>
+    </div>
+    <div class="fade-up">
+      <div class="code-block">
+<span class="c-comment">// എൻട്രി ഒബ്ജക്റ്റ് - രേഖപ്പെടുത്തിയ ഓരോ എപ്പിസോഡിനും ഒന്ന്</span> { <span class="c-teal">"id"</span>: <span class="c-amber">1</span>, <span class="c-teal">"created_at"</span>: <span class="c-green">"2026-04-14T14:32:07.000Z"</span>, <span class="c-teal">"condition_type"</span>: <span class="c-green">"ptsd"</span>, <span class="c-teal">"intensity_rating"</span>: <span class="c-amber">8</span>, <span class="c-teal">"urge_intensity"</span>: <span class="c-amber">6</span>, <span class="c-teal">"environment"</span>: <span class="c-green">"Car"</span>, <span class="c-teal">"description"</span>: <span class="c-green">"Triggered by news radio. Left the situation."</span>, <span class="c-teal">"feelings"</span>: <span class="c-green">"Fear, Shame, Anger"</span>, <span class="c-teal">"skill_attempted"</span>: <span class="c-amber">true</span>, <span class="c-teal">"skill_name"</span>: <span class="c-green">"Grounding 5-4-3-2-1"</span>, <span class="c-teal">"skill_success"</span>: <span class="c-amber">6</span>, <span class="c-teal">"condition_data"</span>: { <span class="c-teal">"known_trigger"</span>: <span class="c-amber">true</span>, <span class="c-teal">"flashback_type"</span>: <span class="c-green">"Intrusive memory"</span> } }
+      </div>
+    </div>
+    <div class="grid-3" style="margin-top:32px;">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="label" style="margin-bottom:10px;">സാധാരണ ഫീൽഡുകൾ</div>
+        <ul class="checklist" style="font-size:14px;">
+          <li>ISO ടൈംസ്റ്റാമ്പ്</li>
+          <li>അവസ്ഥയുടെ തരം</li>
+          <li>തീവ്രത റേറ്റിംഗ് (1-10)</li>
+          <li>ഉൾപ്രേരണയുടെ തീവ്രത (1-10)</li>
+          <li>സ്ഥലം / ചുറ്റുപാട്</li>
+          <li>വാക്കുകളിലുള്ള വിവരണം</li>
+          <li>വികാരങ്ങൾ (പലത് തിരഞ്ഞെടുക്കാം)</li>
+          <li>ശാരീരിക ലക്ഷണങ്ങൾ</li>
+          <li>സ്കില്ലിന്റെ പേര് &amp; ഫലം എത്ര</li>
+        </ul>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="label" style="margin-bottom:10px;">ഓരോ അവസ്ഥയ്ക്കും വേണ്ട ചോദ്യങ്ങൾ</div>
+        <ul class="checklist" style="font-size:14px;">
+          <li><span class="mono" style="font-size:12px;">condition_data</span> യിലെ എല്ലാ ഫീൽഡുകളും</li>
+          <li>റേറ്റിംഗ് ഫീൽഡുകൾ (1-10)</li>
+          <li>സംഖ്യാ ഫീൽഡുകൾ (ഉദാ. മണിക്കൂർ)</li>
+          <li>അതെ/അല്ല ഫീൽഡുകൾ</li>
+          <li>ഒന്ന് തിരഞ്ഞെടുക്കാവുന്ന വിഭാഗങ്ങൾ</li>
+          <li>പലത് തിരഞ്ഞെടുക്കാവുന്ന പട്ടികകൾ</li>
+          <li>സ്വന്തമായി എഴുതാവുന്ന ഫീൽഡുകൾ</li>
+          <li>ഗവേഷകർ നിർവചിക്കുന്ന ഫീൽഡുകൾ</li>
+        </ul>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="label" style="margin-bottom:10px;">എക്സ്പോർട്ട് മെറ്റാഡാറ്റ</div>
+        <ul class="checklist" style="font-size:14px;">
+          <li>എക്സ്പോർട്ട് ചെയ്ത സമയം</li>
+          <li>തിരഞ്ഞെടുത്ത അവസ്ഥകളുടെ പട്ടിക</li>
+          <li>സ്വന്തമായി ചേർത്ത അവസ്ഥകളുടെ നിർവചനം</li>
+          <li>സ്വന്തം ചാർട്ട് ക്രമീകരണങ്ങൾ</li>
+          <li>എല്ലാ എൻട്രികളുടെയും പട്ടിക</li>
+          <li>AES-256 എൻക്രിപ്റ്റഡ് ആവരണം</li>
+          <li>പാസ്‌വേഡ് സംരക്ഷണമുള്ള ഡാറ്റ</li>
+          <li>എല്ലാം അടങ്ങിയ HTML ഫയൽ</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Use cases ──────────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">ഗവേഷണത്തിലെ ഉപയോഗം</div>
+      <h2 class="h2">Surfacing ഉപയോഗിച്ച് എന്തെല്ലാം പഠിക്കാം</h2>
+    </div>
+    <div class="grid-2" style="gap:24px;">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">ചികിത്സാഫല ഗവേഷണം</div>
+        <h3 class="h3" style="margin-bottom:10px;">ഇടപെടലിന് മുമ്പും ശേഷവുമുള്ള ട്രാക്കിംഗ്</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ഇടപെടലിന്റെ വിവിധ ഘട്ടങ്ങളിൽ ദിവസേനയുള്ള അളവെടുപ്പിന് Surfacing ഉപയോഗിക്കാം. എപ്പിസോഡുകൾ എത്ര തവണ, എത്ര തീവ്രം, സ്കില്ലുകൾ എത്ര ഫലിച്ചു എന്നീ ഡാറ്റ, PHQ-9, GAD-7 പോലെ ഒരു സമയത്തെ മാത്രം വിലയിരുത്തലുകൾക്കപ്പുറം തുടർച്ചയായ ഫലസൂചികകൾ നൽകുന്നു.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-purple" style="margin-bottom:14px;">DBT ഫലപ്രാപ്തി പഠനങ്ങൾ</div>
+        <h3 class="h3" style="margin-bottom:10px;">നിത്യജീവിതത്തിൽ സ്കില്ലുകളുടെ പ്രയോജനം</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">പങ്കെടുക്കുന്നവർ ഏതെല്ലാം DBT, CBT, ACT സ്കില്ലുകൾ ശരിക്കും ഉപയോഗിക്കുന്നു, ഏത് സാഹചര്യത്തിൽ, അവ എത്ര ഫലിച്ചെന്ന് അവർ കരുതുന്നു എന്നിവ Surfacing-ലെ സ്കിൽ ലോഗിംഗ് രേഖപ്പെടുത്തുന്നു. സെഷനുകൾക്കിടയിൽ സ്കില്ലുകൾ ജീവിതത്തിലേക്ക് എത്തുന്നതിനെക്കുറിച്ചുള്ള ഗവേഷണത്തിന് ഇത് നേരിട്ട് സഹായിക്കുന്നു.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-amber" style="margin-bottom:14px;">ഒന്നിലധികം രോഗാവസ്ഥകളുടെ ഗവേഷണം</div>
+        <h3 class="h3" style="margin-bottom:10px;">പല അവസ്ഥകളിലെ സമയക്രമ രീതികൾ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">പങ്കെടുക്കുന്നവർക്ക് ഒരേസമയം പല അവസ്ഥകൾ ട്രാക്ക് ചെയ്യാം. PTSD, BPD എപ്പിസോഡുകൾ എങ്ങനെ ഒരുമിച്ച് വരുന്നു, ADHD ലക്ഷണങ്ങളും ഉത്കണ്ഠയും എങ്ങനെ പരസ്പരം ബാധിക്കുന്നു എന്നെല്ലാം ആഴ്ചകളും മാസങ്ങളും നീളുന്ന, സമയം രേഖപ്പെടുത്തിയ കൃത്യതയോടെ പഠിക്കാം.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">ഡിജിറ്റൽ ഫീനോടൈപ്പിംഗ്</div>
+        <h3 class="h3" style="margin-bottom:10px;">പാസീവ് + ആക്ടീവ് ഡാറ്റ ശേഖരണം</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ലക്ഷണങ്ങളുടെ ഡാറ്റയ്ക്കൊപ്പം ചുറ്റുപാടിന്റെ വിവരങ്ങളും (ഏതുതരം സ്ഥലം, കൂടെ ആരെല്ലാം, ദിവസത്തിലെ സമയം) Surfacing രേഖപ്പെടുത്തുന്നു. ഉപകരണത്തിലെ സെൻസറുകൾ ഉപയോഗിക്കാതെ തന്നെ, സാഹചര്യങ്ങളും എപ്പിസോഡിന്റെ തീവ്രതയും തമ്മിലുള്ള ബന്ധം വിശകലനം ചെയ്യാൻ ഇത് സഹായിക്കുന്നു.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">ദീർഘകാല പഠനങ്ങൾ</div>
+        <h3 class="h3" style="margin-bottom:10px;">ഓരോരുത്തരിൽ നിന്നും മാസങ്ങളുടെ വിശദ ഡാറ്റ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ആപ്പിന് വരിസംഖ്യ ഇല്ലാതെ തന്നെ, പങ്കെടുക്കുന്നവരുടെ ചിട്ടയായ എപ്പിസോഡ് ഡാറ്റ കാലക്രമേണ കൂടിവരുന്നു. ആപ്പ് അത് സമയപരിധിയില്ലാതെ ഉപകരണത്തിൽത്തന്നെ സൂക്ഷിക്കുന്നു. എക്സ്പോർട്ടുകൾ ഏത് ഇടവേളയിലും ശേഖരിക്കാം: ആഴ്ചതോറും, മാസംതോറും, അല്ലെങ്കിൽ പഠനം തീരുമ്പോൾ.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-amber" style="margin-bottom:14px;">തീസിസ് &amp; ഡിസർട്ടേഷൻ ഗവേഷണം</div>
+        <h3 class="h3" style="margin-bottom:10px;">വിദ്യാർത്ഥി ഗവേഷകർക്ക് ചെലവില്ലാത്ത EMA</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">വാണിജ്യ EMA പ്ലാറ്റ്‌ഫോമുകൾക്ക് ഒരു പഠനത്തിന് ആയിരങ്ങൾ ചെലവാകാം. Surfacing പങ്കെടുക്കുന്നവർക്ക് സൗജന്യമാണ്. ഗവേഷകരുടെ ഭാഗത്ത് സെർവർ സംവിധാനങ്ങളൊന്നും ഇല്ലാതെ തന്നെ, എക്സ്പോർട്ട് ചെയ്യാവുന്ന ചിട്ടയായ ഡാറ്റ ഇത് തരുന്നു. തീസിസ് തലത്തിലെ ഗവേഷണ ബജറ്റിന് വളരെ അനുയോജ്യം.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── IRB / Ethics section ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">IRB &amp; ധാർമ്മിക പരിഗണനകൾ</div>
+      <h2 class="h2">IRB-ക്ക് സമർപ്പിക്കും മുമ്പ് അറിയേണ്ടത്</h2>
+    </div>
+    <div class="accordion fade-up">
+      <div class="accordion-item open">
+        <div class="accordion-header">ആളെ തിരിച്ചറിയാവുന്ന വിവരങ്ങൾ Surfacing ശേഖരിക്കുന്നുണ്ടോ? <span class="icon">+</span></div>
+        <div class="accordion-body">ഇല്ല. Surfacing-ൽ അക്കൗണ്ടോ ലോഗിനോ സെർവറോ ഇല്ല. പുതിയ പതിപ്പ് വന്നിട്ടുണ്ടോ എന്ന് app store-നോട് ചോദിക്കുന്നത് മാത്രമാണ് അതിന്റെ ഒരേയൊരു നെറ്റ്‌വർക്ക് അഭ്യർത്ഥന. ഡെവലപ്പർക്കായി അത് ഒരു വിവരവും ശേഖരിക്കുന്നില്ല. എല്ലാ വിവരങ്ങളും പങ്കെടുക്കുന്നയാളുടെ ഉപകരണത്തിൽ തന്നെ, AES-256 എൻക്രിപ്റ്റ് ചെയ്ത ഡാറ്റാബേസിൽ സൂക്ഷിക്കുന്നു. പങ്കെടുക്കുന്നയാൾ ഒരു എക്സ്പോർട്ട് പങ്കിടുമ്പോൾ മാത്രമേ രേഖകൾ ഫോണിൽ നിന്ന് പുറത്തുപോകൂ. IRB അപേക്ഷയിൽ, പങ്കെടുക്കുന്നവർ അവരുടെ എക്സ്പോർട്ടുകൾ നിങ്ങൾക്ക് എങ്ങനെ അയയ്ക്കുമെന്ന് വിവരിക്കുക.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">പങ്കെടുക്കുന്നവർ ഗവേഷണ സംഘത്തിന് ഡാറ്റ എങ്ങനെ നൽകും? <span class="icon">+</span></div>
+        <div class="accordion-body">പങ്കെടുക്കുന്നവർ ആപ്പിൽ നിന്ന് പാസ്‌വേഡ് സംരക്ഷണമുള്ള ഒരു HTML ഫയൽ എക്സ്പോർട്ട് ചെയ്യുന്നു. അവർ തിരഞ്ഞെടുക്കുന്ന തീയതികൾക്കിടയിൽ രേഖപ്പെടുത്തിയ ഡാറ്റയാണ് അതിലുള്ളത്. ആ ഫയലിനായി ആപ്പ് ഉണ്ടാക്കുന്ന ഒറ്റത്തവണ പാസ്‌വേഡ് കൊണ്ട് അത് എൻക്രിപ്റ്റ് ചെയ്തിരിക്കുന്നു. ഇമെയിൽ, സുരക്ഷിത ഫയൽ ട്രാൻസ്ഫർ, അല്ലെങ്കിൽ നിങ്ങളുടെ IRB അംഗീകരിക്കുന്ന മറ്റേതെങ്കിലും വഴി അവർ ഫയൽ ഗവേഷണ സംഘത്തിന് നേരിട്ട് നൽകുന്നു. പാസ്‌വേഡ് പങ്കെടുക്കുന്നയാൾ വേറെയായി അയക്കുന്നു. എക്സ്പോർട്ട് ചെയ്ത് 30 ദിവസം കഴിഞ്ഞാൽ റിപ്പോർട്ട് തുറക്കാനാവില്ല. അതിനാൽ ആ സമയത്തിനുള്ളിൽ ഡാറ്റ ശേഖരിക്കുക. ഈ കൈമാറ്റത്തിൽ Surfacing ഇടനിലക്കാരായി വരുന്നില്ല.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">ഞങ്ങളുടെ പ്രോട്ടോക്കോളിനായി സ്വന്തം അവസ്ഥ ചേർക്കാമോ? <span class="icon">+</span></div>
+        <div class="accordion-body">ചേർക്കാം. നിങ്ങളുടെ സ്വന്തം ഫീൽഡുകൾ നിർവചിക്കാൻ Surfacing-ൽ ഒരു Custom Condition Builder ഉണ്ട്. റേറ്റിംഗ് സ്കെയിലുകൾ, സംഖ്യാ വീലുകൾ, വിഭാഗം തിരഞ്ഞെടുക്കാനുള്ളവ, അതെ/അല്ല ചെക്ക്ബോക്സുകൾ, സ്വന്തമായി എഴുതാവുന്ന ഫീൽഡുകൾ എന്നിവ ഉണ്ടാക്കാം. പങ്കെടുക്കുന്നവർക്ക് ആപ്പിൽ ഓണാക്കാവുന്ന, നിങ്ങളുടെ പ്രോട്ടോക്കോളിന് യോജിച്ച ഒരു ക്രമീകരണം തയ്യാറാക്കുന്നതിനെക്കുറിച്ച് സംസാരിക്കാൻ ഞങ്ങളെ ബന്ധപ്പെടുക.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">പങ്കാളികൾ നിർദ്ദേശങ്ങൾ പാലിച്ചോ എന്ന് എങ്ങനെ പരിശോധിക്കാം? <span class="icon">+</span></div>
+        <div class="accordion-body">എക്സ്പോർട്ട് ചെയ്യുന്ന JSON ഡാറ്റയിൽ ഓരോ എൻട്രിക്കും ഒരു ISO ടൈംസ്റ്റാമ്പ് ഉണ്ട്. എത്ര എൻട്രികളുണ്ട്, അവ കാലക്രമത്തിൽ എങ്ങനെ വിതരണം ചെയ്തിരിക്കുന്നു എന്നിവ നിങ്ങൾക്ക് പരിശോധിക്കാം. രേഖപ്പെടുത്തേണ്ട ഏറ്റവും കുറഞ്ഞ എണ്ണം എൻട്രികൾ ഉണ്ടോ എന്നും നോക്കാം. പഠനകാലയളവ് മുഴുവൻ പങ്കാളി ഉൾക്കൊള്ളിച്ചോ എന്ന് ഉറപ്പാക്കാൻ എക്സ്പോർട്ടിലെ തീയതി പരിധിയും ഉപയോഗിക്കാം.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">പങ്കാളികൾ പഴയ എൻട്രികൾ തിരുത്തുന്നത് തടയാൻ വഴിയുണ്ടോ? <span class="icon">+</span></div>
+        <div class="accordion-body">Surfacing-ൽ പഴയ എൻട്രികൾ തിരുത്താം. തിരുത്തുന്നത് ഡാറ്റയുടെ ഗുണനിലവാരം കുറയ്ക്കുമെന്ന് പങ്കാളികൾ മനസ്സിലാക്കണമെന്ന് ഗവേഷണ ആവശ്യങ്ങൾക്കായി നിങ്ങളുടെ പ്രോട്ടോക്കോളിൽ ഉൾപ്പെടുത്താൻ ഞങ്ങൾ നിർദ്ദേശിക്കുന്നു. എൻട്രി ആദ്യം രേഖപ്പെടുത്തിയ സമയവുമായി താരതമ്യം ചെയ്ത് തിരുത്തലുകൾ കണ്ടെത്താൻ എക്സ്പോർട്ടിലെ ടൈംസ്റ്റാമ്പുകൾ ഉപയോഗിക്കുന്നതും പരിഗണിക്കാം (ആദ്യത്തെ created_at മൂല്യങ്ങൾ app സൂക്ഷിക്കുന്നു). എൻട്രികൾ മാറ്റാനാവാത്തതായിരിക്കണം എന്നത് നിർബന്ധമാണെങ്കിൽ, ഗവേഷണത്തിനായുള്ള പ്രത്യേക പതിപ്പിനെക്കുറിച്ച് സംസാരിക്കാൻ ഞങ്ങളെ ബന്ധപ്പെടുക.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">ഞങ്ങളുടെ IRB അപേക്ഷയ്ക്ക് സഹായം ലഭിക്കുമോ? <span class="icon">+</span></div>
+        <div class="accordion-body">ലഭിക്കും. താഴെയുള്ള ഫോം വഴി ഞങ്ങളെ ബന്ധപ്പെട്ട് നിങ്ങളുടെ പഠനത്തെക്കുറിച്ച് പറയുക. Surfacing-ന്റെ ഡാറ്റ ഘടന, സ്വകാര്യതാ രീതി, എൻക്രിപ്ഷൻ വിശദാംശങ്ങൾ എന്നിവയുടെ, IRB അപേക്ഷയിൽ ചേർക്കാൻ പറ്റിയ ഒരു സാങ്കേതിക സംഗ്രഹം ഞങ്ങൾക്ക് നൽകാൻ കഴിയും.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Researcher compliance standards ───────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">ക്രമീകരിക്കാവുന്ന ചട്ടപാലനം</div>
+      <h2 class="h2">ഞങ്ങൾ നിങ്ങളുടെ ഗവേഷണ മാനദണ്ഡത്തിനൊത്ത് വരും, മറിച്ചല്ല</h2>
+      <p class="lead">ഓരോ ഗവേഷണ സാഹചര്യത്തിനും അതിന്റേതായ നിയമപരവും ധാർമ്മികവുമായ നിബന്ധനകളുണ്ട്. നിങ്ങളുടെ പഠനത്തിന് ബാധകമായ മാനദണ്ഡങ്ങൾ പാലിക്കാനും നടപ്പാക്കാനും ഗവേഷകരോടൊപ്പം പ്രവർത്തിക്കുന്നതിന് ക്രമീകരിക്കാവുന്ന വഴികൾ ഞങ്ങൾ നൽകുന്നു. ഒത്തുപോകാൻ ഞങ്ങൾക്ക് സഹായിക്കാവുന്ന ചട്ടക്കൂടുകൾ താഴെ കൊടുക്കുന്നു.</p>
+    </div>
+
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-amber" style="margin-bottom:14px;">45 CFR § 46: The Common Rule</div>
+        <h3 class="h3" style="margin-bottom:10px;">മനുഷ്യരിലെ ഗവേഷണത്തിനുള്ള ഫെഡറൽ സംരക്ഷണങ്ങൾ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ഫെഡറൽ ധനസഹായത്തോടെ മനുഷ്യരെ ഉൾപ്പെടുത്തി നടത്തുന്ന ഗവേഷണത്തിന് ബാധകമായ ചട്ടമാണ് Common Rule. Surfacing PII ഒന്നും ശേഖരിക്കുന്നില്ല, ഡാറ്റ പങ്കാളികളുടെ ഉപകരണങ്ങളിൽ മാത്രമാണ് സൂക്ഷിക്കുന്നത്. അതിനാൽ ഒരു ഡാറ്റയും മൂന്നാം കക്ഷി സെർവറിലൂടെ കടന്നുപോകുന്നില്ലെന്ന് IRB അപേക്ഷകളിൽ കൃത്യമായി പറയാം. നിങ്ങളുടെ IRB സമർപ്പണത്തിൽ ചേർക്കാൻ പറ്റിയ ഒരു സാങ്കേതിക സംഗ്രഹ രേഖ ഞങ്ങൾക്ക് നൽകാൻ കഴിയും.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-teal" style="margin-bottom:14px;">HIPAA § 164.512(i): ഗവേഷണ ഇളവ്</div>
+        <h3 class="h3" style="margin-bottom:10px;">വ്യക്തിയുടെ അനുമതിയില്ലാതെ PHI ഉപയോഗിക്കൽ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">IRB ഇളവ് അല്ലെങ്കിൽ തയ്യാറെടുപ്പ് രേഖകൾ ഉൾപ്പെടെയുള്ള നിശ്ചിത വ്യവസ്ഥകളിൽ, ഗവേഷണത്തിനായി PHI ഉപയോഗിക്കാനോ വെളിപ്പെടുത്താനോ HIPAA ഗവേഷണ ഇളവ് covered entity-കളെ അനുവദിക്കുന്നു. Surfacing എക്സ്പോർട്ടുകൾ പങ്കാളിയുടെ നിയന്ത്രണത്തിലുള്ളതും നേരിട്ട് കൈമാറുന്നതും (peer-to-peer) ആയതിനാൽ, സാധാരണ covered entity / business associate ചട്ടക്കൂട് ലളിതമാകുന്നു. ഇത് ശരിയായി രേഖപ്പെടുത്താൻ ഞങ്ങൾക്ക് സഹായിക്കാം.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-purple" style="margin-bottom:14px;">FDA 21 CFR Part 11: ഇലക്ട്രോണിക് രേഖകൾ</div>
+        <h3 class="h3" style="margin-bottom:10px;">ക്ലിനിക്കൽ ട്രയൽ ഡാറ്റയുടെ വിശ്വാസ്യതാ നിബന്ധനകൾ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">FDA നിയന്ത്രണത്തിലുള്ള പഠനങ്ങളിൽ ഇലക്ട്രോണിക് രേഖകൾ വിശ്വസനീയവും ആശ്രയിക്കാവുന്നതും ഓഡിറ്റ് ട്രെയിൽ ഉള്ളതുമായിരിക്കണം. എൻട്രി ചേർക്കൽ, തിരുത്തൽ, എക്സ്പോർട്ട് എന്നിവയെല്ലാം Surfacing-ന്റെ ഉപകരണത്തിലെ ഓഡിറ്റ് ലോഗ് ISO ടൈംസ്റ്റാമ്പോടെ രേഖപ്പെടുത്തുന്നു. Part 11 കർശനമായി പാലിക്കേണ്ട പഠനങ്ങൾക്ക്, മാറ്റം വരുത്തുന്നത് കൂടുതൽ തടയുന്നതും മെച്ചപ്പെട്ട ഓഡിറ്റ് സൗകര്യങ്ങളുള്ളതുമായ ഒരു ഗവേഷണ പതിപ്പ് ഞങ്ങൾ നൽകുന്നു.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">NIH ഡാറ്റ പങ്കിടൽ നയം</div>
+        <h3 class="h3" style="margin-bottom:10px;">റിപ്പോസിറ്ററിയിൽ സമർപ്പിക്കാൻ ചിട്ടയുള്ള ഡാറ്റ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">NIH ധനസഹായമുള്ള ഗവേഷണത്തിലെ ശാസ്ത്രീയ ഡാറ്റ ലഭ്യമാക്കണമെന്ന് NIH-യുടെ 2023-ലെ Data Management and Sharing Policy ആവശ്യപ്പെടുന്നു. ഡാറ്റ ഡിക്ഷണറി രേഖകളുമായി ചേർന്നുപോകുന്ന ചിട്ടയുള്ള JSON ആണ് Surfacing എക്സ്പോർട്ട് ചെയ്യുന്നത്. NIMH Data Archive-ന്റെയോ സമാനമായ റിപ്പോസിറ്ററികളുടെയോ നിബന്ധനകൾക്കനുസരിച്ച്, തിരിച്ചറിയൽ വിവരങ്ങൾ നീക്കിയ ഡാറ്റാസെറ്റുകൾ തയ്യാറാക്കാനും ഞങ്ങൾക്ക് സഹായിക്കാം.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">GDPR: EU General Data Protection Regulation</div>
+        <h3 class="h3" style="margin-bottom:10px;">അന്താരാഷ്ട്ര ഗവേഷണ പങ്കാളികൾക്കുള്ള സംരക്ഷണങ്ങൾ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">EU-വിൽ നിന്നുള്ള പങ്കാളികൾ ഉൾപ്പെടുന്ന പഠനങ്ങളിൽ, ഉചിതമായ സുരക്ഷാ വ്യവസ്ഥകളോടെ ശാസ്ത്രീയ ഗവേഷണത്തിനായി വ്യക്തിഗത ഡാറ്റ കൈകാര്യം ചെയ്യുന്നതിന് GDPR-ലെ ഗവേഷണ ഇളവുകൾ (Art. 89) ബാധകമാണ്. സെർവർ ഇല്ല, ഡാറ്റ ശേഖരണം ഇല്ല, എല്ലാ ഡാറ്റയും പങ്കാളിയുടെ ഉപകരണത്തിൽ: Surfacing-ന്റെ ഈ ഘടന GDPR പാലിക്കുന്ന ഗവേഷണ രൂപകൽപ്പനകൾക്ക് നന്നായി ഇണങ്ങുന്നു. ഡാറ്റ പരമാവധി കുറയ്ക്കുന്നതിലും പങ്കാളികളുടെ അവകാശങ്ങൾ രേഖപ്പെടുത്തുന്നതിലും ഞങ്ങൾക്ക് ഉപദേശം നൽകാം.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-amber" style="margin-bottom:14px;">ICH E6(R2): Good Clinical Practice</div>
+        <h3 class="h3" style="margin-bottom:10px;">ക്ലിനിക്കൽ ട്രയലുകൾക്കുള്ള അന്താരാഷ്ട്ര മാനദണ്ഡം</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ഡാറ്റയുടെ വിശ്വാസ്യതയും പങ്കാളികളുടെ സംരക്ഷണവും ഉറപ്പാക്കാൻ, ക്ലിനിക്കൽ ട്രയലുകളുടെ രൂപകൽപ്പന, നടത്തിപ്പ്, രേഖപ്പെടുത്തൽ, റിപ്പോർട്ടിംഗ് എന്നിവയ്ക്ക് ICH GCP മാനദണ്ഡങ്ങൾ നിശ്ചയിക്കുന്നു. ക്ലിനിക്കൽ ട്രയൽ ആവശ്യങ്ങൾക്ക് ഞങ്ങൾ മെച്ചപ്പെട്ട ഓഡിറ്റ് ട്രെയിൽ എക്സ്പോർട്ടുകളും ഇൻവെസ്റ്റിഗേറ്റർ സൈറ്റ് രേഖകളും നൽകുന്നു. Surfacing എന്ന ഡാറ്റ ശേഖരണ ഉപാധി ട്രയലിൽ ഉപയോഗിക്കാൻ സാധൂകരിക്കുന്നതിന് നിങ്ങളുടെ സ്പോൺസറുമായോ CRO-യുമായോ ചേർന്ന് പ്രവർത്തിക്കാനും ഞങ്ങൾക്ക് കഴിയും.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-purple" style="margin-bottom:14px;">APA Ethics Code § 8: ഗവേഷണവും പ്രസിദ്ധീകരണവും</div>
+        <h3 class="h3" style="margin-bottom:10px;">മനഃശാസ്ത്ര ഗവേഷണത്തിനുള്ള ധാർമ്മിക മാനദണ്ഡങ്ങൾ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">കാര്യങ്ങൾ അറിഞ്ഞുകൊണ്ടുള്ള ഉചിതമായ സമ്മതം, ഡാറ്റ സംരക്ഷണം, പങ്കാളികളുടെ ക്ഷേമത്തിനുള്ള കരുതലുകൾ എന്നിവ APA-യുടെ ഗവേഷണ ധാർമ്മിക മാനദണ്ഡങ്ങൾ ആവശ്യപ്പെടുന്നു. പങ്കാളി സ്വയം മുൻകൈ എടുക്കാതെ തിരിച്ചറിയാവുന്ന വിവരങ്ങൾ ശേഖരിക്കാതെയും, സ്വന്തം ഡാറ്റയിൽ പങ്കാളികൾക്ക് പൂർണ്ണ നിയന്ത്രണം നൽകിയും, ഉപയോക്താവിന്റെ വ്യക്തമായ പ്രവൃത്തിയില്ലാതെ മനഃശാസ്ത്രപരമായ ഡാറ്റ ഒരു മൂന്നാം കക്ഷിക്കും അയയ്ക്കാതെയും Surfacing ഈ മാനദണ്ഡങ്ങളെ പിന്തുണയ്ക്കുന്നു.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">PCORI ഗവേഷണരീതി മാനദണ്ഡങ്ങൾ</div>
+        <h3 class="h3" style="margin-bottom:10px;">രോഗിയെ കേന്ദ്രീകരിച്ചുള്ള ഫലപഠനം</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">PCORI ധനസഹായമുള്ള താരതമ്യ ഫലപ്രാപ്തി ഗവേഷണത്തിന് രോഗികളുടെ പങ്കാളിത്തവും കർശനമായ ഗവേഷണരീതിയും ആവശ്യമാണ്. രോഗികൾ തന്നെ അറിയിക്കുന്ന ഫലങ്ങൾ സ്വാഭാവിക സാഹചര്യങ്ങളിൽ രേഖപ്പെടുത്തുന്നതിനുള്ള PCORI മാനദണ്ഡങ്ങളോട് Surfacing-ന്റെ EMA രീതി ചേർന്നുപോകുന്നു. നിങ്ങളുടെ പഠനം ഉപയോഗിക്കുന്ന ഫല അളവുകൾക്കനുസരിച്ച് ഓരോ അവസ്ഥയ്ക്കുമുള്ള ഫീൽഡുകൾ ക്രമീകരിക്കാനും, രോഗികൾക്ക് പങ്കാളിത്തമുള്ള പഠനരൂപകൽപ്പന എളുപ്പമാക്കാനും ഞങ്ങൾക്ക് സഹായിക്കാം.</p>
+      </div>
+
+    </div>
+
+    <div class="callout teal" style="margin-top:32px;" class="fade-up">
+      <h4>ഏത് മാനദണ്ഡങ്ങളാണ് ബാധകമെന്ന് ഉറപ്പില്ലേ?</h4>
+      <p>നിങ്ങളുടെ ഫണ്ടിങ് ഉറവിടം, പങ്കെടുക്കുന്നവരുടെ വിഭാഗം, സ്ഥാപനം, പ്രവർത്തിക്കുന്ന രാജ്യം എന്നിവ അനുസരിച്ച് നിയമപരമായ ആവശ്യകതകൾ വ്യത്യാസപ്പെടും. താഴെയുള്ള കോൺടാക്റ്റ് ഫോമിൽ നിങ്ങളുടെ പഠനത്തെക്കുറിച്ച് എഴുതൂ. ബാധകമായ ചട്ടക്കൂടുകൾ ഏതെന്നും അവ പാലിക്കാൻ Surfacing എങ്ങനെ ക്രമീകരിക്കാമെന്നും കണ്ടെത്താൻ ഞങ്ങൾ സഹായിക്കാം. </p>
+    </div>
+    <div style="text-align:center;margin-top:24px;" class="fade-up">
+      <p style="color:var(--text3);font-size:13px;"><em>ഈ പേജിലെ ഒന്നും നിയമോപദേശമോ ചട്ടപാലന ഉപദേശമോ IRB ഉപദേശമോ അല്ല. നിയമപരമായ ബാധകത തീരുമാനിക്കേണ്ടത് ഗവേഷകരുടെയും അവരുടെ സ്ഥാപനത്തിന്റെയും യോഗ്യരായ നിയമോപദേഷ്ടാക്കളുടെയും ഉത്തരവാദിത്തമാണ്. നിങ്ങളുടെ പ്രോട്ടോക്കോളിന്റെ ആവശ്യങ്ങൾ ചർച്ച ചെയ്യാൻ ഞങ്ങളെ ബന്ധപ്പെടുക.</em></p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Custom research tooling ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">ഗവേഷണത്തിനുള്ള പ്രത്യേക ടൂളുകൾ</div>
+      <h2 class="h2">നിങ്ങളുടെ പ്രോട്ടോക്കോളിന് ചേർന്ന് നിർമ്മിക്കുന്നു, മറിച്ചല്ല</h2>
+      <p class="lead">വ്യക്തികൾക്ക് സ്വന്തം കാര്യങ്ങൾ രേഖപ്പെടുത്താൻ സാധാരണ app അതേപടി മതി. പ്രോട്ടോക്കോൾ അനുസരിച്ചുള്ള ഓർമ്മപ്പെടുത്തലുകൾ, യഥാർത്ഥ പേരില്ലാതെ ചേർക്കൽ, സ്ഥാപനത്തിന്റേതായ ഡാറ്റ സംവിധാനങ്ങൾ എന്നിവ വേണ്ട ഔദ്യോഗിക പഠനങ്ങൾക്ക്, Surfacing-ന്റെ അടിസ്ഥാനത്തിൽ ഞങ്ങൾ പ്രത്യേക ടൂളുകൾ നിർമ്മിക്കുന്നു. വിദ്യാർത്ഥികളുടെയും ചെറിയ അക്കാദമിക് പഠനങ്ങൾക്കും സൗജന്യം. വലിയതോ വ്യവസായ ധനസഹായമുള്ളതോ ദീർഘകാലത്തേക്കുള്ളതോ ആയ പഠനങ്ങൾക്ക് ഫീസുണ്ട്, ഓരോ പ്രോജക്റ്റിന്റെയും വ്യാപ്തി അനുസരിച്ച്.</p>
+    </div>
+
+    <div class="grid-2" style="gap:24px;">
+
+      <div class="card fade-up fade-up-delay-1">
+        <div class="badge badge-teal" style="margin-bottom:14px;">പേരിന് പകരം പങ്കാളി ID</div>
+        <h3 class="h3" style="margin-bottom:10px;">എക്സ്പോർട്ടിൽ പേരുകളില്ല</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">പങ്കാളികൾ ഒരു സ്റ്റഡി ID ഉപയോഗിച്ചാണ് ചേരുന്നത് (പേരോ ഇമെയിലോ അല്ല, PARTICIPANT_56465). സ്റ്റഡി ID-യും യഥാർത്ഥ വ്യക്തിയും തമ്മിലുള്ള ബന്ധം, IRB പ്രോട്ടോക്കോൾ പ്രകാരമുള്ള ഗവേഷകരുടെ എൻറോൾമെന്റ് രേഖയിൽ മാത്രമേ ഉണ്ടാകൂ. Surfacing എക്സ്പോർട്ട് ചെയ്യുന്ന ഓരോ എൻട്രിയിലും സ്റ്റഡി ID മാത്രമേയുള്ളൂ, മറ്റൊന്നുമില്ല. അതിനാൽ തിരിച്ചറിയൽ വിവരങ്ങൾ ഒഴിവാക്കുന്നത് പിന്നീട് ചെയ്യേണ്ട ശുദ്ധീകരണമല്ല, ഘടനയുടെ തന്നെ ഭാഗമാണ്.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-2">
+        <div class="badge badge-amber" style="margin-bottom:14px;">ഹോസ്റ്റ് ചെയ്ത പ്രോട്ടോക്കോൾ ക്രമീകരണം</div>
+        <h3 class="h3" style="margin-bottom:10px;">നിങ്ങളുടെ പഠനരൂപം, നിങ്ങളുടെ ഹോസ്റ്റിംഗ്</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">നിങ്ങളുടെ നിയന്ത്രണത്തിലുള്ള ഏതെങ്കിലും സ്റ്റാറ്റിക് URL-ൽ (GitHub Pages, യൂണിവേഴ്സിറ്റി വെബ് സ്പേസ്, S3) ഒരു JSON സ്റ്റഡി കോൺഫിഗ് പ്രസിദ്ധീകരിക്കുക. പങ്കാളി URL പേസ്റ്റ് ചെയ്യുകയോ QR കോഡ് സ്കാൻ ചെയ്യുകയോ ചെയ്താൽ, Surfacing കോൺഫിഗ് എടുത്ത് app സ്വയം ക്രമീകരിക്കും: ഓർമ്മപ്പെടുത്തൽ സമയക്രമം, ചോദ്യങ്ങൾ, സാധൂകരിച്ച സ്കെയിലുകൾ, പഠനകാലയളവ്, സമ്മതപത്രത്തിലെ വാചകം. ഇടനിലക്കാരായി Surfacing ഇല്ല, ഓരോ പഠനത്തിനും ഞങ്ങൾ സെറ്റപ്പ് ഫീസ് ഈടാക്കുന്നുമില്ല.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-3">
+        <div class="badge badge-purple" style="margin-bottom:14px;">ഡാറ്റ നേരിട്ട് ഗവേഷകരിലേക്ക്</div>
+        <h3 class="h3" style="margin-bottom:10px;">ഡാറ്റ നേരിട്ട് നിങ്ങളിലേക്ക്</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">എൻക്രിപ്റ്റ് ചെയ്ത എക്സ്പോർട്ടുകൾ പങ്കാളിയുടെ ഉപകരണത്തിൽ നിന്ന് HTTPS വഴി നേരിട്ട് നിങ്ങളുടെ സ്ഥാപനത്തിന്റെ എൻഡ്‌പോയിന്റിലേക്ക് പോകുന്നു, ഓരോ അപ്‌ലോഡിനും വ്യക്തമായ സമ്മതത്തോടെ. Surfacing-ന്റെ സംവിധാനങ്ങൾ പങ്കാളികളുടെ ഡാറ്റ ഒരിക്കലും സ്വീകരിക്കുകയോ സൂക്ഷിക്കുകയോ പ്രോസസ്സ് ചെയ്യുകയോ ഇല്ല. Business Associate Agreement ആവശ്യമുണ്ടോ എന്നതുൾപ്പെടെ, HIPAA സംബന്ധമായ സ്വന്തം ഉത്തരവാദിത്തങ്ങൾ തീരുമാനിക്കുന്നത് നിങ്ങളുടെ സ്ഥാപനമാണ്.</p>
+      </div>
+
+      <div class="card fade-up fade-up-delay-4">
+        <div class="badge badge-green" style="margin-bottom:14px;">പ്രോട്ടോക്കോളിനൊത്ത പ്രത്യേക പതിപ്പുകൾ</div>
+        <h3 class="h3" style="margin-bottom:10px;">സാധൂകരിച്ച സ്കെയിൽ, മാറ്റാനാവാത്ത എൻട്രി, സംയോജനം</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">നിങ്ങളുടെ പ്രോട്ടോക്കോളിന് അംഗീകൃത സ്കെയിലുകൾ (PANAS, PHQ-9, GAD-7, Brief Pain Inventory), Part 11 പാലിക്കാൻ മാറ്റാനാവാത്ത എൻട്രികൾ, സമയക്രമം അനുസരിച്ച് പലതവണ ചോദിക്കുന്ന EMA സാംപ്ലിംഗ്, അല്ലെങ്കിൽ REDCap പോലുള്ള സ്ഥാപന സംവിധാനങ്ങളുമായി നേരിട്ടുള്ള സംയോജനം എന്നിവ വേണമെങ്കിൽ, ഞങ്ങൾ app-ന്റെ ഗവേഷണ പതിപ്പുകൾ നിർമ്മിക്കുന്നു. വ്യാപ്തി, പഠനത്തിന്റെ വലുപ്പം, അത് അക്കാദമിക്കോ സർക്കാർ ധനസഹായമുള്ളതോ വ്യവസായ ധനസഹായമുള്ളതോ എന്നത് എന്നിവ അനുസരിച്ചാണ് നിരക്ക്.</p>
+      </div>
+
+    </div>
+
+    <div class="callout teal" style="margin-top:32px;" class="fade-up">
+      <h4>വിദ്യാർത്ഥി, ചെറു അക്കാദമിക് പഠനങ്ങൾക്ക് സൗജന്യം</h4>
+      <p>നിങ്ങൾ ബിരുദാനന്തര വിദ്യാർത്ഥിയോ, പ്രബന്ധം തയ്യാറാക്കുന്ന ആളോ, ധനസഹായമില്ലാത്തതോ തീസിസ് ഗ്രാന്റ് മാത്രമുള്ളതോ ആയ ചെറിയ പഠനം നടത്തുന്ന അധ്യാപക ഗവേഷണരംഗത്തുള്ള ആളോ ആണെങ്കിൽ, പ്രോട്ടോക്കോൾ കോൺഫിഗും ചെറിയ മാറ്റങ്ങളും ഞങ്ങൾ സൗജന്യമായി ചെയ്തുതരും. ഇതിൽ നിന്നുണ്ടാകുന്ന പ്രസിദ്ധീകരണങ്ങളിൽ ഒരു കടപ്പാട് രേഖപ്പെടുത്തണമെന്നും, ഉചിതമെങ്കിൽ, app മെച്ചപ്പെടുത്താൻ സഹായിച്ചേക്കാവുന്ന ഫലങ്ങൾ നേരത്തെ കാണാൻ അനുവദിക്കണമെന്നും ഞങ്ങൾ അഭ്യർത്ഥിക്കുന്നു. വലിയ പഠനങ്ങൾ, പല കേന്ദ്രങ്ങളിലായുള്ളവ, വ്യവസായ ധനസഹായമുള്ള ഗവേഷണം, നിർണ്ണായക (pivotal) ട്രയലുകൾ എന്നിവയ്ക്ക്, പഠനത്തിന്റെ വ്യാപ്തി അറിയിച്ച് ഞങ്ങളെ ബന്ധപ്പെടുക. ഞങ്ങൾ നിരക്ക് അയയ്ക്കാം.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ────────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">ഗവേഷണ സഹകരണം</div>
+      <h2 class="h2">നിങ്ങളുടെ പഠനം നമുക്ക് ഒരുമിച്ച് രൂപകൽപ്പന ചെയ്യാം</h2>
+      <p class="lead">ആദ്യ പ്രോട്ടോക്കോൾ എഴുതുന്ന ബിരുദാനന്തര വിദ്യാർത്ഥിയായാലും, നിലവിൽ ഗ്രാന്റുള്ള ഫാക്കൽറ്റി PI ആയാലും, Surfacing നന്നായി ഉപയോഗിക്കാൻ നിങ്ങളെ സഹായിക്കാൻ ഞങ്ങൾ ആഗ്രഹിക്കുന്നു.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">ഇമെയിൽ ആണോ സൗകര്യം? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+    </div>
+    <div style="max-width:600px;margin:0 auto;" class="fade-up">
+      <div id="form-success" class="form-success">✓ സന്ദേശം ലഭിച്ചു. ഞങ്ങളുടെ ഗവേഷണ ടീം നിങ്ങളെ ബന്ധപ്പെടും.</div>
+      <form class="form" id="contact-form">
+        <div class="form-row">
+          <div class="form-group"><label>പേര്</label><input type="text" name="first_name" placeholder="ജെയ്ൻ" required></div>
+          <div class="form-group"><label>അവസാന പേര്</label><input type="text" name="last_name" placeholder="സ്മിത്ത്" required></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>ഇമെയിൽ</label><input type="email" name="email" placeholder="j.smith@university.edu" required></div>
+          <div class="form-group"><label>സ്ഥാപനം</label><input type="text" name="institution" placeholder="സ്റ്റേറ്റ് യൂണിവേഴ്സിറ്റി"></div>
+        </div>
+        <div class="form-group">
+          <label>പദവി</label>
+          <select name="role">
+            <option value="">തിരഞ്ഞെടുക്കൂ…</option>
+            <option>ബിരുദ വിദ്യാർത്ഥി</option>
+            <option>ബിരുദാനന്തര വിദ്യാർത്ഥി (MS/MA)</option>
+            <option>PhD ഗവേഷണ വിദ്യാർത്ഥി</option>
+            <option>പോസ്റ്റ്ഡോക്ടറൽ ഗവേഷകർ</option>
+            <option>അധ്യാപകർ / PI</option>
+            <option>ഇൻഡസ്ട്രി ഗവേഷകർ</option>
+          </select>
+        </div>
+        <div class="form-group"><label>നിങ്ങളുടെ പഠനത്തെക്കുറിച്ച് പറയൂ</label><textarea name="message" placeholder="പഠനരീതി, ആരെയാണ് പഠിക്കുന്നത്, ഏതൊക്കെ രോഗാവസ്ഥകൾ, സമയക്രമം, IRB അനുമതി ലഭിച്ചോ…" required></textarea></div>
+        <input type="hidden" name="source" value="research_page">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">നിങ്ങൾ എന്താണ് ഉപയോഗിക്കുന്നത്?</label>
+              <select id="device" name="device">
+                <option value="Not said">ഒന്ന് തിരഞ്ഞെടുക്കൂ (നിർബന്ധമില്ല)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Android ഫോൺ</option>
+                <option value="Computer or tablet">കമ്പ്യൂട്ടർ അല്ലെങ്കിൽ ടാബ്‌ലെറ്റ്</option>
+                <option value="Opening a report someone sent me">എനിക്ക് അയച്ചുകിട്ടിയ റിപ്പോർട്ട് തുറക്കുന്നു</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">App പതിപ്പ് (നിർബന്ധമില്ല)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">റിസർച്ച് ടീമിനെ ബന്ധപ്പെടുക</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a href="/ml/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a><p>മാനസികാരോഗ്യ ലക്ഷണങ്ങളും എപ്പിസോഡുകളും രേഖപ്പെടുത്താനുള്ള സ്വകാര്യ ആപ്പ്. ഇന്റർനെറ്റ് ഇല്ലാതെയും പ്രവർത്തിക്കും. എല്ലാ ഡാറ്റയും ഉപകരണത്തിൽത്തന്നെ ഇരിക്കും.</p><div class="footer-social" aria-label="Surfacing സോഷ്യൽ മീഡിയയിൽ"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing Instagram-ൽ"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing X-ൽ"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing Reddit-ൽ"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div></div>
+      <div class="footer-col"><h5>ആപ്പ്</h5><ul><li><a href="/ml/patients.html">രോഗികൾക്ക്</a></li><li><a href="/ml/clinicians.html">ഡോക്ടർമാർക്ക്</a></li><li><a href="/ml/research.html">ഗവേഷണത്തിന്</a></li>
+          <li><a href="/ml/feelings.html">വികാരപ്പട്ടിക</a></li>
+          <li><a href="/ml/mcp.html">AI അസിസ്റ്റന്റുകൾക്ക്</a></li></ul></div>
+      <div class="footer-col"><h5>ചട്ടങ്ങൾ</h5><ul><li><a href="/hipaa.html">HIPAA വിവരങ്ങൾ</a></li><li><a href="/hipaa.html#architecture">ഘടന</a></li><li><a href="/hipaa.html#faq">FAQ</a></li></ul></div>
+      <div class="footer-col"><h5>ബന്ധപ്പെടുക</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/ml/#contact">പൊതുവായ അന്വേഷണം</a></li><li><a href="/ml/clinicians.html#contact">ക്ലിനിക്കൽ പങ്കാളികൾ</a></li><li><a href="/ml/research.html#contact">ഗവേഷണ സഹകരണം</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">ഇപ്പോൾ ലഭിക്കുന്നത്</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">ഡൗൺലോഡ് ചെയ്യൂ</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">ഇവിടെ നേടൂ</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Surfacing. എല്ലാ അവകാശങ്ങളും നിക്ഷിപ്തം.</span><span>സ്വകാര്യത മുൻനിർത്തി നിർമ്മിച്ചത് · ഡാറ്റ ശേഖരിക്കുന്നില്ല · ഒരിക്കലും.</span></div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=10" defer></script>
+</body>
+</html>

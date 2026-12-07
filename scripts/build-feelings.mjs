@@ -325,7 +325,7 @@ ${hreflang(url)}<meta property="og:type" content="website">
 <link rel="icon" href="${root(depth)}assets/favicon.ico?v=4" sizes="any">
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="${root(depth)}assets/icon-180.png?v=4">
-<link rel="stylesheet" href="${root(depth)}css/style.css?v=19">
+<link rel="stylesheet" href="${root(depth)}css/style.css?v=20">
 <link rel="stylesheet" href="${root(depth)}css/feelings.css?v=__CSSVER__">
 ${langHead}<script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>`;
