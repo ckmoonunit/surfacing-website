@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI மூலம் மனநலப் போக்குகள் ஆய்வு - Surfacing</title>
+<meta name="description" content="உங்கள் Surfacing தரவை JSON ஆக ஏற்றுமதி செய்து, போக்குகளைக் கண்டறிய ChatGPT, Claude அல்லது Gemini-இடம் கேளுங்கள். உங்கள் தரவு, உங்கள் கேள்வி, உங்கள் சாதனம். எதுவும் தானாக அனுப்பப்படாது.">
+<link rel="canonical" href="https://surfacingapp.com/ta/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/ai-analytics.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/ai-analytics.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/ai-analytics.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/ai-analytics.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/ai-analytics.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/ai-analytics.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/ai-analytics.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/ai-analytics.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/ai-analytics.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/ai-analytics.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/ai-analytics.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/ai-analytics.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/ai-analytics.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/ai-analytics.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/ai-analytics.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/ai-analytics.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="bn" href="https://surfacingapp.com/bn/ai-analytics.html">
+<link rel="alternate" hreflang="ar" href="https://surfacingapp.com/ar/ai-analytics.html">
+<link rel="alternate" hreflang="ur" href="https://surfacingapp.com/ur/ai-analytics.html">
+<link rel="alternate" hreflang="fa" href="https://surfacingapp.com/fa/ai-analytics.html">
+<link rel="alternate" hreflang="he" href="https://surfacingapp.com/he/ai-analytics.html">
+<link rel="alternate" hreflang="ta" href="https://surfacingapp.com/ta/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/ta/ai-analytics.html">
+<meta property="og:title" content="AI மனநலப் போக்கு ஆய்வு - Surfacing AI பகுப்பாய்வு">
+<meta property="og:description" content="உங்கள் JSON ஏற்றுமதியை ChatGPT, Claude அல்லது Gemini-இல் பதிவேற்றி, வரைபடங்கள் காட்டாத விவரங்களை எளிய மொழியில் பெறுங்கள். விருப்பத்துக்குரியது, கட்டுப்பாடு உங்களிடம்.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI மனநலப் புரிதல்கள் - Surfacing">
+<meta name="twitter:description" content="உங்கள் மனநலத் தரவை எளிய மொழியில் விளக்க ChatGPT அல்லது Claude-இடம் கேளுங்கள். வரைபடங்கள் ஒருபோதும் காட்டாத போக்குகள்.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=19">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/ta/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/ta/patients.html">நோயாளிகள்</a></li>
+      <li><a href="/ta/clinicians.html">சிகிச்சையாளர்கள்</a></li>
+      <li><a href="/ta/research.html">ஆய்வு</a></li>
+      <li><a href="/ta/reporting.html">அறிக்கைகள்</a></li>
+      <li><a href="/ta/ai-analytics.html" class="active">AI பகுப்பாய்வு</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/ta/feelings.html">உணர்வுப் பட்டியல்</a></li>
+      <li><a href="/ta/download.html">பதிவிறக்கம்</a></li>
+      <li><a href="#contact" class="nav-cta">தொடர்புக்கு</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">உருவாக்குநருக்கு ஆதரவு</span><span class="ns-short">ஆதரவு</span></button>
+    <button class="hamburger" aria-label="மெனு"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/ta/">முகப்பு</a><a href="/ta/patients.html">நோயாளிகள்</a><a href="/ta/clinicians.html">நிபுணர்கள்</a> <a href="/ta/research.html">ஆய்வு</a><a href="/ta/reporting.html">அறிக்கைகள்</a><a href="/ta/ai-analytics.html">AI பகுப்பாய்வு</a><a href="/hipaa.html">HIPAA</a><a href="/ta/feelings.html">உணர்வுப் பட்டியல்</a><a href="/ta/download.html">பதிவிறக்கு</a><a href="#contact">தொடர்புக்கு</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 AI ஆய்வு</span>
+    <h1 class="h1">உங்கள் தரவு வெறும் எண்கள். <br>AI அதைக் கதையாக்கும்.</h1>
+    <p class="lead" style="margin-top:16px;">புரிதல் பெறுவதற்காக உங்கள் தனிப்பட்ட மனநலத் தரவை ஒரு AI உதவியாளருடன் பகிர உங்களுக்குச் சம்மதம் என்றால், JSON-ஐ ஏற்றுமதி செய்யலாம். உங்கள் நிகழ்வுகள், மதிப்பீடுகள், திறன் மதிப்பெண்களை எளிய மொழியில் விளக்கும்படி எந்த AI உதவியாளரிடமும் கேட்கலாம். வரைபடங்களும் எண்களும் மட்டும் காட்டாத போக்குகள், தொடர்புகள், கவனிப்புகள் அதில் தெரியவரலாம்.</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>இது HIPAA-க்கு ஏற்ப அமைந்த தரவுப் பரிமாற்றம் அல்ல.</strong> உடல்நலத் தரவை எந்த மூன்றாம் தரப்பு AI சேவையில் பதிவேற்றினாலும் அது HIPAA கட்டமைப்புக்கு வெளியேதான். இந்த வசதி முற்றிலும் விருப்பத்துக்குரியது, உங்கள் கட்டுப்பாட்டில் உள்ளது. Surfacing உங்கள் தரவை எங்கும் அனுப்புவதில்லை. இதைப் பயன்படுத்தலாமா, எப்போது என்பதை நீங்களே முடிவு செய்கிறீர்கள்.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>JSON-ஐ ஏற்றுமதி செய்யுங்கள்</h4>
+          <p>Surfacing app-இல் ஏற்றுமதி என்பதைத் தட்டி → JSON-ஐத் தேர்ந்தெடுங்கள். உங்கள் எல்லாப் பதிவுகளும் கொண்ட எளிய உரைக் கோப்பு உங்கள் சாதனத்தில் பதிவிறங்கும்.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>ஏதேனும் AI-இல் பதிவேற்றுங்கள்</h4>
+          <p>ChatGPT, Claude அல்லது Gemini-ஐத் திறங்கள். JSON கோப்பை இணையுங்கள் அல்லது அதன் உள்ளடக்கத்தை ஒட்டுங்கள். பிறகு உங்கள் கேள்வியை எளிய மொழியில் கேளுங்கள்.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>விளக்கத்தைப் படியுங்கள்</h4>
+          <p>AI உங்கள் எண்களைப் போக்குகளாகவும், எளிய சுருக்கங்களாகவும், ஓர் அட்டவணையால் காட்ட முடியாத கவனிப்புகளாகவும் மாற்றித் தரும்.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">பொருந்தும் கருவிகள்</div>
+      <h2 class="h2">எந்த முக்கிய AI உதவியாளருடனும் இயங்கும்</h2>
+      <p class="lead">JSON-ஐக் கோப்பாக இணையுங்கள், அல்லது உள்ளடக்கத்தை நேரடியாக ஒட்டுங்கள். தனி அமைப்பு எதுவும் தேவையில்லை.</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>JSON-ஐக் கோப்பாக இணையுங்கள். தரவு ஆய்விலும் விளக்கம் எழுதுவதிலும் மிகச் சிறந்தது. வரைபடங்களுக்கு data analyst mode-ஐப் பயன்படுத்துங்கள்.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>JSON-ஐ நேரடியாக ஒட்டுங்கள் அல்லது கோப்பாகப் பதிவேற்றுங்கள். நுட்பமான போக்குகளைக் கண்டறிவதிலும், பரிவான, தெளிவான சுருக்கங்கள் தருவதிலும் வல்லது.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>JSON-ஐக் கோப்பு இணைப்பாகப் பதிவேற்றுங்கள். நிறையப் பதிவுகளில் காலப்போக்கிலான மாற்றங்களை ஆய்வு செய்வதில் நல்லது.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>ஒட்டுங்கள் அல்லது இணையுங்கள். ஆவணத்திலோ அமர்வுக் குறிப்புகளிலோ நேரடியாகச் சேர்க்கக்கூடிய ஒழுங்கான சுருக்கங்களுக்கு ஏற்றது.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">மாதிரி உரையாடல்கள்</div>
+      <h2 class="h2">வரைபடங்கள் காட்டாததை AI காணலாம்</h2>
+      <p class="lead">இவை மாதிரிப் பதில்கள். Surfacing JSON தரவிலிருந்து AI எந்த வகையான புரிதல்களைத் தரலாம் என்பதைக் காட்டுகின்றன. இது போன்ற போக்குகளை எண்கள் நிறைந்த அட்டவணையில் கவனிப்பது கடினம்.</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">GAD - 6 வாரத் தரவு</div>
+        <div style="font-size:13px;color:var(--text3);">42 பதிவுகள் · worry_topic, தீவிரம், திறன் பதிவுகள்</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">நீங்கள்</div>
+          கடந்த 6 வாரங்களுக்கான என் Surfacing app தரவு இதோ. என் பதற்ற நிகழ்வுகளில் என்ன போக்குகள் தெரிகின்றன? என் சிகிச்சையாளரிடம் நான் என்ன சொல்ல வேண்டும்?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI பதில்</div>
+          <p>உங்கள் தரவைப் பார்க்கும்போது, உங்கள் பதற்றம் ஏதோ தற்செயலாக வருவதல்ல. அது <span class="highlight-warn">ஞாயிறு மாலைகளுடனும் வேலை வாரம் தொடங்கும் மாற்றத்துடனும் ஆழமாகத் தொடர்புடையது.</span> நீங்கள் பதிவு செய்த 42 நிகழ்வுகளில் 28 வார நாட்களில் நடந்தன. <span class="highlight-warn">அதிகத் தீவிரம் கொண்ட 12 பதிவுகளில் (8 அல்லது அதற்கு மேல்) 9 ஞாயிறு மாலை 4 முதல் 8 மணிக்குள் நடந்தன.</span> முந்தைய இரவு சரியாகத் தூங்காதபோதும், சனிக்கிழமை காலைகளில்தான் சராசரித் தீவிரம் மிகக் குறைவு (3.1).</p>
+          <br>
+          <p>உங்கள் கவலைத் தலைப்புகளும் ஒரே மாதிரியான கதையைச் சொல்கின்றன: அதிகத் தீவிரப் பதிவுகளில் 67% <span class="highlight-phrase">"வேலைத் திறன்"</span> இடம்பெற்றது. <span class="highlight-phrase">"பணப் பிரச்சினை"</span> குறிப்பாக ஒவ்வொரு மாதத்தின் கடைசி வாரத்தில் குவிந்தது. இரண்டும் சேர்ந்து வருவது கவனிக்கத்தக்கது. உங்களுக்கு மிகக் கடினமாக இருந்த பதிவுகளில் பெரும்பாலும் இரு தலைப்புகளும் ஒன்றாகவே உள்ளன.</p>
+          <br>
+          <p>திறன்களைப் பொறுத்தவரை, <span class="highlight-insight">சீரான மூச்சுப் பயிற்சிதான் உங்களுக்குத் தெளிவாக அதிகம் உதவுகிறது (சராசரிப் பயன் 8.1, 11 முறை).</span> ஆனால் நேரமும் முக்கியமாகத் தெரிகிறது: நிகழ்வு தொடங்கிய 10 நிமிடங்களுக்குள் அதைப் பதிவு செய்யும்போது பயன் குறிப்பிடத்தக்க அளவு அதிகம். மிகக் குறைந்த நான்கு பயன் மதிப்பெண்களில் மூன்று, நிகழ்வு ஏற்கெனவே 30 நிமிடங்களுக்கு மேல் நீடித்ததாக நீங்கள் குறித்த பதிவுகளில் வந்தவை. <span class="highlight-insight">ஆரம்பத்திலேயே கவனிப்பது உங்களுக்கு மிகவும் முக்கியம் என்று தோன்றுகிறது.</span></p>
+          <br>
+          <p>எந்த வரைபடமும் சுட்டிக்காட்டாத ஒரு போக்கு: <span class="highlight-insight">நெருங்கிய நண்பர்கள் அல்லது குடும்பத்தினருடன் மனதுக்கு நிறைவான நேரம் செலவிட்டதாக நீங்கள் பதிவு செய்த 6 நாட்களில் 5 நாட்களில், அன்றைய நிகழ்வுகளின் சராசரித் தீவிரம் 3.6. தனியாகவோ சக ஊழியர்களுடனோ கழித்த ஒப்பிடத்தக்க நாட்களில் அது 7.1.</span> தீவிரம் மிகக் குறைவாக இருந்த உங்கள் சனிக்கிழமைப் பதிவுகளில் மூன்றிலும், அமைதியையோ நிதானத்தையோ தருபவர்கள் என்று நீங்கள் விவரித்தவர்களுடன் நேரம் செலவிட்டதாகக் குறிப்பிட்டுள்ளீர்கள். சில உறவுகள் இனிமையானவை மட்டுமல்ல, நீங்கள் அமைதியாக உணர உதவுபவற்றில் அவையும் ஒன்றாக இருக்கலாம் என்று உங்கள் தரவு மெதுவாகச் சொல்லக்கூடும்.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>இதுபோன்ற புரிதல் ஒரு பட்டை வரைபடத்தில் தெரியாது. யாருடன் இருந்தீர்கள், எந்த நேரம், எவ்வளவு தீவிரம் என்பவற்றுக்கு இடையே பல பதிவுகளில் உள்ள தொடர்பில் அது மறைந்திருக்கிறது. இந்த மூன்றையும் AI ஒப்பிட்டுப் பார்த்த பிறகே அது வெளிப்பட்டது.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">BPD - DBT திறன் கண்காணிப்பு</div>
+        <div style="font-size:13px;color:var(--text3);">31 பதிவுகள் · திறன் பதிவுகள், தூண்டுதல் வகைகள், வருத்த அளவுகள்</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">நீங்கள்</div>
+          இரண்டு மாதங்களாக Surfacing-இல் என் DBT திறன்களைப் பதிவு செய்து வருகிறேன். எனக்கு உண்மையில் எது உதவுகிறது, எது உதவவில்லை? எதுவுமே பலன் தரவில்லை என்று தோன்றுகிறது, ஆனால் தரவு வேறு கதை சொல்லலாம்.
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI பதில்</div>
+          <p>"எதுவுமே பலன் தரவில்லை" என்பதைவிட உங்கள் திறன் தரவு நுட்பமான ஒன்றைச் சொல்கிறது. சராசரிகளை மட்டுமல்ல, சூழலையும் கூர்ந்து பார்ப்பது நல்லது.</p>
+          <br>
+          <p><span class="highlight-insight">TIPP-ஐப் பயன்படுத்திய 3 முறையும் (100%) "கொஞ்சம் நிம்மதி" கிடைத்துள்ளது</span> - மூன்றும் மாலையில் பதிவான தீவிரமான தருணங்கள் (மதிப்பீடு 8 அல்லது அதற்கு மேல்). நீங்கள் மிகக் குறைவாகப் பயன்படுத்தும் திறன் இது. ஆனால் உணர்வுகள் மிகவும் கட்டுக்கடங்காத நேரங்களுக்கு இது குறிப்பாகப் பொருந்தக்கூடும்.</p>
+          <br>
+          <p>நீங்கள் அதிகம் பயன்படுத்திய திறனான சீரான மூச்சுப்பயிற்சி (11 முறை), <span class="highlight-warn">உங்கள் தரவில் உள்ள திறன்களிலேயே அதிக ஏற்ற இறக்கத்தைக் காட்டுகிறது:</span> காலை அல்லது மதியத்தில் பயன்படுத்தியபோது அதன் பலன் 9, மாலை 7 மணிக்குப் பிறகு சராசரியாக 5 ஆகக் குறைகிறது. அது குறைவாகப் பலன் தந்த பின்மாலைப் பதிவுகளில் ஒரு பொதுத்தன்மை உள்ளது. <span class="highlight-warn">அவற்றில் பெரும்பாலானவற்றில் தூண்டுதல் வகையாக "கைவிடப்படுவது போன்ற அறிகுறி" பதிவாகியுள்ளது.</span> இது உடலளவிலும் உணர்வளவிலும் பொதுவான மன அழுத்தத்திலிருந்து வேறுபட்ட நிலை. உணர்வுகள் ஏற்கெனவே கட்டுப்பாட்டை மீறத் தொடங்கிய பிறகு, மூச்சுப்பயிற்சி முறைகள் அதே அளவு பலன் தராமல் போகலாம்.</p>
+          <br>
+          <p>உணர்ச்சிவசப்பட்டு நீங்கள் செயல்பட்ட பதிவுகளையும் (31-இல் 7) கவனிக்கலாம். அந்த ஏழில் ஆறில், 20 முதல் 40 நிமிடங்களுக்குப் பிறகு அதிக வருத்தம் பதிவாகியுள்ளது. அப்படி இல்லாத ஒன்றில் (ஒரு செவ்வாய்க்கிழமை மாலைப் பதிவு) Radical Acceptance (நிலைமையை முழுமையாக ஏற்றுக்கொள்ளுதல்) பயன்படுத்தப்பட்டது, பலன் 7/10. <span class="highlight-insight">எண்ணிக்கை குறைவுதான். ஆனாலும், செயல்பட்ட பிறகு அதிக வருத்தம் வராத ஒரே பதிவு இதுதான்.</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>உங்கள் DBT ஆலோசகருடன் பேசிப் பார்க்க வேண்டியவை: பின்மாலையில் உணர்வுகள் மிகவும் கட்டுமீறும்போது TIPP பயன்படுத்துவது, மற்றும் கைவிடப்படும் உணர்வால் வரும் தருணங்கள் மற்ற தூண்டுதல்களிலிருந்து எப்படி வேறுபடுகின்றன என்பது.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">PTSD + நாள்பட்ட வலி - சேர்த்துக் கண்காணித்தல்</div>
+        <div style="font-size:13px;color:var(--text3);">2 பாதிப்புகளில் 58 பதிவுகள் · 9 வாரங்கள்</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">நீங்கள்</div>
+          நான் Surfacing-இல் PTSD தருணங்களையும் நாள்பட்ட வலி அதிகரிப்பையும் பதிவு செய்கிறேன். என் தரவில் இவற்றுக்கு இடையே ஏதாவது தொடர்பு உள்ளதா?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI பதில்</div>
+          <p>ஆம், தெளிவான தொடர்பு உள்ளது. <span class="highlight-warn">நீங்கள் பதிவு செய்த 9 வாரங்களில் 7 வாரங்களில், மிகத் தீவிரமான PTSD தருணங்கள், 7 அல்லது அதற்கு மேல் மதிப்பிட்ட வலி அதிகரிப்பிலிருந்து 48 மணி நேரத்துக்குள் ஏற்பட்டுள்ளன.</span> இது இரு பக்கமும் நடப்பதாகத் தெரிகிறது: வலி அதிகரித்த பிறகு PTSD தீவிரமாவது போலத் தெரிகிறது. அதேபோல், மிகக் கடுமையான வலிப் பதிவுகளில் மூன்று, தீவிரமான PTSD தருணத்திலிருந்து 24 மணி நேரத்துக்குள் வந்துள்ளன.</p>
+          <br>
+          <p>குறிப்பாக: உங்கள் மிக மோசமான வலி அதிகரிப்புகள் (8 முதல் 10 வரை), PTSD எதுவும் பதிவாகாத நாட்களில் சராசரியாக 4.1 தீவிரத்தில் உள்ளன. PTSD தருணத்திலிருந்து 24 மணி நேரத்துக்குள், அந்தச் சராசரி <span class="highlight-warn">7.8</span> ஆக உயர்கிறது. இது தற்செயலான மாற்றம் அல்ல. உங்கள் முழுத் தரவிலும் இரு பக்கமும் தொடர்ந்து காணப்படும் போக்கு.</p>
+          <br>
+          <p>தூக்கத்துடனும் ஒரு தொடர்பு உள்ளது: <span class="highlight-phrase">4 மணி நேரத்துக்கும் குறைவான தூக்கத்தைப் பதிவு செய்த ஒவ்வொரு முறையும், 36 மணி நேரத்துக்குள் இரண்டு பாதிப்புகளிலும் குறைந்தது ஒரு பதிவு வந்துள்ளது.</span> இரண்டும் தீவிரமாகும் நாட்களுக்கு முன் தொடர்ந்து காணப்படும் பொதுவான காரணி, சரியில்லாத தூக்கமாகத் தெரிகிறது.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>தனித்தனி அறிகுறிக் கண்காணிப்பு app-களில் தெரியாத தொடர்பு இதுதான். இதை உங்கள் ஆலோசகரிடமும் வலி சிகிச்சை நிபுணரிடமும் பகிர்வது பற்றி யோசியுங்கள். அவர்கள் இணைந்து உங்களைக் கவனிக்கும் முறையை இது மாற்றக்கூடும்.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>இந்தப் பதில்கள் விளக்கத்துக்காக மட்டுமே.</strong> இந்த எடுத்துக்காட்டுகள் மாதிரித் தரவைக் கொண்டு உருவாக்கப்பட்டவை. உங்களுக்குக் கிடைக்கும் AI பதில்கள் நீங்கள் உண்மையில் பதிவு செய்த தரவைப் பிரதிபலிக்கும். AI பதில்கள் மருத்துவ மதிப்பீடுகள் அல்ல. மருத்துவ அல்லது சிகிச்சை முடிவுகளை எடுக்க அவற்றைப் பயன்படுத்தக் கூடாது. நீங்கள் காணும் போக்குகளைப் பற்றி எப்போதும் உரிமம் பெற்ற நிபுணரிடம் பேசுங்கள்.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">கேள்வி யோசனைகள்</div>
+      <h2 class="h2">என்ன கேட்கலாம்</h2>
+      <p class="lead">உங்கள் JSON கோப்பைப் பதிவேற்றிய பிறகு, இந்தக் கேள்விகளை எந்த AI உதவியாளரிலும் அப்படியே ஒட்டுங்கள்.</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">அமர்வுத் தயாரிப்பு</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"கடந்த 4 வாரங்களின் என் மனநலத் தரவை எளிய மொழியில் 3 பத்திகளில் சுருக்கி எழுதுங்கள். என்ன போக்குகள் தெரிகின்றன, எந்தத் திறன்கள் உதவுகின்றன, என் மிக மோசமான தருணங்களுக்கு எது காரணமாகத் தெரிகிறது என்று சொல்லுங்கள்."</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">போக்குகளைக் கண்டறிதல்</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"என் மிக மோசமான தருணங்களில் நான் கவனிக்கத் தவறும் போக்குகள் ஏதாவது உள்ளனவா? நேரம், கிழமை, தூண்டுதல் வகை, அதற்கு முன் நான் என்ன செய்துகொண்டிருந்தேன் என்பதைப் பாருங்கள்."</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">திறன் ஆய்வு</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"என் தரவின்படி, எந்தச் சமாளிக்கும் திறன்கள் எனக்கு அதிகம் உதவுகின்றன? அவை எப்போது உதவுகின்றன, எப்போது உதவுவதில்லை? எதை நான் அதிகம் பயன்படுத்த வேண்டும்?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">காலப்போக்கில் முன்னேற்றம்</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"என் முதல் 3 வாரத் தரவையும் கடைசி 3 வாரத் தரவையும் ஒப்பிடுங்கள். நான் தேறி வருகிறேனா, மோசமாகிறேனா, அப்படியே இருக்கிறேனா? என்ன மாறுகிறது?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">தூண்டுதல்களை அறிதல்</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"எத்தனை முறை வருகின்றன, எவ்வளவு தீவிரம் என்பதன் அடிப்படையில் என் முக்கியமான 5 தூண்டுதல்கள் எவை? அவற்றில் எதையாவது தவிர்க்கவோ மாற்றவோ முடியுமா?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">வெற்றிகளும் பலங்களும்</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"என் தரவைப் பார்த்தால், எது நன்றாகப் போகிறது? என் நல்ல நாட்களில் பொதுவாக என்ன இருக்கிறது? நான் எதை அதிகம் செய்யலாம்?"</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">முக்கியத் தகவல்கள்</div>
+      <h2 class="h2">பயன்படுத்தும் முன் தெரிந்துகொள்ள வேண்டியவை</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>HIPAA-ஐ ஒட்டியது அல்ல.</strong> மனநலத் தரவை ChatGPT, Claude, Gemini அல்லது வேறு எந்த மூன்றாம் தரப்பு AI சேவையிலும் பதிவேற்றுவது HIPAA-ஐ ஒட்டிய தரவுப் பரிமாற்றம் அல்ல. இந்தச் சேவைகள் அவற்றின் சொந்தத் தனியுரிமைக் கொள்கைகள் மற்றும் சேவை விதிமுறைகளின்படி இயங்குகின்றன, Business Associate Agreement-இன் கீழ் அல்ல. உங்கள் தரவில் பிறரைப் பற்றிய தகவல் இருந்தாலோ, நீங்கள் நோயாளித் தரவைப் பகிரும் HIPAA-க்கு உட்பட்ட நபர் அல்லது நிறுவனமாக (covered entity) இருந்தாலோ இந்த வசதியைப் பயன்படுத்தாதீர்கள்.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>இது மருத்துவ மதிப்பீடு அல்ல.</strong> உங்கள் Surfacing தரவைப் பற்றிய AI ஆய்வு, நோய் கண்டறிதலோ, ஆபத்து மதிப்பீடோ, மருத்துவப் பரிந்துரையோ அல்ல. AI மாதிரிகளால் தரவில் உள்ள போக்குகளைக் கண்டறிய முடியும். ஆனால் மருத்துவப் பின்னணி, தற்கொலை எண்ணங்கள், மனநிலை கடுமையாக மோசமடைதல் அல்லது உங்கள் மனநலத்தின் முழு நிலையை மதிப்பிட முடியாது. AI சுருக்கங்களை உங்கள் மருத்துவரிடம் பகிருங்கள். அவற்றை மட்டுமே நம்பிச் செயல்படாதீர்கள்.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>நீங்கள் AI-க்குத் தரும் தரவை Surfacing தொடுவதில்லை.</strong> JSON ஏற்றுமதி என்பது உங்கள் சாதனத்தில் உள்ள ஒரு கோப்பு. மூன்றாம் தரப்பு AI-இல் நீங்கள் பதிவேற்றும் தரவில் Surfacing-க்கு எந்தப் பங்கும் இல்லை, அதைப் பார்க்கவோ அணுகவோ முடியாது. AI சேவையுடன் நீங்கள் பகிர்வது முழுக்க அந்தச் சேவையின் விதிமுறைகளுக்கு உட்பட்டது. உடல்நலத் தகவலைப் பதிவேற்றும் முன் அவற்றைப் படியுங்கள்.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>முடிவு முழுக்க உங்களுடையது.</strong> இந்த வசதி விருப்பத்துக்குரியது. தன்னைப் புரிந்துகொள்ளவும் அமர்வுக்குத் தயாராகவும் AI சுருக்கங்கள் மிகவும் உதவுவதாகப் பலர் கருதுகிறார்கள். வேறு பலர் தங்கள் தரவை முழுமையாகத் தனிப்பட்டதாக வைக்க விரும்புகிறார்கள். இரண்டும் சரியே. மருத்துவரிடம் பகிர, தனியுரிமையைப் பாதுகாக்கும், HIPAA-ஐ ஒட்டிய வழியாக மருத்துவ HTML அறிக்கை தொடர்ந்து உள்ளது. <a href="/ta/reporting.html">அறிக்கைகள் எப்படிச் செயல்படுகின்றன</a> என்று பாருங்கள்.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">எங்களைத் தொடர்புகொள்ளுங்கள்</div>
+      <h2 class="h2" style="margin-bottom:16px;">Surfacing பற்றிக் கேள்விகளா?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing இப்போது App Store மற்றும் Google Play இல் கிடைக்கிறது. கேள்வி உள்ளதா? எங்களுக்கு எழுதுங்கள்.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">மின்னஞ்சல் வசதியா? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ நன்றி! உங்களைத் தொடர்புகொள்வோம்.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">முதல் பெயர்</label>
+              <input type="text" id="fname" name="first_name" placeholder="ஜேன்" required>
+            </div>
+            <div class="form-group">
+              <label for="email">மின்னஞ்சல்</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">AI ஏற்றுமதி பற்றிக் கேள்விகள் உள்ளனவா?</label>
+            <textarea id="message" name="message" placeholder="விருப்பம்…" style="min-height:80px;"></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">எதைப் பயன்படுத்துகிறீர்கள்?</label>
+              <select id="device" name="device">
+                <option value="Not said">ஒன்றைத் தேர்வுசெய்யுங்கள் (விருப்பம்)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Android போன்</option>
+                <option value="Computer or tablet">கணினி அல்லது டேப்லெட்</option>
+                <option value="Opening a report someone sent me">எனக்கு வந்த அறிக்கையைத் திறக்கிறேன்</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">App பதிப்பு (விருப்பம்)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">செய்தி அனுப்பு</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/ta/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>மனநல அறிகுறிகளையும் நிகழ்வுகளையும் பதிவு செய்யும் தனிப்பட்ட app. இணையம் இல்லாமலும் இயங்கும் வகையில் உருவாக்கப்பட்டது. எல்லாத் தரவும் உங்கள் சாதனத்திலேயே இருக்கும்.</p><div class="footer-social" aria-label="சமூக ஊடகங்களில் Surfacing"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Instagram இல் Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="X இல் Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Reddit இல் Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div>
+      </div>
+      <div class="footer-col"><h5>App</h5><ul><li><a href="/ta/patients.html">நோயாளிகளுக்கு</a></li><li><a href="/ta/clinicians.html">மருத்துவர்களுக்கு</a></li><li><a href="/ta/research.html">ஆய்வுக்கு</a></li>
+          <li><a href="/ta/feelings.html">உணர்வுப் பட்டியல்</a></li>
+          <li><a href="/ta/mcp.html">AI உதவியாளர்களுக்கு</a></li></ul></div>
+      <div class="footer-col"><h5>பகுப்பாய்வு</h5><ul><li><a href="/ta/reporting.html">மருத்துவ அறிக்கைகள்</a></li><li><a href="/ta/ai-analytics.html">AI பகுப்பாய்வு</a></li><li><a href="/hipaa.html">HIPAA கண்ணோட்டம்</a></li></ul></div>
+      <div class="footer-col"><h5>தொடர்பு</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/ta/#contact">பொது விசாரணை</a></li><li><a href="/ta/clinicians.html#contact">மருத்துவக் கூட்டாளர்கள்</a></li><li><a href="/ta/research.html#contact">ஆய்வு ஒத்துழைப்பு</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">இப்போது கிடைக்கும் இடம்</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="24" viewBox="0 0 814 1000" fill="currentColor" aria-hidden="true"><path d="M788.1 340.9c-5.8 4.5-108.2 62.2-108.2 190.5 0 148.4 130.3 200.9 134.2 202.2-.6 3.2-20.7 71.9-68.7 141.9-42.8 61.6-87.5 123.1-155.5 123.1s-85.5-39.5-164-39.5c-76 0-103.7 40.8-165.9 40.8s-105-37.8-155.5-127.4C46 790.9 0 663.8 0 541.3c0-207.8 136-317.3 271.6-317.3 100.8 0 184.3 64.2 244.3 64.2 56 0 152.5-67.6 265.7-67.6zm-147.4-86.7c-40.5 47.1-106.4 83.5-165.9 83.5-7.7 0-15.4-.6-21.7-1.9-1.9-7.7-3.2-16.4-3.2-25.7 0-44.5 21.1-91.5 58.3-127.4 37.2-35.9 100.8-64.2 158.1-64.2 2.6 0 5.1 0 7.7.6-.6 45.1-19.2 91.5-33.3 135.1z"/></svg> <span class="badge-text"><span class="badge-sub">பதிவிறக்குங்கள்</span><span class="badge-name">App Store</span></span> </a> <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge" target="_blank" rel="noopener"> <svg width="20" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 20.5v-17c0-1.1 1.25-1.67 2.12-.89l15.5 8.5c.78.43.78 1.54 0 1.97L5.12 21.39C4.25 22.17 3 21.6 3 20.5z"/></svg> <span class="badge-text"><span class="badge-sub">இங்கே பெறுங்கள்</span><span class="badge-name">Google Play</span></span> </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Surfacing. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</span> <span>Surfacing ஒரு மருத்துவக் கருவி அல்ல · தொழில்முறை சிகிச்சைக்கு மாற்று அல்ல</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=10" defer></script>
+</body>
+</html>

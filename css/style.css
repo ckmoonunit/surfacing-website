@@ -1,6 +1,6 @@
 /* ── Surfacing Website: Global Stylesheet ─────────────────────────────────── */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Tamil:wght@400;500;600;700;800&display=swap');
 
 /* ── Reset & Tokens ─────────────────────────────────────────────────────────── */
 :root {
@@ -967,3 +967,17 @@ footer {
 [dir="rtl"] .lang-globe { margin-left: 0; margin-right: 10px; }
 [dir="rtl"] .lang-menu { right: auto; left: 0; }
 @media (max-width: 900px) { [dir="rtl"] .stat-item:nth-child(odd) { border-left: 1px solid var(--border); border-right: none; } [dir="rtl"] .stat-item:nth-child(even) { border-left: none; } }
+
+/* ─── Tamil (12/07): Inter has no Tamil letters, so Tamil pages name Noto Sans Tamil (loaded above; its unicode-range
+   means only pages with Tamil text download it). Tamil vowel signs stack above and below the line and tight negative
+   letter-spacing pushes conjuncts into each other, so Tamil pages drop it and get a little more line height. ─── */
+html[lang="ta"] { --font: 'Inter', 'Noto Sans Tamil', system-ui, -apple-system, sans-serif; }
+html[lang="ta"] body *:not(.nav-logo):not(.nav-logo *) { letter-spacing: 0 !important; }
+html[lang="ta"] .display, html[lang="ta"] .h1, html[lang="ta"] .h2, html[lang="ta"] .h3, html[lang="ta"] .hero-title { line-height: 1.35; }
+/* Tamil words are long and the big display sizes broke them mid-word on phones (கண்டறியுங்க|ள்): about 70% size. */
+html[lang="ta"] .display { font-size: clamp(1.9rem, 4.4vw, 3.4rem); }
+html[lang="ta"] .hero-title { font-size: clamp(1.7rem, 3.4vw, 2.3rem); }
+html[lang="ta"] .h1 { font-size: clamp(1.6rem, 3vw, 2.5rem); }
+html[lang="ta"] .h2 { font-size: clamp(1.3rem, 2.4vw, 2rem); }
+html[lang="ta"] .f-hero h1 { font-size: clamp(1.8rem, 4.2vw, 3rem); }
+html[lang="ta"] .fam-hero h1, html[lang="ta"] .wp-head h1 { font-size: clamp(1.7rem, 4vw, 2.8rem); }
