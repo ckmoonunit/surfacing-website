@@ -1000,3 +1000,15 @@ html[lang="te"] .h1, html[lang="kn"] .h1, html[lang="ml"] .h1, html[lang="mr"] .
 html[lang="te"] .h2, html[lang="kn"] .h2, html[lang="ml"] .h2, html[lang="mr"] .h2, html[lang="gu"] .h2, html[lang="pa"] .h2, html[lang="or"] .h2 { font-size: clamp(1.3rem, 2.4vw, 2rem); }
 html[lang="te"] .f-hero h1, html[lang="kn"] .f-hero h1, html[lang="ml"] .f-hero h1, html[lang="mr"] .f-hero h1, html[lang="gu"] .f-hero h1, html[lang="pa"] .f-hero h1, html[lang="or"] .f-hero h1 { font-size: clamp(1.8rem, 4.2vw, 3rem); }
 html[lang="te"] .fam-hero h1, html[lang="te"] .wp-head h1, html[lang="kn"] .fam-hero h1, html[lang="kn"] .wp-head h1, html[lang="ml"] .fam-hero h1, html[lang="ml"] .wp-head h1, html[lang="mr"] .fam-hero h1, html[lang="mr"] .wp-head h1, html[lang="gu"] .fam-hero h1, html[lang="gu"] .wp-head h1, html[lang="pa"] .fam-hero h1, html[lang="pa"] .wp-head h1, html[lang="or"] .fam-hero h1, html[lang="or"] .wp-head h1 { font-size: clamp(1.7rem, 4vw, 2.8rem); }
+/* Feelings cards (12/07): the family name shares its row with the number and the word count, and one long Indic word
+   (Tamil அமைதியின்மையும்) broke mid-word at 390px and in the desktop grid. The card heading runs about 80% size. */
+html[lang="ta"] .fcat h3, html[lang="te"] .fcat h3, html[lang="kn"] .fcat h3, html[lang="ml"] .fcat h3, html[lang="mr"] .fcat h3, html[lang="gu"] .fcat h3, html[lang="pa"] .fcat h3, html[lang="or"] .fcat h3 { font-size: 15px; }
+@media (max-width: 760px) { html[lang="ta"] .fcat h3, html[lang="te"] .fcat h3, html[lang="kn"] .fcat h3, html[lang="ml"] .fcat h3, html[lang="mr"] .fcat h3, html[lang="gu"] .fcat h3, html[lang="pa"] .fcat h3, html[lang="or"] .fcat h3 { font-size: 14px; } }
+/* Family pages on phones (12/07): the title sat in a 200px column beside the mini wheel, too narrow for one long Indic
+   word (அமைதியின்மையும், ആശയക്കുഴപ്പവും, आध्यात्मिकता). The wheel stays beside the kicker; title and description take the
+   full width, and the 7 newer scripts plus Tamil run the title a size smaller. */
+@media (max-width: 760px) {
+  html[lang="hi"] .fam-hero h1, html[lang="hi"] .fam-desc, html[lang="ta"] .fam-hero h1, html[lang="ta"] .fam-desc, html[lang="te"] .fam-hero h1, html[lang="te"] .fam-desc, html[lang="kn"] .fam-hero h1, html[lang="kn"] .fam-desc, html[lang="ml"] .fam-hero h1, html[lang="ml"] .fam-desc, html[lang="mr"] .fam-hero h1, html[lang="mr"] .fam-desc, html[lang="gu"] .fam-hero h1, html[lang="gu"] .fam-desc, html[lang="pa"] .fam-hero h1, html[lang="pa"] .fam-desc, html[lang="or"] .fam-hero h1, html[lang="or"] .fam-desc { grid-column: 1 / -1; }
+  html[lang="hi"] .fam-wheel, html[lang="ta"] .fam-wheel, html[lang="te"] .fam-wheel, html[lang="kn"] .fam-wheel, html[lang="ml"] .fam-wheel, html[lang="mr"] .fam-wheel, html[lang="gu"] .fam-wheel, html[lang="pa"] .fam-wheel, html[lang="or"] .fam-wheel { grid-row: 1; }
+  html[lang="ta"] .fam-hero h1, html[lang="te"] .fam-hero h1, html[lang="kn"] .fam-hero h1, html[lang="ml"] .fam-hero h1, html[lang="mr"] .fam-hero h1, html[lang="gu"] .fam-hero h1, html[lang="pa"] .fam-hero h1, html[lang="or"] .fam-hero h1 { font-size: 1.5rem; }
+}
