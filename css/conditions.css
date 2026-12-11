@@ -86,3 +86,11 @@
   .cp-entry { padding: 18px 16px; }
   .cp-get .btn { width: 100%; justify-content: center; }
 }
+
+/* The hub, conditions/index.html */
+.cp-hub { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; margin-top: 18px; list-style: none; padding: 0; }
+.cp-hub a { display: block; height: 100%; padding: 16px 18px; border-radius: var(--radius-lg); background: var(--surface); border: 1px solid var(--border); color: var(--text); }
+.cp-hub a:hover { border-color: var(--teal); opacity: 1; }
+.cp-hub strong { display: block; font-size: 16px; }
+.cp-hub span { display: block; margin-top: 6px; font-size: 14px; line-height: 1.5; color: var(--text2); }
+.cp-top + .cp-sec { margin-top: 56px; }

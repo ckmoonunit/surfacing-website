@@ -22,7 +22,7 @@ const APP = resolve(process.env.SURFACING_APP || '');
 if (!process.env.SURFACING_APP || !existsSync(join(APP, 'src/config/conditionFields.ts'))) { console.error('Set SURFACING_APP to the app repo.'); process.exit(2); }
 const app = p => import(pathToFileURL(join(APP, p)).href);
 const appText = p => readFileSync(join(APP, p), 'utf8');
-const { CONDITION_GROUPS, CONDITION_ALIASES } = await app('src/types/index.ts');
+const { CONDITION_GROUPS, CONDITION_ALIASES, FEELINGS, PHYSICAL_SYMPTOMS } = await app('src/types/index.ts');
 const { builtInFieldsFor, TRIGGER_CONDITIONS, TRIGGER_SUGGESTIONS, SHARED_FIELD_KEYS } = await app('src/config/conditionFields.ts');
 const HOME = appText('src/screens/HomeScreen.tsx'), CHARTS = appText('src/charts/reportCharts.ts');
 const DASH = new RegExp('[' + String.fromCharCode(0x2013, 0x2014) + ']'); // barred house-wide
@@ -65,7 +65,19 @@ function build(c) {
   const fields = builtInFieldsFor(c.id), hasTrigger = TRIGGER_CONDITIONS.has(c.id), suggest = TRIGGER_SUGGESTIONS[c.id] || [];
   const shared = fields.filter(f => SHARED_FIELD_KEYS.has(f.key));
   const pool = JSON.parse(appText(`src/data/prompts/pools/${c.id}.json`)), prompt = id => (pool.find(p => p.id === id) || { text: '' }).text;
+  c.prompts ||= pool.slice(0, 8).map(p => p.id);
   for (const id of [...c.prompts, c.example.prompt]) if (!prompt(id)) throw new Error(`${c.id}: no prompt ${id} in the app`);
+  // The example entry may only use words the app offers, and answers its questions can take
+  const nope = (what, xs, ok) => { const bad = xs.filter(w => !ok.includes(w)); if (bad.length) throw new Error(`${c.id}: example ${what} not in the app: ${bad.join(', ')}`); };
+  nope('feelings', c.example.feelings, FEELINGS); nope('symptoms', c.example.symptoms, PHYSICAL_SYMPTOMS);
+  for (const [k, v] of Object.entries(c.example.answers)) {
+    const f = fields.find(x => x.key === k); if (!f) throw new Error(`${c.id}: example answers ${k}, which ${c.id} does not ask`);
+    if (f.options) nope(k, [v].flat(), f.options);
+    if (f.type === 'checkbox' && typeof v !== 'boolean') throw new Error(`${c.id}: ${k} is yes/no`);
+    if ((f.type === 'rating' && !(v >= 1 && v <= 10)) || (f.type === 'number-wheel' && !(v >= f.min && v <= f.max))) throw new Error(`${c.id}: ${k} out of range`);
+    if (f.dependsOn && c.example.answers[f.dependsOn] !== true) throw new Error(`${c.id}: ${k} is only asked when ${f.dependsOn} is yes`);
+  }
+  if (c.example.trigger && !hasTrigger) throw new Error(`${c.id}: example has a trigger, but ${c.id} has no Trigger row`);
   const url = `${SITE}/${SUB}/${c.slug}.html`, S = { name: c.short };
 
   // The entry form, top to bottom, as the app lays it out for this condition
@@ -83,9 +95,12 @@ function build(c) {
     [`${L.sklQ} / ${L.skl}`, own(list(homeList('BASE_SKILLS').map(a)))],
     [L.help, t('1 to 10, for the skill you used')],
   ];
-  const kind = f => f.type === 'checkbox' ? t('Yes or no') : f.type === 'multi-select' ? t('Pick any: {o}', { o: list(f.options.map(a)) })
+  const UNIT = { hrs: t('hours'), min: t('minutes'), meals: t('meals') };
+  const parentOf = f => fields.find(x => x.key === f.dependsOn);
+  const kind = f => kindOf(f) + (f.customOther ? t(', or your own') : '') + (f.dependsOn ? t('. Asked only when "{q}" is yes.', { q: a(parentOf(f).label) }) : '');
+  const kindOf = f => f.type === 'checkbox' ? t('Yes or no') : f.type === 'multi-select' ? t('Pick any: {o}', { o: list(f.options.map(a)) })
     : f.type === 'single-select' ? t('Pick one: {o}', { o: list(f.options.map(a)) }) : f.type === 'rating' ? t('1 to 10')
-    : f.type === 'number-wheel' ? t('A number, {min} to {max} {unit}', { min: f.min, max: f.max, unit: f.unit || '' }) : t('Text');
+    : f.type === 'number-wheel' ? t('{min} to {max} {unit}', { min: f.min, max: f.max, unit: UNIT[f.unit] || f.unit || '' }).trim() : t('Your own words');
   const mine = [
     ...(hasTrigger ? [[`${L.trig} / ${L.trigRow}`, suggest.length ? t('Yes or no, then what set it off. Suggestions: {s}', { s: list(suggest.map(a)) }) : t('Yes or no, then what set it off, in your words. Triggers you name are offered again next time.')]] : []),
     ...fields.map(f => [a(f.label), kind(f)]),
@@ -102,20 +117,20 @@ function build(c) {
   };
   const reportMine = [
     ...(hasTrigger ? [[chartTitle('Triggers named'), t('The triggers you named most, and how many entries answered yes to "{trig}" without naming one ("{none}"). Shown from 5 entries with a trigger.', { trig: L.trig, none: chartTitle('Triggered, none named') })]] : []),
-    ...fields.map(f => [a(f.label), card(f)]),
+    ...fields.filter(f => f.type !== 'text').map(f => [a(f.label), card(f) + (f.dependsOn ? t(' Counts only entries that answered yes to "{q}".', { q: a(parentOf(f).label) }) : '')]),
   ];
   const reportAll = ['Entries over time', 'Average Intensity over time', 'Highest Intensity over time', 'Entries by day (calendar)', 'Entries by hour of the day',
     'Entries by weekday and time of day', 'Feelings named', 'Body sensations by region', 'Skills used', 'Did it help, average', 'Numbing behaviors', 'Locations named'].map(chartTitle);
 
   // The example entry: the app's own labels, the condition file's invented answers
   const x = c.example, ans = x.answers, chips = xs => `<span class="cp-chips">${xs.map(s => `<span>${esc(a(s))}</span>`).join('')}</span>`;
-  const show = f => { const v = ans[f.key]; return v === true ? t('Yes') : v === false ? t('No') : Array.isArray(v) ? v : v == null ? '' : String(v); };
+  const show = f => { const v = ans[f.key]; return v === true ? t('Yes') : v === false ? t('No') : Array.isArray(v) ? v : v == null ? '' : f.type === 'rating' ? `${v} / 10` : f.unit ? `${v} ${UNIT[f.unit] || f.unit}` : String(v); };
   const exRows = [
     [L.int, `<span class="cp-num">${x.intensity}</span> / 10`],
-    [t('Feelings'), chips(x.feelings)], [t('Symptoms'), chips(x.symptoms)], [L.loc, chips([x.location])],
-    ...(hasTrigger ? [[L.trig, h('Yes')], [L.trigRow, chips([x.trigger])]] : []),
+    [t('Feelings'), chips(x.feelings)], ...(x.symptoms.length ? [[t('Symptoms'), chips(x.symptoms)]] : []), [L.loc, chips([x.location])],
+    ...(hasTrigger ? (x.trigger ? [[L.trig, h('Yes')], [L.trigRow, chips([x.trigger])]] : [[L.trig, h('No')]]) : []),
     [L.numQ, x.numbing ? chips([x.numbing]) : h('No')],
-    [L.sklQ, h('Yes')], [L.skl, chips([x.skill])], [L.help, `<span class="cp-num">${x.helped}</span> / 10`],
+    ...(x.skill ? [[L.sklQ, h('Yes')], [L.skl, chips([x.skill])], [L.help, `<span class="cp-num">${x.helped}</span> / 10`]] : [[L.sklQ, h('No')]]),
     ...fields.filter(f => f.key in ans).map(f => { const v = show(f); return [a(f.label), Array.isArray(v) ? chips(v) : esc(a(v))]; }),
   ];
 
@@ -135,7 +150,7 @@ function build(c) {
     { '@type': 'MedicalWebPage', '@id': url, url, name: t(c.title), description: t(c.description), inLanguage: 'en',
       about: { '@type': 'MedicalCondition', name: c.medicalName, alternateName: c.alternateNames }, audience: { '@type': 'Patient' },
       mainEntity: { '@id': `${SITE}/#app` }, breadcrumb: { '@id': `${url}#crumbs` }, lastReviewed: new Date().toISOString().slice(0, 10) },
-    { '@type': 'BreadcrumbList', '@id': `${url}#crumbs`, itemListElement: [['Surfacing', `${SITE}/`], [t('For Patients'), `${SITE}/patients.html`], [c.short, url]].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) },
+    { '@type': 'BreadcrumbList', '@id': `${url}#crumbs`, itemListElement: [['Surfacing', `${SITE}/`], [t('Conditions'), `${SITE}/${SUB}/`], [c.short, url]].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) },
     { ...SOFTWARE, description: t(c.description) },
     { '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
   ] };
@@ -172,7 +187,7 @@ function build(c) {
 ${up(navHtml)}
 
 <main class="cp-wrap">
-  <div class="cp-crumbs" role="navigation" aria-label="${h('Breadcrumb')}"><a href="../">Surfacing</a><span aria-hidden="true">/</span><a href="../patients.html">${h('For Patients')}</a><span aria-hidden="true">/</span><span aria-current="page">${esc(c.short)}</span></div>
+  <div class="cp-crumbs" role="navigation" aria-label="${h('Breadcrumb')}"><a href="../">Surfacing</a><span aria-hidden="true">/</span><a href="./">${h('Conditions')}</a><span aria-hidden="true">/</span><span aria-current="page">${esc(c.short)}</span></div>
 
   <header class="cp-top">
     <p class="cp-kicker">${h('Condition in the app')}: ${esc(a(name))}<span>${esc(a(group.name))}</span></p>
@@ -211,7 +226,7 @@ ${rows(every)}
     <div>
       <h2>${h('Interrupt the spiral')}</h2>
       <p>${h('Stop, name what is happening, choose a coping skill, and rate whether it helped. That is the entry form, and logging it is the pause. An entry takes under 30 seconds.')}</p>
-      <p>${h('Over time the entries show which triggers come up most, which flashback types, and which skills you rated as helping.')}</p>
+      <p>${h(c.over)}</p>
     </div>
     <figure class="cp-entry">
       <figcaption>${h('Example entry. Invented to show the fields, not a real person.')}</figcaption>
@@ -295,10 +310,60 @@ ${up(footer)}
 
 const DATA = join(ROOT, 'scripts/conditions');
 const pick = process.argv.slice(2);
-const ids = readdirSync(DATA).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5)).filter(id => !pick.length || pick.includes(id));
+const all = readdirSync(DATA).filter(f => f.endsWith('.json')).map(f => JSON.parse(readFileSync(join(DATA, f), 'utf8')));
+const missing = CONDITION_GROUPS.flatMap(g => g.subtypes).filter(s => !all.some(c => c.id === s.id)).map(s => s.id);
+if (missing.length) console.log(`no copy yet (no page, not in the hub): ${missing.join(' ')}`);
 mkdirSync(join(ROOT, SUB), { recursive: true });
-for (const id of ids) {
-  const c = JSON.parse(readFileSync(join(DATA, `${id}.json`), 'utf8'));
-  writeFileSync(join(ROOT, SUB, `${c.slug}.html`), build(c));
-  console.log(`${SUB}/${c.slug}.html`);
+let sample = '';
+for (const c of all) {
+  const html = build(c); sample ||= html;
+  if (!pick.length || pick.includes(c.id)) { writeFileSync(join(ROOT, SUB, `${c.slug}.html`), html); console.log(`${SUB}/${c.slug}.html`); }
 }
+
+// ── The hub, conditions/index.html: every page by group, in the app's order ──
+// Built from a condition page so head, nav and footer stay identical; only title, meta, JSON-LD and <main> change.
+const hubUrl = `${SITE}/${SUB}/`, bySlug = id => all.find(c => c.id === id);
+const hubTitle = t('Conditions You Can Track in Surfacing: {n} Symptom Journals', { n: all.length });
+const hubDesc = t('Free, private symptom tracking for {n} mental health conditions, from PTSD and panic to OCD, ADHD and grief. Each page lists the questions the app asks and what the clinician report shows.', { n: all.length });
+const groups = CONDITION_GROUPS.map(g => ({ g, cs: g.subtypes.map(s => bySlug(s.id)).filter(Boolean) })).filter(x => x.cs.length);
+const own = c => builtInFieldsFor(c.id).filter(f => f.key !== 'social_context' && f.key !== 'medication_taken').map(f => a(f.label));
+const hubLd = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'CollectionPage', '@id': hubUrl, url: hubUrl, name: hubTitle, description: hubDesc, inLanguage: 'en', breadcrumb: { '@id': `${hubUrl}#crumbs` },
+    mainEntity: { '@type': 'ItemList', itemListElement: groups.flatMap(x => x.cs).map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/${SUB}/${c.slug}.html`, name: c.h1 })) } },
+  { '@type': 'BreadcrumbList', '@id': `${hubUrl}#crumbs`, itemListElement: [['Surfacing', `${SITE}/`], [t('Conditions'), hubUrl]].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) },
+  { ...SOFTWARE, description: hubDesc },
+] };
+const hubMain = `<main class="cp-wrap">
+  <div class="cp-crumbs" role="navigation" aria-label="${h('Breadcrumb')}"><a href="../">Surfacing</a><span aria-hidden="true">/</span><span aria-current="page">${h('Conditions')}</span></div>
+  <header class="cp-top">
+    <h1>${h('Conditions you can track in Surfacing')}</h1>
+    <p class="cp-lede">${h('Surfacing is a free symptom tracker and journal for iPhone and Android. Turn on the conditions you track and the entry form adds their own questions. Each page below lists those questions, writing prompts, and what the clinician report shows. Don\'t see yours? Add a custom condition with your own questions.')}</p>
+    <ul class="cp-facts">
+      <li>${h('Free')}</li><li>${h('No ads')}</li><li>${h('No account')}</li><li>${h('No data collected')}</li><li>${h('HIPAA-aligned')}</li><li>${h('Works offline')}</li><li>${h('46 languages')}</li>
+    </ul>
+  </header>
+${groups.map(({ g, cs }) => `  <section class="cp-sec">
+    <h2>${esc(a(g.name))}</h2>
+    <ul class="cp-hub">
+${cs.map(c => { const q = own(c); return `      <li><a href="${c.slug}.html"><strong>${esc(a(g.subtypes.find(s => s.id === c.id).name))}</strong><span>${esc(q.length ? q.slice(0, 3).join(' · ') : t('Trigger, intensity, feelings, symptoms, skills'))}</span></a></li>`; }).join('\n')}
+    </ul>
+  </section>`).join('\n')}
+  <aside class="cp-care">
+    <p><strong>${h('Not a medical device.')}</strong> ${h('Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.')}</p>
+    <p><strong>${h('In crisis?')}</strong> ${h('In the US, call or text 988. Elsewhere, contact local emergency services. Reach out to them, not the app.')}</p>
+  </aside>
+</main>`;
+const swap = (html, re, to) => { if (!re.test(html)) throw new Error(`hub: ${re} not found in a condition page`); return html.replace(re, () => to); };
+let hub = sample;
+hub = swap(hub, /<title>[^<]*<\/title>/, `<title>${esc(hubTitle)}</title>`);
+hub = swap(hub, /<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(hubDesc)}">`);
+hub = swap(hub, /<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(hubTitle)}">`);
+hub = swap(hub, /<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(hubDesc)}">`);
+hub = swap(hub, /<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${hubUrl}">`);
+hub = swap(hub, /<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${hubUrl}">`);
+hub = swap(hub, /<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${JSON.stringify(hubLd).replace(/</g, '\\u003c')}</script>`);
+hub = swap(hub, /<main class="cp-wrap">[\s\S]*<\/main>/, hubMain);
+hub = hub.replace(/scripts\/conditions\/\w+\.json/, 'scripts/conditions/*.json');
+if (DASH.test(hub.replace(/<svg[\s\S]*?<\/svg>/g, ''))) throw new Error('hub: a dash');
+writeFileSync(join(ROOT, SUB, 'index.html'), hub);
+console.log(`${SUB}/index.html (${all.length} conditions)`);
