@@ -1,4 +1,16 @@
-# Condition pages: plan (2026-12-11, sample only)
+# Condition pages: plan
+
+STATUS 2026-12-11: all 45 English pages + hub (conditions/index.html) built on branch condition-pages, not merged,
+not pushed. Linked from patients.html (only already-translated strings, so build-lang.mjs still publishes it in
+every language), llms.txt and sitemap.xml (hub + 45, hand-written block above the lang block). No hreflang yet.
+Copy per condition: scripts/conditions/<id>.json. The build checks example feelings, symptoms and answers against
+the app's own lists and question options, and refuses dashes and "HIPAA compliant".
+Repeated text: the most similar pair shares about 68% of body words (61% counting only sentences of 5+ words). The
+rest is the same facts and the app's identical entry-form labels on every page.
+Thin conditions (no questions of their own): acute_stress, dysthymia, ocd, scrupulosity, contamination_ocd,
+harm_ocd, symmetry_ocd, relationship_ocd. Each has its own intro, example and FAQ, and says plainly that the
+condition adds only prompts (and the Trigger row where it has one).
+Next: translations (below), then merge and deploy.
 
 What: one page per condition, /conditions/<slug>.html, for searches like "app to track PTSD triggers" or
 "PTSD symptom journal". Only conditions/ptsd.html (English) exists. Nothing links to it, it is not in the
@@ -46,7 +58,7 @@ any "HIPAA compliant".
 
 ## How many pages
 
-45 built-in conditions x 46 languages = 2,070 pages (45 English).
+45 built-in conditions x 46 languages = 2,070 pages (45 English, built), plus a hub per language.
 Strings to translate: about 80 shared + about 12 x 45 per-condition = about 620 per language, about 28,000 for the 45 other languages.
 
 Thin pages: by my count of conditionFields.ts, these have no questions of their own (only "Were you alone or
