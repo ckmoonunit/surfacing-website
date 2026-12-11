@@ -1,0 +1,62 @@
+{
+ "_about": "Hand-written copy for /conditions/grief.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "grief",
+ "short": "Grief",
+ "medicalName": "Grief and bereavement",
+ "alternateNames": [
+  "Grief",
+  "Bereavement",
+  "Prolonged grief",
+  "Complicated grief"
+ ],
+ "title": "Grief Journal App: Track Waves of Grief, Reminders and Support",
+ "description": "Log waves of grief: what brought it on, what it felt like, how strong the longing was, whether you talked to someone, and something that is part of your life now. Free, private, no account.",
+ "h1": "Grief journal for waves of loss",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Grief / Bereavement condition. Each entry can record what brought the wave on (a reminder, a date, a place, a song, a dream, or nothing at all), what it felt like, how strong the longing was, whether you avoided reminders, whether you talked to someone, and something you did that is part of your life now. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "over": "Over time the entries show what brings the waves, what they feel like, whether the longing changes, and how often you reached out.",
+ "example": {
+  "prompt": "grief-03",
+  "description": "Smelled her coffee brand in the shop. Had to leave the line.",
+  "intensity": 7,
+  "feelings": [
+   "Heartbroken",
+   "Yearning",
+   "Grateful"
+  ],
+  "symptoms": [
+   "Lump in throat",
+   "Tearing up"
+  ],
+  "location": "Coffee shop",
+  "skill": "Breathwork",
+  "helped": 5,
+  "answers": {
+   "loss_reminder": [
+    "Reminder or memory"
+   ],
+   "yearning_level": 8,
+   "grief_response": [
+    "Sadness or crying",
+    "Gratitude or warm memories"
+   ],
+   "avoided_reminders": false,
+   "connected_support": true,
+   "self_care": true,
+   "life_now": "Walked the dog with my brother",
+   "social_context": "Alone"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app for tracking grief?",
+   "a": "Surfacing has a Grief / Bereavement condition. Each entry can record what brought the wave on, what it felt like, longing from 1 to 10, whether you avoided reminders, whether you talked to someone, basic self-care, and something you did that is part of your life now. It is free on iPhone and Android."
+  },
+  {
+   "q": "Does the app treat grief as a disorder?",
+   "a": "The app lists Grief / Bereavement as a condition you can turn on to track. It does not diagnose. Surfacing is a personal tracking tool, not a medical device."
+  }
+ ],
+ "slug": "grief"
+}

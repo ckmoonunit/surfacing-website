@@ -1,0 +1,50 @@
+{
+ "_about": "Hand-written copy for /conditions/sad.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "sad",
+ "short": "Seasonal depression",
+ "medicalName": "Seasonal affective disorder",
+ "alternateNames": [
+  "Seasonal affective disorder",
+  "Seasonal depression",
+  "Winter depression"
+ ],
+ "title": "Seasonal Depression Tracker: Log Mood and Sunlight Hours",
+ "description": "Log seasonal affective disorder: hours of sunlight each day next to intensity, feelings, energy and medication. Free, private, no account. Report for your therapist.",
+ "h1": "Seasonal depression tracker with sunlight hours",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Seasonal Affective Disorder condition. Each entry can record how many hours of sunlight you got today, alongside intensity, feelings, body symptoms, medication, and the coping skill you used. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "over": "Over a season the entries show sunlight hours as dots by day, intensity over time, and the calendar of your year, so the months line up.",
+ "example": {
+  "prompt": "sad-01",
+  "description": "Dark when I left, dark when I got home. Ate lunch by the window on purpose.",
+  "intensity": 5,
+  "feelings": [
+   "Low",
+   "Sluggish"
+  ],
+  "symptoms": [
+   "Fatigue",
+   "Appetite increase"
+  ],
+  "location": "Work",
+  "skill": "Walk outside",
+  "helped": 6,
+  "answers": {
+   "sunlight_hours": 1,
+   "medication_taken": true,
+   "social_context": "With others"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track seasonal depression and sunlight?",
+   "a": "Surfacing has a Seasonal Affective Disorder condition that asks for sunlight exposure today in hours (0 to 16). The report places each answer on the day it was logged, next to intensity over time and a calendar of the year. It is free on iPhone and Android."
+  },
+  {
+   "q": "Can I see a whole year?",
+   "a": "Yes. The report and the app both have a calendar of entries by day, and time charts step from 1 hour up to 1 year."
+  }
+ ],
+ "slug": "sad"
+}

@@ -1,0 +1,57 @@
+{
+ "_about": "Hand-written copy for /conditions/bipolar.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "bipolar",
+ "short": "Bipolar",
+ "medicalName": "Bipolar disorder",
+ "alternateNames": [
+  "Bipolar I",
+  "Bipolar II",
+  "Bipolar disorder",
+  "Mania",
+  "Hypomania"
+ ],
+ "title": "Bipolar Mood Tracker: Mood State, Sleep, Energy, Racing Thoughts",
+ "description": "Log bipolar I and II: mood state from depressive to manic, hours of sleep, energy, racing thoughts, impulsive behavior or spending, and medication. Free, private, no account.",
+ "h1": "Bipolar mood tracker and journal",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Bipolar I and II condition. Each entry can record your current mood state (depressive, baseline, elevated, hypomanic, manic), hours slept, energy level, racing thoughts, impulsive behavior or spending, and medication. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "over": "Over time the entries show mood state by day next to sleep and energy, how often racing thoughts or impulsive spending showed up, and which skills you rated as helping.",
+ "example": {
+  "prompt": "bipolar-01",
+  "description": "Slept four hours and woke up ready to repaint the whole apartment. Bought supplies before breakfast.",
+  "intensity": 5,
+  "feelings": [
+   "Energized",
+   "Restless",
+   "Wired"
+  ],
+  "symptoms": [
+   "Racing thoughts",
+   "Can't sit still"
+  ],
+  "location": "Home",
+  "skill": "Called a friend",
+  "helped": 5,
+  "answers": {
+   "mood_state": "Elevated",
+   "sleep_hours": 4,
+   "energy_level": 9,
+   "racing_thoughts": true,
+   "impulsive_behavior": true,
+   "medication_taken": true,
+   "social_context": "Alone"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track bipolar mood states?",
+   "a": "Surfacing has a Bipolar I and II condition. Each entry can record the current mood state, hours slept last night, energy level from 1 to 10, racing thoughts, impulsive behavior or spending, medication, intensity, feelings and body symptoms. The report has a mood state by day chart. It is free on iPhone and Android."
+  },
+  {
+   "q": "Can my clinician see mood next to sleep?",
+   "a": "The report has a card for each question, including mood state and sleep, with filters and the full entry history."
+  }
+ ],
+ "slug": "bipolar"
+}

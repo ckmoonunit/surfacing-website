@@ -1,0 +1,56 @@
+{
+ "_about": "Hand-written copy for /conditions/mdd.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "mdd",
+ "short": "Depression",
+ "medicalName": "Major depressive disorder",
+ "alternateNames": [
+  "MDD",
+  "Major depression",
+  "Clinical depression",
+  "Depression"
+ ],
+ "title": "Depression Tracker and Mood Journal: Energy, Sleep, Self-Care",
+ "description": "Log depression day to day: energy level, hours of sleep, basic self-care, whether you isolated or canceled plans, and medication. Free, private, no account. Report for your therapist.",
+ "h1": "Depression tracker and mood journal",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Major Depressive Disorder condition. Each entry can record your energy level, how many hours you slept, whether you managed basic self-care, whether you isolated or canceled plans, and whether you took your medication. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "over": "Over time the entries show how energy and sleep move together, how often self-care happened, how often you isolated, and which skills you rated as helping.",
+ "example": {
+  "prompt": "mdd-01",
+  "description": "Stayed in bed until noon. Got a shower in and answered one text.",
+  "intensity": 6,
+  "feelings": [
+   "Heavy",
+   "Hopeless",
+   "Tired"
+  ],
+  "symptoms": [
+   "Fatigue",
+   "Heavy limbs",
+   "Brain fog"
+  ],
+  "location": "Home",
+  "skill": "Opposite action",
+  "helped": 4,
+  "answers": {
+   "energy_level": 3,
+   "sleep_hours": 10,
+   "self_care": true,
+   "isolated": true,
+   "medication_taken": true,
+   "social_context": "Alone"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track depression symptoms?",
+   "a": "Surfacing has a Major Depressive Disorder condition. Each entry can record energy level from 1 to 10, hours slept last night, whether you completed basic self-care, whether you isolated or canceled plans, medication, intensity, feelings and body symptoms. It is free on iPhone and Android."
+  },
+  {
+   "q": "Do I have to log every day?",
+   "a": "No. Log when you want to. Every answer is optional, and questions about today, such as self-care, count one answer per day in the report."
+  }
+ ],
+ "slug": "mdd"
+}
