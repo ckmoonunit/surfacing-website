@@ -11,7 +11,7 @@
  "title": "Gambling Urge Tracker: Log Triggers, Time Spent and Trying to Stop",
  "description": "Log gambling urges: the trigger, whether you gambled today, minutes spent, and whether you tried to stop but could not. Free, private, no account. Report for your counselor.",
  "h1": "Gambling urge tracker",
- "lede": "Surfacing is a free journal app for iPhone and Android with a Gambling Disorder condition. Each entry can record the trigger, whether you gambled today, and if you did, the minutes spent, plus whether you tried to stop but could not. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Gambling Disorder condition. Each entry can record the trigger, whether you gambled today, and if you did, the minutes spent, plus whether you tried to stop but could not.",
  "over": "Over time the entries show which triggers bring urges, gambling days by day, time spent, and which skills you rated as helping.",
  "example": {
   "prompt": "gambling-02",

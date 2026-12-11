@@ -10,7 +10,7 @@
  "title": "Binge Eating Tracker: Log Episodes, Triggers and Awareness",
  "description": "Log binge eating: the trigger, whether an episode occurred, how aware you were, how long it lasted, and medication. No calorie counting. Free, private, no account.",
  "h1": "Binge eating disorder tracker",
- "lede": "Surfacing is a free journal app for iPhone and Android with a Binge Eating Disorder condition. Each entry can record the trigger, whether an episode occurred, and if it did, your awareness level (fully aware, semi-aware, automatic) and approximate duration in minutes. It does not count calories. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Binge Eating Disorder condition. Each entry can record the trigger, whether an episode occurred, and if it did, your awareness level (fully aware, semi-aware, automatic) and approximate duration in minutes. It does not count calories.",
  "over": "Over time the entries show which triggers and times of day come before episodes, how aware you were, and which skills you rated as helping.",
  "example": {
   "prompt": "bed-02",

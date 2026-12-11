@@ -10,7 +10,7 @@
  "title": "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret",
  "description": "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.",
  "h1": "Anger outburst tracker for intermittent explosive disorder",
- "lede": "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication.",
  "over": "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.",
  "example": {
   "prompt": "ied-02",

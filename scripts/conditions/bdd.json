@@ -10,7 +10,7 @@
  "title": "Body Dysmorphia Tracker: Log Checking, Avoidance and Time Spent",
  "description": "Log body dysmorphic disorder: checking behaviors (mirror, photo, comparison), avoidance, minutes spent on appearance concerns, and medication. Free, private, no account.",
  "h1": "Body dysmorphia tracker and journal",
- "lede": "Surfacing is a free journal app for iPhone and Android with a Body Dysmorphic Disorder condition. Each entry can record checking behavior today (mirror, photo, comparison, none), whether you avoided something, the minutes spent on appearance concerns, and medication. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Body Dysmorphic Disorder condition. Each entry can record checking behavior today (mirror, photo, comparison, none), whether you avoided something, the minutes spent on appearance concerns, and medication.",
  "over": "Over time the entries show which checking behaviors come most, how much time appearance concerns took, how often you avoided, and which skills you rated as helping.",
  "example": {
   "prompt": "bdd-01",

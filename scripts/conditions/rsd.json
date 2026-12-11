@@ -10,7 +10,7 @@
  "title": "Rejection Sensitive Dysphoria Tracker: Triggers, Duration, Reactions",
  "description": "Log RSD episodes: the trigger (perceived criticism, rejection, failure or exclusion), how long it lasted, whether you acted on it, and the skill you used. Free, private, no account.",
  "h1": "Rejection sensitive dysphoria tracker",
- "lede": "Surfacing is a free journal app for iPhone and Android with a Rejection Sensitive Dysphoria condition. Each entry can record the trigger, with suggestions for perceived criticism, perceived rejection, perceived failure and perceived exclusion, how many minutes the episode lasted, whether you acted on it, and the skill you used. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Rejection Sensitive Dysphoria condition. Each entry can record the trigger, with suggestions for perceived criticism, perceived rejection, perceived failure and perceived exclusion, how many minutes the episode lasted, whether you acted on it, and the skill you used.",
  "over": "Over time the entries show which kinds of perceived rejection hit hardest, how long episodes last, how often you acted on them, and which skills you rated as helping.",
  "example": {
   "prompt": "rsd-03",

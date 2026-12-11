@@ -10,7 +10,7 @@
  "title": "Chronic Pain Journal: Hours in Pain, Daily Limits, Body Symptoms",
  "description": "Log chronic pain and fibromyalgia: hours in significant pain today, whether it limited your daily activities, body symptoms, feelings and medication. Free, private, no account.",
  "h1": "Chronic pain journal",
- "lede": "Surfacing is a free journal app for iPhone and Android with a Chronic Pain Disorder condition. Each entry can record the hours you spent in significant pain today, whether it limited your daily activities, medication, and the body symptoms and feelings that came with it. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Chronic Pain Disorder condition. Each entry can record the hours you spent in significant pain today, whether it limited your daily activities, medication, and the body symptoms and feelings that came with it.",
  "over": "Over time the entries show hours in pain by day, how often it limited activities, which body symptoms repeat, and which skills you rated as helping.",
  "example": {
   "prompt": "chronic_pain-01",

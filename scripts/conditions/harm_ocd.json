@@ -10,7 +10,7 @@
  "title": "Intrusive Thoughts Journal for Harm OCD: Private, No Account",
  "description": "A private journal for unwanted harm or violent intrusive thoughts: log when the thought came, who was nearby, how intense it was, and the skill you used. Stays on your phone. Free.",
  "h1": "Intrusive thoughts journal for harm OCD",
- "lede": "Surfacing is a free journal app for iPhone and Android with a Harm / Violent Intrusive Thoughts condition. You log when an unwanted thought showed up: where you were, what you were doing, who was nearby, how intense the distress was, and the skill you used. You never have to write the thought itself. Entries stay on your phone in an encrypted database. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Harm / Violent Intrusive Thoughts condition. You log when an unwanted thought showed up: where you were, what you were doing, who was nearby, how intense the distress was, and the skill you used. You never have to write the thought itself. Entries stay on your phone in an encrypted database.",
  "over": "Over time the entries show when and where the thoughts come, how intense the distress gets, and which skills you rated as helping.",
  "example": {
   "prompt": "harm_ocd-03",

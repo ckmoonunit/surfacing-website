@@ -11,7 +11,7 @@
  "title": "Adjustment Disorder Journal: Track a Stressful Life Change",
  "description": "Log a hard life change: stressor type, whether it is still active, your main response, and the impact on daily functioning. Free, private, no account. Report for your therapist.",
  "h1": "Adjustment disorder journal for a life change",
- "lede": "Surfacing is a free journal app for iPhone and Android with an Adjustment Disorder condition. Each entry can record the stressor (work or school, relationship, loss or grief, health, financial, life transition, or your own), whether it is still active, your primary response, and the impact on daily functioning. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an Adjustment Disorder condition. Each entry can record the stressor (work or school, relationship, loss or grief, health, financial, life transition, or your own), whether it is still active, your primary response, and the impact on daily functioning.",
  "over": "Over time the entries show whether the stressor is still active, which response comes most, whether the impact on daily life eases, and which skills you rated as helping.",
  "example": {
   "prompt": "adjustment-01",

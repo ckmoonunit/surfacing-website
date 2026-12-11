@@ -13,7 +13,7 @@
  "title": "Bipolar Mood Tracker: Mood State, Sleep, Energy, Racing Thoughts",
  "description": "Log bipolar I and II: mood state from depressive to manic, hours of sleep, energy, racing thoughts, impulsive behavior or spending, and medication. Free, private, no account.",
  "h1": "Bipolar mood tracker and journal",
- "lede": "Surfacing is a free journal app for iPhone and Android with a Bipolar I and II condition. Each entry can record your current mood state (depressive, baseline, elevated, hypomanic, manic), hours slept, energy level, racing thoughts, impulsive behavior or spending, and medication. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Bipolar I and II condition. Each entry can record your current mood state (depressive, baseline, elevated, hypomanic, manic), hours slept, energy level, racing thoughts, impulsive behavior or spending, and medication.",
  "over": "Over time the entries show mood state by day next to sleep and energy, how often racing thoughts or impulsive spending showed up, and which skills you rated as helping.",
  "example": {
   "prompt": "bipolar-01",

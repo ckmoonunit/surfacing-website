@@ -10,7 +10,7 @@
  "title": "Anxiety Tracker and Worry Journal for GAD: Free, No Account",
  "description": "Log anxiety as it happens: worry topic, intensity, feelings, body symptoms, whether you avoided something, and the coping skill you used. Free and private. Export a report for your therapist.",
  "h1": "GAD anxiety tracker and worry journal",
- "lede": "Surfacing is a free journal app for iPhone and Android for logging generalized anxiety: what the worry was about, how intense it got, whether you avoided something because of it, and the coping skill you used and whether it helped. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android for logging generalized anxiety: what the worry was about, how intense it got, whether you avoided something because of it, and the coping skill you used and whether it helped.",
  "over": "Over time the entries show which worry topics come up most, how often anxiety led you to avoid something, and which skills you rated as helping.",
  "example": {
   "prompt": "gad-01",

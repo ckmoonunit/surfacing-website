@@ -11,7 +11,7 @@
  "title": "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication",
  "description": "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.",
  "h1": "Symptom journal for schizophrenia and psychosis",
- "lede": "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.",
  "over": "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.",
  "example": {
   "prompt": "schizophrenia-01",

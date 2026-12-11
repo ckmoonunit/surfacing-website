@@ -10,7 +10,7 @@
  "title": "Cyclothymia Mood Tracker: Mood State, Sleep and Daily Functioning",
  "description": "Log cyclothymia: mood state from depressive to mild hypomanic, hours of sleep, impact on daily functioning, and medication. Free, private, no account. Report for your therapist.",
  "h1": "Cyclothymia mood tracker",
- "lede": "Surfacing is a free journal app for iPhone and Android with a Cyclothymia condition. Each entry can record your current mood state (depressive, baseline, elevated, mild hypomanic), hours slept, the impact on daily functioning (minimal, moderate, significant), and medication. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Cyclothymia condition. Each entry can record your current mood state (depressive, baseline, elevated, mild hypomanic), hours slept, the impact on daily functioning (minimal, moderate, significant), and medication.",
  "over": "Over time the entries show the shifts between mood states, how sleep lines up with them, how much each period affected daily life, and which skills you rated as helping.",
  "example": {
   "prompt": "cyclothymia-01",

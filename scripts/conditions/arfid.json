@@ -10,7 +10,7 @@
  "title": "ARFID Tracker: Log New Foods, Textures, Smells and Outcomes",
  "description": "Log ARFID: the situation (new food, unexpected texture, forced eating situation, smell trigger) and the outcome (ate anyway, partial, avoided entirely). Free, private, no account.",
  "h1": "ARFID tracker for food situations",
- "lede": "Surfacing is a free journal app for iPhone and Android with an ARFID condition. Each entry can record the situation (new food, unexpected texture, forced eating situation, smell trigger) and the outcome: ate anyway, partial, or avoided entirely. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an ARFID condition. Each entry can record the situation (new food, unexpected texture, forced eating situation, smell trigger) and the outcome: ate anyway, partial, or avoided entirely.",
  "over": "Over time the entries show which situations come up most, how often each outcome happened, and which skills you rated as helping.",
  "example": {
   "prompt": "arfid-03",

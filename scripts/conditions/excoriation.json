@@ -11,7 +11,7 @@
  "title": "Skin Picking Tracker: Log Urges, Triggers, Body Location and Awareness",
  "description": "Log skin picking: the trigger (mirror, stress, boredom, grooming routine), whether you acted on the urge, how long, where on the body, and how aware you were. Free, private, no account.",
  "h1": "Skin picking tracker for excoriation",
- "lede": "Surfacing is a free journal app for iPhone and Android with an Excoriation (Skin Picking) condition. Each entry can record the trigger, with suggestions for mirror, stress, boredom and grooming routine, whether you acted on the urge, and if so, for how many minutes and where (face, scalp, arms, back, chest, legs, other). It also asks how aware you were. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an Excoriation (Skin Picking) condition. Each entry can record the trigger, with suggestions for mirror, stress, boredom and grooming routine, whether you acted on the urge, and if so, for how many minutes and where (face, scalp, arms, back, chest, legs, other). It also asks how aware you were.",
  "over": "Over time the entries show which triggers lead to picking, which body areas come up most, how aware you were, and which skills you rated as helping.",
  "example": {
   "prompt": "excoriation-01",

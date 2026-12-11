@@ -9,7 +9,7 @@
  "title": "Panic Attack Tracker: Log Context, Duration and Triggers",
  "description": "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.",
  "h1": "Panic attack tracker and log",
- "lede": "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.",
  "over": "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.",
  "example": {
   "prompt": "panic_attack-02",

@@ -11,7 +11,7 @@
  "title": "Relationship OCD Journal: Track ROCD Doubts Privately",
  "description": "A private journal for relationship OCD: log when the doubts start, whether your partner was there, how intense it was, and the skill you used. Stays on your phone. Free, no account.",
  "h1": "Relationship OCD (ROCD) journal",
- "lede": "Surfacing is a free journal app for iPhone and Android with a Relationship OCD condition. You log when doubts about your relationship show up: where you were, what you were doing, whether your partner was there, how intense it was, and what you did instead of checking or seeking reassurance. Nothing is shared with anyone unless you export it. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Relationship OCD condition. You log when doubts about your relationship show up: where you were, what you were doing, whether your partner was there, how intense it was, and what you did instead of checking or seeking reassurance. Nothing is shared with anyone unless you export it.",
  "over": "Over time the entries show when the doubts come, whether they come more often with your partner or apart, how intense they get, and which skills you rated as helping.",
  "example": {
   "prompt": "relationship_ocd-03",

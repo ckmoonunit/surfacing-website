@@ -10,7 +10,7 @@
  "title": "Autism Tracker: Log Sensory Overload, Meltdowns, Shutdowns and Recovery",
  "description": "Log sensory overload, social exhaustion, meltdowns and shutdowns: the trigger (sound, light, touch, crowd, unexpected change) and the recovery time you needed. Free, private, no account.",
  "h1": "Autism journal for overload, meltdowns and shutdowns",
- "lede": "Surfacing is a free journal app for iPhone and Android with an Autism condition. Each entry can record the episode type (sensory overload, social exhaustion, meltdown, shutdown), the trigger, with suggestions for sound, light, touch, crowd and unexpected change, and an estimate of how many minutes you need to recover. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an Autism condition. Each entry can record the episode type (sensory overload, social exhaustion, meltdown, shutdown), the trigger, with suggestions for sound, light, touch, crowd and unexpected change, and an estimate of how many minutes you need to recover.",
  "over": "Over time the entries show which triggers lead to which episodes, how much recovery time you estimated, and which skills you rated as helping.",
  "example": {
   "prompt": "autism-02",

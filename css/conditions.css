@@ -94,3 +94,5 @@
 .cp-hub strong { display: block; font-size: 16px; }
 .cp-hub span { display: block; margin-top: 6px; font-size: 14px; line-height: 1.5; color: var(--text2); }
 .cp-top + .cp-sec { margin-top: 56px; }
+.cp-sib { margin-top: 16px; }
+.cp-sib a { color: var(--text) !important; }

@@ -10,7 +10,7 @@
  "title": "ODD Tracker: Log Episodes, Triggers and Who They Were Directed At",
  "description": "Log oppositional defiance: the trigger (request or demand, rules, criticism, unfairness, transitions), episode type, who it was directed at, and regret. Free, private, no account.",
  "h1": "Oppositional defiance tracker",
- "lede": "Surfacing is a free journal app for iPhone and Android with an Oppositional Defiance Disorder condition. Each entry can record the trigger, with suggestions for request or demand, rule enforcement, criticism or correction, perceived unfairness and transition or change, the episode type, who it was directed at, whether you acted on the impulse, and the regret level. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an Oppositional Defiance Disorder condition. Each entry can record the trigger, with suggestions for request or demand, rule enforcement, criticism or correction, perceived unfairness and transition or change, the episode type, who it was directed at, whether you acted on the impulse, and the regret level.",
  "over": "Over time the entries show which triggers and people come up most, how often the impulse was acted on, regret over time, and which skills you rated as helping.",
  "example": {
   "prompt": "odd-02",

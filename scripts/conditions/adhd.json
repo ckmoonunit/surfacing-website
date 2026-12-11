@@ -10,7 +10,7 @@
  "title": "ADHD Tracker: Log Hyperfocus, Shutdown, Impulsivity and Medication",
  "description": "Log ADHD episodes: rejection sensitivity, hyperfocus, shutdown, impulsivity or a distraction spiral, plus medication, intensity and what helped. Free, private, no account.",
  "h1": "ADHD symptom tracker and journal",
- "lede": "Surfacing is a free journal app for iPhone and Android with an ADHD condition. Each entry can record the episode type (rejection sensitivity, hyperfocus, shutdown, impulsivity, distraction spiral), whether you took your medication today, how intense it was, and what you did about it. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an ADHD condition. Each entry can record the episode type (rejection sensitivity, hyperfocus, shutdown, impulsivity, distraction spiral), whether you took your medication today, how intense it was, and what you did about it.",
  "over": "Over time the entries show which episode types come most, when in the day they happen, how they line up with medication days, and which skills you rated as helping.",
  "example": {
   "prompt": "adhd-03",

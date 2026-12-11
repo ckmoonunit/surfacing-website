@@ -10,7 +10,7 @@
  "title": "Acute Stress Disorder Journal: Log the Days After It Happened",
  "description": "A free, private journal for the days and weeks after something overwhelming: triggers, intensity, feelings, sleep and body symptoms, and the coping skill you used. No account. Report for your clinician.",
  "h1": "Acute stress disorder journal for the days after",
- "lede": "Surfacing is a free journal app for iPhone and Android with an Acute Stress Disorder condition. In the days after something overwhelming, you log each hard moment: what happened, how intense it was, whether something triggered it, what you felt in your body, and what you did to get through it. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an Acute Stress Disorder condition. In the days after something overwhelming, you log each hard moment: what happened, how intense it was, whether something triggered it, what you felt in your body, and what you did to get through it.",
  "over": "Over time the entries show whether the hard moments come less often or with less intensity, which triggers repeat, and which skills you rated as helping.",
  "example": {
   "prompt": "acute_stress-01",

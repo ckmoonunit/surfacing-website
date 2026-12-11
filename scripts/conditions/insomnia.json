@@ -10,7 +10,7 @@
  "title": "Insomnia Sleep Diary: Hours Slept, Time to Fall Asleep, Night Waking",
  "description": "A sleep diary for insomnia: hours slept, minutes to fall asleep, whether you woke during the night, whether you felt rested, and medication. Free, private, no account.",
  "h1": "Insomnia sleep diary",
- "lede": "Surfacing is a free journal app for iPhone and Android with an Insomnia Disorder condition. Each entry can record hours slept, minutes it took to fall asleep, whether you woke during the night, whether you felt rested on waking, and medication. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an Insomnia Disorder condition. Each entry can record hours slept, minutes it took to fall asleep, whether you woke during the night, whether you felt rested on waking, and medication.",
  "over": "Over time the entries show hours slept and time to fall asleep as dots by day, how often you woke at night, and how often you felt rested.",
  "example": {
   "prompt": "insomnia-02",

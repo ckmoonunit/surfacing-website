@@ -12,7 +12,7 @@
  "title": "Depression Tracker and Mood Journal: Energy, Sleep, Self-Care",
  "description": "Log depression day to day: energy level, hours of sleep, basic self-care, whether you isolated or canceled plans, and medication. Free, private, no account. Report for your therapist.",
  "h1": "Depression tracker and mood journal",
- "lede": "Surfacing is a free journal app for iPhone and Android with a Major Depressive Disorder condition. Each entry can record your energy level, how many hours you slept, whether you managed basic self-care, whether you isolated or canceled plans, and whether you took your medication. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Major Depressive Disorder condition. Each entry can record your energy level, how many hours you slept, whether you managed basic self-care, whether you isolated or canceled plans, and whether you took your medication.",
  "over": "Over time the entries show how energy and sleep move together, how often self-care happened, how often you isolated, and which skills you rated as helping.",
  "example": {
   "prompt": "mdd-01",

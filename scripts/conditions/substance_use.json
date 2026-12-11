@@ -11,7 +11,7 @@
  "title": "Sobriety and Craving Tracker: Log Urges, Substance, Recovery Days",
  "description": "Log cravings and use: the substance, whether you used today, craving level, whether it was a recovery or sober day, and the trigger. Free, private, no account, stays on your phone.",
  "h1": "Craving and recovery tracker for substance use",
- "lede": "Surfacing is a free journal app for iPhone and Android with a Substance Use Disorder condition. Each entry can record the trigger, the substance (alcohol, cannabis, opioids, stimulants, sedatives, nicotine, other), whether you used today, craving level from 1 to 10, whether it is a recovery or sober day, and medication. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Substance Use Disorder condition. Each entry can record the trigger, the substance (alcohol, cannabis, opioids, stimulants, sedatives, nicotine, other), whether you used today, craving level from 1 to 10, whether it is a recovery or sober day, and medication.",
  "over": "Over time the entries show which triggers bring cravings, craving level over time, recovery days by day, and which skills you rated as helping.",
  "example": {
   "prompt": "substance_use-02",

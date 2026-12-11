@@ -10,7 +10,7 @@
  "title": "Migraine Tracker and Headache Diary: Triggers, Aura, Duration, Severity",
  "description": "Log migraines: triggers (stress, sleep, hormones, food or drink, light, sound, smell, weather), aura, duration in hours, severity, and medication. Free, private, no account.",
  "h1": "Migraine tracker and headache diary",
- "lede": "Surfacing is a free journal app for iPhone and Android with a Migraine Disorder condition. Each entry can record the trigger, with suggestions for stress, sleep disruption, hormones, food or drink, light, sound, smell and weather, whether you had a migraine episode today, aura, duration in hours, severity from 1 to 10, and medication. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Migraine Disorder condition. Each entry can record the trigger, with suggestions for stress, sleep disruption, hormones, food or drink, light, sound, smell and weather, whether you had a migraine episode today, aura, duration in hours, severity from 1 to 10, and medication.",
  "over": "Over time the entries show which triggers come before migraines, how often aura came first, duration and severity over time, and which skills you rated as helping.",
  "example": {
   "prompt": "migraine-03",

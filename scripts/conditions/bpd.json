@@ -11,7 +11,7 @@
  "title": "BPD Tracker and DBT Diary: Triggers, Urges, Actions, Regret",
  "description": "Log BPD moments: the trigger (abandonment cue, rejection, invalidation, identity confusion, relationship conflict), whether you acted on the emotion, what you did, regret level, and the DBT skill you used.",
  "h1": "BPD tracker and DBT skills diary",
- "lede": "Surfacing is a free journal app for iPhone and Android with a Borderline Personality Disorder condition. Each entry can record the trigger, with suggestions for abandonment cue, rejection, invalidation, identity confusion and relationship conflict, whether you acted on the emotion and what you did, the regret level, medication, and the skill you used and whether it helped. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Borderline Personality Disorder condition. Each entry can record the trigger, with suggestions for abandonment cue, rejection, invalidation, identity confusion and relationship conflict, whether you acted on the emotion and what you did, the regret level, medication, and the skill you used and whether it helped.",
  "over": "Over time the entries show which triggers come before the hardest moments, how often you acted on the emotion, regret over time, and which skills you rated as helping.",
  "example": {
   "prompt": "bpd-02",

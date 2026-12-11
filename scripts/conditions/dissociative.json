@@ -12,7 +12,7 @@
  "title": "Dissociation Tracker: Log Depersonalization, Derealization and Duration",
  "description": "Log dissociative episodes: depersonalization, derealization, amnesia or identity confusion, how long it lasted, the trigger, and whether you came back on your own. Free, private, no account.",
  "h1": "Dissociation tracker for depersonalization and derealization",
- "lede": "Surfacing is a free journal app for iPhone and Android for logging dissociative episodes: the type (depersonalization, derealization, amnesia, identity confusion), how many minutes it lasted, what set it off, and whether you returned on your own or needed grounding. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android for logging dissociative episodes: the type (depersonalization, derealization, amnesia, identity confusion), how many minutes it lasted, what set it off, and whether you returned on your own or needed grounding.",
  "over": "Over time the entries show which episode types come most, how long they last, which triggers repeat, and how often you came back on your own.",
  "example": {
   "prompt": "dissociative-01",

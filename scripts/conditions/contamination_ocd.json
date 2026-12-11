@@ -10,7 +10,7 @@
  "title": "Contamination OCD Tracker: Log Washing Urges, Triggers and Resisting",
  "description": "Log contamination OCD: the object, place or surface, the urge to wash or clean, how intense it was, and whether the skill you used helped. Free, private, no account.",
  "h1": "Contamination OCD tracker",
- "lede": "Surfacing is a free journal app for iPhone and Android with a Contamination OCD condition. You log the moment the urge to wash or clean starts: the object, place or surface it was about (in your words), the location, how intense it was, what you felt in your body, and what you did instead and whether it helped. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Contamination OCD condition. You log the moment the urge to wash or clean starts: the object, place or surface it was about (in your words), the location, how intense it was, what you felt in your body, and what you did instead and whether it helped.",
  "over": "Over time the entries show which places and times bring the urge, how intense it gets, and which skills you rated as helping.",
  "example": {
   "prompt": "contamination_ocd-03",

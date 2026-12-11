@@ -85,15 +85,15 @@ function build(c) {
     numQ: homeLabel('Numbing Behavior Used?'), num: homeLabel('Numbing Behavior'), sklQ: homeLabel('Skill Used?'), skl: homeLabel('Skills Used'), help: homeLabel('Did it help?') };
   const own = s => t('{list}, or your own', { list: s });
   const every = [
-    [t('Description'), t('What happened, in your words. With writing prompts on, a short question shows in the empty box.')],
-    [t('Date and time'), t('Now, or change it when you log later.')],
+    [t('Description'), t('What happened, in your words')],
+    [t('Date and time'), t('Editable')],
     [L.int, t('1 to 10')],
-    [t('Feelings'), t('Pick from the feelings library: search, or browse by category.')],
-    [t('Symptoms'), t('Physical symptoms, such as {ex}.', { ex: list(c.example.symptoms.map(a).slice(0, 3)) })],
+    [t('Feelings'), t('From the feelings library')],
+    [t('Symptoms'), t('Physical, such as {ex}', { ex: list(c.example.symptoms.map(a).slice(0, 2)) })],
     [L.loc, own(list(homeList('BASE_LOCATIONS').map(a)))],
     [`${L.numQ} / ${L.num}`, own(list(homeList('BASE_NUMBINGS').map(a)))],
     [`${L.sklQ} / ${L.skl}`, own(list(homeList('BASE_SKILLS').map(a)))],
-    [L.help, t('1 to 10, for the skill you used')],
+    [L.help, t('1 to 10')],
   ];
   const UNIT = { hrs: t('hours'), min: t('minutes'), meals: t('meals') };
   const parentOf = f => fields.find(x => x.key === f.dependsOn);
@@ -137,13 +137,7 @@ function build(c) {
   const sharedQ = shared.map(f => a(f.label));
   const faq = [
     ...c.faq,
-    { q: t('Is Surfacing free?'), a: t('Yes. There are no ads, no paywalls, no subscription and no account. Reports for your clinician are free and unlimited.') },
-    { q: t('Where is my {name} journal stored?', S), a: t('Only on your phone, in an encrypted database. Surfacing collects no data and has no server that holds entries, and it works offline. Its only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. There is no cloud backup, so a lost or reset phone means lost entries unless you saved an export.') },
-    { q: t('How do I share it with my therapist?'), a: t('Export a report in the app. It is one password-protected file that opens in any web browser, with no app or account needed on their side. It has charts, filters and the full entry history, plus CSV and JSON downloads. Each report gets its own new password, which you send separately. You can send everything or one saved date range.') },
-    { q: t('Is Surfacing HIPAA-aligned?'), a: t('Yes. Surfacing follows HIPAA-aligned security practices. It is not a HIPAA covered entity, because your entries never reach Surfacing. They stay on your phone until you export them.') },
     { q: t('Can I track {name} together with other conditions?', S), a: t('Yes. Turn on any of the 40+ conditions that apply, or add a custom condition with your own questions.') + (sharedQ.length ? ' ' + t('When two conditions ask the same question, such as {q}, the entry asks it once.', { q: sharedQ.map(q => `"${q}"`).join(t(' or ')) }) : '') },
-    { q: t('Is Surfacing a treatment for {name}?', S), a: t('No. Surfacing is a personal tracking and self-monitoring tool, not a medical device. It does not provide diagnosis, treatment, or clinical advice. Work with a qualified mental health professional for your care.') },
-    { q: t('What languages is Surfacing in?'), a: t('46 languages, including Arabic, Hebrew, Persian and Urdu, which read right to left.') },
   ];
 
   const ld = { '@context': 'https://schema.org', '@graph': [
@@ -155,7 +149,7 @@ function build(c) {
     { '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
   ] };
 
-  const others = CONDITION_GROUPS.map(g => `<li><strong>${esc(a(g.name))}</strong>: ${esc(list(g.subtypes.map(s => a(s.name))))}</li>`).join('\n');
+  const others = group.subtypes.filter(x => x.id !== c.id && all.some(o => o.id === x.id)).map(x => `<li><a href="${all.find(o => o.id === x.id).slug}.html">${esc(a(x.name))}</a></li>`).join('');
   const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -219,7 +213,7 @@ ${rows(every)}
         </tbody></table>
       </div>
     </div>
-    <p class="cp-note">${h('In the app\'s condition search, these find it: {names}.', { names: list([a(name), ...aliases]) })}</p>
+    <p class="cp-note">${h('In the app\'s condition search, these find it: {names}.', { names: list([a(name), ...aliases]) })} ${h('Feelings come from the same library as the free')} <a href="../feelings.html">${h('Feelings List')}</a>.</p>
   </section>
 
   <section class="cp-sec cp-split" id="example">
@@ -248,7 +242,7 @@ ${c.prompts.map(id => `      <li>${esc(a(prompt(id)))}</li>`).join('\n')}
 
   <section class="cp-sec" id="report">
     <h2>${h('What your clinician sees')}</h2>
-    <p>${h('Export a report and you get one password-protected file that opens in any web browser, with no app or account on their side. It has charts, filters and the full entry history, plus CSV and JSON downloads. Each report gets its own new password, sent separately. Send everything, or one saved date range. Reports are free and unlimited.')}</p>
+    <p>${h('A report is one password-protected file that opens in any web browser, with charts, filters, the full entry history, and CSV and JSON downloads. Each has its own password. Free and unlimited.')}</p>
     <h3>${h('Cards for the {name} questions', S)}</h3>
     <table class="cp-table cp-wide"><tbody>
 ${rows(reportMine)}
@@ -259,19 +253,13 @@ ${rows(reportMine)}
     <p class="cp-note">${h('The live sample report uses invented data for anxiety, panic and depression, so it has no {name} cards. Every other part works the same.', S)} <a href="../sample-report.html">${h('Open the sample report')}</a></p>
   </section>
 
-  <section class="cp-sec" id="charts">
-    <h2>${h('Charts on your phone')}</h2>
-    <p>${h('Intensity over time, when episodes happen, and your most common triggers and feelings. Which coping skills you rated as helpful. Reorder charts, expand them, view them as tables, or build your own. Save date ranges (segments) to keep separate periods apart, like a run of episodes.')}</p>
-    <p>${h('The feelings you pick come from the same library as the free')} <a href="../feelings.html">${h('Feelings List and Body Map')}</a>.</p>
-  </section>
-
   <section class="cp-sec" id="privacy">
     <h2>${h('Privacy')}</h2>
     <dl class="cp-privacy">
       <div><dt>${h('HIPAA-aligned')}</dt><dd>${h('Security practices aligned with HIPAA. Surfacing is not a HIPAA covered entity: your entries never reach it.')} <a href="../hipaa.html">${h('How it works')}</a></dd></div>
       <div><dt>${h('No data collected')}</dt><dd>${h('No analytics and no tracking. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data.')}</dd></div>
       <div><dt>${h('Encrypted on your phone')}</dt><dd>${h('The database on the phone is AES-256 encrypted.')}</dd></div>
-      <div><dt>${h('No account')}</dt><dd>${h('No login, no email, no username.')}</dd></div>
+      <div><dt>${h('No account')}</dt><dd>${h('No login, no email, no username. No cloud backup either: a lost or reset phone means lost entries unless you saved an export.')}</dd></div>
       <div><dt>${h('You choose every share')}</dt><dd>${h('Nothing leaves the phone unless you export it. Each report has its own password.')}</dd></div>
     </dl>
   </section>
@@ -282,9 +270,9 @@ ${faq.map((f, i) => `    <details class="cp-faq"${i < 2 ? ' open' : ''}><summary
   </section>
 
   <section class="cp-sec" id="conditions">
-    <h2>${h('Other conditions in Surfacing')}</h2>
-    <p>${h('Turn on only the ones you track. Don\'t see yours? Add a custom condition with your own questions.')}</p>
-    <ul class="cp-groups">
+    <h2>${h('More in {group}', { group: a(group.name) })}</h2>
+    <p>${h('Turn on only the conditions you track, as many as apply.')} <a href="./">${h('All {n} conditions', { n: all.length })}</a></p>
+    <ul class="cp-cards cp-sib">
 ${others}
     </ul>
   </section>
