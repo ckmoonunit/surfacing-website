@@ -1,0 +1,88 @@
+/* Condition pages (conditions/<slug>.html), made by scripts/build-conditions.mjs.
+   Every rule is scoped under .cp-: the site stylesheet's bare `section` (100px padding), `nav` and `.hero` must not leak in. */
+.cp-wrap { max-width: 1080px; margin: 0 auto; padding: calc(var(--nav-h) + 28px) 24px 0; }
+.cp-page section.cp-sec { padding: 0; margin-top: 72px; scroll-margin-top: calc(var(--nav-h) + 20px); }
+.cp-crumbs { display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; color: var(--text3); }
+.cp-crumbs a { color: var(--text2); }
+
+.cp-top { margin-top: 28px; max-width: 820px; }
+.cp-kicker { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; font-size: 13px; font-weight: 700; letter-spacing: .4px; color: var(--teal); }
+.cp-kicker span { padding: 2px 10px; border-radius: 999px; background: var(--surface2); color: var(--text2); font-weight: 600; letter-spacing: 0; }
+.cp-top h1 { font-size: clamp(2rem, 4.4vw, 3.2rem); font-weight: 800; letter-spacing: -1.4px; line-height: 1.08; margin-top: 14px; }
+.cp-lede { margin-top: 18px; font-size: clamp(1rem, 1.7vw, 1.18rem); line-height: 1.7; color: var(--text2); }
+.cp-facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; list-style: none; padding: 0; }
+.cp-facts li { padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; color: var(--text); background: var(--teal-dim); border: 1px solid rgba(78,205,196,0.28); }
+.cp-get { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 26px; }
+.cp-get .footer-badges-row { margin: 0; }
+.cp-get .btn { padding: 12px 20px; }
+
+.cp-sec h2 { font-size: clamp(1.5rem, 2.8vw, 2.1rem); font-weight: 800; letter-spacing: -0.8px; line-height: 1.2; }
+.cp-sec h3 { font-size: 15px; font-weight: 700; letter-spacing: .3px; color: var(--text); margin: 28px 0 12px; }
+.cp-sec > p, .cp-split p { margin-top: 12px; max-width: 760px; color: var(--text2); line-height: 1.7; }
+.cp-sec a, .cp-care a { color: var(--teal); }
+.cp-note { font-size: 14px; color: var(--text3) !important; }
+.cp-note + .cp-cards { margin-top: 12px; }
+.cp-split > div:first-child { position: sticky; top: calc(var(--nav-h) + 24px); }
+
+.cp-tables { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 8px; }
+.cp-table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; font-size: 15px; }
+.cp-table th, .cp-table td { text-align: start; vertical-align: top; padding: 12px 16px; border-top: 1px solid var(--border2); line-height: 1.55; }
+.cp-table tr:first-child th, .cp-table tr:first-child td { border-top: 0; }
+.cp-table th { width: 42%; font-weight: 700; color: var(--text); }
+.cp-table td { color: var(--text2); }
+.cp-wide th { width: 32%; }
+
+.cp-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 48px; align-items: start; }
+.cp-entry { margin: 0; padding: 22px; border-radius: 22px; background: var(--surface); border: 1px solid var(--border); box-shadow: 0 18px 50px rgba(0,0,0,0.35); }
+.cp-entry figcaption { font-size: 12px; font-weight: 700; letter-spacing: .3px; color: var(--amber); }
+.cp-prompt { margin-top: 14px; font-size: 14px; font-style: italic; color: var(--text3); }
+.cp-desc { margin-top: 6px; padding: 12px 14px; border-radius: var(--radius); background: var(--surface2); color: var(--text); line-height: 1.55; }
+.cp-entry dl { margin-top: 12px; }
+.cp-entry dl > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 14px; padding: 9px 0; border-top: 1px solid var(--border2); }
+.cp-entry dt { font-size: 14px; color: var(--text2); }
+.cp-entry dd { margin: 0; font-size: 14px; color: var(--text); text-align: end; }
+.cp-num { font-weight: 800; color: var(--teal); }
+.cp-chips { display: inline-flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+.cp-chips span { padding: 3px 10px; border-radius: 999px; background: var(--teal-dim); border: 1px solid rgba(78,205,196,0.30); color: var(--text); font-size: 13px; }
+
+.cp-prompts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 18px; list-style: none; padding: 0; }
+.cp-prompts li { padding: 14px 16px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); color: var(--text); font-style: italic; line-height: 1.5; }
+
+.cp-cards { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
+.cp-cards li { padding: 6px 12px; border-radius: var(--radius-sm); background: var(--surface2); color: var(--text2); font-size: 14px; }
+
+.cp-privacy { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; margin-top: 18px; }
+.cp-privacy > div { padding: 18px; border-radius: var(--radius-lg); background: var(--surface); border: 1px solid var(--border); }
+.cp-privacy dt { font-weight: 700; color: var(--text); }
+.cp-privacy dd { margin: 6px 0 0; color: var(--text2); font-size: 15px; line-height: 1.6; }
+
+.cp-faq { margin-top: 10px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); }
+.cp-sec h2 + .cp-faq { margin-top: 18px; }
+.cp-faq summary { cursor: pointer; padding: 16px 18px; font-weight: 700; color: var(--text); list-style-position: inside; }
+.cp-nw { white-space: nowrap; } /* "(C-PTSD)" stays on one line */
+.cp-faq p { padding: 0 18px 16px; color: var(--text2); line-height: 1.7; }
+
+.cp-groups { margin-top: 16px; padding-inline-start: 20px; color: var(--text2); line-height: 1.6; columns: 2; column-gap: 40px; }
+.cp-groups li { margin-bottom: 10px; break-inside: avoid; }
+.cp-groups strong { color: var(--text); }
+
+.cp-care { margin: 72px 0 88px; padding: 22px 24px; border-radius: var(--radius-lg); border: 1px solid rgba(245,158,11,0.35); background: rgba(245,158,11,0.06); }
+.cp-care p { color: var(--text2); line-height: 1.65; }
+.cp-care p + p { margin-top: 10px; }
+.cp-care strong { color: var(--text); }
+
+@media (max-width: 860px) {
+  .cp-tables, .cp-split { grid-template-columns: 1fr; }
+  .cp-split { gap: 24px; }
+  .cp-split > div:first-child { position: static; }
+  .cp-prompts { grid-template-columns: 1fr; }
+  .cp-groups { columns: 1; }
+}
+@media (max-width: 560px) {
+  .cp-wrap { padding-inline: 16px; }
+  .cp-page section.cp-sec { margin-top: 56px; }
+  .cp-table th, .cp-table td { display: block; width: auto; padding: 10px 14px 0; }
+  .cp-table td { padding: 2px 14px 12px; border-top: 0; }
+  .cp-entry { padding: 18px 16px; }
+  .cp-get .btn { width: 100%; justify-content: center; }
+}

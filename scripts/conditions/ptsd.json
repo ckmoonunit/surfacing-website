@@ -1,0 +1,36 @@
+{
+ "_about": "Hand-written copy for /conditions/ptsd.html. Everything else on the page (questions, options, prompts, search names, report cards) is read from the app by scripts/build-conditions.mjs. Every sentence here must be true for PTSD in the live app. No em dashes.",
+ "id": "ptsd",
+ "slug": "ptsd",
+ "short": "PTSD",
+ "medicalName": "Post-traumatic stress disorder",
+ "alternateNames": ["PTSD", "Complex PTSD", "C-PTSD", "CPTSD"],
+ "title": "PTSD Symptom Tracker and Trigger Journal: Free, No Account",
+ "description": "Log PTSD and complex PTSD episodes: triggers, flashback type, intensity, feelings, body symptoms, and the coping skill you used. Free, no account, stays on your phone. Export a report for your therapist.",
+ "h1": "PTSD symptom tracker and trigger journal",
+ "lede": "Surfacing is a free journal app for iPhone and Android for logging PTSD and complex PTSD episodes as they happen: what happened, how intense it was, what set it off, the type of flashback, and the coping skill you used and whether it helped. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "example": {
+  "prompt": "ptsd-03",
+  "description": "Fireworks two streets over. I was back there for a few minutes before I noticed the room again.",
+  "intensity": 7,
+  "feelings": ["Startled", "Hypervigilant", "Afraid"],
+  "symptoms": ["Heart racing", "Startle response", "Shaking"],
+  "location": "Home",
+  "trigger": "Loud bang",
+  "numbing": null,
+  "skill": "Grounding",
+  "helped": 6,
+  "answers": { "flashback_type": ["Intrusive memory", "Physical sensation"], "medication_taken": true, "social_context": "Alone" }
+ },
+ "prompts": ["ptsd-01", "ptsd-03", "ptsd-05", "ptsd-06", "ptsd-11", "ptsd-15", "ptsd-17", "ptsd-20"],
+ "faq": [
+  {
+   "q": "Is there an app to track PTSD triggers and flashbacks?",
+   "a": "Yes. Surfacing has a PTSD / Complex PTSD condition. Each entry can record whether something triggered it and what the trigger was, the flashback type (intrusive memory, emotional flood, physical sensation, dissociative episode), intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android."
+  },
+  {
+   "q": "Does it cover complex PTSD (C-PTSD)?",
+   "a": "The condition is listed in the app as PTSD / Complex PTSD, and searching for CPTSD or C-PTSD finds it. It asks the same questions for both."
+  }
+ ]
+}
