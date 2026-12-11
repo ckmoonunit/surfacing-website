@@ -1,0 +1,52 @@
+{
+ "_about": "Hand-written copy for /conditions/bed.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "bed",
+ "short": "Binge eating",
+ "medicalName": "Binge eating disorder",
+ "alternateNames": [
+  "BED",
+  "Binge eating"
+ ],
+ "title": "Binge Eating Tracker: Log Episodes, Triggers and Awareness",
+ "description": "Log binge eating: the trigger, whether an episode occurred, how aware you were, how long it lasted, and medication. No calorie counting. Free, private, no account.",
+ "h1": "Binge eating disorder tracker",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Binge Eating Disorder condition. Each entry can record the trigger, whether an episode occurred, and if it did, your awareness level (fully aware, semi-aware, automatic) and approximate duration in minutes. It does not count calories.",
+ "over": "Over time the entries show which triggers and times of day come before episodes, how aware you were, and which skills you rated as helping.",
+ "example": {
+  "prompt": "bed-02",
+  "description": "Skipped lunch, long day, alone in the kitchen at 9pm. Did not really notice until the bag was empty.",
+  "intensity": 6,
+  "feelings": [
+   "Numb",
+   "Ashamed",
+   "Lonely"
+  ],
+  "symptoms": [
+   "Bloating",
+   "Exhaustion"
+  ],
+  "location": "Home",
+  "trigger": "Skipped meal",
+  "skill": "Self-compassion",
+  "helped": 4,
+  "answers": {
+   "episode_occurred": true,
+   "awareness_level": "Semi-aware",
+   "duration": 30,
+   "medication_taken": false,
+   "social_context": "Alone"
+  },
+  "numbing": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track binge eating?",
+   "a": "Surfacing has a Binge Eating Disorder condition. Each entry can record the trigger, whether an episode occurred, awareness level, duration, medication, intensity, feelings and the coping skill you used. It has no calorie fields. It is free on iPhone and Android."
+  },
+  {
+   "q": "Is this a substitute for treatment?",
+   "a": "Surfacing is a self-monitoring journal, not treatment. If you are in medical danger, contact emergency services. Work with a qualified clinician or eating disorder team for your care."
+  }
+ ],
+ "slug": "bed"
+}

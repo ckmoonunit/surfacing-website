@@ -1,0 +1,52 @@
+{
+ "_about": "Hand-written copy for /conditions/bpd.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "bpd",
+ "short": "BPD",
+ "medicalName": "Borderline personality disorder",
+ "alternateNames": [
+  "BPD",
+  "Borderline",
+  "Emotional dysregulation"
+ ],
+ "title": "BPD Tracker and DBT Diary: Triggers, Urges, Actions, Regret",
+ "description": "Log BPD moments: the trigger (abandonment cue, rejection, invalidation, identity confusion, relationship conflict), whether you acted on the emotion, what you did, regret level, and the DBT skill you used.",
+ "h1": "BPD tracker and DBT skills diary",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Borderline Personality Disorder condition. Each entry can record the trigger, with suggestions for abandonment cue, rejection, invalidation, identity confusion and relationship conflict, whether you acted on the emotion and what you did, the regret level, medication, and the skill you used and whether it helped.",
+ "over": "Over time the entries show which triggers come before the hardest moments, how often you acted on the emotion, regret over time, and which skills you rated as helping.",
+ "example": {
+  "prompt": "bpd-02",
+  "description": "No reply for three hours and I was sure he was done with me. Wrote it here instead of sending five texts.",
+  "intensity": 8,
+  "feelings": [
+   "Abandoned",
+   "Panicked",
+   "Ashamed"
+  ],
+  "symptoms": [
+   "Chest tightness",
+   "Heart racing"
+  ],
+  "location": "Home",
+  "trigger": "Abandonment cue",
+  "skill": "TIPP",
+  "helped": 6,
+  "answers": {
+   "acted_on_emotion": false,
+   "regret_level": 2,
+   "medication_taken": true,
+   "social_context": "Alone"
+  },
+  "numbing": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app for BPD and DBT skills tracking?",
+   "a": "Surfacing has a Borderline Personality Disorder condition. Each entry can record the trigger, whether you acted on the emotion and what you did, regret level, medication, intensity, feelings, and the skill you used with a 1 to 10 rating for how well it worked. Skills are in your own words, so DBT skill names work. It is free on iPhone and Android."
+  },
+  {
+   "q": "Can I log urges I did not act on?",
+   "a": "Yes. Answer no to \"Did you act on the emotion?\". \"What did you do?\" is asked only when the answer is yes."
+  }
+ ],
+ "slug": "bpd"
+}

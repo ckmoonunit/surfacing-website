@@ -1,0 +1,54 @@
+{
+ "_about": "Hand-written copy for /conditions/trich.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "trich",
+ "short": "Hair pulling",
+ "medicalName": "Trichotillomania",
+ "alternateNames": [
+  "Trichotillomania",
+  "Trich",
+  "TTM",
+  "Hair pulling"
+ ],
+ "title": "Trichotillomania Tracker: Log Urges, Pulling, Awareness and Location",
+ "description": "Log hair pulling urges: whether you acted on the urge, for how long, where on the body, and how aware you were (fully, semi, automatic). Free, private, no account. Report for your therapist.",
+ "h1": "Trichotillomania tracker for hair pulling",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Trichotillomania condition. Each entry can record whether you acted on the urge, and if you did, how many minutes and where (head, eyebrows, eyelashes, other). It also asks how aware you were: fully aware, semi-aware or automatic.",
+ "over": "Over time the entries show how often urges turned into pulling, the times of day it happens, how aware you were, and which skills you rated as helping.",
+ "example": {
+  "prompt": "trich-02",
+  "description": "Reading in bed. Noticed a small pile on the blanket before I noticed my hand.",
+  "intensity": 5,
+  "feelings": [
+   "Frustrated",
+   "Ashamed"
+  ],
+  "symptoms": [
+   "Hair pulling urge"
+  ],
+  "location": "Home",
+  "trigger": "Reading in bed",
+  "skill": "Fidget toy",
+  "helped": 4,
+  "answers": {
+   "acted_on_urge": true,
+   "duration": 20,
+   "body_location": [
+    "Head"
+   ],
+   "awareness_level": "Automatic",
+   "social_context": "Alone"
+  },
+  "numbing": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track hair pulling?",
+   "a": "Surfacing has a Trichotillomania condition. Each entry can record whether you acted on the urge, duration, body location, awareness level, the trigger, intensity, feelings and the coping skill you used. Duration and body location are asked only when you acted on the urge. It is free on iPhone and Android."
+  },
+  {
+   "q": "Can I log an urge I did not act on?",
+   "a": "Yes. Answer no to \"Did you act on the urge?\". The report counts the yes and no answers over time."
+  }
+ ],
+ "slug": "trich"
+}

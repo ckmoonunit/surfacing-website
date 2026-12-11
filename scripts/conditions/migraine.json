@@ -1,0 +1,53 @@
+{
+ "_about": "Hand-written copy for /conditions/migraine.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "migraine",
+ "short": "Migraine",
+ "medicalName": "Migraine",
+ "alternateNames": [
+  "Migraine",
+  "Chronic headache"
+ ],
+ "title": "Migraine Tracker and Headache Diary: Triggers, Aura, Duration, Severity",
+ "description": "Log migraines: triggers (stress, sleep, hormones, food or drink, light, sound, smell, weather), aura, duration in hours, severity, and medication. Free, private, no account.",
+ "h1": "Migraine tracker and headache diary",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Migraine Disorder condition. Each entry can record the trigger, with suggestions for stress, sleep disruption, hormones, food or drink, light, sound, smell and weather, whether you had a migraine episode today, aura, duration in hours, severity from 1 to 10, and medication.",
+ "over": "Over time the entries show which triggers come before migraines, how often aura came first, duration and severity over time, and which skills you rated as helping.",
+ "example": {
+  "prompt": "migraine-03",
+  "description": "Short night, then a bright afternoon on the patio. Started behind my right eye.",
+  "intensity": 8,
+  "feelings": [
+   "Irritable",
+   "Drained"
+  ],
+  "symptoms": [
+   "Migraine",
+   "Sensitivity to light",
+   "Nausea"
+  ],
+  "location": "Home",
+  "trigger": "Sleep disruption",
+  "skill": "Dark room",
+  "helped": 6,
+  "answers": {
+   "episode_occurred": true,
+   "aura": true,
+   "duration": 6,
+   "severity": 8,
+   "medication_taken": true,
+   "social_context": "Alone"
+  },
+  "numbing": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track migraine triggers?",
+   "a": "Surfacing has a Migraine Disorder condition. Each entry can record the trigger, whether you had an episode today, aura, duration in hours, severity, medication, intensity, feelings and body symptoms. It is free on iPhone and Android."
+  },
+  {
+   "q": "Can I use it as a headache diary for my doctor?",
+   "a": "Yes. Export a report: a password-protected file that opens in any web browser, with a card for each question, the full entry history, and CSV and JSON downloads."
+  }
+ ],
+ "slug": "migraine"
+}

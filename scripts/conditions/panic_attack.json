@@ -1,0 +1,52 @@
+{
+ "_about": "Hand-written copy for /conditions/panic-attack.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "panic_attack",
+ "short": "Panic attacks",
+ "medicalName": "Panic attack",
+ "alternateNames": [
+  "Panic attack"
+ ],
+ "title": "Panic Attack Tracker: Log Context, Duration and Triggers",
+ "description": "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.",
+ "h1": "Panic attack tracker and log",
+ "lede": "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.",
+ "over": "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.",
+ "example": {
+  "prompt": "panic_attack-02",
+  "description": "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.",
+  "intensity": 7,
+  "feelings": [
+   "Panicked",
+   "Frightened",
+   "Helpless"
+  ],
+  "symptoms": [
+   "Heart pounding",
+   "Sweating",
+   "Trembling"
+  ],
+  "location": "Home",
+  "skill": "Grounding",
+  "helped": 5,
+  "answers": {
+   "context": "Nocturnal",
+   "episode_duration": 12,
+   "left_situation": false,
+   "medication_taken": false,
+   "social_context": "Alone"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track panic attacks?",
+   "a": "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android."
+  },
+  {
+   "q": "Can I log an attack that woke me up at night?",
+   "a": "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning."
+  }
+ ],
+ "slug": "panic-attack"
+}

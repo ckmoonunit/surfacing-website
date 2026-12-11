@@ -1,0 +1,54 @@
+{
+ "_about": "Hand-written copy for /conditions/schizophrenia.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "schizophrenia",
+ "short": "Psychosis",
+ "medicalName": "Schizophrenia and schizoaffective disorder",
+ "alternateNames": [
+  "Schizophrenia",
+  "Schizoaffective disorder",
+  "Psychosis"
+ ],
+ "title": "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication",
+ "description": "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.",
+ "h1": "Symptom journal for schizophrenia and psychosis",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.",
+ "over": "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.",
+ "example": {
+  "prompt": "schizophrenia-01",
+  "description": "Heard my name from the hallway again. Asked my roommate. Nobody had called.",
+  "intensity": 5,
+  "feelings": [
+   "Suspicious",
+   "Afraid",
+   "Relieved"
+  ],
+  "symptoms": [
+   "Heart racing",
+   "Physical hypervigilance"
+  ],
+  "location": "Home",
+  "skill": "Reality check",
+  "helped": 7,
+  "answers": {
+   "symptom_type": [
+    "Hallucination"
+   ],
+   "medication_taken": true,
+   "reality_check": true,
+   "social_context": "With others"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track psychosis symptoms?",
+   "a": "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android."
+  },
+  {
+   "q": "Does the app send my entries anywhere?",
+   "a": "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report."
+  }
+ ],
+ "slug": "schizophrenia"
+}

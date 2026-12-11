@@ -1,0 +1,55 @@
+{
+ "_about": "Hand-written copy for /conditions/adjustment.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "adjustment",
+ "short": "Adjustment disorder",
+ "medicalName": "Adjustment disorder",
+ "alternateNames": [
+  "Adjustment disorder",
+  "Adjustment reaction",
+  "Situational depression"
+ ],
+ "title": "Adjustment Disorder Journal: Track a Stressful Life Change",
+ "description": "Log a hard life change: stressor type, whether it is still active, your main response, and the impact on daily functioning. Free, private, no account. Report for your therapist.",
+ "h1": "Adjustment disorder journal for a life change",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an Adjustment Disorder condition. Each entry can record the stressor (work or school, relationship, loss or grief, health, financial, life transition, or your own), whether it is still active, your primary response, and the impact on daily functioning.",
+ "over": "Over time the entries show whether the stressor is still active, which response comes most, whether the impact on daily life eases, and which skills you rated as helping.",
+ "example": {
+  "prompt": "adjustment-01",
+  "description": "First week in the new city. Unpacked one box and then sat in the car for an hour.",
+  "intensity": 6,
+  "feelings": [
+   "Unsettled",
+   "Lonely",
+   "Overwhelmed"
+  ],
+  "symptoms": [
+   "Difficulty falling asleep",
+   "Stomach knot"
+  ],
+  "location": "Home",
+  "skill": "Called a friend",
+  "helped": 7,
+  "answers": {
+   "stressor_type": [
+    "Life transition"
+   ],
+   "stressor_still_active": true,
+   "primary_response": "Mixed anxiety and depression",
+   "functioning_impact": "Moderate",
+   "social_context": "Alone"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track how I am coping with a big change?",
+   "a": "Surfacing has an Adjustment Disorder condition. Each entry can record the stressor type, whether it is still active, your primary response (depressed mood, anxiety, mixed, conduct disturbance, withdrawal), impact on daily functioning, intensity, feelings and the coping skill you used. It is free on iPhone and Android."
+  },
+  {
+   "q": "Can I mark the period of the change?",
+   "a": "Yes. Save a date range as a segment, and the app and the report can show that period apart from the rest."
+  }
+ ],
+ "slug": "adjustment"
+}

@@ -1,0 +1,49 @@
+{
+ "_about": "Hand-written copy for /conditions/symmetry-ocd.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "symmetry_ocd",
+ "short": "Symmetry OCD",
+ "medicalName": "Symmetry and orderliness OCD",
+ "alternateNames": [
+  "Symmetry OCD",
+  "Just right OCD",
+  "Ordering"
+ ],
+ "title": "Symmetry OCD Tracker: Log Just-Right Urges, Arranging and Resisting",
+ "description": "Log symmetry and orderliness OCD: the item or space, the urge to fix or arrange, how intense it was, and whether the skill you used helped. Free, private, no account.",
+ "h1": "Symmetry and \"just right\" OCD tracker",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Symmetry / Orderliness OCD condition. You log the urge to fix, arrange or even things out: the item or space it was about (in your words), where you were, how intense it got, and what you did instead and whether it helped.",
+ "over": "Over time the entries show which spaces and times bring the urge, how intense it gets, and which skills you rated as helping.",
+ "example": {
+  "prompt": "symmetry_ocd-03",
+  "description": "Desk at work, pens not lined up. Left one crooked through the whole meeting.",
+  "intensity": 5,
+  "feelings": [
+   "Uncomfortable",
+   "Irritated",
+   "Proud"
+  ],
+  "symptoms": [
+   "Muscle tension",
+   "Restless legs"
+  ],
+  "location": "Work",
+  "skill": "Left it uneven",
+  "helped": 6,
+  "answers": {
+   "social_context": "With others"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track symmetry or \"just right\" OCD?",
+   "a": "Surfacing has a Symmetry / Orderliness OCD condition, found by searching symmetry OCD, ordering, perfection OCD or just right OCD. Entries record intensity, feelings, body symptoms, location, what happened in your words, and the coping skill you used. It is free on iPhone and Android."
+  },
+  {
+   "q": "Can I track how long I spent arranging?",
+   "a": "The Symmetry / Orderliness OCD condition has no questions of its own beyond \"Were you alone or with others?\". What it adds is its own set of writing prompts. Everything else is the part every entry has. If you want more, add a custom condition with your own questions, such as \"Minutes spent arranging\" as a number."
+  }
+ ],
+ "slug": "symmetry-ocd"
+}

@@ -1,0 +1,56 @@
+{
+ "_about": "Hand-written copy for /conditions/substance-use.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "substance_use",
+ "short": "Substance use",
+ "medicalName": "Substance use disorder",
+ "alternateNames": [
+  "Substance use disorder",
+  "Addiction",
+  "Alcohol use"
+ ],
+ "title": "Sobriety and Craving Tracker: Log Urges, Substance, Recovery Days",
+ "description": "Log cravings and use: the substance, whether you used today, craving level, whether it was a recovery or sober day, and the trigger. Free, private, no account, stays on your phone.",
+ "h1": "Craving and recovery tracker for substance use",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Substance Use Disorder condition. Each entry can record the trigger, the substance (alcohol, cannabis, opioids, stimulants, sedatives, nicotine, other), whether you used today, craving level from 1 to 10, whether it is a recovery or sober day, and medication.",
+ "over": "Over time the entries show which triggers bring cravings, craving level over time, recovery days by day, and which skills you rated as helping.",
+ "example": {
+  "prompt": "substance_use-02",
+  "description": "Friday after work, everyone headed to the bar. Went home and called my sponsor instead.",
+  "intensity": 7,
+  "feelings": [
+   "Craving",
+   "Lonely",
+   "Proud"
+  ],
+  "symptoms": [
+   "Restless legs",
+   "Dry mouth"
+  ],
+  "location": "Work",
+  "trigger": "Friday after work",
+  "skill": "Called sponsor",
+  "helped": 8,
+  "answers": {
+   "substance_type": [
+    "Alcohol"
+   ],
+   "used_today": false,
+   "craving_level": 7,
+   "recovery_day": true,
+   "medication_taken": false,
+   "social_context": "With others"
+  },
+  "numbing": null
+ },
+ "faq": [
+  {
+   "q": "Is there a private app to track cravings and sober days?",
+   "a": "Surfacing has a Substance Use Disorder condition. Each entry can record the trigger, substance, whether you used today, craving level, recovery or sober day, medication, intensity, feelings and the coping skill you used. It has no account and keeps entries on your phone. It is free on iPhone and Android."
+  },
+  {
+   "q": "Can I log a craving that did not lead to use?",
+   "a": "Yes. Answer no to \"Used today?\" and log the craving level. The report charts both over time."
+  }
+ ],
+ "slug": "substance-use"
+}

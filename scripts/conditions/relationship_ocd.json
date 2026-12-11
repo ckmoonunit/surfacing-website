@@ -1,0 +1,49 @@
+{
+ "_about": "Hand-written copy for /conditions/relationship-ocd.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "relationship_ocd",
+ "short": "ROCD",
+ "medicalName": "Relationship OCD",
+ "alternateNames": [
+  "ROCD",
+  "Relationship OCD",
+  "Relationship doubt"
+ ],
+ "title": "Relationship OCD Journal: Track ROCD Doubts Privately",
+ "description": "A private journal for relationship OCD: log when the doubts start, whether your partner was there, how intense it was, and the skill you used. Stays on your phone. Free, no account.",
+ "h1": "Relationship OCD (ROCD) journal",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Relationship OCD condition. You log when doubts about your relationship show up: where you were, what you were doing, whether your partner was there, how intense it was, and what you did instead of checking or seeking reassurance. Nothing is shared with anyone unless you export it.",
+ "over": "Over time the entries show when the doubts come, whether they come more often with your partner or apart, how intense they get, and which skills you rated as helping.",
+ "example": {
+  "prompt": "relationship_ocd-03",
+  "description": "Movie night. Kept checking whether I felt enough. Noticed the checking and went back to the movie.",
+  "intensity": 6,
+  "feelings": [
+   "Second-guessing",
+   "Guilty",
+   "Anxious"
+  ],
+  "symptoms": [
+   "Stomach knot",
+   "Racing thoughts"
+  ],
+  "location": "Home",
+  "skill": "Noticed and returned",
+  "helped": 6,
+  "answers": {
+   "social_context": "With others"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app for relationship OCD?",
+   "a": "Surfacing has a Relationship OCD condition, found by searching ROCD or relationship doubt. Entries record intensity, feelings, body symptoms, location, whether you were alone or with others, and the coping skill you used. It has no account, so nobody else can see it. It is free on iPhone and Android."
+  },
+  {
+   "q": "What does the condition ask?",
+   "a": "The Relationship OCD condition has no questions of its own beyond \"Were you alone or with others?\". What it adds is its own set of writing prompts. Everything else is the part every entry has. If you want more, add a custom condition with your own questions, such as \"Did you ask your partner for reassurance?\"."
+  }
+ ],
+ "slug": "relationship-ocd"
+}

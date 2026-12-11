@@ -1,0 +1,51 @@
+{
+ "_about": "Hand-written copy for /conditions/gambling.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "gambling",
+ "short": "Gambling",
+ "medicalName": "Gambling disorder",
+ "alternateNames": [
+  "Gambling disorder",
+  "Problem gambling",
+  "Compulsive gambling"
+ ],
+ "title": "Gambling Urge Tracker: Log Triggers, Time Spent and Trying to Stop",
+ "description": "Log gambling urges: the trigger, whether you gambled today, minutes spent, and whether you tried to stop but could not. Free, private, no account. Report for your counselor.",
+ "h1": "Gambling urge tracker",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Gambling Disorder condition. Each entry can record the trigger, whether you gambled today, and if you did, the minutes spent, plus whether you tried to stop but could not.",
+ "over": "Over time the entries show which triggers bring urges, gambling days by day, time spent, and which skills you rated as helping.",
+ "example": {
+  "prompt": "gambling-02",
+  "description": "Payday notification, then the game was on. Deleted the app before the first bet.",
+  "intensity": 6,
+  "feelings": [
+   "Conflicted",
+   "Antsy",
+   "Relieved"
+  ],
+  "symptoms": [
+   "Heart racing",
+   "Adrenaline rush"
+  ],
+  "location": "Home",
+  "trigger": "Payday",
+  "skill": "Deleted the app",
+  "helped": 8,
+  "answers": {
+   "gambled_today": false,
+   "tried_to_stop": false,
+   "social_context": "Alone"
+  },
+  "numbing": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track gambling urges?",
+   "a": "Surfacing has a Gambling Disorder condition. Each entry can record the trigger, whether you gambled today, time spent, whether you tried to stop but could not, intensity, feelings and the coping skill you used. It is free on iPhone and Android."
+  },
+  {
+   "q": "Does it track money lost?",
+   "a": "No. Its questions are about days, time and urges. If you want a money field, add a custom condition with your own questions."
+  }
+ ],
+ "slug": "gambling"
+}

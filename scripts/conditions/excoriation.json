@@ -1,0 +1,53 @@
+{
+ "_about": "Hand-written copy for /conditions/excoriation.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "excoriation",
+ "short": "Skin picking",
+ "medicalName": "Excoriation disorder",
+ "alternateNames": [
+  "Excoriation",
+  "Skin picking",
+  "Dermatillomania"
+ ],
+ "title": "Skin Picking Tracker: Log Urges, Triggers, Body Location and Awareness",
+ "description": "Log skin picking: the trigger (mirror, stress, boredom, grooming routine), whether you acted on the urge, how long, where on the body, and how aware you were. Free, private, no account.",
+ "h1": "Skin picking tracker for excoriation",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an Excoriation (Skin Picking) condition. Each entry can record the trigger, with suggestions for mirror, stress, boredom and grooming routine, whether you acted on the urge, and if so, for how many minutes and where (face, scalp, arms, back, chest, legs, other). It also asks how aware you were.",
+ "over": "Over time the entries show which triggers lead to picking, which body areas come up most, how aware you were, and which skills you rated as helping.",
+ "example": {
+  "prompt": "excoriation-01",
+  "description": "Bathroom mirror after the shower. Meant to check one spot.",
+  "intensity": 6,
+  "feelings": [
+   "Ashamed",
+   "Frustrated"
+  ],
+  "symptoms": [
+   "Skin picking urge"
+  ],
+  "location": "Home",
+  "trigger": "Mirror",
+  "skill": "Left the room",
+  "helped": 5,
+  "answers": {
+   "acted_on_urge": true,
+   "duration": 15,
+   "body_location": [
+    "Face"
+   ],
+   "awareness_level": "Semi-aware",
+   "social_context": "Alone"
+  },
+  "numbing": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track skin picking?",
+   "a": "Surfacing has an Excoriation (Skin Picking) condition. Each entry can record the trigger, whether you acted on the urge, duration, body location, awareness level, intensity, feelings and the coping skill you used. It is free on iPhone and Android."
+  },
+  {
+   "q": "Does it ask for photos?",
+   "a": "No. Entries are words, numbers and choices, stored on your phone."
+  }
+ ],
+ "slug": "excoriation"
+}

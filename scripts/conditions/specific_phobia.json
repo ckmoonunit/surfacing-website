@@ -1,0 +1,53 @@
+{
+ "_about": "Hand-written copy for /conditions/specific-phobia.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "specific_phobia",
+ "short": "Phobia",
+ "medicalName": "Specific phobia",
+ "alternateNames": [
+  "Phobia",
+  "Specific phobia"
+ ],
+ "title": "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity",
+ "description": "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.",
+ "h1": "Phobia tracker and exposure log",
+ "lede": "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.",
+ "over": "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.",
+ "example": {
+  "prompt": "specific_phobia-02",
+  "description": "Dog off its leash at the park. Crossed the street, then made myself walk back.",
+  "intensity": 7,
+  "feelings": [
+   "Afraid",
+   "Startled",
+   "Brave"
+  ],
+  "symptoms": [
+   "Heart racing",
+   "Shaking",
+   "Urge to flee"
+  ],
+  "location": "Park",
+  "skill": "Breathwork",
+  "helped": 6,
+  "answers": {
+   "phobia_type": [
+    "Animal"
+   ],
+   "exposure_occurred": true,
+   "avoided": false
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to log phobia exposures?",
+   "a": "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android."
+  },
+  {
+   "q": "Can I log a phobia that is not on the list?",
+   "a": "Yes. Phobia type has an Other option where you type your own."
+  }
+ ],
+ "slug": "specific-phobia"
+}

@@ -1,0 +1,53 @@
+{
+ "_about": "Hand-written copy for /conditions/adhd.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "adhd",
+ "short": "ADHD",
+ "medicalName": "Attention deficit hyperactivity disorder",
+ "alternateNames": [
+  "ADHD",
+  "ADD"
+ ],
+ "title": "ADHD Tracker: Log Hyperfocus, Shutdown, Impulsivity and Medication",
+ "description": "Log ADHD episodes: rejection sensitivity, hyperfocus, shutdown, impulsivity or a distraction spiral, plus medication, intensity and what helped. Free, private, no account.",
+ "h1": "ADHD symptom tracker and journal",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an ADHD condition. Each entry can record the episode type (rejection sensitivity, hyperfocus, shutdown, impulsivity, distraction spiral), whether you took your medication today, how intense it was, and what you did about it.",
+ "over": "Over time the entries show which episode types come most, when in the day they happen, how they line up with medication days, and which skills you rated as helping.",
+ "example": {
+  "prompt": "adhd-03",
+  "description": "Sat down to answer one email and looked up three hours later deep in an unrelated project.",
+  "intensity": 5,
+  "feelings": [
+   "Frustrated",
+   "Scattered",
+   "Guilty"
+  ],
+  "symptoms": [
+   "Mental fatigue",
+   "Eye strain"
+  ],
+  "location": "Work",
+  "skill": "Timer",
+  "helped": 6,
+  "answers": {
+   "episode_type": [
+    "Hyperfocus",
+    "Distraction spiral"
+   ],
+   "medication_taken": true,
+   "social_context": "Alone"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track ADHD symptoms?",
+   "a": "Surfacing has an ADHD condition. Each entry can record the episode type, medication taken today, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. Entries take under 30 seconds, and you can change the date and time if you log later. It is free on iPhone and Android."
+  },
+  {
+   "q": "Can I track rejection sensitive dysphoria too?",
+   "a": "Yes. Rejection sensitivity is an ADHD episode type, and Rejection Sensitive Dysphoria is also its own condition in the app with its own questions."
+  }
+ ],
+ "slug": "adhd"
+}

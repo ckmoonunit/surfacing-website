@@ -1,0 +1,52 @@
+{
+ "_about": "Hand-written copy for /conditions/anorexia.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "anorexia",
+ "short": "Anorexia",
+ "medicalName": "Anorexia nervosa",
+ "alternateNames": [
+  "Anorexia",
+  "Restrictive eating"
+ ],
+ "title": "Anorexia Recovery Journal: Log Restriction, Fear Around Eating and Meals",
+ "description": "A private journal for anorexia recovery work: whether you restricted today, fear around eating, body-checking, and meals eaten. No calorie counting. Free, no account. Report for your treatment team.",
+ "h1": "Anorexia recovery journal",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an Anorexia Nervosa condition. Each entry can record whether you restricted eating today, fear around eating (low to extreme), body-checking behaviors, and the number of meals eaten. It does not count calories or weight.",
+ "over": "Over time the entries show meals eaten by day, how fear around eating changes, how often body-checking happened, and which skills you rated as helping.",
+ "example": {
+  "prompt": "anorexia-03",
+  "description": "Lunch with my sister. Ate most of it. The voice was loud the whole time.",
+  "intensity": 7,
+  "feelings": [
+   "Anxious",
+   "Proud",
+   "Guilty"
+  ],
+  "symptoms": [
+   "Stomach knot",
+   "Nausea"
+  ],
+  "location": "Restaurant",
+  "skill": "Urge surfing",
+  "helped": 5,
+  "answers": {
+   "restriction_today": false,
+   "food_fear_level": "High",
+   "body_check": true,
+   "meals_eaten": 3,
+   "social_context": "With others"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track anorexia recovery without counting calories?",
+   "a": "Surfacing has an Anorexia Nervosa condition. It asks whether you restricted today, fear around eating, body-checking, and meals eaten, plus intensity, feelings and the coping skill you used. It has no calorie or weight fields. It is free on iPhone and Android."
+  },
+  {
+   "q": "Is this a substitute for an eating disorder team?",
+   "a": "Surfacing is a self-monitoring journal, not treatment. If you are in medical danger, contact emergency services. Work with a qualified clinician or eating disorder team for your care."
+  }
+ ],
+ "slug": "anorexia"
+}
