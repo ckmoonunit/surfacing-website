@@ -1,4 +1,5 @@
 User-agent: *
+Disallow: /review/
 Allow: /
 
 Sitemap: https://surfacingapp.com/sitemap.xml
