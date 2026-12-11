@@ -1,0 +1,50 @@
+{
+ "_about": "Hand-written copy for /conditions/nail-biting.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "nail_biting",
+ "short": "Nail biting",
+ "medicalName": "Onychophagia and dermatophagia",
+ "alternateNames": [
+  "Nail biting",
+  "Onychophagia",
+  "Dermatophagia"
+ ],
+ "title": "Nail Biting Tracker: Log Urges, Triggers, Awareness and Duration",
+ "description": "Log nail biting and skin biting: the trigger, whether you acted on the urge, how aware you were, and how long it lasted. Free, private, no account. Report for your therapist.",
+ "h1": "Nail biting tracker",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Nail Biting / Dermatophagia condition. Each entry can record the trigger, whether you acted on the urge, your awareness level (fully aware, semi-aware, automatic), and if you acted, how many minutes it lasted. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "over": "Over time the entries show which situations lead to biting, how often you noticed before it started, and which skills you rated as helping.",
+ "example": {
+  "prompt": "nail_biting-02",
+  "description": "Long conference call, camera off. Both thumbs by the end of it.",
+  "intensity": 4,
+  "feelings": [
+   "Bored",
+   "Restless"
+  ],
+  "symptoms": [
+   "Nail biting urge"
+  ],
+  "location": "Work",
+  "trigger": "Waiting",
+  "skill": "Fidget toy",
+  "helped": 5,
+  "answers": {
+   "acted_on_urge": true,
+   "awareness_level": "Automatic",
+   "duration": 30,
+   "social_context": "Alone"
+  },
+  "numbing": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track nail biting?",
+   "a": "Surfacing has a Nail Biting / Dermatophagia condition. Each entry can record the trigger, whether you acted on the urge, awareness level, duration, intensity, feelings and the coping skill you used. It is free on iPhone and Android."
+  },
+  {
+   "q": "Is there a quicker way to log?",
+   "a": "An entry takes under 30 seconds, and every answer is optional, so you can log just the urge and fill in more later."
+  }
+ ],
+ "slug": "nail-biting"
+}
