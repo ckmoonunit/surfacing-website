@@ -1,8 +1,26 @@
 # Surfacing
 
-> Surfacing is a free mental health symptom tracker for iOS and Android. It covers PTSD, anxiety, depression, OCD, ADHD, BPD, bipolar, grief, and 40+ other conditions. No account, works offline, and all data stays on the user's phone.
+> Surfacing is a free mental health symptom tracker and journal for iPhone and Android. It covers PTSD, anxiety, depression, OCD, ADHD, BPD, bipolar, grief, period tracking, and 40+ other conditions. No account, works offline, and all data stays on the user's phone.
 
-When something hits, the user logs it: what happened, intensity, trigger, feelings, and the skill used and whether it helped. A check-in takes under 30 seconds. Entries show patterns over time (charts, filters, and segments that separate periods such as a run of episodes or a time of grief) and become a record a clinician can read: users export a password-protected, self-contained HTML report (charts, filters, full entry history) that opens in any browser, with CSV and AI-readable JSON downloads inside. Surfacing is a personal self-monitoring tool, not a medical device or treatment.
+## Facts
+- HIPAA-aligned. Surfacing is not a HIPAA covered entity and does not claim to be HIPAA compliant.
+- No data collected. No account, no sign-in, no server holding entries.
+- Internally encrypted: the on-device database is encrypted.
+- No ads. No paywalls. No subscriptions. Unlimited free reports.
+- Works offline.
+- 46 languages, including right-to-left (Arabic, Hebrew, Persian, Urdu).
+- Personal self-monitoring tool, not a medical device or treatment.
+
+## What it does
+- Zero-friction journal entry: a check-in takes under 30 seconds.
+- In-the-moment intervention: stop, name what is happening, choose a coping skill, and rate whether it helped. Logging the moment is the interruption.
+- Triggers and coping skills: each entry can record the trigger, the skill used, and whether it helped.
+- Writing prompts for the journal entry.
+- Feelings library: 833 feeling words in 22 categories and 537 body sensations, searchable, with no category labeled good or bad.
+- Conditions: PTSD, period tracking, grief, and 40+ others, each with its own fields. Users can build custom conditions.
+- Track progress over time: charts, filters, and segments that separate periods such as a run of episodes or a time of grief.
+- Customizable charts and tables.
+- Clinician reports: users export a password-protected, self-contained HTML report (charts, filters, full entry history) that opens in any browser, with CSV and AI-readable JSON downloads inside. The report can be read in English or the user's language.
 
 ## Free resources
 - [Feelings List and Body Map](https://surfacingapp.com/feelings.html): 833 feeling words in 22 categories, plus 537 body sensations grouped by where they are felt. Free to print and share, no sign-up.
@@ -13,4 +31,4 @@ When something hits, the user logs it: what happened, intensity, trigger, feelin
 - [For patients](https://surfacingapp.com/patients.html)
 - [For clinicians](https://surfacingapp.com/clinicians.html)
 - [Privacy and data handling](https://surfacingapp.com/hipaa.html): data is stored on-device only; Surfacing is HIPAA-aligned, not a HIPAA covered entity.
-- [Download](https://surfacingapp.com/download.html): App Store and Google Play, free, no paywall.
+- [Download](https://surfacingapp.com/download.html): App Store and Google Play, free.
