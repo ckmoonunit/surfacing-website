@@ -1,0 +1,55 @@
+{
+ "_about": "Hand-written copy for /conditions/ied.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "ied",
+ "short": "Anger outbursts",
+ "medicalName": "Intermittent explosive disorder",
+ "alternateNames": [
+  "IED",
+  "Explosive anger"
+ ],
+ "title": "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret",
+ "description": "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.",
+ "h1": "Anger outburst tracker for intermittent explosive disorder",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "over": "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.",
+ "example": {
+  "prompt": "ied-02",
+  "description": "Got cut off in traffic and yelled until my throat hurt. Pulled over and waited it out.",
+  "intensity": 8,
+  "feelings": [
+   "Furious",
+   "Ashamed",
+   "Embarrassed"
+  ],
+  "symptoms": [
+   "Jaw clenching",
+   "Heart pounding",
+   "Fist clenching"
+  ],
+  "location": "Car",
+  "trigger": "Frustration",
+  "skill": "Timeout",
+  "helped": 6,
+  "answers": {
+   "episode_type": [
+    "Verbal"
+   ],
+   "duration": 10,
+   "regret_level": 7,
+   "medication_taken": false,
+   "social_context": "Alone"
+  },
+  "numbing": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track anger outbursts?",
+   "a": "Surfacing has an Intermittent Explosive Disorder condition. Each entry can record the trigger, the episode type, duration, regret level from 1 to 10, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android."
+  },
+  {
+   "q": "Can I log anger that I kept inside?",
+   "a": "Yes. Internal only is one of the episode types."
+  }
+ ],
+ "slug": "ied"
+}

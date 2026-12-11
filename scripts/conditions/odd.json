@@ -1,0 +1,57 @@
+{
+ "_about": "Hand-written copy for /conditions/odd.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "odd",
+ "short": "ODD",
+ "medicalName": "Oppositional defiant disorder",
+ "alternateNames": [
+  "ODD",
+  "Oppositional defiance"
+ ],
+ "title": "ODD Tracker: Log Episodes, Triggers and Who They Were Directed At",
+ "description": "Log oppositional defiance: the trigger (request or demand, rules, criticism, unfairness, transitions), episode type, who it was directed at, and regret. Free, private, no account.",
+ "h1": "Oppositional defiance tracker",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an Oppositional Defiance Disorder condition. Each entry can record the trigger, with suggestions for request or demand, rule enforcement, criticism or correction, perceived unfairness and transition or change, the episode type, who it was directed at, whether you acted on the impulse, and the regret level. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "over": "Over time the entries show which triggers and people come up most, how often the impulse was acted on, regret over time, and which skills you rated as helping.",
+ "example": {
+  "prompt": "odd-02",
+  "description": "Told to put the phone away before dinner. Argued and slammed the door.",
+  "intensity": 6,
+  "feelings": [
+   "Angry",
+   "Resentful",
+   "Defensive"
+  ],
+  "symptoms": [
+   "Jaw clenching",
+   "Feeling hot"
+  ],
+  "location": "Home",
+  "trigger": "Request or demand",
+  "skill": "Walked away",
+  "helped": 4,
+  "answers": {
+   "episode_type": [
+    "Argumentative",
+    "Angry outburst"
+   ],
+   "directed_at": [
+    "Parent / caregiver"
+   ],
+   "acted_on_impulse": true,
+   "regret_level": 5,
+   "social_context": "With others"
+  },
+  "numbing": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track oppositional behavior?",
+   "a": "Surfacing has an Oppositional Defiance Disorder condition. Each entry can record the trigger, episode type, who it was directed at, whether the impulse was acted on, regret level, intensity, feelings and the coping skill used. It is free on iPhone and Android."
+  },
+  {
+   "q": "Who is the app for, the parent or the young person?",
+   "a": "Whoever holds the phone. Surfacing has no accounts and no sharing except the reports you export."
+  }
+ ],
+ "slug": "odd"
+}
