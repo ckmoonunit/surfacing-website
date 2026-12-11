@@ -1,0 +1,55 @@
+{
+ "_about": "Hand-written copy for /conditions/gad.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "gad",
+ "short": "GAD",
+ "medicalName": "Generalized anxiety disorder",
+ "alternateNames": [
+  "GAD",
+  "Generalized anxiety"
+ ],
+ "title": "Anxiety Tracker and Worry Journal for GAD: Free, No Account",
+ "description": "Log anxiety as it happens: worry topic, intensity, feelings, body symptoms, whether you avoided something, and the coping skill you used. Free and private. Export a report for your therapist.",
+ "h1": "GAD anxiety tracker and worry journal",
+ "lede": "Surfacing is a free journal app for iPhone and Android for logging generalized anxiety: what the worry was about, how intense it got, whether you avoided something because of it, and the coping skill you used and whether it helped. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "over": "Over time the entries show which worry topics come up most, how often anxiety led you to avoid something, and which skills you rated as helping.",
+ "example": {
+  "prompt": "gad-01",
+  "description": "Kept running numbers on rent and the car repair. Could not focus on the meeting.",
+  "intensity": 6,
+  "feelings": [
+   "Worried",
+   "Restless",
+   "Tense"
+  ],
+  "symptoms": [
+   "Muscle tension",
+   "Stomach knot",
+   "Difficulty concentrating"
+  ],
+  "location": "Work",
+  "skill": "Breathwork",
+  "helped": 4,
+  "answers": {
+   "worry_topic": [
+    "Finances",
+    "Work"
+   ],
+   "did_avoid": false,
+   "medication_taken": true,
+   "social_context": "With others"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track anxiety and worry topics?",
+   "a": "Surfacing has a Generalized Anxiety Disorder condition. Each entry can record the worry topic (work, health, relationships, finances, future, or your own), intensity from 1 to 10, whether you avoided something because of it, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android."
+  },
+  {
+   "q": "Can I add my own worry topics?",
+   "a": "Yes. Worry topic has an Other option where you type your own."
+  }
+ ],
+ "slug": "gad"
+}

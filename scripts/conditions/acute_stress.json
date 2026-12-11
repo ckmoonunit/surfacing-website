@@ -1,0 +1,59 @@
+{
+ "_about": "Hand-written copy for /conditions/acute-stress.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "acute_stress",
+ "short": "Acute stress",
+ "medicalName": "Acute stress disorder",
+ "alternateNames": [
+  "ASD",
+  "Acute stress"
+ ],
+ "title": "Acute Stress Disorder Journal: Log the Days After It Happened",
+ "description": "A free, private journal for the days and weeks after something overwhelming: triggers, intensity, feelings, sleep and body symptoms, and the coping skill you used. No account. Report for your clinician.",
+ "h1": "Acute stress disorder journal for the days after",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an Acute Stress Disorder condition. In the days after something overwhelming, you log each hard moment: what happened, how intense it was, whether something triggered it, what you felt in your body, and what you did to get through it. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "over": "Over time the entries show whether the hard moments come less often or with less intensity, which triggers repeat, and which skills you rated as helping.",
+ "example": {
+  "prompt": "acute_stress-01",
+  "description": "Five days since the crash. Heard brakes outside the shop and had to sit down for a minute.",
+  "intensity": 6,
+  "feelings": [
+   "Shaken",
+   "On edge",
+   "Jumpy"
+  ],
+  "symptoms": [
+   "Heart pounding",
+   "Startle response",
+   "Lightheadedness"
+  ],
+  "location": "Work",
+  "trigger": "Brakes screeching",
+  "skill": "Breathwork",
+  "helped": 5,
+  "answers": {
+   "social_context": "With others"
+  },
+  "numbing": null
+ },
+ "prompts": [
+  "acute_stress-01",
+  "acute_stress-02",
+  "acute_stress-03",
+  "acute_stress-04",
+  "acute_stress-05",
+  "acute_stress-06",
+  "acute_stress-07",
+  "acute_stress-08"
+ ],
+ "faq": [
+  {
+   "q": "Is there an app for tracking acute stress after a traumatic event?",
+   "a": "Surfacing has an Acute Stress Disorder condition. Each entry records what happened, intensity from 1 to 10, whether something triggered it and what, feelings, body symptoms, and the coping skill you used and how well it worked. It also offers writing prompts written for this condition. It is free on iPhone and Android."
+  },
+  {
+   "q": "Can I switch to tracking PTSD later?",
+   "a": "Yes. You can turn conditions on and off in the app and track more than one at a time."
+  }
+ ],
+ "slug": "acute-stress"
+}

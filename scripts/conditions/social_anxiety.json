@@ -1,0 +1,58 @@
+{
+ "_about": "Hand-written copy for /conditions/social-anxiety.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "social_anxiety",
+ "short": "Social anxiety",
+ "medicalName": "Social anxiety disorder",
+ "alternateNames": [
+  "Social anxiety",
+  "Social phobia"
+ ],
+ "title": "Social Anxiety Tracker: Log Situations, Avoidance and Skills",
+ "description": "Log social anxiety: the situation (public speaking, groups, strangers, dating), anticipatory or reactive, whether you avoided it, and the skill you used. Free, private, no account.",
+ "h1": "Social anxiety tracker and journal",
+ "lede": "Surfacing is a free journal app for iPhone and Android for logging social anxiety: the kind of situation, whether the anxiety came before it (anticipatory) or during and after (reactive), whether you avoided it entirely, and the coping skill you used and whether it helped. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "over": "Over time the entries show which situations bring the most anxiety, how much of it is anticipatory, how often you avoided, and which skills you rated as helping.",
+ "example": {
+  "prompt": "social_anxiety-02",
+  "description": "Team lunch with people I barely know. Rehearsed what to say the whole drive there.",
+  "intensity": 6,
+  "feelings": [
+   "Nervous",
+   "Self-conscious",
+   "Awkward"
+  ],
+  "symptoms": [
+   "Flushing",
+   "Sweaty palms",
+   "Voice shaking"
+  ],
+  "location": "Restaurant",
+  "skill": "Breathwork",
+  "helped": 5,
+  "answers": {
+   "anticipatory_reactive": [
+    "Anticipatory"
+   ],
+   "avoided_entirely": false,
+   "situation_type": [
+    "Group",
+    "Strangers"
+   ],
+   "medication_taken": false,
+   "social_context": "With others"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track social anxiety?",
+   "a": "Surfacing has a Social Anxiety condition. Each entry can record the situation type (public speaking, group, one on one, strangers, dating, or your own), whether the anxiety was anticipatory or reactive, whether you avoided the situation entirely, intensity, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android."
+  },
+  {
+   "q": "Does it count situations I avoided?",
+   "a": "Yes. \"Did you avoid the situation entirely?\" is a yes or no question, and the report charts the answers over time."
+  }
+ ],
+ "slug": "social-anxiety"
+}

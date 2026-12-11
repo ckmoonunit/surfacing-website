@@ -1,0 +1,56 @@
+{
+ "_about": "Hand-written copy for /conditions/dissociative.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "dissociative",
+ "short": "Dissociation",
+ "medicalName": "Dissociative disorders",
+ "alternateNames": [
+  "Dissociation",
+  "Depersonalization",
+  "Derealization",
+  "DID"
+ ],
+ "title": "Dissociation Tracker: Log Depersonalization, Derealization and Duration",
+ "description": "Log dissociative episodes: depersonalization, derealization, amnesia or identity confusion, how long it lasted, the trigger, and whether you came back on your own. Free, private, no account.",
+ "h1": "Dissociation tracker for depersonalization and derealization",
+ "lede": "Surfacing is a free journal app for iPhone and Android for logging dissociative episodes: the type (depersonalization, derealization, amnesia, identity confusion), how many minutes it lasted, what set it off, and whether you returned on your own or needed grounding. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "over": "Over time the entries show which episode types come most, how long they last, which triggers repeat, and how often you came back on your own.",
+ "example": {
+  "prompt": "dissociative-01",
+  "description": "Everything looked flat and far away in the store. Held a cold can until the room came back.",
+  "intensity": 6,
+  "feelings": [
+   "Detached",
+   "Foggy",
+   "Confused"
+  ],
+  "symptoms": [
+   "Derealization",
+   "Time distortion",
+   "Tunnel vision"
+  ],
+  "location": "Store",
+  "trigger": "Bright lights",
+  "skill": "Grounding",
+  "helped": 7,
+  "answers": {
+   "episode_type": [
+    "Derealization"
+   ],
+   "duration": 20,
+   "self_grounded": false,
+   "social_context": "Alone"
+  },
+  "numbing": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track dissociation?",
+   "a": "Surfacing has a Dissociative Disorders condition. Each entry can record the episode type, the duration in minutes, the trigger, whether you returned on your own or needed grounding, intensity, feelings, and body symptoms such as derealization or time distortion. It is free on iPhone and Android."
+  },
+  {
+   "q": "The writing prompts ask where I am and what day it is. Why?",
+   "a": "The prompts for this condition are short orienting questions, such as \"Where are you right now?\" and \"What is today's date, as best you know?\". They are optional; turn writing prompts on or off in Settings."
+  }
+ ],
+ "slug": "dissociative"
+}
