@@ -31,4 +31,5 @@
 - [For patients](https://surfacingapp.com/patients.html)
 - [For clinicians](https://surfacingapp.com/clinicians.html)
 - [Privacy and data handling](https://surfacingapp.com/hipaa.html): data is stored on-device only; Surfacing is HIPAA-aligned, not a HIPAA covered entity.
+- [Terms of Service](https://surfacingapp.com/terms.html)
 - [Download](https://surfacingapp.com/download.html): App Store and Google Play, free.
