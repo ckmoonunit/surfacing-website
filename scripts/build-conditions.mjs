@@ -98,8 +98,9 @@ function build(c) {
   const UNIT = { hrs: t('hours'), min: t('minutes'), meals: t('meals') };
   const parentOf = f => fields.find(x => x.key === f.dependsOn);
   const kind = f => kindOf(f) + (f.customOther ? t(', or your own') : '') + (f.dependsOn ? t('. Asked only when "{q}" is yes.', { q: a(parentOf(f).label) }) : '');
-  const kindOf = f => f.type === 'checkbox' ? t('Yes or no') : f.type === 'multi-select' ? t('Pick any: {o}', { o: list(f.options.map(a)) })
-    : f.type === 'single-select' ? t('Pick one: {o}', { o: list(f.options.map(a)) }) : f.type === 'rating' ? t('1 to 10')
+  const opts = f => list(f.options.filter(o => !(f.customOther && o === 'Other')).map(a)); // "Other" with its own text box reads as "or your own"
+  const kindOf = f => f.type === 'checkbox' ? t('Yes or no') : f.type === 'multi-select' ? t('Pick any: {o}', { o: opts(f) })
+    : f.type === 'single-select' ? t('Pick one: {o}', { o: opts(f) }) : f.type === 'rating' ? t('1 to 10')
     : f.type === 'number-wheel' ? t('{min} to {max} {unit}', { min: f.min, max: f.max, unit: UNIT[f.unit] || f.unit || '' }).trim() : t('Your own words');
   const mine = [
     ...(hasTrigger ? [[`${L.trig} / ${L.trigRow}`, suggest.length ? t('Yes or no, then what set it off. Suggestions: {s}', { s: list(suggest.map(a)) }) : t('Yes or no, then what set it off, in your words. Triggers you name are offered again next time.')]] : []),
@@ -333,7 +334,7 @@ const hubMain = `<main class="cp-wrap">
 ${groups.map(({ g, cs }) => `  <section class="cp-sec">
     <h2>${esc(a(g.name))}</h2>
     <ul class="cp-hub">
-${cs.map(c => { const q = own(c); return `      <li><a href="${c.slug}.html"><strong>${esc(a(g.subtypes.find(s => s.id === c.id).name))}</strong><span>${esc(q.length ? q.slice(0, 3).join(' · ') : t('Trigger, intensity, feelings, symptoms, skills'))}</span></a></li>`; }).join('\n')}
+${cs.map(c => { const q = own(c); return `      <li><a href="${c.slug}.html"><strong>${esc(a(g.subtypes.find(s => s.id === c.id).name))}</strong><span>${esc(q.length ? q.slice(0, 3).join(' · ') : (TRIGGER_CONDITIONS.has(c.id) ? t('Trigger, intensity, feelings, symptoms, skills') : t('Intensity, feelings, symptoms, skills, writing prompts')))}</span></a></li>`; }).join('\n')}
     </ul>
   </section>`).join('\n')}
   <aside class="cp-care">
