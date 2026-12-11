@@ -1,0 +1,53 @@
+{
+ "_about": "Hand-written copy for /conditions/insomnia.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "insomnia",
+ "short": "Insomnia",
+ "medicalName": "Insomnia disorder",
+ "alternateNames": [
+  "Insomnia",
+  "Sleep problems"
+ ],
+ "title": "Insomnia Sleep Diary: Hours Slept, Time to Fall Asleep, Night Waking",
+ "description": "A sleep diary for insomnia: hours slept, minutes to fall asleep, whether you woke during the night, whether you felt rested, and medication. Free, private, no account.",
+ "h1": "Insomnia sleep diary",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an Insomnia Disorder condition. Each entry can record hours slept, minutes it took to fall asleep, whether you woke during the night, whether you felt rested on waking, and medication. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "over": "Over time the entries show hours slept and time to fall asleep as dots by day, how often you woke at night, and how often you felt rested.",
+ "example": {
+  "prompt": "insomnia-02",
+  "description": "Mind would not stop replaying the day. Got up once, read on the couch, back to bed at 2.",
+  "intensity": 5,
+  "feelings": [
+   "Restless",
+   "Frustrated",
+   "Tired"
+  ],
+  "symptoms": [
+   "Difficulty falling asleep",
+   "Racing thoughts"
+  ],
+  "location": "Home",
+  "skill": "Got out of bed",
+  "helped": 5,
+  "answers": {
+   "sleep_hours": 5,
+   "sleep_onset": 90,
+   "woke_during_night": true,
+   "felt_rested": false,
+   "medication_taken": false,
+   "social_context": "Alone"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app for a private sleep diary?",
+   "a": "Surfacing has an Insomnia Disorder condition. Each entry can record hours slept, minutes to fall asleep, night waking, whether you felt rested, and medication, alongside intensity, feelings and body symptoms. It does not use sensors; you enter what you remember. It is free on iPhone and Android."
+  },
+  {
+   "q": "Do I log at night or in the morning?",
+   "a": "Either. You can change the date and time on an entry when you log it later."
+  }
+ ],
+ "slug": "insomnia"
+}

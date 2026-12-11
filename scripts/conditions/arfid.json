@@ -1,0 +1,51 @@
+{
+ "_about": "Hand-written copy for /conditions/arfid.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "arfid",
+ "short": "ARFID",
+ "medicalName": "Avoidant/restrictive food intake disorder",
+ "alternateNames": [
+  "ARFID",
+  "Selective eating"
+ ],
+ "title": "ARFID Tracker: Log New Foods, Textures, Smells and Outcomes",
+ "description": "Log ARFID: the situation (new food, unexpected texture, forced eating situation, smell trigger) and the outcome (ate anyway, partial, avoided entirely). Free, private, no account.",
+ "h1": "ARFID tracker for food situations",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an ARFID condition. Each entry can record the situation (new food, unexpected texture, forced eating situation, smell trigger) and the outcome: ate anyway, partial, or avoided entirely. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "over": "Over time the entries show which situations come up most, how often each outcome happened, and which skills you rated as helping.",
+ "example": {
+  "prompt": "arfid-03",
+  "description": "Friend made pasta with a sauce I had not tried. Had a few bites of the plain part.",
+  "intensity": 5,
+  "feelings": [
+   "Anxious",
+   "Embarrassed"
+  ],
+  "symptoms": [
+   "Gagging",
+   "Stomach knot"
+  ],
+  "location": "Friend's house",
+  "skill": "Breathwork",
+  "helped": 5,
+  "answers": {
+   "situation_type": [
+    "New food"
+   ],
+   "outcome": "Partial",
+   "social_context": "With others"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track ARFID?",
+   "a": "Surfacing has an ARFID condition. Each entry can record the situation type and the outcome, plus intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android."
+  },
+  {
+   "q": "Is this a substitute for treatment?",
+   "a": "Surfacing is a self-monitoring journal, not treatment. If you are in medical danger, contact emergency services. Work with a qualified clinician or eating disorder team for your care."
+  }
+ ],
+ "slug": "arfid"
+}
