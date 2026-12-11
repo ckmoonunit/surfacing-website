@@ -1,0 +1,48 @@
+{
+ "_about": "Hand-written copy for /conditions/ocd.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "ocd",
+ "short": "OCD",
+ "medicalName": "Obsessive-compulsive disorder",
+ "alternateNames": [
+  "OCD",
+  "Obsessive compulsive disorder"
+ ],
+ "title": "OCD Tracker: Log Obsessions, Compulsions, Triggers and Resisting",
+ "description": "Log OCD moments: what triggered the thought, how intense it was, the ritual or check that followed, and the skill you used instead. Free, private, no account. Report for your therapist.",
+ "h1": "OCD tracker for obsessions and compulsions",
+ "lede": "Surfacing is a free journal app for iPhone and Android with an OCD (General) condition. It adds the Trigger row to each entry, so you can log what set off the thought, how intense it got, the ritual or check that followed in your own words, and the skill you used and whether it helped. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "over": "Over time the entries show which triggers come up most, when in the day, how intense it gets, and which skills you rated as helping.",
+ "example": {
+  "prompt": "ocd-01",
+  "description": "Locked the front door, walked to the car, went back to check twice. Third time I sat in the car and let the doubt stay.",
+  "intensity": 7,
+  "feelings": [
+   "Anxious",
+   "Doubtful",
+   "Frustrated"
+  ],
+  "symptoms": [
+   "Muscle tension",
+   "Racing thoughts"
+  ],
+  "location": "Home",
+  "trigger": "Leaving the house",
+  "skill": "Response prevention",
+  "helped": 6,
+  "answers": {
+   "social_context": "Alone"
+  },
+  "numbing": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app to track OCD?",
+   "a": "Surfacing has an OCD (General) condition. Entries record the trigger, intensity, feelings, body symptoms, what happened in your words, and the coping skill you used and how well it worked. There are also conditions for health anxiety and for contamination, harm, symmetry, relationship and religious OCD. It is free on iPhone and Android."
+  },
+  {
+   "q": "Can I count how often I resisted a compulsion?",
+   "a": "The OCD (General) condition has no questions of its own beyond \"Were you alone or with others?\". What it adds is its own set of writing prompts. Everything else is the part every entry has. If you want more, add a custom condition with your own questions, such as \"Did you resist the compulsion?\" as a yes or no question."
+  }
+ ],
+ "slug": "ocd"
+}

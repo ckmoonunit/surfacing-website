@@ -1,0 +1,48 @@
+{
+ "_about": "Hand-written copy for /conditions/harm-ocd.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "harm_ocd",
+ "short": "Harm OCD",
+ "medicalName": "Harm OCD (unwanted violent intrusive thoughts)",
+ "alternateNames": [
+  "Harm OCD",
+  "Intrusive thoughts"
+ ],
+ "title": "Intrusive Thoughts Journal for Harm OCD: Private, No Account",
+ "description": "A private journal for unwanted harm or violent intrusive thoughts: log when the thought came, who was nearby, how intense it was, and the skill you used. Stays on your phone. Free.",
+ "h1": "Intrusive thoughts journal for harm OCD",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Harm / Violent Intrusive Thoughts condition. You log when an unwanted thought showed up: where you were, what you were doing, who was nearby, how intense the distress was, and the skill you used. You never have to write the thought itself. Entries stay on your phone in an encrypted database. When you want to, you export a password-protected report for your therapist.",
+ "over": "Over time the entries show when and where the thoughts come, how intense the distress gets, and which skills you rated as helping.",
+ "example": {
+  "prompt": "harm_ocd-03",
+  "description": "Cooking with my kid in the kitchen. Thought showed up again. Kept chopping and let it pass.",
+  "intensity": 8,
+  "feelings": [
+   "Horrified",
+   "Ashamed",
+   "Afraid"
+  ],
+  "symptoms": [
+   "Stomach dropping sensation",
+   "Heart racing"
+  ],
+  "location": "Home",
+  "skill": "Let the thought pass",
+  "helped": 6,
+  "answers": {
+   "social_context": "With others"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there a private app to log intrusive thoughts?",
+   "a": "Surfacing has a Harm / Violent Intrusive Thoughts condition. Entries stay on your phone, encrypted, with no account and no server, and Surfacing collects no data. You log intensity, feelings, body symptoms, location and the coping skill you used. It is free on iPhone and Android."
+  },
+  {
+   "q": "What does the condition ask?",
+   "a": "The Harm / Violent Intrusive Thoughts condition has no questions of its own beyond \"Were you alone or with others?\". What it adds is its own set of writing prompts. Everything else is the part every entry has. If you want more, add a custom condition with your own questions, such as \"Did you avoid the person or object?\"."
+  }
+ ],
+ "slug": "harm-ocd"
+}

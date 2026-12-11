@@ -1,0 +1,49 @@
+{
+ "_about": "Hand-written copy for /conditions/scrupulosity.html; the rest comes from the app (scripts/build-conditions.mjs). Every sentence true for the live app. No em dashes.",
+ "id": "scrupulosity",
+ "short": "Scrupulosity",
+ "medicalName": "Scrupulosity (religious or moral OCD)",
+ "alternateNames": [
+  "Scrupulosity",
+  "Religious OCD",
+  "Moral OCD"
+ ],
+ "title": "Scrupulosity Journal: Track Moral and Religious OCD Doubts",
+ "description": "A private journal for religious or moral OCD: log each doubt about right and wrong, the urge to make it right, how intense it was, and what you did instead. Free, no account.",
+ "h1": "Scrupulosity journal for religious and moral OCD",
+ "lede": "Surfacing is a free journal app for iPhone and Android with a Religious Scrupulosity condition. When a doubt about right and wrong shows up, you log where you were, how intense it was, what you felt, what the urge to make it right pushed you toward, and the skill you used. The writing prompts for this condition ask about the doubt and the urge, not the belief. Entries stay on your phone. When you want to, you export a password-protected report for your therapist.",
+ "over": "Over time the entries show when and where the doubts come, how intense they get, which feelings come with them, and which skills you rated as helping.",
+ "example": {
+  "prompt": "scrupulosity-03",
+  "description": "Wanted to confess again about something I already apologized for. Wrote it here instead.",
+  "intensity": 6,
+  "feelings": [
+   "Guilty",
+   "Ashamed",
+   "Unsure"
+  ],
+  "symptoms": [
+   "Stomach knot",
+   "Racing thoughts"
+  ],
+  "location": "Place of worship",
+  "skill": "Sat with uncertainty",
+  "helped": 5,
+  "answers": {
+   "social_context": "With others"
+  },
+  "numbing": null,
+  "trigger": null
+ },
+ "faq": [
+  {
+   "q": "Is there an app for scrupulosity or religious OCD?",
+   "a": "Surfacing has a Religious Scrupulosity condition, found by searching religious OCD, moral OCD or religious guilt. Entries record intensity, feelings, body symptoms, location, what happened in your words, and the coping skill you used. It is free on iPhone and Android, and nothing you write leaves your phone unless you export it."
+  },
+  {
+   "q": "What does the condition ask?",
+   "a": "The Religious Scrupulosity condition has no questions of its own beyond \"Were you alone or with others?\". What it adds is its own set of writing prompts. Everything else is the part every entry has. If you want more, add a custom condition with your own questions, such as \"Did you seek reassurance?\" or \"Did you confess or repeat a prayer?\"."
+  }
+ ],
+ "slug": "scrupulosity"
+}
