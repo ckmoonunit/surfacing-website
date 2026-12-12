@@ -1,0 +1,15 @@
+{
+ "Phobia": "ഫോബിയ",
+ "Park": "പാർക്ക്",
+ "Is there an app to log phobia exposures?": "ഫോബിയ നേരിട്ട സന്ദർഭങ്ങൾ രേഖപ്പെടുത്താൻ ഒരു ആപ്പ് ഉണ്ടോ?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing-ൽ പ്രത്യേക ഫോബിയ എന്ന അവസ്ഥയുണ്ട്. ഓരോ എൻട്രിയിലും ഏതുതരം ഫോബിയ, ഇന്ന് ട്രിഗർ നേരിടേണ്ടി വന്നോ, ഒഴിവാക്കിയോ, 1 മുതൽ 10 വരെയുള്ള തീവ്രതയുടെ അളവ്, വികാരങ്ങൾ, ശരീര ലക്ഷണങ്ങൾ, നിങ്ങൾ ഉപയോഗിച്ച വിദ്യ എന്നിവ രേഖപ്പെടുത്താം. iPhone-ലും Android-ലും സൗജന്യമാണ്.",
+ "Can I log a phobia that is not on the list?": "പട്ടികയിലില്ലാത്ത ഫോബിയ രേഖപ്പെടുത്താൻ കഴിയുമോ?",
+ "Yes. Phobia type has an Other option where you type your own.": "കഴിയും. ഏതുതരം ഫോബിയ എന്നതിൽ മറ്റുള്ളവ എന്ന ഓപ്ഷൻ ഉണ്ട്. അവിടെ നിങ്ങൾക്ക് സ്വന്തമായി ടൈപ്പ് ചെയ്യാം.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "ഫോബിയ ട്രാക്കർ: നേരിട്ടതും ഒഴിവാക്കിയതും ഭയത്തിന്റെ തീവ്രതയും രേഖപ്പെടുത്തുക",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "ഫോബിയ നേരിട്ടത് രേഖപ്പെടുത്തുക: ഫോബിയയുടെ തരം, ഇന്ന് നേരിട്ടോ, ട്രിഗർ ഒഴിവാക്കിയോ, ഭയത്തിന്റെ തീവ്രത, ശരീര ലക്ഷണങ്ങൾ, ഉപയോഗിച്ച വിദ്യ. സൗജന്യം, സ്വകാര്യം, അക്കൗണ്ട് വേണ്ട.",
+ "Specific phobia": "ഫോബിയ",
+ "Phobia tracker and exposure log": "ഫോബിയ ട്രാക്കറും നേരിട്ടതിന്റെ രേഖയും",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "ഒരു പ്രത്യേക ഫോബിയ രേഖപ്പെടുത്താനുള്ള iPhone, Android-നുള്ള സൗജന്യ ജേണൽ ആപ്പാണ് Surfacing. തരം (മൃഗം, പ്രകൃതി സാഹചര്യങ്ങൾ, രക്തം, മുറിവ് അല്ലെങ്കിൽ ചികിത്സ, സാഹചര്യം മൂലം, അല്ലെങ്കിൽ നിങ്ങളുടെ സ്വന്തം), ഇന്ന് ട്രിഗർ നേരിടേണ്ടി വന്നോ, ഒഴിവാക്കിയോ, ഭയം എത്ര തീവ്രമായിരുന്നു, നിങ്ങൾ എന്തു ചെയ്തു എന്നിവ ഇതിൽ രേഖപ്പെടുത്താം.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "കാലക്രമേണ എൻട്രികളിൽ നിന്ന് എത്ര തവണ ട്രിഗർ നേരിടുന്നു, എത്ര തവണ ഒഴിവാക്കുന്നു, തീവ്രത മാറുന്നുണ്ടോ, ഏതു വിദ്യകൾ സഹായിച്ചെന്ന് നിങ്ങൾ വിലയിരുത്തി എന്നിവ കാണാം.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "പാർക്കിൽ ഒരു നായ കെട്ടഴിഞ്ഞ് നടക്കുന്നുണ്ടായിരുന്നു. ഞാൻ റോഡ് മുറിച്ചു കടന്നു, പിന്നെ സ്വയം ധൈര്യപ്പെടുത്തി തിരിച്ചു നടന്നു."
+}

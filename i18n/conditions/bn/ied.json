@@ -1,0 +1,16 @@
+{
+ "Car": "গাড়ি",
+ "Anger outbursts": "রাগের বিস্ফোরণ",
+ "Timeout": "টাইম-আউট",
+ "Is there an app to track anger outbursts?": "হঠাৎ রেগে ওঠা লিখে রাখার জন্য কি কোনো অ্যাপ আছে?",
+ "Surfacing has an Intermittent Explosive Disorder condition. Each entry can record the trigger, the episode type, duration, regret level from 1 to 10, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing-এ ইন্টারমিটেন্ট এক্সপ্লোসিভ ডিসঅর্ডার (হঠাৎ তীব্র রাগের সমস্যা) নামে একটি স্বাস্থ্য সমস্যা আছে। প্রতিটি এন্ট্রিতে লিখে রাখা যায় ট্রিগার, পর্বের (এপিসোড) ধরন, স্থায়িত্ব, অনুশোচনার মাত্রা (1 থেকে 10), ওষুধ, তীব্রতার মাত্রা, অনুভূতি, শারীরিক লক্ষণ এবং যে কৌশলটি কাজে লাগিয়েছেন। এটি iPhone ও Android-এ বিনামূল্যে।",
+ "Can I log anger that I kept inside?": "যে রাগ ভেতরে চেপে রেখেছি, তা কি লিখে রাখা যায়?",
+ "Yes. Internal only is one of the episode types.": "হ্যাঁ। শুধু ভেতরে পর্বের ধরনগুলোর একটি।",
+ "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret": "IED-র জন্য রাগের বিস্ফোরণ ট্র্যাকার: ট্রিগার, পর্বের ধরন, অনুশোচনা",
+ "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.": "রাগের বিস্ফোরণ লিখে রাখুন: ট্রিগার (অসম্মান মনে হওয়া, হতাশা, অবিচার, সম্পর্কের টানাপোড়েন), মৌখিক, শারীরিক, সম্পত্তির ক্ষতি বা শুধু ভেতরে, স্থায়িত্ব এবং অনুশোচনার মাত্রা। বিনামূল্যে ও ব্যক্তিগত।",
+ "Intermittent explosive disorder": "ইন্টারমিটেন্ট এক্সপ্লোসিভ ডিসঅর্ডার (IED)",
+ "Anger outburst tracker for intermittent explosive disorder": "ইন্টারমিটেন্ট এক্সপ্লোসিভ ডিসঅর্ডারের জন্য রাগের বিস্ফোরণ ট্র্যাকার",
+ "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication.": "Surfacing iPhone ও Android-এর জন্য একটি বিনামূল্যের জার্নাল অ্যাপ, যেখানে ইন্টারমিটেন্ট এক্সপ্লোসিভ ডিসঅর্ডার (হঠাৎ তীব্র রাগের সমস্যা) নামে একটি স্বাস্থ্য সমস্যা আছে। প্রতিটি এন্ট্রিতে লিখে রাখা যায় ট্রিগার (অসম্মান মনে হওয়া, হতাশা, অবিচার ও সম্পর্কের টানাপোড়েনের মতো কিছু প্রস্তাবিত বিকল্প সহ), পর্বের ধরন (মৌখিক, শারীরিক, সম্পত্তির ক্ষতি, শুধু ভেতরে), মিনিটে স্থায়িত্ব, অনুশোচনার মাত্রা, আর ওষুধ।",
+ "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.": "সময়ের সাথে সাথে এন্ট্রিগুলো দেখায় কোন ট্রিগারগুলো রাগের বিস্ফোরণের আগে আসে, কতবার রাগ শুধু ভেতরে ছিল, অনুশোচনা সময়ের সাথে কেমন বদলাল, আর কোন কৌশলগুলো কাজে লেগেছে বলে আপনি মনে করেছেন।",
+ "Got cut off in traffic and yelled until my throat hurt. Pulled over and waited it out.": "ট্রাফিকে কেউ পথ কেটে দিল, আমি গলা ব্যথা হওয়া পর্যন্ত চিৎকার করলাম। গাড়ি থামিয়ে অপেক্ষা করলাম, রাগটা কমে এল।"
+}

@@ -1,0 +1,15 @@
+{
+ "PTSD": "PTSD",
+ "Loud bang": "เสียงดังปัง",
+ "Is there an app to track PTSD triggers and flashbacks?": "มีแอปสำหรับติดตามสิ่งกระตุ้นและฟลัชแบ็กของ PTSD ไหม",
+ "Yes. Surfacing has a PTSD / Complex PTSD condition. Each entry can record whether something triggered it and what the trigger was, the flashback type (intrusive memory, emotional flood, physical sensation, dissociative episode), intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "มี Surfacing มีภาวะสุขภาพ PTSD / PTSD เชิงซ้อน ในแต่ละรายการบันทึกได้ว่ามีสิ่งกระตุ้นหรือไม่และสิ่งกระตุ้นคืออะไร ประเภทของฟลัชแบ็ก (ภาพความทรงจำผุดขึ้นมา อารมณ์ท่วมท้น ความรู้สึกทางกาย อาการแยกตัวจากตัวเอง) ระดับความรุนแรงตั้งแต่ 1 ถึง 10 ความรู้สึก อาการทางกาย และทักษะที่ใช้ ใช้ฟรีบน iPhone และ Android",
+ "Does it cover complex PTSD (C-PTSD)?": "รองรับ PTSD เชิงซ้อน (C-PTSD) ไหม",
+ "The condition is listed in the app as PTSD / Complex PTSD, and searching for CPTSD or C-PTSD finds it. It asks the same questions for both.": "ในแอปภาวะนี้ใช้ชื่อว่า PTSD / PTSD เชิงซ้อน และค้นหาด้วย CPTSD หรือ C-PTSD ก็เจอ คำถามเหมือนกันทั้งสองแบบ",
+ "PTSD Symptom Tracker and Trigger Journal: Free, No Account": "แอปบันทึกอาการ PTSD และสิ่งกระตุ้น: ฟรี ไม่ต้องสมัครบัญชี",
+ "Log PTSD and complex PTSD episodes: triggers, flashback type, intensity, feelings, body symptoms, and the coping skill you used. Free, no account, stays on your phone. Export a report for your therapist.": "บันทึกช่วงที่มีอาการ PTSD และ PTSD เชิงซ้อน: สิ่งกระตุ้น ประเภทของฟลัชแบ็ก ระดับความรุนแรง ความรู้สึก อาการทางกาย และทักษะที่ใช้ ฟรี ไม่ต้องสมัครบัญชี ข้อมูลอยู่ในโทรศัพท์ของคุณ ส่งออกรายงานให้นักบำบัดได้",
+ "Post-traumatic stress disorder": "โรคเครียดหลังเหตุการณ์สะเทือนขวัญ (PTSD)",
+ "PTSD symptom tracker and trigger journal": "แอปติดตามอาการ PTSD และบันทึกสิ่งกระตุ้น",
+ "Surfacing is a free journal app for iPhone and Android for logging PTSD and complex PTSD episodes as they happen: what happened, how intense it was, what set it off, the type of flashback, and the coping skill you used and whether it helped.": "Surfacing เป็นแอปบันทึกประจำวันฟรีบน iPhone และ Android สำหรับจดช่วงที่มีอาการ PTSD และ PTSD เชิงซ้อนในตอนที่เกิดขึ้น: เกิดอะไรขึ้น รุนแรงแค่ไหน อะไรเป็นตัวกระตุ้น ฟลัชแบ็กประเภทไหน และทักษะที่ใช้ช่วยได้ไหม",
+ "Over time the entries show which triggers come up most, which flashback types, and which skills you rated as helping.": "เมื่อบันทึกสะสมไปเรื่อย ๆ รายการบันทึกจะแสดงให้เห็นว่าสิ่งกระตุ้นอะไรเจอบ่อยที่สุด ฟลัชแบ็กประเภทไหน และทักษะไหนที่คุณให้คะแนนว่าช่วยได้",
+ "Fireworks two streets over. I was back there for a few minutes before I noticed the room again.": "มีเสียงพลุห่างไปสองสามซอย ฉันย้อนกลับไปอยู่ที่นั่นอีกครั้งอยู่ไม่กี่นาที กว่าจะรู้ตัวว่ากลับมาอยู่ในห้อง"
+}

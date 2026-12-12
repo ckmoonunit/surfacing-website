@@ -1,0 +1,15 @@
+{
+ "Phobia": "Fóbia",
+ "Park": "Park",
+ "Is there an app to log phobia exposures?": "Van olyan app, amivel naplózhatom a fóbiával való találkozásokat?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "A Surfacing egyik Állapota a Specifikus fóbia. Minden bejegyzésben rögzítheted a fóbia típusát, hogy találkoztál-e ma a kiváltó okkal, elkerülted-e, az erősségi szintet 1-től 10-ig, az érzéseket, a testi tüneteket és a használt készséget. Ingyenes iPhone-on és Androidon.",
+ "Can I log a phobia that is not on the list?": "Naplózhatok olyan fóbiát, ami nincs a listán?",
+ "Yes. Phobia type has an Other option where you type your own.": "Igen. A Fóbia típusa mezőben van Egyéb lehetőség, ahová beírhatod a sajátodat.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "Fóbia napló: találkozások, elkerülés és a félelem erőssége",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "Naplózd a fóbiával való találkozásokat: a fóbia típusát, hogy találkoztál-e ma vele, elkerülted-e a kiváltó okot, a félelem erősségét, a testi tüneteket és a használt készséget. Ingyenes, privát, fiók nélkül.",
+ "Specific phobia": "Specifikus fóbia",
+ "Phobia tracker and exposure log": "Fóbiakövető és találkozási napló",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "A Surfacing egy ingyenes naplóapp iPhone-ra és Androidra specifikus fóbia naplózásához: a típus (állat, természeti környezet, vér, sérülés vagy orvosi helyzet, helyzetfüggő, vagy a saját szavaiddal), hogy találkoztál-e ma a kiváltó okkal, elkerülted-e, mennyire volt erős a félelem, és mit tettél.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "Idővel a bejegyzésekből látszik, milyen gyakran találkozol a kiváltó okkal, milyen gyakran kerülöd el, változik-e az erősség, és mely készségeket értékelted segítőnek.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "Póráz nélküli kutya a parkban. Átmentem az utca túloldalára, aztán rávettem magam, hogy visszasétáljak."
+}

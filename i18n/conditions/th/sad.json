@@ -1,0 +1,15 @@
+{
+ "Seasonal depression": "โรคซึมเศร้าตามฤดูกาล",
+ "Walk outside": "เดินออกไปข้างนอก",
+ "Is there an app to track seasonal depression and sunlight?": "มีแอปบันทึกโรคซึมเศร้าตามฤดูกาลและแสงแดดไหม",
+ "Surfacing has a Seasonal Affective Disorder condition that asks for sunlight exposure today in hours (0 to 16). The report places each answer on the day it was logged, next to intensity over time and a calendar of the year. It is free on iPhone and Android.": "Surfacing มีภาวะสุขภาพ \"โรคซึมเศร้าตามฤดูกาล\" ที่ถามว่า \"วันนี้ได้รับแสงแดดหรือไม่\" เป็นจำนวนชั่วโมง (0 ถึง 16) รายงานจะวางคำตอบแต่ละครั้งไว้ในวันที่บันทึก คู่กับระดับความรุนแรงตามช่วงเวลาและปฏิทินทั้งปี ใช้ฟรีบน iPhone และ Android",
+ "Can I see a whole year?": "ดูย้อนหลังทั้งปีได้ไหม",
+ "Yes. The report and the app both have a calendar of entries by day, and time charts step from 1 hour up to 1 year.": "ได้ ทั้งรายงานและแอปมีปฏิทินแสดงรายการบันทึกรายวัน และกราฟตามช่วงเวลาปรับได้ตั้งแต่ 1 ชั่วโมงไปจนถึง 1 ปี",
+ "Seasonal Depression Tracker: Log Mood and Sunlight Hours": "แอปบันทึกโรคซึมเศร้าตามฤดูกาล: อารมณ์และชั่วโมงแสงแดด",
+ "Log seasonal affective disorder: hours of sunlight each day next to intensity, feelings, energy and medication. Free, private, no account. Report for your therapist.": "บันทึกโรคซึมเศร้าตามฤดูกาล ทั้งชั่วโมงแสงแดดในแต่ละวัน คู่กับระดับความรุนแรง ความรู้สึก พลังงาน และการกินยา ฟรี เป็นส่วนตัว ไม่ต้องสมัครบัญชี มีรายงานไว้ให้นักบำบัดของคุณ",
+ "Seasonal affective disorder": "โรคซึมเศร้าตามฤดูกาล",
+ "Seasonal depression tracker with sunlight hours": "แอปบันทึกโรคซึมเศร้าตามฤดูกาลพร้อมชั่วโมงแสงแดด",
+ "Surfacing is a free journal app for iPhone and Android with a Seasonal Affective Disorder condition. Each entry can record how many hours of sunlight you got today, alongside intensity, feelings, body symptoms, medication, and the coping skill you used.": "Surfacing เป็นแอปบันทึกประจำวันฟรีบน iPhone และ Android ที่มีภาวะสุขภาพ \"โรคซึมเศร้าตามฤดูกาล\" ในแต่ละรายการบันทึก คุณบันทึกได้ว่าวันนี้ได้รับแสงแดดกี่ชั่วโมง พร้อมระดับความรุนแรง ความรู้สึก อาการทางร่างกาย การกินยา และทักษะที่ใช้",
+ "Over a season the entries show sunlight hours as dots by day, intensity over time, and the calendar of your year, so the months line up.": "ตลอดทั้งฤดู บันทึกจะแสดงชั่วโมงแสงแดดเป็นจุดรายวัน ระดับความรุนแรงตามช่วงเวลา และปฏิทินทั้งปีของคุณ ให้เห็นแต่ละเดือนเรียงต่อกัน",
+ "Dark when I left, dark when I got home. Ate lunch by the window on purpose.": "ตอนออกจากบ้านก็มืด ตอนกลับถึงบ้านก็มืด ฉันตั้งใจไปกินข้าวกลางวันริมหน้าต่าง"
+}

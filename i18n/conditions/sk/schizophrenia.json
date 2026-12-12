@@ -1,0 +1,15 @@
+{
+ "Psychosis": "Psychóza",
+ "Reality check": "Overenie reality",
+ "Is there an app to track psychosis symptoms?": "Existuje aplikácia na sledovanie príznakov psychózy?",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing má ochorenie Schizofrénia / Schizoafektívna porucha. Každý záznam môže zachytiť typ príznaku, či sa ti podarilo overiť si, či je to skutočné, lieky, intenzitu, pocity, telesné príznaky a použitú zručnosť. Je zadarmo na iPhone aj Android.",
+ "Does the app send my entries anywhere?": "Posiela aplikácia moje záznamy niekam?",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "Nie. Nie je tu žiadny účet ani server. Jediná sieťová požiadavka sa pýta App Store alebo Google Play, či existuje aktualizácia, a neposiela žiadne tvoje údaje. Ty rozhoduješ, či a kedy exportuješ správu.",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "Denník príznakov psychózy: typ príznaku, overenie reality, lieky",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "Zapisuj príznaky schizofrénie a schizoafektívnej poruchy: halucináciu, blud, neusporiadané myslenie, negatívne príznaky alebo paranoju, či sa ti podarilo overiť si, či je to skutočné, a lieky. Zadarmo a súkromne.",
+ "Schizophrenia and schizoaffective disorder": "Schizofrénia a schizoafektívna porucha",
+ "Symptom journal for schizophrenia and psychosis": "Denník príznakov schizofrénie a psychózy",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacing je bezplatná denníková aplikácia pre iPhone a Android s ochorením Schizofrénia / Schizoafektívna porucha. Každý záznam môže zachytiť typ príznaku (halucinácia, blud, neusporiadané myslenie, negatívny príznak, paranoja), či sa ti podarilo overiť si, či je to skutočné, a či si dnes užil lieky.",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "Postupom času záznamy ukážu, ktoré typy príznakov prichádzajú najčastejšie, ako často overenie reality fungovalo, ako sa zhodujú s dňami užívania liekov a ktoré zručnosti podľa tvojho hodnotenia pomáhali.",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "Z chodby mi znova zaznelo moje meno. Na otázku v byte prišla odpoveď, že nikto nevolal."
+}

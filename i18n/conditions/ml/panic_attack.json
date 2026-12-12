@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "പാനിക് അറ്റാക്ക്",
+ "Is there an app to track panic attacks?": "പാനിക് അറ്റാക്കുകൾ രേഖപ്പെടുത്താൻ ഒരു app ഉണ്ടോ?",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing-ൽ പാനിക് അറ്റാക്ക് എന്ന അവസ്ഥ ഉണ്ട്. ഓരോ എൻട്രിയിലും ഉണ്ടായ സാഹചര്യം, എത്ര മിനിറ്റ് നീണ്ടു, ട്രിഗർ, ആ സാഹചര്യത്തിൽ നിന്ന് മാറുകയോ അത് ഒഴിവാക്കുകയോ ചെയ്തോ, 1 മുതൽ 10 വരെ തീവ്രതയുടെ അളവ്, വികാരങ്ങൾ, ശരീരത്തിലെ ലക്ഷണങ്ങൾ, ഉപയോഗിച്ച വിദ്യ എന്നിവ രേഖപ്പെടുത്താം. iPhone-ലും Android-ലും സൗജന്യമാണ്.",
+ "Can I log an attack that woke me up at night?": "രാത്രി ഉറക്കത്തിൽ നിന്ന് ഉണർത്തിയ അറ്റാക്ക് രേഖപ്പെടുത്താമോ?",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "തീർച്ചയായും. രാത്രിയിൽ എന്നത് ഉണ്ടായ സാഹചര്യത്തിലെ ഒരു ഓപ്ഷനാണ്. രാവിലെയാണ് രേഖപ്പെടുത്തുന്നതെങ്കിൽ തീയതിയും സമയവും മാറ്റാം.",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "പാനിക് അറ്റാക്ക് ട്രാക്കർ: സാഹചര്യം, ദൈർഘ്യം, ട്രിഗറുകൾ",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "ഓരോ പാനിക് അറ്റാക്കും രേഖപ്പെടുത്താം: അപ്രതീക്ഷിതം, പ്രതീക്ഷിച്ചത്, രാത്രിയിൽ, സാഹചര്യം മൂലം, എത്ര നേരം നീണ്ടു, ട്രിഗർ, ശരീരത്തിലെ ലക്ഷണങ്ങൾ, എന്താണ് സഹായിച്ചത്. സൗജന്യവും സ്വകാര്യവും, അക്കൗണ്ട് വേണ്ട. തെറാപ്പിസ്റ്റിനായി ഒരു റിപ്പോർട്ടും.",
+ "Panic attack": "പാനിക് അറ്റാക്ക്",
+ "Panic attack tracker and log": "പാനിക് അറ്റാക്ക് ട്രാക്കറും രേഖയും",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "പാനിക് അറ്റാക്കുകൾ രേഖപ്പെടുത്താനുള്ള, iPhone-ലും Android-ലും സൗജന്യമായ ഒരു ജേണൽ app ആണ് Surfacing: ഉണ്ടായ സാഹചര്യം (അപ്രതീക്ഷിതം, പ്രതീക്ഷിച്ചത്, രാത്രിയിൽ, സാഹചര്യം മൂലം), എത്ര മിനിറ്റ് നീണ്ടു, എന്താണ് തുടങ്ങിവെച്ചത്, സാഹചര്യത്തിൽ നിന്ന് മാറിയോ, ഉപയോഗിച്ച വിദ്യ ഏതാണ് എന്നെല്ലാം.",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "കാലക്രമേണ എൻട്രികളിൽ നിന്ന് ഏതുതരം അറ്റാക്കാണ് കൂടുതൽ വരുന്നത്, എത്ര നേരം നീളുന്നു, ദിവസത്തിൽ ഏത് സമയത്താണ് ഉണ്ടാകുന്നത്, ഏതൊക്കെ വിദ്യകൾ സഹായിച്ചെന്ന് നിങ്ങൾ വിലയിരുത്തി എന്നിവ കാണാം.",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "പുലർച്ചെ 3 മണിക്ക് നെഞ്ചിടിപ്പോടെ ഉണർന്നു. അത് മാറുന്നതുവരെ അടുക്കളയിലെ തറയിൽ ഇരുന്നു."
+}

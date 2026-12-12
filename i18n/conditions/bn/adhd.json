@@ -1,0 +1,15 @@
+{
+ "ADHD": "ADHD",
+ "Timer": "টাইমার",
+ "Is there an app to track ADHD symptoms?": "ADHD-র লক্ষণ নথিভুক্ত করার কোনো অ্যাপ আছে কি?",
+ "Surfacing has an ADHD condition. Each entry can record the episode type, medication taken today, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. Entries take under 30 seconds, and you can change the date and time if you log later. It is free on iPhone and Android.": "Surfacing-এ ADHD নামে একটি স্বাস্থ্য সমস্যা যোগ করা আছে। প্রতিটি এন্ট্রিতে লেখা যায় পর্বের (এপিসোড) ধরন, আজ ওষুধ খেয়েছেন কি না, তীব্রতার মাত্রা (১ থেকে ১০), অনুভূতি, শরীরের লক্ষণ আর ব্যবহৃত কৌশল। একটি এন্ট্রি লিখতে ৩০ সেকেন্ডের কম সময় লাগে, আর পরে লিখলে তারিখ ও সময় বদলে নেওয়া যায়। অ্যাপটি iPhone ও Android-এ বিনামূল্যে পাওয়া যায়।",
+ "Can I track rejection sensitive dysphoria too?": "প্রত্যাখ্যানে সংবেদনশীল ডিসফোরিয়াও কি নথিভুক্ত করা যায়?",
+ "Yes. Rejection sensitivity is an ADHD episode type, and Rejection Sensitive Dysphoria is also its own condition in the app with its own questions.": "হ্যাঁ। প্রত্যাখ্যানে সংবেদনশীলতা ADHD-র একটি পর্বের (এপিসোড) ধরন, আবার প্রত্যাখ্যানে সংবেদনশীল ডিসফোরিয়া অ্যাপে আলাদা একটি স্বাস্থ্য সমস্যা হিসেবেও আছে, নিজস্ব প্রশ্নসহ।",
+ "ADHD Tracker: Log Hyperfocus, Shutdown, Impulsivity and Medication": "ADHD ট্র্যাকার: অতিমনোযোগ, থমকে যাওয়া, ঝোঁকের বশে কাজ ও ওষুধের হিসাব",
+ "Log ADHD episodes: rejection sensitivity, hyperfocus, shutdown, impulsivity or a distraction spiral, plus medication, intensity and what helped. Free, private, no account.": "ADHD-র পর্ব নথিভুক্ত করুন: প্রত্যাখ্যানে সংবেদনশীলতা, অতিমনোযোগ, থমকে যাওয়া, ঝোঁকের বশে কাজ বা মনোযোগ হারানোর চক্র, সঙ্গে ওষুধ, তীব্রতার মাত্রা আর কী কাজে লেগেছে। বিনামূল্যে, ব্যক্তিগত, অ্যাকাউন্ট লাগে না।",
+ "Attention deficit hyperactivity disorder": "অ্যাটেনশন ডেফিসিট হাইপারঅ্যাক্টিভিটি ডিসঅর্ডার (এডিএইচডি)",
+ "ADHD symptom tracker and journal": "ADHD লক্ষণ ট্র্যাকার ও জার্নাল",
+ "Surfacing is a free journal app for iPhone and Android with an ADHD condition. Each entry can record the episode type (rejection sensitivity, hyperfocus, shutdown, impulsivity, distraction spiral), whether you took your medication today, how intense it was, and what you did about it.": "Surfacing একটি বিনামূল্যের জার্নাল অ্যাপ (iPhone ও Android), যেখানে ADHD নামে একটি স্বাস্থ্য সমস্যা আছে। প্রতিটি এন্ট্রিতে লেখা যায় পর্বের (এপিসোড) ধরন (প্রত্যাখ্যানে সংবেদনশীলতা, অতিমনোযোগ, থমকে যাওয়া, ঝোঁকের বশে কাজ, মনোযোগ হারানোর চক্র), আজ ওষুধ খেয়েছেন কি না, কতটা তীব্র ছিল, আর আপনি কী করেছিলেন।",
+ "Over time the entries show which episode types come most, when in the day they happen, how they line up with medication days, and which skills you rated as helping.": "সময়ের সঙ্গে এন্ট্রিগুলো দেখাতে পারে কোন ধরনের পর্ব বেশি আসে, দিনের কোন সময়ে ঘটে, ওষুধ খাওয়ার দিনগুলোর সঙ্গে কীভাবে মেলে, আর কোন কৌশলগুলোকে আপনি সহায়ক বলে রেটিং দিয়েছেন।",
+ "Sat down to answer one email and looked up three hours later deep in an unrelated project.": "একটা ইমেইলের উত্তর দিতে বসেছিলাম, তিন ঘণ্টা পর মাথা তুলে দেখি সম্পূর্ণ অন্য একটা প্রজেক্টে ডুবে আছি।"
+}

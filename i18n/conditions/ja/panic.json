@@ -1,0 +1,15 @@
+{
+ "Grocery store": "スーパー",
+ "Panic disorder": "パニック障害",
+ "Long line": "長い列",
+ "Is there an app to log panic episodes?": "パニックのエピソードを記録できるアプリはありますか?",
+ "Surfacing has a Panic Disorder condition. Each entry can record the duration in minutes, whether something triggered it and what, whether you left or avoided a situation because of it, intensity, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacingには「パニック症」という病気の項目があります。記録ごとに、エピソードの長さ(分)、きっかけがあったかどうかとその内容、それが原因でその場を離れたり避けたりしたか、強さのレベル、気持ち、体の症状、使った対処法を残せます。iPhoneとAndroidで無料で使えます。",
+ "What is the difference between Panic Disorder and Panic Attack in the app?": "アプリの「パニック症」と「パニック発作」は何が違いますか?",
+ "They are two separate conditions with their own questions. Panic Attack also asks for the attack context (unexpected, expected, nocturnal or situational). Turn on whichever matches how you and your clinician describe it.": "この2つは別々の病気の項目で、それぞれ専用の質問があります。「パニック発作」では、発作のときの状況(予期していなかった、予期していた(きっかけあり)、夜間、状況による)も尋ねます。ご自身や担当の先生の捉え方に合うほうをオンにしてください。",
+ "Panic Disorder Tracker: Log Episodes, Duration and Triggers": "パニック障害の記録アプリ:エピソードの長さときっかけを記録",
+ "Log panic episodes: how long they lasted, what set them off, whether you left the situation, body symptoms, and the skill you used. Free, no account, stays on your phone. Report for your therapist.": "パニックのエピソードを記録できます。続いた長さ、きっかけ、その場を離れたか、体の症状、使った対処法を残せます。無料でアカウントは不要、データはスマートフォンの中だけに保存されます。カウンセラーや主治医に見せるレポートも作れます。",
+ "Panic disorder tracker and episode log": "パニック障害の記録とエピソードログ",
+ "Surfacing is a free journal app for iPhone and Android for logging panic episodes: how long it lasted, what set it off, whether you left or avoided a situation because of it, what your body did, and the coping skill you used and whether it helped.": "Surfacingは、パニックのエピソードを記録できる、iPhoneとAndroid向けの無料の日記アプリです。続いた長さ、きっかけ、それが原因でその場を離れたり避けたりしたか、体に起きたこと、使った対処法と役に立ったかどうかを残せます。",
+ "Over time the entries show how long episodes last, which triggers repeat, how often you left a situation, and which skills you rated as helping.": "記録を重ねると、エピソードがどのくらい続くか、どんなきっかけが繰り返されるか、どれくらいその場を離れたか、どの対処法が役に立ったと感じたかが見えてきます。",
+ "Checkout line at the grocery store. Chest went tight and I was sure I had to get out.": "スーパーのレジの列で。胸が締めつけられて、今すぐここを出なければと思った。"
+}

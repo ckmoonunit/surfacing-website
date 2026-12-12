@@ -1,0 +1,16 @@
+{
+ "Car": "Araba",
+ "Anger outbursts": "Öfke patlamaları",
+ "Timeout": "Ara verdim",
+ "Is there an app to track anger outbursts?": "Öfke patlamalarını takip etmek için bir uygulama var mı?",
+ "Surfacing has an Intermittent Explosive Disorder condition. Each entry can record the trigger, the episode type, duration, regret level from 1 to 10, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing'de Aralıklı Patlayıcı Bozukluk sağlık durumu var. Her kayıtta tetikleyiciyi, atak türünü, süreyi, 1 ile 10 arasında pişmanlık düzeyini, ilacı, yoğunluk düzeyini, duyguları, bedensel belirtileri ve kullandığın beceriyi kaydedebilirsin. iPhone ve Android'de ücretsizdir.",
+ "Can I log anger that I kept inside?": "İçimde tuttuğum öfkeyi de kaydedebilir miyim?",
+ "Yes. Internal only is one of the episode types.": "Evet. Yalnızca içsel, atak türlerinden biridir.",
+ "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret": "Aralıklı Patlayıcı Bozukluk için Öfke Patlaması Takibi: Tetikleyiciler, Atak Türü, Pişmanlık",
+ "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.": "Öfke patlamalarını kaydet: tetikleyici (saygısızlık algısı, hayal kırıklığı, haksızlık, ilişki çatışması), sözlü, fiziksel, eşyaya zarar verme ya da yalnızca içsel, süre ve pişmanlık düzeyi. Ücretsiz ve gizli.",
+ "Intermittent explosive disorder": "Aralıklı patlayıcı bozukluk",
+ "Anger outburst tracker for intermittent explosive disorder": "Aralıklı patlayıcı bozukluk için öfke patlaması takibi",
+ "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication.": "Surfacing, iPhone ve Android için ücretsiz bir günlük uygulamasıdır ve Aralıklı Patlayıcı Bozukluk sağlık durumunu içerir. Her kayıtta tetikleyiciyi (saygısızlık algısı, hayal kırıklığı, haksızlık ve ilişki çatışması için öneriler sunulur), atak türünü (sözlü, fiziksel, eşyaya zarar verme, yalnızca içsel), süreyi dakika olarak, pişmanlık düzeyini ve ilacı kaydedebilirsin.",
+ "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.": "Zamanla kayıtlar, patlamalardan önce hangi tetikleyicilerin geldiğini, ne sıklıkla içsel kaldığını, pişmanlığın zaman içindeki seyrini ve hangi becerilerin işe yaradığını düşündüğünü gösterir.",
+ "Got cut off in traffic and yelled until my throat hurt. Pulled over and waited it out.": "Trafikte önüm kesildi ve boğazım ağrıyana kadar bağırdım. Kenara çekip geçmesini bekledim."
+}

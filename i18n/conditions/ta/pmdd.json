@@ -1,0 +1,15 @@
+{
+ "PMDD": "PMDD",
+ "Took a walk": "நடந்து சென்றேன்",
+ "Is there an app to track PMDD symptoms by cycle?": "மாதவிடாய்ச் சுழற்சிக் கட்டத்துக்கு ஏற்ப PMDD அறிகுறிகளைக் கண்காணிக்க ஒரு app உள்ளதா?",
+ "Surfacing has a PMDD condition. Each entry can record cycle phase, symptoms today, impact on daily functioning, medication, intensity, feelings and body symptoms. Period tracking on the entry form is optional and off unless you turn it on. It is free on iPhone and Android.": "Surfacing-இல் PMDD என்ற உடல்நல நிலை உள்ளது. ஒவ்வொரு பதிவிலும் சுழற்சிக் கட்டம், இன்றைய அறிகுறிகள், அன்றாட வேலைகளில் ஏற்படும் பாதிப்பு, மருந்து, தீவிர அளவு, உணர்வுகள், உடல் அறிகுறிகள் ஆகியவற்றைப் பதிவு செய்யலாம். பதிவுப் படிவத்தில் மாதவிடாய்க் கண்காணிப்பு விருப்பத்துக்குரியது, நீங்கள் இயக்காவிட்டால் அது அணைந்தே இருக்கும். iPhone, Android இரண்டிலும் இலவசம்.",
+ "Does my cycle data leave my phone?": "என் சுழற்சித் தகவல் என் phone-ஐ விட்டு வெளியே போகுமா?",
+ "No. Like every entry, it stays on your phone in an encrypted database unless you export a report. Surfacing collects no data.": "போகாது. மற்ற எல்லாப் பதிவுகளையும் போலவே, நீங்கள் அறிக்கையை ஏற்றுமதி செய்யாத வரை இதுவும் உங்கள் phone-இல் குறியாக்கம் செய்யப்பட்ட தரவுத்தளத்திலேயே இருக்கும். Surfacing எந்தத் தரவையும் சேகரிக்காது.",
+ "PMDD Tracker: Log Cycle Phase, Symptoms and Daily Impact": "PMDD டிராக்கர்: சுழற்சிக் கட்டம், அறிகுறிகள், அன்றாடப் பாதிப்பைப் பதிவு செய்யுங்கள்",
+ "Log PMDD: cycle phase, symptoms today (irritability, depression, anxiety, mood swings, fatigue, bloating, breast tenderness), impact on daily functioning, and medication. Free and private.": "PMDD-ஐப் பதிவு செய்யுங்கள்: சுழற்சிக் கட்டம், இன்றைய அறிகுறிகள் (எரிச்சல், மனச்சோர்வு, பதற்றம், மனநிலை மாற்றங்கள், சோர்வு, வயிறு உப்புசம், மார்பகம் தொட்டால் வலி), அன்றாட வேலைகளில் ஏற்படும் பாதிப்பு, மருந்து. இலவசம், தனிப்பட்டது.",
+ "Premenstrual dysphoric disorder": "மாதவிடாய்க்கு முந்தைய மனநிலைக் கோளாறு (PMDD)",
+ "PMDD symptom tracker by cycle phase": "சுழற்சிக் கட்டம் வாரியாக PMDD அறிகுறி டிராக்கர்",
+ "Surfacing is a free journal app for iPhone and Android with a PMDD condition. Each entry can record your cycle phase (luteal, menstrual, follicular, ovulation), symptoms today, the impact on daily functioning, and medication. Period tracking on the entry form is there too if you turn it on.": "Surfacing என்பது iPhone, Android-க்கான இலவச டைரி app, அதில் PMDD என்ற உடல்நல நிலை உள்ளது. ஒவ்வொரு பதிவிலும் உங்கள் சுழற்சிக் கட்டம் (லூட்டியல், மாதவிடாய், முட்டை வளர்நிலை, அண்டவிடுப்பு), இன்றைய அறிகுறிகள், அன்றாட வேலைகளில் ஏற்படும் பாதிப்பு, மருந்து ஆகியவற்றைப் பதிவு செய்யலாம். நீங்கள் இயக்கினால், பதிவுப் படிவத்தில் மாதவிடாய்க் கண்காணிப்பும் வரும்.",
+ "Over time the entries show which symptoms come in which phase, how much they affected daily life, and which skills you rated as helping.": "காலப்போக்கில் பதிவுகள் காட்டும்: எந்தக் கட்டத்தில் எந்த அறிகுறிகள் வருகின்றன, அன்றாட வாழ்க்கையை எவ்வளவு பாதித்தன, எந்தத் திறன்கள் உதவியதாக மதிப்பிட்டீர்கள்.",
+ "Snapped at my sister over nothing. Same week as last month.": "காரணமே இல்லாமல் தங்கையிடம் எரிந்து விழுந்தேன். போன மாதமும் இதே வாரம்தான்."
+}

@@ -1,0 +1,15 @@
+{
+ "Phobia": "फ़ोबिया",
+ "Park": "पार्क",
+ "Is there an app to log phobia exposures?": "क्या फ़ोबिया के सामने आने को दर्ज करने वाला कोई ऐप है?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing में स्पेसिफ़िक फ़ोबिया स्वास्थ्य स्थिति मौजूद है। हर एंट्री में फ़ोबिया का प्रकार, क्या आज ट्रिगर का सामना हुआ, क्या आप उससे बचे, 1 से 10 तक तीव्रता का स्तर, भावनाएँ, शरीर के लक्षण और इस्तेमाल की गई स्किल दर्ज की जा सकती है। यह iPhone और Android पर मुफ़्त है।",
+ "Can I log a phobia that is not on the list?": "क्या मैं ऐसा फ़ोबिया दर्ज कर सकता हूँ जो सूची में नहीं है?",
+ "Yes. Phobia type has an Other option where you type your own.": "हाँ। फ़ोबिया का प्रकार में अन्य का विकल्प है, जिसमें आप अपना प्रकार खुद लिख सकते हैं।",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "फ़ोबिया ट्रैकर: ट्रिगर का सामना, बचाव और डर की तीव्रता दर्ज करें",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "फ़ोबिया के सामने आने को दर्ज करें: फ़ोबिया का प्रकार, क्या आज सामना हुआ, क्या आप ट्रिगर से बचे, डर की तीव्रता, शरीर के लक्षण और इस्तेमाल की गई स्किल। मुफ़्त, निजी, कोई अकाउंट नहीं।",
+ "Specific phobia": "स्पेसिफ़िक फ़ोबिया",
+ "Phobia tracker and exposure log": "फ़ोबिया ट्रैकर और सामना दर्ज करने का लॉग",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacing iPhone और Android के लिए एक मुफ़्त जर्नल ऐप है, जिसमें आप किसी स्पेसिफ़िक फ़ोबिया को दर्ज कर सकते हैं: उसका प्रकार (जानवर, प्राकृतिक माहौल, खून, चोट या इलाज, हालात से जुड़ा, या आपका अपना), क्या आज ट्रिगर का सामना हुआ, क्या आप उससे बचे, डर कितना तीव्र था, और आपने क्या किया।",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "समय के साथ एंट्रियाँ दिखाती हैं कि ट्रिगर से कितनी बार सामना होता है, आप कितनी बार बचते हैं, तीव्रता बदलती है या नहीं, और किन स्किल्स को आपने मददगार माना।",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "पार्क में एक कुत्ता खुला घूम रहा था। मैं सड़क पार कर गया, फिर खुद को समझाकर वापस चलकर आया।"
+}

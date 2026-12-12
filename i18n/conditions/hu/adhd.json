@@ -1,0 +1,15 @@
+{
+ "ADHD": "ADHD",
+ "Timer": "Időzítő",
+ "Is there an app to track ADHD symptoms?": "Van olyan app az ADHD tüneteinek követésére?",
+ "Surfacing has an ADHD condition. Each entry can record the episode type, medication taken today, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. Entries take under 30 seconds, and you can change the date and time if you log later. It is free on iPhone and Android.": "A Surfacing tartalmaz egy ADHD állapotot. Minden bejegyzés rögzítheti az epizód típusát, hogy bevetted-e ma a gyógyszeredet, az erősségi szintet 1-től 10-ig, az érzéseket, a testi tüneteket és a használt készséget. Egy bejegyzés 30 másodpercnél kevesebb idő, és ha később naplózol, átállíthatod a dátumot és az időpontot. Ingyenes iPhone-on és Androidon.",
+ "Can I track rejection sensitive dysphoria too?": "Követhetem az elutasításérzékeny diszfóriát is?",
+ "Yes. Rejection sensitivity is an ADHD episode type, and Rejection Sensitive Dysphoria is also its own condition in the app with its own questions.": "Igen. Az elutasításérzékenység az ADHD egyik epizódtípusa, az elutasításérzékeny diszfória pedig külön állapotként is megtalálható az appban, saját kérdésekkel.",
+ "ADHD Tracker: Log Hyperfocus, Shutdown, Impulsivity and Medication": "ADHD követő: hiperfókusz, leállás, impulzivitás és gyógyszer naplózása",
+ "Log ADHD episodes: rejection sensitivity, hyperfocus, shutdown, impulsivity or a distraction spiral, plus medication, intensity and what helped. Free, private, no account.": "Naplózd az ADHD epizódokat: elutasításérzékenység, hiperfókusz, leállás, impulzivitás vagy elterelődési spirál, plusz gyógyszer, erősségi szint és ami segített. Ingyenes, privát, nincs fiók.",
+ "Attention deficit hyperactivity disorder": "Figyelemhiányos hiperaktivitászavar",
+ "ADHD symptom tracker and journal": "ADHD tünetkövető és napló",
+ "Surfacing is a free journal app for iPhone and Android with an ADHD condition. Each entry can record the episode type (rejection sensitivity, hyperfocus, shutdown, impulsivity, distraction spiral), whether you took your medication today, how intense it was, and what you did about it.": "A Surfacing ingyenes naplóapp iPhone-ra és Androidra, ADHD állapottal. Minden bejegyzés rögzítheti az epizód típusát (elutasításérzékenység, hiperfókusz, leállás, impulzivitás, elterelődési spirál), hogy bevetted-e ma a gyógyszeredet, mennyire volt erős, és mit tettél ellene.",
+ "Over time the entries show which episode types come most, when in the day they happen, how they line up with medication days, and which skills you rated as helping.": "Idővel a bejegyzésekből látszik, mely epizódtípusok jönnek leggyakrabban, a nap mely szakában fordulnak elő, hogyan viszonyulnak a gyógyszeres napokhoz, és mely készségeket értékelted segítőnek.",
+ "Sat down to answer one email and looked up three hours later deep in an unrelated project.": "Leültem megválaszolni egy e-mailt, és három órával később egy teljesen másik projekt közepén néztem fel."
+}

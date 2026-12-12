@@ -1,0 +1,15 @@
+{
+ "Seasonal depression": "Kaamosmasennus",
+ "Walk outside": "Kävely ulkona",
+ "Is there an app to track seasonal depression and sunlight?": "Onko olemassa sovellusta kaamosmasennuksen ja auringonvalon seurantaan?",
+ "Surfacing has a Seasonal Affective Disorder condition that asks for sunlight exposure today in hours (0 to 16). The report places each answer on the day it was logged, next to intensity over time and a calendar of the year. It is free on iPhone and Android.": "Surfacingissa on sairaus nimeltä Kausittainen masennus, jossa kysytään Auringonvaloa tänään tunteina (0 ja 16 tunnin väliltä). Raportti sijoittaa jokaisen vastauksen sille päivälle, jona se kirjattiin, voimakkuustason kehityksen ja vuosikalenterin viereen. Sovellus on ilmainen iPhonelle ja Androidille.",
+ "Can I see a whole year?": "Näkyykö koko vuosi?",
+ "Yes. The report and the app both have a calendar of entries by day, and time charts step from 1 hour up to 1 year.": "Kyllä. Sekä raportissa että sovelluksessa on päiväkohtainen merkintäkalenteri, ja aikakaaviot ulottuvat yhdestä tunnista yhteen vuoteen.",
+ "Seasonal Depression Tracker: Log Mood and Sunlight Hours": "Kaamosmasennuksen seuranta: kirjaa mieliala ja auringonvalon tunnit",
+ "Log seasonal affective disorder: hours of sunlight each day next to intensity, feelings, energy and medication. Free, private, no account. Report for your therapist.": "Kirjaa kausittainen masennus: päivän auringonvalon tunnit voimakkuustason, tunteiden, jaksamisen ja lääkityksen rinnalle. Ilmainen, yksityinen, ei tiliä. Raportti terapeuttia varten.",
+ "Seasonal affective disorder": "Kausittainen masennus",
+ "Seasonal depression tracker with sunlight hours": "Kaamosmasennuksen seuranta auringonvalon tunneilla",
+ "Surfacing is a free journal app for iPhone and Android with a Seasonal Affective Disorder condition. Each entry can record how many hours of sunlight you got today, alongside intensity, feelings, body symptoms, medication, and the coping skill you used.": "Surfacing on ilmainen päiväkirjasovellus iPhonelle ja Androidille, ja siinä on sairaus nimeltä Kausittainen masennus. Jokaiseen merkintään voi kirjata, kuinka monta tuntia auringonvaloa sait tänään, sekä voimakkuustason, tunteet, kehon oireet, lääkityksen ja käyttämäsi taidon.",
+ "Over a season the entries show sunlight hours as dots by day, intensity over time, and the calendar of your year, so the months line up.": "Yhden kauden aikana merkinnöistä näkyvät auringonvalon tunnit pisteinä päivittäin, voimakkuustason kehitys ja vuosikalenteri, joten kuukaudet asettuvat vierekkäin.",
+ "Dark when I left, dark when I got home. Ate lunch by the window on purpose.": "Pimeää lähtiessä, pimeää kotiin tullessa. Söin lounaan tarkoituksella ikkunan vieressä."
+}

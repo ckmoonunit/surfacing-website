@@ -1,0 +1,14 @@
+{
+ "Migraine": "మైగ్రేన్",
+ "Dark room": "చీకటి గది",
+ "Is there an app to track migraine triggers?": "మైగ్రేన్ ట్రిగ్గర్లను నమోదు చేసే యాప్ ఉందా?",
+ "Surfacing has a Migraine Disorder condition. Each entry can record the trigger, whether you had an episode today, aura, duration in hours, severity, medication, intensity, feelings and body symptoms. It is free on iPhone and Android.": "Surfacing లో మైగ్రేన్ సమస్య అనే ఆరోగ్య స్థితి ఉంది. ప్రతి నమోదులో ట్రిగ్గర్, ఈరోజు మైగ్రేన్ వచ్చిందా, ఆరా, ఎన్ని గంటలు ఉంది, తీవ్రత, మందు, తీవ్రత స్థాయి, భావాలు, శరీర లక్షణాలను రాయవచ్చు. ఇది iPhone, Android లో ఉచితం.",
+ "Can I use it as a headache diary for my doctor?": "డాక్టర్ కోసం తలనొప్పి డైరీగా వాడవచ్చా?",
+ "Yes. Export a report: a password-protected file that opens in any web browser, with a card for each question, the full entry history, and CSV and JSON downloads.": "వాడవచ్చు. రిపోర్ట్‌ను ఎగుమతి చేయండి: ఇది పాస్‌వర్డ్‌తో రక్షించిన ఫైల్. ఏ వెబ్ బ్రౌజర్‌లోనైనా తెరవవచ్చు. ప్రతి ప్రశ్నకు ఒక కార్డ్, పూర్తి నమోదుల చరిత్ర, CSV, JSON డౌన్‌లోడ్‌లు ఉంటాయి.",
+ "Migraine Tracker and Headache Diary: Triggers, Aura, Duration, Severity": "మైగ్రేన్ ట్రాకర్, తలనొప్పి డైరీ: ట్రిగ్గర్లు, ఆరా, ఎంతసేపు, తీవ్రత",
+ "Log migraines: triggers (stress, sleep, hormones, food or drink, light, sound, smell, weather), aura, duration in hours, severity, and medication. Free, private, no account.": "మైగ్రేన్‌లను నమోదు చేయండి: ట్రిగ్గర్లు (ఒత్తిడి, నిద్ర, హార్మోన్లు, ఆహారం లేదా పానీయం, వెలుతురు, శబ్దం, వాసన, వాతావరణం), ఆరా, ఎన్ని గంటలు ఉంది, తీవ్రత, మందు. ఉచితం, ప్రైవేట్, అకౌంట్ అవసరం లేదు.",
+ "Migraine tracker and headache diary": "మైగ్రేన్ ట్రాకర్, తలనొప్పి డైరీ",
+ "Surfacing is a free journal app for iPhone and Android with a Migraine Disorder condition. Each entry can record the trigger, with suggestions for stress, sleep disruption, hormones, food or drink, light, sound, smell and weather, whether you had a migraine episode today, aura, duration in hours, severity from 1 to 10, and medication.": "Surfacing iPhone, Android కోసం ఉచిత జర్నల్ యాప్. దీనిలో మైగ్రేన్ సమస్య అనే ఆరోగ్య స్థితి ఉంది. ప్రతి నమోదులో ట్రిగ్గర్ రాయవచ్చు (ఒత్తిడి, నిద్ర చెదరడం, హార్మోన్లు, ఆహారం లేదా పానీయం, వెలుతురు, శబ్దం, వాసన, వాతావరణం అని సూచనలు ఉంటాయి). అలాగే ఈరోజు మైగ్రేన్ వచ్చిందా, ఆరా, ఎన్ని గంటలు ఉంది, 1 నుంచి 10 వరకు తీవ్రత, మందు కూడా రాయవచ్చు.",
+ "Over time the entries show which triggers come before migraines, how often aura came first, duration and severity over time, and which skills you rated as helping.": "కాలక్రమేణా నమోదులు మైగ్రేన్‌కు ముందు ఏ ట్రిగ్గర్లు వస్తున్నాయో, ఎంత తరచుగా ముందు ఆరా వచ్చిందో, ఎంతసేపు ఉంది, తీవ్రత ఎలా మారిందో, ఏ నైపుణ్యాలు సహాయపడ్డాయని మీరు రేట్ చేశారో చూపిస్తాయి.",
+ "Short night, then a bright afternoon on the patio. Started behind my right eye.": "రాత్రి నిద్ర తక్కువైంది, తర్వాత మధ్యాహ్నం ఎండలో వాకిట్లో కూర్చున్నాను. కుడి కన్ను వెనుక మొదలైంది."
+}

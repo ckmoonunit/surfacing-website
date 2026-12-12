@@ -1,0 +1,15 @@
+{
+ "PMDD": "PMDD",
+ "Took a walk": "ไปเดินเล่น",
+ "Is there an app to track PMDD symptoms by cycle?": "มีแอปสำหรับติดตามอาการ PMDD ตามรอบเดือนไหม",
+ "Surfacing has a PMDD condition. Each entry can record cycle phase, symptoms today, impact on daily functioning, medication, intensity, feelings and body symptoms. Period tracking on the entry form is optional and off unless you turn it on. It is free on iPhone and Android.": "Surfacing มีภาวะสุขภาพ PMDD ในแต่ละรายการบันทึกได้ถึงช่วงของรอบเดือน อาการวันนี้ ผลต่อการใช้ชีวิตประจำวัน การกินยา ระดับความรุนแรง ความรู้สึก และอาการทางกาย การบันทึกประจำเดือนในแบบฟอร์มเป็นตัวเลือก และจะปิดอยู่จนกว่าคุณจะเปิดเอง ใช้ฟรีบน iPhone และ Android",
+ "Does my cycle data leave my phone?": "ข้อมูลรอบเดือนของฉันออกจากโทรศัพท์ไหม",
+ "No. Like every entry, it stays on your phone in an encrypted database unless you export a report. Surfacing collects no data.": "ไม่ออก เหมือนกับทุกรายการบันทึก ข้อมูลจะอยู่ในโทรศัพท์ของคุณในฐานข้อมูลที่เข้ารหัส เว้นแต่คุณจะส่งออกเป็นรายงานเอง Surfacing ไม่เก็บข้อมูลของคุณ",
+ "PMDD Tracker: Log Cycle Phase, Symptoms and Daily Impact": "แอปบันทึก PMDD: จดช่วงของรอบเดือน อาการ และผลต่อชีวิตประจำวัน",
+ "Log PMDD: cycle phase, symptoms today (irritability, depression, anxiety, mood swings, fatigue, bloating, breast tenderness), impact on daily functioning, and medication. Free and private.": "บันทึก PMDD: ช่วงของรอบเดือน อาการวันนี้ (หงุดหงิดง่าย ซึมเศร้า ความวิตกกังวล อารมณ์แปรปรวน อ่อนเพลีย ท้องอืด เจ็บคัดเต้านม) ผลต่อการใช้ชีวิตประจำวัน และการกินยา ฟรีและเป็นส่วนตัว",
+ "Premenstrual dysphoric disorder": "ภาวะอารมณ์แปรปรวนก่อนมีประจำเดือน (PMDD)",
+ "PMDD symptom tracker by cycle phase": "แอปติดตามอาการ PMDD ตามช่วงของรอบเดือน",
+ "Surfacing is a free journal app for iPhone and Android with a PMDD condition. Each entry can record your cycle phase (luteal, menstrual, follicular, ovulation), symptoms today, the impact on daily functioning, and medication. Period tracking on the entry form is there too if you turn it on.": "Surfacing เป็นแอปบันทึกประจำวันฟรีบน iPhone และ Android ที่มีภาวะสุขภาพ PMDD ในแต่ละรายการบันทึกช่วงของรอบเดือน (ระยะก่อนมีประจำเดือน ช่วงมีประจำเดือน ระยะฟอลลิคูลาร์ ช่วงไข่ตก) อาการวันนี้ ผลต่อการใช้ชีวิตประจำวัน และการกินยา ถ้าเปิดไว้ ก็บันทึกประจำเดือนในแบบฟอร์มได้ด้วย",
+ "Over time the entries show which symptoms come in which phase, how much they affected daily life, and which skills you rated as helping.": "เมื่อบันทึกสะสมไปเรื่อย ๆ รายการบันทึกจะแสดงให้เห็นว่าอาการไหนมาในช่วงไหนของรอบเดือน กระทบชีวิตประจำวันมากแค่ไหน และทักษะไหนที่คุณให้คะแนนว่าช่วยได้",
+ "Snapped at my sister over nothing. Same week as last month.": "ขึ้นเสียงใส่พี่สาวทั้งที่ไม่มีเรื่องอะไร เป็นสัปดาห์เดียวกับเดือนที่แล้วพอดี"
+}

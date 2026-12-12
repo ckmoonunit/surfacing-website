@@ -1,0 +1,15 @@
+{
+ "Phobia": "恐惧症",
+ "Park": "公园",
+ "Is there an app to log phobia exposures?": "有可以记录恐惧症接触情况的应用吗？",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing 有“特定恐惧症”健康状况。每条记录可以记下恐惧类型、今天是否接触了恐惧的诱因、是否回避了诱因、1 到 10 的强度等级、感受、身体症状，以及用过的技巧。iPhone 和 Android 上均可免费使用。",
+ "Can I log a phobia that is not on the list?": "我的恐惧症不在列表里，也能记录吗？",
+ "Yes. Phobia type has an Other option where you type your own.": "可以。“恐惧类型”里有“其他”选项，你可以自己输入。",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "恐惧症记录：记录接触、回避和恐惧强度",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "记录恐惧症接触情况：恐惧类型、今天是否接触、是否回避诱因、恐惧强度、身体症状和用过的技巧。免费、私密、无需账号。",
+ "Specific phobia": "特定恐惧症",
+ "Phobia tracker and exposure log": "恐惧症记录与接触日志",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacing 是一款适用于 iPhone 和 Android 的免费日记应用，可以用来记录特定恐惧症：恐惧类型（动物、自然环境、血液 / 受伤 / 医疗、情境性，或你自己填写的类型），今天是否接触了诱因，是否回避了它，恐惧有多强，以及你当时做了什么。",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "时间一长，这些记录会显示你接触诱因的频率、回避的频率、强度有没有变化，以及哪些技巧是你评为有帮助的。",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "公园里有只狗没拴绳。我走到了马路对面，后来又逼自己走了回来。"
+}

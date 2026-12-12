@@ -14,6 +14,8 @@ const RTL = new Set(['ar', 'ur', 'fa', 'he']); // right-to-left pages get dir="r
 const LANGS = JSON.parse(readFileSync(join(ROOT, 'i18n/languages.json'), 'utf8')); // code -> own name
 // Legal text stays English (house rule); the sample report has its own generator; the feelings pages
 // come from build-feelings.mjs, which this script runs: their words from i18n/feelings/, their text from i18n/feelings-chrome/.
+// The condition pages come from build-conditions.mjs, which this script runs too: app words from the app catalog, their
+// text from i18n/conditions-chrome/ and i18n/conditions/<lang>/.
 const PAGES = ['index.html', 'patients.html', 'clinicians.html', 'research.html', 'reporting.html', 'ai-analytics.html', 'download.html', 'mcp.html'];
 // Built by scripts/build-sample.mjs, one finished file per language: listed and linked here, never rewritten or deleted.
 const SAMPLE = 'sample-report.html';
@@ -60,7 +62,10 @@ const segments = page => { const s = new Set(); mapPage(strip(readFileSync(join(
 const ex = process.argv.indexOf('--extract');
 if (ex > 0) { writeFileSync(1, JSON.stringify(Object.fromEntries(segments(process.argv[ex + 1]).map(k => [k, ''])), null, 1) + '\n'); process.exit(0); }
 
-const url = (l, p) => `${SITE}/${l === 'en' ? '' : l + '/'}${p === 'index.html' ? '' : p}`;
+// The condition pages read the app (SURFACING_APP); without it this script stops before it deletes anything.
+if (!process.env.SURFACING_APP) { console.error('Set SURFACING_APP to the app repo (the condition pages read it).'); process.exit(2); }
+const { conditionPages, conditionLangs, writeConditions } = await import('./build-conditions.mjs');
+const url = (l, p) => `${SITE}/${l === 'en' ? '' : l + '/'}${p.replace(/(^|\/)index\.html$/, '$1')}`;
 const cats = Object.fromEntries(Object.keys(LANGS).filter(l => l !== 'en').map(l => [l, existsSync(join(ROOT, `i18n/${l}.json`)) ? JSON.parse(readFileSync(join(ROOT, `i18n/${l}.json`), 'utf8')) : {}]));
 const tagsOf = s => (s.match(/<\/?\d+\/?>/g) || []).sort().join('');
 const have = {}; // page -> languages
@@ -76,7 +81,10 @@ have[SAMPLE] = ['en', ...Object.keys(cats).filter(l => existsSync(join(ROOT, l, 
 // feelings pages borrow the nav and footer of /<lang>/download.html, so that page must be there too
 const feelLangs = feelingLangs(Object.keys(cats)).filter(l => have['download.html'].includes(l));
 for (const p of feelingPages) have[p] = ['en', ...feelLangs];
-const ALL = [...PAGES, ...feelingPages];
+// condition pages also borrow /<lang>/download.html's nav and footer
+const condHave = conditionLangs(Object.keys(cats).filter(l => have['download.html'].includes(l)));
+for (const p of conditionPages) have[p] = ['en', ...condHave[p]];
+const ALL = [...PAGES, ...feelingPages, ...conditionPages];
 const block = p => `<!-- lang -->\n${have[p].map(l => `<link rel="alternate" hreflang="${l}" href="${url(l, p)}">`).join('\n')}\n<link rel="alternate" hreflang="x-default" href="${url('en', p)}">\n<!-- /lang -->\n`;
 const withBlock = (h, p) => (have[p].length > 1 ? h.replace(/(<link rel="canonical"[^>]*>\n)/, (m) => m + block(p)) : h);
 for (const l of Object.keys(cats)) for (const f of existsSync(join(ROOT, l)) ? readdirSync(join(ROOT, l)) : []) if (f !== SAMPLE) rmSync(join(ROOT, l, f), { recursive: true, force: true });
@@ -87,15 +95,17 @@ for (const p of PAGES) {
     let h = mapPage(en, k => cats[l][k]);
     h = h.replace('<html lang="en">', `<html lang="${l}"${RTL.has(l) ? ' dir="rtl"' : ''}>`).replace(/(<link rel="canonical" href=")[^"]*/, (m, a) => a + url(l, p)).replace(/(<meta property="og:url" content=")[^"]*/, (m, a) => a + url(l, p));
     // /es/ pages: files come from the root, links go to the same language when that page exists in it
-    h = h.replace(/\b(href|src)="(?!https?:|\/|#|mailto:|data:)([^"]+)"/g, (m, a, v) => { const f = v.split(/[#?]/)[0]; return `${a}="/${have[f]?.includes(l) ? l + '/' : ''}${v}"`; })
+    h = h.replace(/\b(href|src)="(?!https?:|\/|#|mailto:|data:)([^"]+)"/g, (m, a, v) => { const f = v.split(/[#?]/)[0].replace(/(^|\/)$/, '$1index.html'); return `${a}="/${have[f]?.includes(l) ? l + '/' : ''}${v}"`; })
       .replace(/href="\/(#[^"]*)?"/g, (m, a = '') => (have['index.html'].includes(l) ? `href="/${l}/${a}"` : m)).replace(/\b(srcset)="(?!https?:|\/)([^"]+)"/g, (m, a, v) => `${a}="${v.replace(/(^|,\s*)(?=[a-z])/g, '$1/')}"`);
     const f = join(ROOT, l, p); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f, withBlock(h, p));
   }
 }
 writeFeelings(feelLangs);
+writeConditions(condHave);
 writeFileSync(join(ROOT, 'js/languages.js'), `// Written by scripts/build-lang.mjs: the languages each page exists in (the globe in js/main.js lists these).\nwindow.SURFACING_LANGS = ${JSON.stringify({ names: LANGS, pages: have })};\n`);
 let sm = readFileSync(join(ROOT, 'sitemap.xml'), 'utf8').replace(/\s*<!-- lang -->[\s\S]*?<!-- \/lang -->/g, '');
 const extra = ALL.flatMap(p => have[p].slice(1).map(l => `  <url>\n    <loc>${url(l, p)}</loc>\n  </url>`));
 if (extra.length) sm = sm.replace('</urlset>', `  <!-- lang -->\n${extra.join('\n')}\n  <!-- /lang -->\n</urlset>`);
 writeFileSync(join(ROOT, 'sitemap.xml'), sm);
-console.log(Object.entries(have).filter(([p]) => !p.startsWith('feelings/')).map(([p, l]) => `${p}: ${l.join(' ')}`).join('\n'));
+console.log(`conditions/: ${conditionPages.map(p => have[p].length - 1).join(' ').replace(/^(\d+)( \1)*$/, (m, n) => `${n} languages on every page`)}`);
+console.log(Object.entries(have).filter(([p]) => !p.startsWith('feelings/') && !p.startsWith('conditions/')).map(([p, l]) => `${p}: ${l.join(' ')}`).join('\n'));

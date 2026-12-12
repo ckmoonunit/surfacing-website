@@ -1,0 +1,15 @@
+{
+ "ADHD": "ADHD",
+ "Timer": "จับเวลา",
+ "Is there an app to track ADHD symptoms?": "มีแอปติดตามอาการ ADHD ไหม",
+ "Surfacing has an ADHD condition. Each entry can record the episode type, medication taken today, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. Entries take under 30 seconds, and you can change the date and time if you log later. It is free on iPhone and Android.": "Surfacing มีภาวะสุขภาพ ADHD แต่ละรายการบันทึกจะเก็บประเภทของอาการกำเริบ วันนี้กินยาแล้วหรือยัง ระดับความรุนแรงตั้งแต่ 1 ถึง 10 ความรู้สึก อาการทางร่างกาย และทักษะที่ใช้ได้ การบันทึกใช้เวลาไม่ถึง 30 วินาที และแก้ไขวันที่กับเวลาได้ถ้าบันทึกทีหลัง ใช้ฟรีบน iPhone และ Android",
+ "Can I track rejection sensitive dysphoria too?": "ติดตามภาวะ Rejection Sensitive Dysphoria ได้ด้วยไหม",
+ "Yes. Rejection sensitivity is an ADHD episode type, and Rejection Sensitive Dysphoria is also its own condition in the app with its own questions.": "ได้ ความไวต่อการถูกปฏิเสธเป็นหนึ่งในประเภทของอาการกำเริบของ ADHD และ Rejection Sensitive Dysphoria ก็เป็นภาวะสุขภาพแยกต่างหากในแอป พร้อมคำถามของตัวเอง",
+ "ADHD Tracker: Log Hyperfocus, Shutdown, Impulsivity and Medication": "ตัวติดตาม ADHD: บันทึกจดจ่อมาก ชัตดาวน์ ความหุนหันพลันแล่น และการกินยา",
+ "Log ADHD episodes: rejection sensitivity, hyperfocus, shutdown, impulsivity or a distraction spiral, plus medication, intensity and what helped. Free, private, no account.": "บันทึกอาการกำเริบของ ADHD: ความไวต่อการถูกปฏิเสธ จดจ่อมาก ชัตดาวน์ ความหุนหันพลันแล่น หรือใจลอยวนไปเรื่อย พร้อมการกินยา ระดับความรุนแรง และสิ่งที่ช่วยได้ ใช้ฟรี เป็นส่วนตัว ไม่ต้องสมัครบัญชี",
+ "Attention deficit hyperactivity disorder": "โรคสมาธิสั้น (ADHD)",
+ "ADHD symptom tracker and journal": "ตัวติดตามอาการและบันทึก ADHD",
+ "Surfacing is a free journal app for iPhone and Android with an ADHD condition. Each entry can record the episode type (rejection sensitivity, hyperfocus, shutdown, impulsivity, distraction spiral), whether you took your medication today, how intense it was, and what you did about it.": "Surfacing เป็นแอปบันทึกใช้ฟรีบน iPhone และ Android ที่มีภาวะสุขภาพ ADHD แต่ละรายการบันทึกจะเก็บประเภทของอาการกำเริบ (ความไวต่อการถูกปฏิเสธ จดจ่อมาก ชัตดาวน์ ความหุนหันพลันแล่น ใจลอยวนไปเรื่อย) วันนี้กินยาแล้วหรือยัง รุนแรงแค่ไหน และคุณทำอะไรกับมัน",
+ "Over time the entries show which episode types come most, when in the day they happen, how they line up with medication days, and which skills you rated as helping.": "เมื่อเวลาผ่านไป รายการบันทึกจะช่วยให้เห็นว่าอาการกำเริบประเภทใดเกิดบ่อยที่สุด เกิดช่วงไหนของวัน สัมพันธ์กับวันที่กินยาอย่างไร และทักษะใดที่คุณให้คะแนนว่าช่วยได้",
+ "Sat down to answer one email and looked up three hours later deep in an unrelated project.": "นั่งลงเพื่อตอบอีเมลฉบับเดียว พอเงยหน้าอีกทีก็ผ่านไปสามชั่วโมงแล้ว และจมอยู่กับงานอื่นที่ไม่เกี่ยวกันเลย"
+}

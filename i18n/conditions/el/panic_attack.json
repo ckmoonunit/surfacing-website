@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "Κρίσεις πανικού",
+ "Is there an app to track panic attacks?": "Υπάρχει εφαρμογή για να καταγράφω κρίσεις πανικού;",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Το Surfacing έχει την πάθηση Κρίση πανικού. Σε κάθε καταγραφή μπορείς να σημειώσεις το πλαίσιο της κρίσης, τη διάρκεια σε λεπτά, το ερέθισμα, αν έφυγες ή απέφυγες την κατάσταση, το επίπεδο έντασης από 1 έως 10, τα συναισθήματα, τα συμπτώματα στο σώμα και τη δεξιότητα που χρησιμοποίησες. Είναι δωρεάν σε iPhone και Android.",
+ "Can I log an attack that woke me up at night?": "Μπορώ να καταγράψω μια κρίση που με ξύπνησε τη νύχτα;",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "Ναι. Η επιλογή Νυχτερινή υπάρχει στο πλαίσιο της κρίσης και μπορείς να αλλάξεις την ημερομηνία και την ώρα αν την καταγράψεις το πρωί.",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "Κρίση πανικού: Καταγραφή πλαισίου, διάρκειας και ερεθισμάτων",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "Κατάγραψε κάθε κρίση πανικού: απροσδόκητη, αναμενόμενη, νυχτερινή ή καταστασιακή, πόσο κράτησε, το ερέθισμα, τα συμπτώματα στο σώμα και τι βοήθησε. Δωρεάν και ιδιωτικό, χωρίς λογαριασμό. Αναφορά για τον/την θεραπευτή σου.",
+ "Panic attack": "Κρίση πανικού",
+ "Panic attack tracker and log": "Καταγραφή και ημερολόγιο για κρίσεις πανικού",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "Το Surfacing είναι μια δωρεάν εφαρμογή ημερολογίου για iPhone και Android, για να καταγράφεις κρίσεις πανικού: το πλαίσιο (απροσδόκητη, αναμενόμενη, νυχτερινή ή καταστασιακή), πόσα λεπτά κράτησε, τι την προκάλεσε, αν έφυγες από την κατάσταση και ποια δεξιότητα χρησιμοποίησες.",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "Με τον καιρό, οι καταγραφές δείχνουν ποιο είδος κρίσης έρχεται πιο συχνά, πόσο διαρκούν, ποια ώρα της ημέρας συμβαίνουν και ποιες δεξιότητες βαθμολόγησες ως βοηθητικές.",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "Ξύπνησα στις 3 τα ξημερώματα με την καρδιά να χτυπά δυνατά. Κάθισα στο πάτωμα της κουζίνας μέχρι να περάσει."
+}

@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "పానిక్ అటాక్",
+ "Is there an app to track panic attacks?": "పానిక్ అటాక్‌లను ట్రాక్ చేయడానికి యాప్ ఉందా?",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacingలో ఆకస్మిక భయాందోళన అనే ఆరోగ్య స్థితి ఉంది. ప్రతి నమోదులో అటాక్ వచ్చిన సందర్భం, ఎన్ని నిమిషాలు ఉంది, ట్రిగ్గర్, ఆ పరిస్థితి నుంచి వెళ్లిపోయారా లేదా తప్పించుకున్నారా, 1 నుంచి 10 వరకు తీవ్రత స్థాయి, భావాలు, శరీర లక్షణాలు, వాడిన నైపుణ్యాలు నమోదు చేయవచ్చు. ఇది iPhone, Androidలో ఉచితం.",
+ "Can I log an attack that woke me up at night?": "రాత్రి నిద్రలోంచి లేపిన అటాక్‌ను నమోదు చేయవచ్చా?",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "చేయవచ్చు. రాత్రిపూట అనేది సందర్భ ఎంపికల్లో ఒకటి. ఉదయం నమోదు చేస్తే తేదీ, సమయం మార్చుకోవచ్చు.",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "పానిక్ అటాక్ ట్రాకర్: సందర్భం, ఎంతసేపు, ట్రిగ్గర్‌లు నమోదు చేయండి",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "ప్రతి పానిక్ అటాక్‌ను నమోదు చేయండి: ఊహించనిది, ఊహించినదే, రాత్రిపూట లేదా పరిస్థితి వల్ల, ఎంతసేపు ఉంది, ట్రిగ్గర్, శరీర లక్షణాలు, ఏది సహాయపడింది. ఉచితం, ప్రైవేట్, అకౌంట్ అవసరం లేదు. మీ థెరపిస్ట్ కోసం రిపోర్ట్.",
+ "Panic attack": "పానిక్ అటాక్",
+ "Panic attack tracker and log": "పానిక్ అటాక్ ట్రాకర్, నమోదు",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "Surfacing అనేది iPhone, Android కోసం ఉచిత జర్నల్ యాప్. పానిక్ అటాక్‌లను ఇందులో నమోదు చేయవచ్చు: సందర్భం (ఊహించనిది, ఊహించినదే, రాత్రిపూట, పరిస్థితి వల్ల), ఎన్ని నిమిషాలు ఉంది, ఏది రేకెత్తించింది, ఆ పరిస్థితి నుంచి వెళ్లిపోయారా, వాడిన నైపుణ్యం ఏమిటి.",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "కొంతకాలానికి ఈ నమోదులు ఏ రకం అటాక్ ఎక్కువగా వస్తోందో, ఎంతసేపు ఉంటున్నాయో, రోజులో ఏ సమయంలో వస్తున్నాయో, ఏ నైపుణ్యాలు సహాయపడ్డాయని మీరు రేట్ చేశారో చూపిస్తాయి.",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "తెల్లవారుజామున 3 గంటలకు గుండె దడదడలాడుతూ మెలకువ వచ్చింది. తగ్గే వరకు వంటగదిలో నేల మీద కూర్చున్నాను."
+}

@@ -1,0 +1,16 @@
+{
+ "Car": "รถยนต์",
+ "Anger outbursts": "อารมณ์โกรธระเบิด",
+ "Timeout": "แยกตัวไปพักให้สงบ",
+ "Is there an app to track anger outbursts?": "มีแอปสำหรับบันทึกอารมณ์โกรธระเบิดไหม",
+ "Surfacing has an Intermittent Explosive Disorder condition. Each entry can record the trigger, the episode type, duration, regret level from 1 to 10, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing มีภาวะสุขภาพ \"โรคควบคุมอารมณ์โกรธไม่ได้เป็นครั้งคราว\" ในแต่ละรายการบันทึก คุณบันทึกได้ว่าสิ่งกระตุ้นคืออะไร ประเภทของอาการกำเริบ ระยะเวลา ระดับความเสียใจตั้งแต่ 1 ถึง 10 การกินยา ระดับความรุนแรง ความรู้สึก อาการทางกาย และทักษะที่ใช้ ใช้ฟรีบน iPhone และ Android",
+ "Can I log anger that I kept inside?": "บันทึกความโกรธที่เก็บไว้ในใจได้ไหม",
+ "Yes. Internal only is one of the episode types.": "ได้ \"เกิดในใจเท่านั้น\" เป็นหนึ่งในประเภทของอาการกำเริบ",
+ "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret": "แอปบันทึกอารมณ์โกรธระเบิดสำหรับ IED: สิ่งกระตุ้น ประเภทของอาการกำเริบ และความเสียใจ",
+ "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.": "บันทึกอารมณ์โกรธระเบิด ทั้งสิ่งกระตุ้น (รู้สึกถูกไม่เคารพ หงุดหงิด ความไม่ยุติธรรม ความขัดแย้งในความสัมพันธ์) ทางวาจา ทางกาย ทรัพย์สินเสียหาย หรือเกิดในใจเท่านั้น ระยะเวลา และระดับความเสียใจ ใช้ฟรีและเป็นส่วนตัว",
+ "Intermittent explosive disorder": "โรคควบคุมอารมณ์โกรธไม่ได้เป็นครั้งคราว (IED)",
+ "Anger outburst tracker for intermittent explosive disorder": "แอปบันทึกอารมณ์โกรธระเบิดสำหรับโรคควบคุมอารมณ์โกรธไม่ได้เป็นครั้งคราว (IED)",
+ "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication.": "Surfacing เป็นแอปสมุดบันทึกฟรีบน iPhone และ Android ที่มีภาวะสุขภาพ \"โรคควบคุมอารมณ์โกรธไม่ได้เป็นครั้งคราว\" ในแต่ละรายการบันทึก คุณบันทึกสิ่งกระตุ้นได้ โดยมีตัวเลือกแนะนำ เช่น รู้สึกถูกไม่เคารพ หงุดหงิด ความไม่ยุติธรรม และความขัดแย้งในความสัมพันธ์ รวมถึงประเภทของอาการกำเริบ (ทางวาจา ทางกาย ทรัพย์สินเสียหาย เกิดในใจเท่านั้น) ระยะเวลาเป็นนาที ระดับความเสียใจ และการกินยา",
+ "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.": "เมื่อบันทึกไปเรื่อย ๆ คุณจะเห็นว่าสิ่งกระตุ้นแบบไหนมักมาก่อนอารมณ์ระเบิด บ่อยแค่ไหนที่ความโกรธอยู่แค่ในใจ ความเสียใจเปลี่ยนไปอย่างไรตามเวลา และทักษะไหนที่คุณให้คะแนนว่าช่วยได้",
+ "Got cut off in traffic and yelled until my throat hurt. Pulled over and waited it out.": "ถูกปาดหน้าบนถนนแล้วตะโกนจนเจ็บคอ แล้วจอดรถข้างทางรอจนอารมณ์ผ่านไป"
+}

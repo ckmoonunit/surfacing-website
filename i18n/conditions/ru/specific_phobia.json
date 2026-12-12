@@ -1,0 +1,15 @@
+{
+ "Phobia": "Фобия",
+ "Park": "Парк",
+ "Is there an app to log phobia exposures?": "Есть ли приложение, чтобы записывать контакты с тем, чего боишься?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "В Surfacing есть состояние «Специфическая фобия». В каждой записи можно отметить тип фобии, был ли сегодня контакт с триггером, избегал(а) ли ты его, интенсивность от 1 до 10, чувства, телесные симптомы и применённый навык. Приложение бесплатно для iPhone и Android.",
+ "Can I log a phobia that is not on the list?": "Можно ли записать фобию, которой нет в списке?",
+ "Yes. Phobia type has an Other option where you type your own.": "Да. В поле «Тип фобии» есть вариант «Другое», где можно ввести свой.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "Трекер фобий: контакты с триггером, избегание и интенсивность страха",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "Записывай контакты с фобией: тип фобии, был ли сегодня контакт, избегал(а) ли ты триггера, интенсивность страха, телесные симптомы и применённый навык. Бесплатно, приватно, без аккаунта.",
+ "Specific phobia": "Специфическая фобия",
+ "Phobia tracker and exposure log": "Трекер фобий и журнал контактов с триггером",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacing: бесплатный дневник для iPhone и Android, в котором можно записывать специфическую фобию: тип (животные, природная среда, кровь, травма или медицинское, ситуативная или твой вариант), был ли сегодня контакт с триггером, избегал(а) ли ты его, насколько сильным был страх и что ты делал(а).",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "Со временем записи показывают, как часто ты сталкиваешься с триггером, как часто избегаешь его, меняется ли интенсивность и какие навыки ты отметил(а) как помогающие.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "Собака без поводка в парке. Свернул(а) на другую сторону улицы, потом заставил(а) себя вернуться."
+}

@@ -1,0 +1,15 @@
+{
+ "Phobia": "Φοβία",
+ "Park": "Πάρκο",
+ "Is there an app to log phobia exposures?": "Υπάρχει εφαρμογή για να καταγράφω τις εκθέσεις σε ερέθισμα φοβίας;",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Το Surfacing έχει την πάθηση Ειδική φοβία. Κάθε καταγραφή μπορεί να περιλαμβάνει το είδος φοβίας, αν εκτέθηκες σήμερα στο ερέθισμα, αν το απέφυγες, το επίπεδο έντασης από 1 έως 10, συναισθήματα, συμπτώματα στο σώμα και τη δεξιότητα που χρησιμοποίησες. Είναι δωρεάν σε iPhone και Android.",
+ "Can I log a phobia that is not on the list?": "Μπορώ να καταγράψω μια φοβία που δεν υπάρχει στη λίστα;",
+ "Yes. Phobia type has an Other option where you type your own.": "Ναι. Στο Είδος φοβίας υπάρχει η επιλογή Άλλο, όπου γράφεις τη δική σου.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "Εφαρμογή καταγραφής φοβίας: εκθέσεις, αποφυγή και ένταση φόβου",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "Κατέγραψε τις εκθέσεις σε φοβία: είδος φοβίας, αν εκτέθηκες σήμερα, αν απέφυγες το ερέθισμα, ένταση φόβου, συμπτώματα στο σώμα και τη δεξιότητα που χρησιμοποίησες. Δωρεάν, ιδιωτικό, χωρίς λογαριασμό.",
+ "Specific phobia": "Ειδική φοβία",
+ "Phobia tracker and exposure log": "Καταγραφή φοβίας και εκθέσεων",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Το Surfacing είναι μια δωρεάν εφαρμογή ημερολογίου για iPhone και Android, για να καταγράφεις μια ειδική φοβία: το είδος (ζώο, φυσικό περιβάλλον, αίμα, τραυματισμός ή ιατρικά, καταστασιακή, ή δικό σου), αν εκτέθηκες σήμερα στο ερέθισμα, αν το απέφυγες, πόσο έντονος ήταν ο φόβος και τι έκανες.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "Με τον καιρό, οι καταγραφές δείχνουν πόσο συχνά συναντάς το ερέθισμα, πόσο συχνά το αποφεύγεις, αν αλλάζει η ένταση και ποιες δεξιότητες βαθμολόγησες ότι σε βοήθησαν.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "Σκύλος λυμένος στο πάρκο. Πέρασα απέναντι, μετά ανάγκασα τον εαυτό μου να γυρίσω πίσω."
+}

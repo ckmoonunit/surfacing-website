@@ -1,0 +1,15 @@
+{
+ "Phobia": "Fobi",
+ "Park": "Park",
+ "Is there an app to log phobia exposures?": "Fobiyle karşılaşmaları kaydetmek için bir uygulama var mı?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing'de Özgül Fobi adlı bir Sağlık Durumu var. Her kayıtta fobi türünü, bugün tetikleyiciyle karşılaşıp karşılaşmadığını, ondan kaçınıp kaçınmadığını, 1 ile 10 arasında yoğunluk düzeyini, duygularını, bedensel belirtilerini ve kullandığın beceriyi kaydedebilirsin. iPhone ve Android'de ücretsizdir.",
+ "Can I log a phobia that is not on the list?": "Listede olmayan bir fobiyi kaydedebilir miyim?",
+ "Yes. Phobia type has an Other option where you type your own.": "Evet. Fobi türünde, kendi fobini yazabileceğin bir Diğer seçeneği var.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "Fobi Takip Uygulaması: Karşılaşmaları, Kaçınmayı ve Korku Yoğunluğunu Kaydet",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "Fobiyle karşılaşmaları kaydet: fobi türü, bugün karşılaşıp karşılaşmadığın, tetikleyiciden kaçınıp kaçınmadığın, korku yoğunluğu, bedensel belirtiler ve kullandığın beceri. Ücretsiz, gizli, hesap gerekmez.",
+ "Specific phobia": "Özgül fobi",
+ "Phobia tracker and exposure log": "Fobi takibi ve karşılaşma kaydı",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacing, özgül bir fobiyi kaydetmek için iPhone ve Android'de kullanılan ücretsiz bir günlük uygulamasıdır. Türünü (hayvan, doğal ortam, kan, yaralanma veya tıbbi, duruma bağlı ya da kendi yazdığın), bugün tetikleyiciyle karşılaşıp karşılaşmadığını, ondan kaçınıp kaçınmadığını, korkunun ne kadar yoğun olduğunu ve ne yaptığını kaydedebilirsin.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "Zamanla kayıtlar, tetikleyiciyle ne sıklıkla karşılaştığını, ondan ne sıklıkla kaçındığını, yoğunluk düzeyinin değişip değişmediğini ve hangi becerilerin işe yaradığını nasıl değerlendirdiğini gösterir.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "Parkta tasmasız bir köpek vardı. Karşıya geçtim, sonra kendimi zorlayıp geri yürüdüm."
+}

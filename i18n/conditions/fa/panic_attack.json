@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "حمله‌های پانیک",
+ "Is there an app to track panic attacks?": "آیا اپلیکیشنی برای پیگیری حمله‌های پانیک وجود دارد؟",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing بیماری «حملهٔ پانیک» را دارد. در هر ثبت می‌توانید شرایط هنگام حمله، مدت را به دقیقه، محرک، اینکه آن موقعیت را ترک کردید یا از آن دوری کردید، میزان شدت از 1 تا 10، احساسات، علائم جسمی و مهارت اجراشده را بنویسید. این اپلیکیشن روی آیفون و اندروید رایگان است.",
+ "Can I log an attack that woke me up at night?": "آیا می‌توانم حمله‌ای را که شب مرا از خواب بیدار کرد ثبت کنم؟",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "بله. «شبانه» یکی از گزینه‌های شرایط حمله است و اگر صبح آن را ثبت می‌کنید، می‌توانید تاریخ و ساعت را تغییر دهید.",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "ردیاب حملهٔ پانیک: ثبت شرایط، مدت و محرک‌ها",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "هر حملهٔ پانیک را ثبت کنید: غیرمنتظره، قابل انتظار، شبانه یا موقعیتی، چقدر طول کشید، محرک، علائم جسمی و آنچه کمک کرد. رایگان و خصوصی، بدون حساب کاربری. گزارش برای درمانگرتان.",
+ "Panic attack": "حملهٔ پانیک",
+ "Panic attack tracker and log": "ردیاب و دفتر ثبت حملهٔ پانیک",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "Surfacing یک اپلیکیشن دفتر خاطرات رایگان برای آیفون و اندروید است که می‌توانید حمله‌های پانیک را در آن ثبت کنید: شرایط هنگام حمله (غیرمنتظره، قابل انتظار، شبانه یا موقعیتی)، چند دقیقه طول کشید، چه چیزی آن را شروع کرد، آیا موقعیت را ترک کردید و چه مهارتی به کار بردید.",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "با گذشت زمان، ثبت‌ها نشان می‌دهند کدام نوع حمله بیشتر پیش می‌آید، چقدر طول می‌کشد، در چه ساعتی از روز رخ می‌دهد و کدام مهارت‌ها را کمک‌کننده ارزیابی کرده‌اید.",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "ساعت 3 صبح با تپش شدید قلب از خواب پریدم. روی کف آشپزخانه نشستم تا تمام شد."
+}

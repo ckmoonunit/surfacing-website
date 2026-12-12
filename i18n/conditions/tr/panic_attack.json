@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "Panik atak",
+ "Is there an app to track panic attacks?": "Panik atakları takip eden bir uygulama var mı?",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing'de Panik Atak adlı bir Sağlık Durumu var. Her kayıtta atağın yaşandığı durumu, süreyi dakika olarak, tetikleyiciyi, ortamdan ayrılıp ayrılmadığını ya da kaçınıp kaçınmadığını, 1'den 10'a yoğunluk düzeyini, duyguları, bedensel belirtileri ve kullandığın beceriyi kaydedebilirsin. iPhone ve Android'de ücretsizdir.",
+ "Can I log an attack that woke me up at night?": "Beni gece uyandıran bir atağı kaydedebilir miyim?",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "Evet. Gece görülen, durum seçeneklerinden biri. Sabah kaydediyorsan tarihi ve saati değiştirebilirsin.",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "Panik Atak Takibi: Durumu, Süreyi ve Tetikleyicileri Kaydet",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "Her panik atağı kaydet: beklenmedik, beklenen, gece görülen ya da duruma bağlı, ne kadar sürdüğü, tetikleyici, bedensel belirtiler ve neyin işe yaradığı. Ücretsiz ve özel, hesap gerekmez. Terapistin için rapor.",
+ "Panic attack": "Panik atak",
+ "Panic attack tracker and log": "Panik atak takibi ve kaydı",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "Surfacing, panik atakları kaydetmek için iPhone ve Android'de ücretsiz bir günlük uygulamasıdır: atağın yaşandığı durum (beklenmedik, beklenen, gece görülen ya da duruma bağlı), kaç dakika sürdüğü, neyin tetiklediği, ortamdan ayrılıp ayrılmadığın ve kullandığın beceri.",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "Zamanla kayıtlar hangi tür atağın en sık geldiğini, ne kadar sürdüğünü, günün hangi saatlerinde yaşandığını ve işe yaradığını belirttiğin becerileri gösterir.",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "Gece 3'te kalbim küt küt atarak uyandım. Geçene kadar mutfak zemininde oturdum."
+}

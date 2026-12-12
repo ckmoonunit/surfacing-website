@@ -1,0 +1,15 @@
+{
+ "Phobia": "פוביה",
+ "Park": "פארק",
+ "Is there an app to log phobia exposures?": "יש אפליקציה לתיעוד חשיפות לפוביה?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "ל-Surfacing יש מצב רפואי של פוביה ספציפית. בכל רשומה אפשר לתעד את סוג הפוביה, אם הייתה היום חשיפה לטריגר, אם הייתה הימנעות ממנו, רמת עוצמה מ-1 עד 10, רגשות, תסמינים בגוף ואת המיומנות שהופעלה. האפליקציה בחינם באייפון ובאנדרואיד.",
+ "Can I log a phobia that is not on the list?": "אפשר לתעד פוביה שאינה ברשימה?",
+ "Yes. Phobia type has an Other option where you type your own.": "כן. ב“סוג הפוביה” יש אפשרות “אחר”, ושם אפשר להקליד פוביה משלך.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "מעקב פוביה: תיעוד חשיפות, הימנעות ועוצמת הפחד",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "לתעד חשיפות לפוביה: סוג הפוביה, אם הייתה חשיפה היום, אם הייתה הימנעות מהטריגר, עוצמת הפחד, תסמינים בגוף והמיומנות שהופעלה. בחינם, פרטי, בלי חשבון.",
+ "Specific phobia": "פוביה ספציפית",
+ "Phobia tracker and exposure log": "מעקב פוביה ויומן חשיפות",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacing היא אפליקציית יומן בחינם לאייפון ולאנדרואיד לתיעוד פוביה ספציפית: הסוג (בעל חיים, סביבה טבעית, דם, פציעה או עניין רפואי, תלוי מצב, או סוג משלך), אם הייתה היום חשיפה לטריגר, אם הייתה הימנעות ממנו, מה הייתה עוצמת הפחד ומה נעשה.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "עם הזמן הרשומות מראות באיזו תדירות פוגשים את הטריגר, באיזו תדירות נמנעים ממנו, אם העוצמה משתנה, ואילו מיומנויות דורגו כמועילות.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "כלב בלי רצועה בפארק. חציתי את הכביש, ואז אילצתי את עצמי לחזור."
+}

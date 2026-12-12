@@ -1,0 +1,15 @@
+{
+ "ADHD": "ADHD",
+ "Timer": "タイマー",
+ "Is there an app to track ADHD symptoms?": "ADHDの症状を記録できるアプリはありますか?",
+ "Surfacing has an ADHD condition. Each entry can record the episode type, medication taken today, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. Entries take under 30 seconds, and you can change the date and time if you log later. It is free on iPhone and Android.": "Surfacingには「ADHD」の病気の設定があります。記録ごとに、症状の種類、今日薬を飲んだかどうか、強さのレベル(1から10)、気持ち、体の症状、使った対処法を残せます。1件の記録は30秒もかかりません。あとから記録するときは、日付と時刻を変えられます。iPhoneとAndroidで無料で使えます。",
+ "Can I track rejection sensitive dysphoria too?": "拒絶過敏性不快気分(RSD)も記録できますか?",
+ "Yes. Rejection sensitivity is an ADHD episode type, and Rejection Sensitive Dysphoria is also its own condition in the app with its own questions.": "はい。「拒絶への敏感さ」はADHDの症状の種類のひとつです。また、拒絶過敏性不快気分はアプリ内で独立した病気としても用意されていて、専用の質問があります。",
+ "ADHD Tracker: Log Hyperfocus, Shutdown, Impulsivity and Medication": "ADHD記録アプリ:過集中、シャットダウン、衝動性、服薬を記録する",
+ "Log ADHD episodes: rejection sensitivity, hyperfocus, shutdown, impulsivity or a distraction spiral, plus medication, intensity and what helped. Free, private, no account.": "ADHDの症状を記録できます。拒絶への敏感さ、過集中、シャットダウン、衝動性、気がそれて抜け出せなくなる状態に加えて、服薬、強さのレベル、役に立ったことも残せます。無料で非公開、アカウントは不要です。",
+ "Attention deficit hyperactivity disorder": "注意欠如多動症(ADHD)",
+ "ADHD symptom tracker and journal": "ADHDの症状記録と日記",
+ "Surfacing is a free journal app for iPhone and Android with an ADHD condition. Each entry can record the episode type (rejection sensitivity, hyperfocus, shutdown, impulsivity, distraction spiral), whether you took your medication today, how intense it was, and what you did about it.": "Surfacingは、iPhoneとAndroidで無料で使える記録アプリで、「ADHD」の病気の設定があります。記録ごとに、症状の種類(拒絶への敏感さ、過集中、シャットダウン、衝動性、気がそれて抜け出せなくなる)、今日薬を飲んだかどうか、どのくらい強かったか、どう対処したかを残せます。",
+ "Over time the entries show which episode types come most, when in the day they happen, how they line up with medication days, and which skills you rated as helping.": "記録が増えると、どの種類の症状がいちばん多いか、一日のどの時間帯に起こるか、薬を飲んだ日とどう重なるか、どの対処法を役に立ったと評価したかが見えてきます。",
+ "Sat down to answer one email and looked up three hours later deep in an unrelated project.": "メールを1通返そうと座ったのに、気がつくと3時間たっていて、関係のない作業に没頭していました。"
+}

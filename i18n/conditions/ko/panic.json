@@ -1,0 +1,15 @@
+{
+ "Grocery store": "마트",
+ "Panic disorder": "공황장애",
+ "Long line": "긴 줄",
+ "Is there an app to log panic episodes?": "공황 에피소드를 기록하는 앱이 있나요?",
+ "Surfacing has a Panic Disorder condition. Each entry can record the duration in minutes, whether something triggered it and what, whether you left or avoided a situation because of it, intensity, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing에는 공황장애 건강 상태가 있어요. 기록마다 지속 시간(분), 유발 요인이 있었는지와 그게 무엇이었는지, 그 때문에 자리를 떠나거나 피한 상황이 있는지, 강도 수준, 감정, 몸의 증상, 사용한 대처 방법을 남길 수 있어요. iPhone과 Android에서 무료로 쓸 수 있어요.",
+ "What is the difference between Panic Disorder and Panic Attack in the app?": "앱에서 공황장애와 공황 발작은 어떻게 다른가요?",
+ "They are two separate conditions with their own questions. Panic Attack also asks for the attack context (unexpected, expected, nocturnal or situational). Turn on whichever matches how you and your clinician describe it.": "서로 다른 두 건강 상태이고, 각자 질문이 따로 있어요. 공황 발작에는 발작이 생긴 상황(예상 밖, 예상된 경우, 밤에 나타남, 상황에 따른)을 묻는 질문이 더 있어요. 본인과 담당 의료진이 표현하는 방식에 맞는 쪽을 켜서 쓰세요.",
+ "Panic Disorder Tracker: Log Episodes, Duration and Triggers": "공황장애 기록 앱: 에피소드, 지속 시간, 유발 요인 기록",
+ "Log panic episodes: how long they lasted, what set them off, whether you left the situation, body symptoms, and the skill you used. Free, no account, stays on your phone. Report for your therapist.": "공황 에피소드를 기록해 보세요. 얼마나 오래 이어졌는지, 무엇이 계기였는지, 그 상황을 떠났는지, 몸의 증상, 사용한 대처 방법까지 남길 수 있어요. 무료이고 계정이 필요 없으며, 기록은 내 휴대폰에만 있어요. 상담사에게 보여 줄 리포트도 만들 수 있어요.",
+ "Panic disorder tracker and episode log": "공황장애 기록 앱, 에피소드 일지",
+ "Surfacing is a free journal app for iPhone and Android for logging panic episodes: how long it lasted, what set it off, whether you left or avoided a situation because of it, what your body did, and the coping skill you used and whether it helped.": "Surfacing은 공황 에피소드를 기록하는 무료 일지 앱이에요. iPhone과 Android에서 쓸 수 있어요. 얼마나 오래 이어졌는지, 무엇이 계기였는지, 그 때문에 자리를 떠나거나 피한 상황이 있는지, 몸에서 어떤 일이 있었는지, 사용한 대처 방법과 도움이 됐는지를 남길 수 있어요.",
+ "Over time the entries show how long episodes last, which triggers repeat, how often you left a situation, and which skills you rated as helping.": "기록이 쌓이면 에피소드가 보통 얼마나 이어지는지, 어떤 유발 요인이 반복되는지, 얼마나 자주 자리를 떠났는지, 어떤 대처 방법이 도움이 됐다고 평가했는지 볼 수 있어요.",
+ "Checkout line at the grocery store. Chest went tight and I was sure I had to get out.": "마트 계산대 줄에 서 있었어요. 가슴이 조여 오면서 당장 나가야 한다는 확신이 들었어요."
+}

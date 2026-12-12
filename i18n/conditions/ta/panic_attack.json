@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "பீதித் தாக்குதல்கள்",
+ "Is there an app to track panic attacks?": "பீதித் தாக்குதல்களைக் கண்காணிக்க ஒரு app உள்ளதா?",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing-இல் பீதித் தாக்குதல் என்ற உடல்நல நிலை உள்ளது. ஒவ்வொரு பதிவிலும் தாக்கம் வந்த சூழல், நீடித்த நேரம் (நிமிடங்களில்), தூண்டுதல், அந்தச் சூழலை விட்டு வெளியேறினீர்களா அல்லது தவிர்த்தீர்களா, 1 முதல் 10 வரை தீவிர அளவு, உணர்வுகள், உடல் அறிகுறிகள், நீங்கள் கையாண்ட திறன் ஆகியவற்றைப் பதிவு செய்யலாம். iPhone, Android இரண்டிலும் இலவசம்.",
+ "Can I log an attack that woke me up at night?": "இரவில் என்னை எழுப்பிய தாக்குதலையும் பதிவு செய்யலாமா?",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "செய்யலாம். இரவு நேரத்தில் என்பது சூழல் தேர்வுகளில் ஒன்று. காலையில் பதிவு செய்தால் தேதியையும் நேரத்தையும் மாற்றிக்கொள்ளலாம்.",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "பீதித் தாக்குதல் டிராக்கர்: சூழல், நேரம், தூண்டுதல்களைப் பதிவு செய்யுங்கள்",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "ஒவ்வொரு பீதித் தாக்குதலையும் பதிவு செய்யுங்கள்: எதிர்பாராதது, எதிர்பார்த்தது, இரவு நேரத்தில், சூழ்நிலை சார்ந்தது, எவ்வளவு நேரம் நீடித்தது, தூண்டுதல், உடல் அறிகுறிகள், எது உதவியது. இலவசம், தனிப்பட்டது, கணக்கு தேவையில்லை. சிகிச்சையாளருக்கான அறிக்கையும் உண்டு.",
+ "Panic attack": "பீதித் தாக்குதல்",
+ "Panic attack tracker and log": "பீதித் தாக்குதல் டிராக்கர் மற்றும் பதிவு",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "Surfacing என்பது iPhone, Android-க்கான இலவச டைரி app. பீதித் தாக்குதல்களைப் பதிவு செய்யலாம்: சூழல் (எதிர்பாராதது, எதிர்பார்த்தது, இரவு நேரத்தில், சூழ்நிலை சார்ந்தது), எத்தனை நிமிடங்கள் நீடித்தது, எது தூண்டியது, அந்தச் சூழலை விட்டு வெளியேறினீர்களா, நீங்கள் கையாண்ட திறன் எது.",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "காலப்போக்கில் பதிவுகள் காட்டும்: எந்த வகைத் தாக்குதல் அதிகம் வருகிறது, எவ்வளவு நேரம் நீடிக்கிறது, நாளின் எந்த நேரத்தில் நடக்கிறது, எந்தத் திறன்கள் உதவியதாக மதிப்பிட்டீர்கள்.",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "அதிகாலை 3 மணிக்கு இதயம் படபடக்க விழித்தேன். அது கடந்து போகும் வரை சமையலறைத் தரையில் உட்கார்ந்திருந்தேன்."
+}

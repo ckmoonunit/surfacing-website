@@ -1,0 +1,16 @@
+{
+ "Substance use": "Päihteiden käyttö",
+ "Friday after work": "Perjantai töiden jälkeen",
+ "Called sponsor": "Soitin tukihenkilölle",
+ "Is there a private app to track cravings and sober days?": "Onko olemassa yksityistä sovellusta himojen ja raittiiden päivien seuraamiseen?",
+ "Surfacing has a Substance Use Disorder condition. Each entry can record the trigger, substance, whether you used today, craving level, recovery or sober day, medication, intensity, feelings and the coping skill you used. It has no account and keeps entries on your phone. It is free on iPhone and Android.": "Surfacingissa on sairausvalinta Päihdehäiriö. Merkintään voi kirjata laukaisijan, aineen, käytitkö tänään, himon voimakkuuden, toipumis- tai raittiuspäivän, lääkkeen, voimakkuustason, tunteet ja käyttämäsi taidon. Tiliä ei tarvita, ja merkinnät pysyvät puhelimessasi. Sovellus on ilmainen iPhonelle ja Androidille.",
+ "Can I log a craving that did not lead to use?": "Voinko kirjata himon, joka ei johtanut käyttöön?",
+ "Yes. Answer no to \"Used today?\" and log the craving level. The report charts both over time.": "Voit. Vastaa kysymykseen \"Käytitkö tänään?\" ei ja kirjaa himon voimakkuus. Raportti näyttää molemmat kaaviona ajan mittaan.",
+ "Sobriety and Craving Tracker: Log Urges, Substance, Recovery Days": "Raittius- ja himoseuranta: kirjaa halut, aine ja toipumispäivät",
+ "Log cravings and use: the substance, whether you used today, craving level, whether it was a recovery or sober day, and the trigger. Free, private, no account, stays on your phone.": "Kirjaa himot ja käyttö: aine, käytitkö tänään, himon voimakkuus, oliko päivä toipumis- tai raittiuspäivä ja laukaisija. Ilmainen, yksityinen, ei tiliä, pysyy puhelimessasi.",
+ "Substance use disorder": "Päihdehäiriö",
+ "Craving and recovery tracker for substance use": "Himo- ja toipumisseuranta päihteiden käyttöön",
+ "Surfacing is a free journal app for iPhone and Android with a Substance Use Disorder condition. Each entry can record the trigger, the substance (alcohol, cannabis, opioids, stimulants, sedatives, nicotine, other), whether you used today, craving level from 1 to 10, whether it is a recovery or sober day, and medication.": "Surfacing on ilmainen päiväkirjasovellus iPhonelle ja Androidille, jossa on sairausvalinta Päihdehäiriö. Merkintään voi kirjata laukaisijan, aineen (alkoholi, kannabis, opioidit, piristeet, rauhoittavat, nikotiini, muu), käytitkö tänään, himon voimakkuuden asteikolla 1 to 10, onko päivä toipumis- tai raittiuspäivä ja lääkkeen.",
+ "Over time the entries show which triggers bring cravings, craving level over time, recovery days by day, and which skills you rated as helping.": "Ajan myötä merkinnöistä näkyy, mitkä laukaisijat tuovat himoja, himon voimakkuus ajan mittaan, toipumispäivät päivittäin ja mitkä taidot arvioit auttaviksi.",
+ "Friday after work, everyone headed to the bar. Went home and called my sponsor instead.": "Perjantai töiden jälkeen, kaikki lähtivät baariin. Menin kotiin ja soitin sen sijaan tukihenkilölleni."
+}

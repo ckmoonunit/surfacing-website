@@ -1,0 +1,15 @@
+{
+ "Seasonal depression": "Mevsimsel depresyon",
+ "Walk outside": "Dışarıda yürüyüş",
+ "Is there an app to track seasonal depression and sunlight?": "Mevsimsel depresyonu ve güneş ışığını takip eden bir uygulama var mı?",
+ "Surfacing has a Seasonal Affective Disorder condition that asks for sunlight exposure today in hours (0 to 16). The report places each answer on the day it was logged, next to intensity over time and a calendar of the year. It is free on iPhone and Android.": "Surfacing'de Mevsimsel Duygudurum Bozukluğu adlı bir Sağlık Durumu var ve bu durumda Bugün güneş ışığına maruz kalma süresi saat olarak (0 ile 16 arası) soruluyor. Rapor, her cevabı kaydedildiği güne yerleştirir; yanında zaman içindeki Yoğunluk düzeyi ve yılın takvimi yer alır. iPhone ve Android'de ücretsiz.",
+ "Can I see a whole year?": "Bütün bir yılı görebilir miyim?",
+ "Yes. The report and the app both have a calendar of entries by day, and time charts step from 1 hour up to 1 year.": "Evet. Hem raporda hem uygulamada Kayıtların gün gün gösterildiği bir takvim var, zaman grafikleri de 1 saatten 1 yıla kadar ayarlanabiliyor.",
+ "Seasonal Depression Tracker: Log Mood and Sunlight Hours": "Mevsimsel Depresyon Takibi: Ruh Hali ve Güneş Işığı Saatlerini Kaydet",
+ "Log seasonal affective disorder: hours of sunlight each day next to intensity, feelings, energy and medication. Free, private, no account. Report for your therapist.": "Mevsimsel duygudurum bozukluğunu kaydet: her günün güneş ışığı saatleri, Yoğunluk düzeyi, Duygular, enerji ve ilaç bilgisiyle birlikte. Ücretsiz, gizli, hesap gerekmez. Terapistin için rapor.",
+ "Seasonal affective disorder": "Mevsimsel duygudurum bozukluğu",
+ "Seasonal depression tracker with sunlight hours": "Güneş ışığı saatli mevsimsel depresyon takibi",
+ "Surfacing is a free journal app for iPhone and Android with a Seasonal Affective Disorder condition. Each entry can record how many hours of sunlight you got today, alongside intensity, feelings, body symptoms, medication, and the coping skill you used.": "Surfacing, iPhone ve Android için ücretsiz bir günlük uygulaması ve Mevsimsel Duygudurum Bozukluğu adlı bir Sağlık Durumu içeriyor. Her kayıtta bugün kaç saat güneş ışığı aldığın, Yoğunluk düzeyi, Duygular, bedensel Belirtiler, ilaç ve Kullanılan Beceriler kaydedilebilir.",
+ "Over a season the entries show sunlight hours as dots by day, intensity over time, and the calendar of your year, so the months line up.": "Bir mevsim boyunca kayıtlar, güneş ışığı saatlerini günlere göre noktalar halinde, Yoğunluk düzeyini zaman içinde ve yılının takvimini gösterir; böylece aylar yan yana görülebilir.",
+ "Dark when I left, dark when I got home. Ate lunch by the window on purpose.": "Çıkarken hava karanlıktı, eve dönerken de karanlıktı. Öğle yemeğini bilerek pencerenin yanında yedim."
+}

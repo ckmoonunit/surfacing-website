@@ -1,0 +1,15 @@
+{
+ "Phobia": "Fobia",
+ "Park": "Puisto",
+ "Is there an app to log phobia exposures?": "Onko olemassa sovellusta fobialle altistumisten kirjaamiseen?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacingissa on sairausvalinta Spesifinen fobia. Merkintään voi kirjata fobian tyypin, altistuitko laukaisijalle tänään, vältitkö sitä, voimakkuustason asteikolla 1 to 10, tunteet, kehon oireet ja käyttämäsi taidon. Sovellus on ilmainen iPhonelle ja Androidille.",
+ "Can I log a phobia that is not on the list?": "Voinko kirjata fobian, jota ei ole listalla?",
+ "Yes. Phobia type has an Other option where you type your own.": "Voit. Fobian tyypissä on vaihtoehto Muu, johon voit kirjoittaa omasi.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "Fobiaseuranta: kirjaa altistumiset, välttäminen ja pelon voimakkuus",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "Kirjaa fobialle altistumiset: fobian tyyppi, altistuitko tänään, vältitkö laukaisijaa, pelon voimakkuus, kehon oireet ja käyttämäsi taito. Ilmainen, yksityinen, ei tiliä.",
+ "Specific phobia": "Spesifinen fobia",
+ "Phobia tracker and exposure log": "Fobiaseuranta ja altistumispäiväkirja",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacing on ilmainen päiväkirjasovellus iPhonelle ja Androidille spesifisen fobian kirjaamiseen: tyyppi (eläin, luonto, veri, vamma tai hoitotoimenpide, tilannesidonnainen tai oma), altistuitko laukaisijalle tänään, vältitkö sitä, kuinka voimakas pelko oli ja mitä teit.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "Ajan myötä merkinnöistä näkyy, kuinka usein kohtaat laukaisijan, kuinka usein vältät sitä, muuttuuko voimakkuus ja mitkä taidot arvioit auttaviksi.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "Koira irti puistossa. Menin kadun toiselle puolelle, sitten pakotin itseni kävelemään takaisin."
+}

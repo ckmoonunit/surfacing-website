@@ -1,0 +1,14 @@
+{
+ "Migraine": "ไมเกรน",
+ "Dark room": "ห้องมืด",
+ "Is there an app to track migraine triggers?": "มีแอปสำหรับติดตามสิ่งกระตุ้นไมเกรนไหม",
+ "Surfacing has a Migraine Disorder condition. Each entry can record the trigger, whether you had an episode today, aura, duration in hours, severity, medication, intensity, feelings and body symptoms. It is free on iPhone and Android.": "Surfacing มีภาวะสุขภาพ \"โรคไมเกรน\" แต่ละรายการบันทึกสามารถจดสิ่งกระตุ้น วันนี้มีอาการไมเกรนไหม อาการเตือน ระยะเวลาเป็นชั่วโมง ความรุนแรง การกินยา ระดับความรุนแรง ความรู้สึก และอาการทางกาย ใช้ได้ฟรีบน iPhone และ Android",
+ "Can I use it as a headache diary for my doctor?": "ใช้เป็นไดอารี่ปวดหัวให้หมอดูได้ไหม",
+ "Yes. Export a report: a password-protected file that opens in any web browser, with a card for each question, the full entry history, and CSV and JSON downloads.": "ได้ คุณส่งออกรายงานได้ เป็นไฟล์ที่ตั้งรหัสผ่านไว้และเปิดได้ในเว็บเบราว์เซอร์ทุกตัว มีการ์ดสำหรับแต่ละคำถาม ประวัติรายการบันทึกทั้งหมด และไฟล์ CSV กับ JSON ให้ดาวน์โหลด",
+ "Migraine Tracker and Headache Diary: Triggers, Aura, Duration, Severity": "แอปบันทึกไมเกรนและไดอารี่ปวดหัว: สิ่งกระตุ้น อาการเตือน ระยะเวลา ความรุนแรง",
+ "Log migraines: triggers (stress, sleep, hormones, food or drink, light, sound, smell, weather), aura, duration in hours, severity, and medication. Free, private, no account.": "บันทึกอาการไมเกรน: สิ่งกระตุ้น (ความเครียด การนอน ฮอร์โมน อาหารหรือเครื่องดื่ม แสง เสียง กลิ่น สภาพอากาศ) อาการเตือน ระยะเวลาเป็นชั่วโมง ความรุนแรง และการกินยา ฟรี เป็นส่วนตัว ไม่ต้องสมัครบัญชี",
+ "Migraine tracker and headache diary": "แอปบันทึกไมเกรนและไดอารี่ปวดหัว",
+ "Surfacing is a free journal app for iPhone and Android with a Migraine Disorder condition. Each entry can record the trigger, with suggestions for stress, sleep disruption, hormones, food or drink, light, sound, smell and weather, whether you had a migraine episode today, aura, duration in hours, severity from 1 to 10, and medication.": "Surfacing เป็นแอปบันทึกประจำวันที่ใช้ได้ฟรีบน iPhone และ Android มีภาวะสุขภาพ \"โรคไมเกรน\" แต่ละรายการบันทึกสามารถจดสิ่งกระตุ้น โดยมีตัวเลือกแนะนำเป็นความเครียด การนอนที่ไม่เป็นปกติ ฮอร์โมน อาหารหรือเครื่องดื่ม แสง เสียง กลิ่น และสภาพอากาศ รวมถึงวันนี้มีอาการไมเกรนไหม อาการเตือน ระยะเวลาเป็นชั่วโมง ความรุนแรงตั้งแต่ 1 ถึง 10 และการกินยา",
+ "Over time the entries show which triggers come before migraines, how often aura came first, duration and severity over time, and which skills you rated as helping.": "เมื่อบันทึกไปเรื่อยๆ รายการบันทึกจะแสดงให้เห็นว่าสิ่งกระตุ้นแบบไหนมาก่อนไมเกรน อาการเตือนมาก่อนบ่อยแค่ไหน ระยะเวลาและความรุนแรงเปลี่ยนไปอย่างไร และทักษะไหนที่คุณให้คะแนนว่าช่วยได้",
+ "Short night, then a bright afternoon on the patio. Started behind my right eye.": "นอนน้อยมาทั้งคืน แล้วบ่ายนั้นก็นั่งอยู่ที่ระเบียงท่ามกลางแสงจ้า เริ่มปวดจากหลังตาขวา"
+}

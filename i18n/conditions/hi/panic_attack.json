@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "पैनिक अटैक",
+ "Is there an app to track panic attacks?": "क्या पैनिक अटैक ट्रैक करने के लिए कोई ऐप है?",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing में पैनिक अटैक स्वास्थ्य स्थिति मौजूद है। हर एंट्री में आप अटैक के समय का हाल, मिनटों में अवधि, ट्रिगर, क्या आप उस स्थिति से निकल गए या बचे, 1 से 10 तक तीव्रता का स्तर, भावनाएँ, शरीर के लक्षण और इस्तेमाल की गई स्किल दर्ज कर सकते हैं। यह iPhone और Android पर मुफ़्त है।",
+ "Can I log an attack that woke me up at night?": "क्या मैं ऐसा अटैक दर्ज कर सकता हूँ जिससे रात में मेरी नींद खुल गई?",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "हाँ। रात में अटैक के समय के हाल के विकल्पों में से एक है, और अगर आप इसे सुबह दर्ज कर रहे हैं तो तारीख और समय बदल सकते हैं।",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "पैनिक अटैक ट्रैकर: अटैक का हाल, अवधि और ट्रिगर दर्ज करें",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "हर पैनिक अटैक दर्ज करें: अचानक, अपेक्षित, रात में या हालात से जुड़ा, कितनी देर चला, ट्रिगर, शरीर के लक्षण और किससे मदद मिली। मुफ़्त और निजी, बिना अकाउंट। थेरेपिस्ट के लिए रिपोर्ट।",
+ "Panic attack": "पैनिक अटैक",
+ "Panic attack tracker and log": "पैनिक अटैक ट्रैकर और लॉग",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "Surfacing iPhone और Android के लिए एक मुफ़्त जर्नल ऐप है, जिसमें आप पैनिक अटैक दर्ज कर सकते हैं: अटैक के समय का हाल (अचानक, अपेक्षित, रात में या हालात से जुड़ा), कितने मिनट चला, किससे शुरू हुआ, क्या आप उस स्थिति से निकल गए, और आपने कौन सी स्किल इस्तेमाल की।",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "समय के साथ एंट्रियों से दिखता है कि किस तरह का अटैक सबसे ज़्यादा आता है, कितनी देर चलता है, दिन के किस समय होता है, और किन स्किल से आपको मदद मिली।",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "रात 3 बजे दिल की तेज़ धड़कन के साथ नींद खुल गई। जब तक सब गुज़र नहीं गया, रसोई के फ़र्श पर बैठना पड़ा।"
+}

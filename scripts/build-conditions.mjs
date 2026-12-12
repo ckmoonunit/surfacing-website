@@ -1,7 +1,12 @@
 #!/usr/bin/env node
 // Condition pages, conditions/<slug>.html: one page per condition, for people (and AI search) asking for
 // "an app to track PTSD triggers" or "a PTSD symptom journal".
-//   SURFACING_APP=~/Projects/personal/surfacing node scripts/build-conditions.mjs [ptsd ...]   (no list = every data file)
+//   SURFACING_APP=~/Projects/personal/surfacing node scripts/build-conditions.mjs      English and every ready language
+//   ... build-conditions.mjs --strings          the shared page text a translator fills in (i18n/conditions-chrome/<lang>.json)
+//   ... build-conditions.mjs --strings <id>     one condition's own copy (i18n/conditions/<lang>/<id>.json)
+//   ... build-conditions.mjs --strings --all    both, as { chrome: [...], own: { id: [...] } } (the translator reads this)
+//   ... build-conditions.mjs --status           what each language still lacks
+// scripts/build-lang.mjs runs this too (hreflang, globe, sitemap), the same way it runs build-feelings.mjs.
 // Needs Node 22.6+ (it imports the app's TypeScript directly; nvm's Node 24 does).
 //
 // Where each part comes from:
@@ -12,7 +17,10 @@
 //     checked against the app source, so a rename in the app stops the build instead of leaving a stale page.
 //   scripts/conditions/<id>.json: the hand-written copy for that one condition (title, lede, example entry, own FAQ).
 //   this file: the text every condition page shares.
-// English only for now. Plan for the other 45 languages: NOTES/condition-pages-plan.md. Never edit the output by hand.
+// Languages (NOTES/condition-pages-plan.md): app words come from the app's own catalog, src/i18n/<lang>.json, keyed by the
+// English, so they read exactly as the app shows them. Shared page text: i18n/conditions-chrome/<lang>.json. A condition's
+// own copy: i18n/conditions/<lang>/<id>.json. Both keyed by the English. A language publishes a page only when every
+// string that page needs is there: no half-English pages. Never edit the output by hand.
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -28,26 +36,51 @@ const HOME = appText('src/screens/HomeScreen.tsx'), CHARTS = appText('src/charts
 const DASH = new RegExp('[' + String.fromCharCode(0x2013, 0x2014) + ']'); // barred house-wide
 
 // ── Text ─────────────────────────────────────────────────────────────────────
-// t(): page text, keyed by its English (later: i18n/conditions-chrome/<lang>.json). a(): words that come from the app,
-// shown exactly as the app shows them (later: the app's own catalog, src/i18n/<lang>.json).
-const t = (s, v = {}) => s.replace(/\{(\w+)\}/g, (m, k) => (k in v ? v[k] : m));
-const a = s => s;
+// t(): page text, keyed by its English (i18n/conditions-chrome/<lang>.json). a(): words that come from the app, shown
+// exactly as the app shows them (the app's catalog, src/i18n/<lang>.json). fw(): feeling and body words (the app's
+// feeling sense first, FEEL_CTX). p(): the condition's own copy (i18n/conditions/<lang>/<id>.json). In English all
+// four return the English. A string a language lacks is noted in LG.miss and the page is not published in it.
+const LANG_NAMES = JSON.parse(readFileSync(join(ROOT, 'i18n/languages.json'), 'utf8'));
+const RTL = new Set(['ar', 'ur', 'fa', 'he']);
+const FEEL_CTX = 'feel\u0004'; // the app's feeling-sense key (src/i18n/i18n.ts)
+const norm = s => String(s).replace(/\s+/g, ' ').trim();
+const readJson = f => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : {});
+const catCache = {};
+const appCat = l => (catCache[l] ||= Object.fromEntries(Object.entries(readJson(join(APP, `src/i18n/${l}.json`))).filter(([, v]) => typeof v === 'string' && v.trim()).map(([k, v]) => [norm(k), v])));
+const chromeCat = l => readJson(join(ROOT, `i18n/conditions-chrome/${l}.json`));
+const condCat = (l, id) => readJson(join(ROOT, `i18n/conditions/${l}/${id}.json`));
+let LG = { lang: 'en', en: true, chrome: {}, own: {}, miss: new Set(), keys: null, ownKeys: null };
+const want = (dict, s, tag) => { if (LG.en) return s; const v = dict[s]; if (v) return v; LG.miss.add(tag + s); return s; };
+const fill = (s, v) => s.replace(/\{(\w+)\}/g, (m, k) => (k in v ? v[k] : m));
+const t = (s, v = {}) => { LG.keys?.add(s); return fill(want(LG.chrome, s, 'page: '), v); };
+// An app word with no catalog entry shows in English in the app too (tr() falls back), so the page shows it the same way.
+// They are listed (appEnglish) so a catalog gap is seen, not hidden. 12/11: only ADHD, PMDD and ARFID, in every language.
+const appEnglish = {};
+const a = s => { if (LG.en) return s; const v = appCat(LG.lang)[norm(s)]; if (v) return v; (appEnglish[LG.lang] ||= new Set()).add(s); return s; };
+const fw = s => (LG.en ? s : appCat(LG.lang)[norm(FEEL_CTX + s)] || a(s));
+const p = s => { if (s == null || s === '') return s; LG.ownKeys?.add(s); return want(LG.own, s, 'own: '); };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const h = (s, v) => esc(t(s, v));
-const list = xs => xs.join(', '); // plain text: escaped where it is printed
-
+/** Page text with inline links: <1>...</1> in the key becomes tags[0] around the translated words. */
+const hl = (s, tags, v) => h(s, v).replace(/&lt;(\/?)(\d+)&gt;/g, (m, end, i) => (end ? `</${tags[i - 1].match(/^<(\w+)/)[1]}>` : tags[i - 1]));
+const SEP = { ja: '、', 'zh-Hans': '、', 'zh-Hant': '、', ar: '، ', fa: '، ', ur: '، ' };
+const list = xs => xs.join(SEP[LG.lang] || ', '); // plain text: escaped where it is printed
 /** Fails the build when a label this page names is no longer in the app source. */
 const mustHave = (src, s, where) => { if (!src.includes(s)) throw new Error(`the app changed: ${s} not found in ${where}`); return s; };
 const homeLabel = s => mustHave(HOME, `"${s}"`, 'HomeScreen.tsx').slice(1, -1);
 const chartTitle = s => mustHave(CHARTS, `T('${s}')`, 'reportCharts.ts').slice(3, -2);
 const homeList = name => { const m = HOME.match(new RegExp(`const ${name}\\s*=\\s*\\[([^\\]]*)\\]`)); if (!m) throw new Error(`the app changed: ${name} not found`); return [...m[1].matchAll(/'([^']+)'/g)].map(x => x[1]); };
 
-// ── Site chrome, copied from download.html (as the feelings pages do) ────────
-const shell = readFileSync(join(ROOT, 'download.html'), 'utf8');
-const navHtml = shell.slice(shell.indexOf('<nav>'), shell.indexOf('</div>', shell.indexOf('<div class="mobile-menu">')) + 6).replace(/ class="active"/g, '');
-const footer = shell.slice(shell.indexOf('<footer>'), shell.indexOf('</footer>') + 9);
-const badges = footer.slice(footer.indexOf('<div class="footer-badges-row">'), footer.indexOf('<div class="footer-bottom">')).trim().replace(/<\/div>\s*<\/div>\s*$/, '</div>');
-if (!navHtml.includes('mobile-menu') || !footer.includes('footer-bottom') || !badges.includes('store-badge')) throw new Error('site chrome not found in download.html');
+// ── Site chrome, copied from download.html (as the feelings pages do); /<lang>/download.html for a language ──
+const shells = {};
+const chromeOf = l => (shells[l] ||= (() => {
+  const shell = readFileSync(join(ROOT, l === 'en' ? '' : l, 'download.html'), 'utf8');
+  const navHtml = shell.slice(shell.indexOf('<nav>'), shell.indexOf('</div>', shell.indexOf('<div class="mobile-menu">')) + 6).replace(/ class="active"/g, '');
+  const footer = shell.slice(shell.indexOf('<footer>'), shell.indexOf('</footer>') + 9);
+  const badges = footer.slice(footer.indexOf('<div class="footer-badges-row">'), footer.indexOf('<div class="footer-bottom">')).trim().replace(/<\/div>\s*<\/div>\s*$/, '</div>');
+  if (!navHtml.includes('mobile-menu') || !footer.includes('footer-bottom') || !badges.includes('store-badge')) throw new Error(`site chrome not found in ${l}/download.html`);
+  return { navHtml, footer, badges };
+})());
 const up = s => s.replace(/(href|src)="(?!https?:|\/|#|mailto:|tel:)([^"]+)"/g, '$1="../$2"');
 const css = readFileSync(join(ROOT, 'css/conditions.css'), 'utf8');
 const cssV = [...css].reduce((x, c) => (x * 31 + c.charCodeAt(0)) >>> 0, 7).toString(16); // cache-buster that changes with the file
@@ -59,6 +92,7 @@ const SOFTWARE = { // the same app facts as index.html's SoftwareApplication
 
 // ── One condition ────────────────────────────────────────────────────────────
 function build(c) {
+  const { navHtml, footer, badges } = chromeOf(LG.lang);
   const group = CONDITION_GROUPS.find(g => g.subtypes.some(s => s.id === c.id));
   if (!group) throw new Error(`${c.id}: not a condition in the app`);
   const name = group.subtypes.find(s => s.id === c.id).name, aliases = CONDITION_ALIASES[c.id] || [];
@@ -78,18 +112,22 @@ function build(c) {
     if (f.dependsOn && c.example.answers[f.dependsOn] !== true) throw new Error(`${c.id}: ${k} is only asked when ${f.dependsOn} is yes`);
   }
   if (c.example.trigger && !hasTrigger) throw new Error(`${c.id}: example has a trigger, but ${c.id} has no Trigger row`);
-  const url = `${SITE}/${SUB}/${c.slug}.html`, S = { name: c.short };
+  const HOME_URL = LG.en ? `${SITE}/` : `${SITE}/${LG.lang}/`, url = `${HOME_URL}${SUB}/${c.slug}.html`, S = { name: p(c.short) };
+  // Words the example entry invents (a trigger, place or skill the app does not offer) are the condition's own copy
+  const appWords = new Set([...homeList('BASE_LOCATIONS'), ...homeList('BASE_NUMBINGS'), ...homeList('BASE_SKILLS'), ...Object.values(TRIGGER_SUGGESTIONS).flat()]);
+  const ex = s => (appWords.has(s) ? a(s) : p(s));
 
   // The entry form, top to bottom, as the app lays it out for this condition
   const L = { trig: homeLabel('Triggered?'), trigRow: homeLabel('Trigger'), int: homeLabel('Intensity level'), loc: homeLabel('General Location'),
     numQ: homeLabel('Numbing Behavior Used?'), num: homeLabel('Numbing Behavior'), sklQ: homeLabel('Skill Used?'), skl: homeLabel('Skills Used'), help: homeLabel('Did it help?') };
+  for (const k in L) L[k] = a(L[k]);
   const own = s => t('{list}, or your own', { list: s });
   const every = [
     [t('Description'), t('What happened, in your words')],
     [t('Date and time'), t('Editable')],
     [L.int, t('1 to 10')],
     [t('Feelings'), t('From the feelings library')],
-    [t('Symptoms'), t('Physical, such as {ex}', { ex: list(c.example.symptoms.map(a).slice(0, 2)) })],
+    [t('Symptoms'), t('Physical, such as {ex}', { ex: list(c.example.symptoms.map(fw).slice(0, 2)) })],
     [L.loc, own(list(homeList('BASE_LOCATIONS').map(a)))],
     [`${L.numQ} / ${L.num}`, own(list(homeList('BASE_NUMBINGS').map(a)))],
     [`${L.sklQ} / ${L.skl}`, own(list(homeList('BASE_SKILLS').map(a)))],
@@ -117,55 +155,57 @@ function build(c) {
     return t('Each answer as a dot on the day it was logged, or the average for each period. Shown from 3 days of answers.') + day;
   };
   const reportMine = [
-    ...(hasTrigger ? [[chartTitle('Triggers named'), t('The triggers you named most, and how many entries answered yes to "{trig}" without naming one ("{none}"). Shown from 5 entries with a trigger.', { trig: L.trig, none: chartTitle('Triggered, none named') })]] : []),
+    ...(hasTrigger ? [[a(chartTitle('Triggers named')), t('The triggers you named most, and how many entries answered yes to "{trig}" without naming one ("{none}"). Shown from 5 entries with a trigger.', { trig: L.trig, none: a(chartTitle('Triggered, none named')) })]] : []),
     ...fields.filter(f => f.type !== 'text').map(f => [a(f.label), card(f) + (f.dependsOn ? t(' Counts only entries that answered yes to "{q}".', { q: a(parentOf(f).label) }) : '')]),
   ];
   const reportAll = ['Entries over time', 'Average Intensity over time', 'Highest Intensity over time', 'Entries by day (calendar)', 'Entries by hour of the day',
-    'Entries by weekday and time of day', 'Feelings named', 'Body sensations by region', 'Skills used', 'Did it help, average', 'Numbing behaviors', 'Locations named'].map(chartTitle);
+    'Entries by weekday and time of day', 'Feelings named', 'Body sensations by region', 'Skills used', 'Did it help, average', 'Numbing behaviors', 'Locations named'].map(s => a(chartTitle(s)));
 
   // The example entry: the app's own labels, the condition file's invented answers
-  const x = c.example, ans = x.answers, chips = xs => `<span class="cp-chips">${xs.map(s => `<span>${esc(a(s))}</span>`).join('')}</span>`;
-  const show = f => { const v = ans[f.key]; return v === true ? t('Yes') : v === false ? t('No') : Array.isArray(v) ? v : v == null ? '' : f.type === 'rating' ? `${v} / 10` : f.unit ? `${v} ${UNIT[f.unit] || f.unit}` : String(v); };
+  const x = c.example, ans = x.answers, chips = (xs, tr = a) => `<span class="cp-chips">${xs.map(s => `<span>${esc(tr(s))}</span>`).join('')}</span>`;
+  const show = f => { const v = ans[f.key]; return v === true ? t('Yes') : v === false ? t('No') : Array.isArray(v) ? v : v == null ? '' : f.type === 'rating' ? `${v} / 10` : f.unit ? `${v} ${UNIT[f.unit] || f.unit}` : f.options ? a(v) : typeof v === 'string' ? p(v) : String(v); };
   const exRows = [
     [L.int, `<span class="cp-num">${x.intensity}</span> / 10`],
-    [t('Feelings'), chips(x.feelings)], ...(x.symptoms.length ? [[t('Symptoms'), chips(x.symptoms)]] : []), [L.loc, chips([x.location])],
-    ...(hasTrigger ? (x.trigger ? [[L.trig, h('Yes')], [L.trigRow, chips([x.trigger])]] : [[L.trig, h('No')]]) : []),
-    [L.numQ, x.numbing ? chips([x.numbing]) : h('No')],
-    ...(x.skill ? [[L.sklQ, h('Yes')], [L.skl, chips([x.skill])], [L.help, `<span class="cp-num">${x.helped}</span> / 10`]] : [[L.sklQ, h('No')]]),
-    ...fields.filter(f => f.key in ans).map(f => { const v = show(f); return [a(f.label), Array.isArray(v) ? chips(v) : esc(a(v))]; }),
+    [t('Feelings'), chips(x.feelings, fw)], ...(x.symptoms.length ? [[t('Symptoms'), chips(x.symptoms, fw)]] : []), [L.loc, chips([x.location], ex)],
+    ...(hasTrigger ? (x.trigger ? [[L.trig, h('Yes')], [L.trigRow, chips([x.trigger], ex)]] : [[L.trig, h('No')]]) : []),
+    [L.numQ, x.numbing ? chips([x.numbing], ex) : h('No')],
+    ...(x.skill ? [[L.sklQ, h('Yes')], [L.skl, chips([x.skill], ex)], [L.help, `<span class="cp-num">${x.helped}</span> / 10`]] : [[L.sklQ, h('No')]]),
+    ...fields.filter(f => f.key in ans).map(f => { const v = show(f); return [a(f.label), Array.isArray(v) ? chips(v) : esc(v)]; }),
   ];
 
   const sharedQ = shared.map(f => a(f.label));
+  const quoted = sharedQ.map(q => t('"{q}"', { q }));
+  const either = quoted.length > 1 ? quoted.reduce((x, y) => t('{a} or {b}', { a: x, b: y })) : quoted[0];
   const faq = [
-    ...c.faq,
-    { q: t('Can I track {name} together with other conditions?', S), a: t('Yes. Turn on any of the 40+ conditions that apply, or add a custom condition with your own questions.') + (sharedQ.length ? ' ' + t('When two conditions ask the same question, such as {q}, the entry asks it once.', { q: sharedQ.map(q => `"${q}"`).join(t(' or ')) }) : '') },
+    ...c.faq.map(f => ({ q: p(f.q), a: p(f.a) })),
+    { q: t('Can I track {name} together with other conditions?', S), a: t('Yes. Turn on any of the 40+ conditions that apply, or add a custom condition with your own questions.') + (sharedQ.length ? ' ' + t('When two conditions ask the same question, such as {q}, the entry asks it once.', { q: either }) : '') },
   ];
 
   const ld = { '@context': 'https://schema.org', '@graph': [
-    { '@type': 'MedicalWebPage', '@id': url, url, name: t(c.title), description: t(c.description), inLanguage: 'en',
-      about: { '@type': 'MedicalCondition', name: c.medicalName, alternateName: c.alternateNames }, audience: { '@type': 'Patient' },
+    { '@type': 'MedicalWebPage', '@id': url, url, name: p(c.title), description: p(c.description), inLanguage: LG.lang,
+      about: { '@type': 'MedicalCondition', name: p(c.medicalName), alternateName: c.alternateNames }, audience: { '@type': 'Patient' },
       mainEntity: { '@id': `${SITE}/#app` }, breadcrumb: { '@id': `${url}#crumbs` }, lastReviewed: new Date().toISOString().slice(0, 10) },
-    { '@type': 'BreadcrumbList', '@id': `${url}#crumbs`, itemListElement: [['Surfacing', `${SITE}/`], [t('Conditions'), `${SITE}/${SUB}/`], [c.short, url]].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) },
-    { ...SOFTWARE, description: t(c.description) },
+    { '@type': 'BreadcrumbList', '@id': `${url}#crumbs`, itemListElement: [['Surfacing', HOME_URL], [t('Conditions'), `${HOME_URL}${SUB}/`], [p(c.short), url]].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) },
+    { ...SOFTWARE, description: p(c.description) },
     { '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
   ] };
 
   const others = group.subtypes.filter(x => x.id !== c.id && all.some(o => o.id === x.id)).map(x => `<li><a href="${all.find(o => o.id === x.id).slug}.html">${esc(a(x.name))}</a></li>`).join('');
   const html = `<!DOCTYPE html>
-<html lang="en">
+<html lang="${LG.lang}"${RTL.has(LG.lang) ? ' dir="rtl"' : ''}>
 <head>
 <meta charset="UTF-8">
 <script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
 <!-- GENERATED by scripts/build-conditions.mjs from the Surfacing app and scripts/conditions/${c.id}.json. Do not edit by hand. -->
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>${h(c.title)}</title>
-<meta name="description" content="${h(c.description)}">
+<title>${esc(p(c.title))}</title>
+<meta name="description" content="${esc(p(c.description))}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${url}">
-<meta property="og:title" content="${h(c.title)}">
-<meta property="og:description" content="${h(c.description)}">
+<meta property="og:title" content="${esc(p(c.title))}">
+<meta property="og:description" content="${esc(p(c.description))}">
 <meta property="og:image" content="${SITE}/assets/og-image.png">
 <meta property="og:site_name" content="Surfacing">
 <meta name="twitter:card" content="summary_large_image">
@@ -179,15 +219,15 @@ function build(c) {
 </head>
 <body class="cp-page">
 
-${up(navHtml)}
+${LG.en ? up(navHtml) : navHtml}
 
 <main class="cp-wrap">
-  <div class="cp-crumbs" role="navigation" aria-label="${h('Breadcrumb')}"><a href="../">Surfacing</a><span aria-hidden="true">/</span><a href="./">${h('Conditions')}</a><span aria-hidden="true">/</span><span aria-current="page">${esc(c.short)}</span></div>
+  <div class="cp-crumbs" role="navigation" aria-label="${h('Breadcrumb')}"><a href="../">Surfacing</a><span aria-hidden="true">/</span><a href="./">${h('Conditions')}</a><span aria-hidden="true">/</span><span aria-current="page">${esc(p(c.short))}</span></div>
 
   <header class="cp-top">
-    <p class="cp-kicker">${h('Condition in the app')}: ${esc(a(name))}<span>${esc(a(group.name))}</span></p>
-    <h1>${h(c.h1)}</h1>
-    <p class="cp-lede">${h(c.lede)}</p>
+    <p class="cp-kicker">${h('Condition in the app: {cond}', { cond: a(name) })}<span>${esc(a(group.name))}</span></p>
+    <h1>${esc(p(c.h1))}</h1>
+    <p class="cp-lede">${esc(p(c.lede))}</p>
     <ul class="cp-facts">
       <li>${h('Free')}</li><li>${h('No ads')}</li><li>${h('No account')}</li><li>${h('No data collected')}</li><li>${h('HIPAA-aligned')}</li><li>${h('Works offline')}</li><li>${h('46 languages')}</li>
     </ul>
@@ -214,19 +254,19 @@ ${rows(every)}
         </tbody></table>
       </div>
     </div>
-    <p class="cp-note">${h('In the app\'s condition search, these find it: {names}.', { names: list([a(name), ...aliases]) })} ${h('Feelings come from the same library as the free')} <a href="../feelings.html">${h('Feelings List')}</a>.</p>
+    <p class="cp-note">${LG.en ? h('In the app\'s condition search, these find it: {names}.', { names: list([name, ...aliases]) }) : h('The app\'s condition search matches the English names: {names}.', { names: list([name, ...aliases]) })} ${hl('Feelings come from the same library as the free <1>Feelings List</1>.', ['<a href="../feelings.html">'])}</p>
   </section>
 
   <section class="cp-sec cp-split" id="example">
     <div>
       <h2>${h('Interrupt the spiral')}</h2>
       <p>${h('Stop, name what is happening, choose a coping skill, and rate whether it helped. That is the entry form, and logging it is the pause. An entry takes under 30 seconds.')}</p>
-      <p>${h(c.over)}</p>
+      <p>${esc(p(c.over))}</p>
     </div>
     <figure class="cp-entry">
       <figcaption>${h('Example entry. Invented to show the fields, not a real person.')}</figcaption>
       <p class="cp-prompt">${esc(a(prompt(x.prompt)))}</p>
-      <p class="cp-desc">${esc(x.description)}</p>
+      <p class="cp-desc">${esc(p(x.description))}</p>
       <dl>
 ${exRows.map(([k, v]) => `        <div><dt>${esc(k)}</dt><dd>${v}</dd></div>`).join('\n')}
       </dl>
@@ -284,7 +324,7 @@ ${others}
   </aside>
 </main>
 
-${up(footer)}
+${LG.en ? up(footer) : footer}
 
 <script src="../js/languages.js?v=5" defer></script>
 <script src="../js/main.js?v=10" defer></script>
@@ -298,31 +338,34 @@ ${up(footer)}
 }
 
 const DATA = join(ROOT, 'scripts/conditions');
-const pick = process.argv.slice(2);
-const all = readdirSync(DATA).filter(f => f.endsWith('.json')).map(f => JSON.parse(readFileSync(join(DATA, f), 'utf8')));
-const missing = CONDITION_GROUPS.flatMap(g => g.subtypes).filter(s => !all.some(c => c.id === s.id)).map(s => s.id);
-if (missing.length) console.log(`no copy yet (no page, not in the hub): ${missing.join(' ')}`);
-mkdirSync(join(ROOT, SUB), { recursive: true });
-let sample = '';
-for (const c of all) {
-  const html = build(c); sample ||= html;
-  if (!pick.length || pick.includes(c.id)) { writeFileSync(join(ROOT, SUB, `${c.slug}.html`), html); console.log(`${SUB}/${c.slug}.html`); }
-}
+const all = readdirSync(DATA).filter(x => x.endsWith('.json')).sort().map(x => JSON.parse(readFileSync(join(DATA, x), 'utf8')));
+const missingCopy = CONDITION_GROUPS.flatMap(g => g.subtypes).filter(s => !all.some(c => c.id === s.id)).map(s => s.id);
+const HUB = `${SUB}/index.html`;
+const pageOf = c => `${SUB}/${c.slug}.html`;
+/** Every page this script writes, hub first (paths as build-lang.mjs keys them). */
+export const conditionPages = [HUB, ...all.map(pageOf)];
+
+/** Sets the language the text helpers speak. own = the condition's copy (null on the hub). */
+const speak = (lang, c, opt = {}) => { LG = { lang, en: lang === 'en', chrome: lang === 'en' ? {} : chromeCat(lang), own: c && lang !== 'en' ? condCat(lang, c.id) : {}, miss: new Set(), keys: opt.keys || null, ownKeys: opt.ownKeys || null }; };
 
 // ── The hub, conditions/index.html: every page by group, in the app's order ──
 // Built from a condition page so head, nav and footer stay identical; only title, meta, JSON-LD and <main> change.
-const hubUrl = `${SITE}/${SUB}/`, bySlug = id => all.find(c => c.id === id);
-const hubTitle = t('Conditions You Can Track in Surfacing: {n} Symptom Journals', { n: all.length });
-const hubDesc = t('Free, private symptom tracking for {n} mental health conditions, from PTSD and panic to OCD, ADHD and grief. Each page lists the questions the app asks and what the clinician report shows.', { n: all.length });
-const groups = CONDITION_GROUPS.map(g => ({ g, cs: g.subtypes.map(s => bySlug(s.id)).filter(Boolean) })).filter(x => x.cs.length);
-const own = c => builtInFieldsFor(c.id).filter(f => f.key !== 'social_context' && f.key !== 'medication_taken').map(f => a(f.label));
-const hubLd = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'CollectionPage', '@id': hubUrl, url: hubUrl, name: hubTitle, description: hubDesc, inLanguage: 'en', breadcrumb: { '@id': `${hubUrl}#crumbs` },
-    mainEntity: { '@type': 'ItemList', itemListElement: groups.flatMap(x => x.cs).map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/${SUB}/${c.slug}.html`, name: c.h1 })) } },
-  { '@type': 'BreadcrumbList', '@id': `${hubUrl}#crumbs`, itemListElement: [['Surfacing', `${SITE}/`], [t('Conditions'), hubUrl]].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) },
-  { ...SOFTWARE, description: hubDesc },
-] };
-const hubMain = `<main class="cp-wrap">
+function buildHub(sample, linkable) {
+  const hubUrl = LG.en ? `${SITE}/${SUB}/` : `${SITE}/${LG.lang}/${SUB}/`, home = LG.en ? `${SITE}/` : `${SITE}/${LG.lang}/`, bySlug = id => all.find(c => c.id === id);
+  const hubTitle = t('Conditions You Can Track in Surfacing: {n} Symptom Journals', { n: all.length });
+  const hubDesc = t('Free, private symptom tracking for {n} mental health conditions, from PTSD and panic to OCD, ADHD and grief. Each page lists the questions the app asks and what the clinician report shows.', { n: all.length });
+  const groups = CONDITION_GROUPS.map(g => ({ g, cs: g.subtypes.map(s => bySlug(s.id)).filter(Boolean) })).filter(x => x.cs.length);
+  const own = c => builtInFieldsFor(c.id).filter(f => f.key !== 'social_context' && f.key !== 'medication_taken').map(f => a(f.label));
+  // a condition whose page this language lacks links to the English page, under its English h1
+  const h1Of = c => (LG.en || !linkable(c) ? c.h1 : condCat(LG.lang, c.id)[c.h1] || c.h1);
+  const hrefOf = c => (LG.en || linkable(c) ? `${c.slug}.html` : `/${SUB}/${c.slug}.html`);
+  const hubLd = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'CollectionPage', '@id': hubUrl, url: hubUrl, name: hubTitle, description: hubDesc, inLanguage: LG.lang, breadcrumb: { '@id': `${hubUrl}#crumbs` },
+      mainEntity: { '@type': 'ItemList', itemListElement: groups.flatMap(x => x.cs).map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: LG.en || linkable(c) ? `${hubUrl}${c.slug}.html` : `${SITE}/${SUB}/${c.slug}.html`, name: h1Of(c) })) } },
+    { '@type': 'BreadcrumbList', '@id': `${hubUrl}#crumbs`, itemListElement: [['Surfacing', home], [t('Conditions'), hubUrl]].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) },
+    { ...SOFTWARE, description: hubDesc },
+  ] };
+  const hubMain = `<main class="cp-wrap">
   <div class="cp-crumbs" role="navigation" aria-label="${h('Breadcrumb')}"><a href="../">Surfacing</a><span aria-hidden="true">/</span><span aria-current="page">${h('Conditions')}</span></div>
   <header class="cp-top">
     <h1>${h('Conditions you can track in Surfacing')}</h1>
@@ -334,7 +377,7 @@ const hubMain = `<main class="cp-wrap">
 ${groups.map(({ g, cs }) => `  <section class="cp-sec">
     <h2>${esc(a(g.name))}</h2>
     <ul class="cp-hub">
-${cs.map(c => { const q = own(c); return `      <li><a href="${c.slug}.html"><strong>${esc(a(g.subtypes.find(s => s.id === c.id).name))}</strong><span>${esc(q.length ? q.slice(0, 3).join(' · ') : (TRIGGER_CONDITIONS.has(c.id) ? t('Trigger, intensity, feelings, symptoms, skills') : t('Intensity, feelings, symptoms, skills, writing prompts')))}</span></a></li>`; }).join('\n')}
+${cs.map(c => { const q = own(c); return `      <li><a href="${hrefOf(c)}"><strong>${esc(a(g.subtypes.find(s => s.id === c.id).name))}</strong><span>${esc(q.length ? q.slice(0, 3).join(' · ') : (TRIGGER_CONDITIONS.has(c.id) ? t('Trigger, intensity, feelings, symptoms, skills') : t('Intensity, feelings, symptoms, skills, writing prompts')))}</span></a></li>`; }).join('\n')}
     </ul>
   </section>`).join('\n')}
   <aside class="cp-care">
@@ -342,17 +385,120 @@ ${cs.map(c => { const q = own(c); return `      <li><a href="${c.slug}.html"><st
     <p><strong>${h('In crisis?')}</strong> ${h('In the US, call or text 988. Elsewhere, contact local emergency services. Reach out to them, not the app.')}</p>
   </aside>
 </main>`;
-const swap = (html, re, to) => { if (!re.test(html)) throw new Error(`hub: ${re} not found in a condition page`); return html.replace(re, () => to); };
-let hub = sample;
-hub = swap(hub, /<title>[^<]*<\/title>/, `<title>${esc(hubTitle)}</title>`);
-hub = swap(hub, /<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(hubDesc)}">`);
-hub = swap(hub, /<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(hubTitle)}">`);
-hub = swap(hub, /<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(hubDesc)}">`);
-hub = swap(hub, /<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${hubUrl}">`);
-hub = swap(hub, /<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${hubUrl}">`);
-hub = swap(hub, /<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${JSON.stringify(hubLd).replace(/</g, '\\u003c')}</script>`);
-hub = swap(hub, /<main class="cp-wrap">[\s\S]*<\/main>/, hubMain);
-hub = hub.replace(/scripts\/conditions\/\w+\.json/, 'scripts/conditions/*.json');
-if (DASH.test(hub.replace(/<svg[\s\S]*?<\/svg>/g, ''))) throw new Error('hub: a dash');
-writeFileSync(join(ROOT, SUB, 'index.html'), hub);
-console.log(`${SUB}/index.html (${all.length} conditions)`);
+  const swap = (html, re, to) => { if (!re.test(html)) throw new Error(`hub: ${re} not found in a condition page`); return html.replace(re, () => to); };
+  let hub = sample;
+  hub = swap(hub, /<title>[^<]*<\/title>/, `<title>${esc(hubTitle)}</title>`);
+  hub = swap(hub, /<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(hubDesc)}">`);
+  hub = swap(hub, /<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(hubTitle)}">`);
+  hub = swap(hub, /<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(hubDesc)}">`);
+  hub = swap(hub, /<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${hubUrl}">`);
+  hub = swap(hub, /<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${hubUrl}">`);
+  hub = swap(hub, /<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${JSON.stringify(hubLd).replace(/</g, '\\u003c')}</script>`);
+  hub = swap(hub, /<main class="cp-wrap">[\s\S]*<\/main>/, hubMain);
+  hub = hub.replace(/scripts\/conditions\/\w+\.json/, 'scripts/conditions/*.json');
+  if (DASH.test(hub.replace(/<svg[\s\S]*?<\/svg>/g, ''))) throw new Error(`${LG.lang} hub: a dash`);
+  if (/HIPAA[ -]complian/i.test(hub)) throw new Error(`${LG.lang} hub: says HIPAA compliant`);
+  return hub;
+}
+
+/** Renders one language: { pages: { path: html }, miss: { path: [missing strings] } }. hubLinks: condition ids that have
+ *  a page in this language (the hub links the rest to English). */
+export function render(lang, opt = {}) {
+  const pages = {}, miss = {};
+  for (const c of all) {
+    speak(lang, c, opt);
+    pages[pageOf(c)] = build(c);
+    if (LG.miss.size) miss[pageOf(c)] = [...LG.miss];
+  }
+  const ok = c => !miss[pageOf(c)];
+  const sample = pages[pageOf(all.find(ok) || all[0])];
+  speak(lang, null, opt);
+  pages[HUB] = buildHub(sample, ok);
+  if (LG.miss.size) miss[HUB] = [...LG.miss];
+  return { pages, miss };
+}
+
+/** Which languages each condition page can be published in (needs /<lang>/download.html for the nav and footer).
+ *  Returns { page: [lang, ...] } without 'en'. */
+export function conditionLangs(codes, quiet = false) {
+  const have = Object.fromEntries(conditionPages.map(x => [x, []]));
+  for (const l of codes) {
+    if (l === 'en') continue;
+    if (!existsSync(join(ROOT, l, 'download.html'))) { if (!quiet) console.log(`${l} conditions: no ${l}/download.html, not published`); continue; }
+    if (!existsSync(join(APP, `src/i18n/${l}.json`))) { if (!quiet) console.log(`${l} conditions: no app catalog, not published`); continue; }
+    checkStrings(l);
+    const { miss } = render(l);
+    for (const x of conditionPages) if (!miss[x]) have[x].push(l);
+    const n = Object.keys(miss).length;
+    if (n && !quiet) console.log(`${l} conditions: ${conditionPages.length - n} of ${conditionPages.length} pages ready; missing e.g. ${Object.values(miss)[0].slice(0, 3).join(' | ').slice(0, 160)}`);
+  }
+  const eng = Object.entries(appEnglish).filter(([l]) => codes.includes(l));
+  if (eng.length && !quiet) console.log(`app words the app itself shows in English (no catalog entry): ${[...new Set(eng.flatMap(([, v]) => [...v]))].join(', ')} in ${eng.length} languages`);
+  return have;
+}
+
+/** Placeholders must survive translation; dashes and "compliant" never get in. */
+const marks = x => (x.match(/\{\w+\}|<\/?\d+>/g) || []).sort().join('');
+function checkStrings(l) {
+  const files = [join(ROOT, `i18n/conditions-chrome/${l}.json`), ...all.map(c => join(ROOT, `i18n/conditions/${l}/${c.id}.json`))];
+  for (const file of files) for (const [k, v] of Object.entries(readJson(file))) {
+    if (!v) continue;
+    if (marks(k) !== marks(v)) throw new Error(`${file}: placeholders differ in "${k.slice(0, 80)}"`);
+    if (DASH.test(v)) throw new Error(`${file}: a dash in "${k.slice(0, 80)}"`);
+  }
+}
+
+const hrefLang = (l, x) => `${SITE}/${l === 'en' ? '' : `${l}/`}${x.replace(/(^|\/)index\.html$/, '$1')}`;
+/** A language's page links: root files and English-only pages from the root, pages this language has from /<lang>/. */
+function localize(html, l, have) {
+  const here = `/${SUB}/`;
+  const has = x => (have[x] || []).includes(l) || (!x.startsWith(`${SUB}/`) && /\.html$/.test(x) && existsSync(join(ROOT, l, x)));
+  return html.replace(/\b(href|src)="(?!https?:|\/|#|mailto:|tel:|data:)([^"]*)"/g, (m, attr, v) => {
+    const [path, rest = ''] = v.split(/(?=[#?])/);
+    const abs = new URL(path || './', `https://x${here}`).pathname.slice(1); // site path, no leading slash
+    const key = !abs || abs.endsWith('/') ? `${abs}index.html` : abs;
+    return `${attr}="/${has(key) ? `${l}/` : ''}${abs}${rest}"`;
+  });
+}
+
+/** Writes English and every language in have; adds the hreflang block to every copy. */
+export function writeConditions(have = Object.fromEntries(conditionPages.map(x => [x, []]))) {
+  const langs = [...new Set(Object.values(have).flat())];
+  const block = x => { const ls = ['en', ...have[x]]; return ls.length < 2 ? '' : `<!-- lang -->\n${ls.map(l => `<link rel="alternate" hreflang="${l}" href="${hrefLang(l, x)}">`).join('\n')}\n<link rel="alternate" hreflang="x-default" href="${hrefLang('en', x)}">\n<!-- /lang -->\n`; };
+  const put = (file, x, html) => { const out = html.replace(/(<link rel="canonical"[^>]*>\n)/, m => m + block(x)); mkdirSync(dirname(file), { recursive: true }); writeFileSync(file, out); };
+  const en = render('en');
+  for (const [x, html] of Object.entries(en.pages)) put(join(ROOT, x), x, html);
+  for (const l of langs) {
+    const r = render(l);
+    let n = 0;
+    for (const [x, html] of Object.entries(r.pages)) if (have[x].includes(l)) { put(join(ROOT, l, x), x, localize(html, l, have)); n++; }
+    console.log(`${l} conditions: ${n} pages`);
+  }
+  console.log(`en conditions: ${conditionPages.length} pages (${all.length} conditions + hub)`);
+}
+
+/** The strings a translator fills in: the shared page text, or one condition's own copy. */
+function stringsOf(id) {
+  const keys = new Set(), ownKeys = new Set();
+  speak('en', null, { keys, ownKeys });
+  for (const c of all) { speak('en', c, { keys, ownKeys: c.id === id ? ownKeys : null }); build(c); }
+  speak('en', null, { keys }); buildHub(build(all[0]), () => true);
+  if (id) { if (!all.some(c => c.id === id)) throw new Error(`no condition ${id}`); return [...ownKeys]; }
+  // text only a translated page uses
+  keys.add('The app\'s condition search matches the English names: {names}.');
+  return [...keys];
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const args = process.argv.slice(2);
+  if (args[0] === '--strings' && args[1] === '--all') writeFileSync(1, JSON.stringify({ chrome: stringsOf(), own: Object.fromEntries(all.map(c => [c.id, stringsOf(c.id)])) }) + '\n');
+  else if (args[0] === '--strings') writeFileSync(1, JSON.stringify(Object.fromEntries(stringsOf(args[1]).map(k => [k, ''])), null, 1) + '\n');
+  else if (args[0] === '--status') {
+    const have = conditionLangs(Object.keys(LANG_NAMES));
+    for (const l of Object.keys(LANG_NAMES).filter(x => x !== 'en')) console.log(`${l}: ${conditionPages.filter(x => have[x].includes(l)).length} of ${conditionPages.length}`);
+  } else {
+    if (missingCopy.length) console.log(`no copy yet (no page, not in the hub): ${missingCopy.join(' ')}`);
+    writeConditions(conditionLangs(Object.keys(LANG_NAMES)));
+    console.log('hreflang, the globe and the sitemap: run scripts/build-lang.mjs (it runs this too)');
+  }
+}

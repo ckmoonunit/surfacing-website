@@ -1,0 +1,15 @@
+{
+ "PMDD": "PMDD",
+ "Took a walk": "നടക്കാൻ പോയി",
+ "Is there an app to track PMDD symptoms by cycle?": "ആർത്തവചക്രം അനുസരിച്ച് PMDD ലക്ഷണങ്ങൾ രേഖപ്പെടുത്താൻ ഒരു app ഉണ്ടോ?",
+ "Surfacing has a PMDD condition. Each entry can record cycle phase, symptoms today, impact on daily functioning, medication, intensity, feelings and body symptoms. Period tracking on the entry form is optional and off unless you turn it on. It is free on iPhone and Android.": "Surfacing-ൽ PMDD എന്ന അവസ്ഥ ഉണ്ട്. ഓരോ എൻട്രിയിലും ചക്രത്തിന്റെ ഘട്ടം, ഇന്നത്തെ ലക്ഷണങ്ങൾ, ദൈനംദിന കാര്യങ്ങളെ ബാധിച്ചത്, മരുന്ന്, തീവ്രതയുടെ അളവ്, വികാരങ്ങൾ, ശരീരത്തിലെ ലക്ഷണങ്ങൾ എന്നിവ രേഖപ്പെടുത്താം. എൻട്രി ഫോമിലെ ആർത്തവ ട്രാക്കിങ് നിർബന്ധമില്ല, നിങ്ങൾ ഓണാക്കിയാൽ മാത്രമേ ഉണ്ടാകൂ. iPhone-ലും Android-ലും സൗജന്യമാണ്.",
+ "Does my cycle data leave my phone?": "എന്റെ ആർത്തവചക്ര വിവരങ്ങൾ ഫോണിന് പുറത്തേക്ക് പോകുമോ?",
+ "No. Like every entry, it stays on your phone in an encrypted database unless you export a report. Surfacing collects no data.": "ഇല്ല. മറ്റ് എല്ലാ എൻട്രികളെയും പോലെ, ഇതും എൻക്രിപ്റ്റ് ചെയ്ത ഡാറ്റാബേസിൽ നിങ്ങളുടെ ഫോണിൽ തന്നെ ഇരിക്കും, നിങ്ങൾ റിപ്പോർട്ട് എക്സ്പോർട്ട് ചെയ്താൽ മാത്രമേ പുറത്തുപോകൂ. Surfacing ഒരു വിവരവും ശേഖരിക്കുന്നില്ല.",
+ "PMDD Tracker: Log Cycle Phase, Symptoms and Daily Impact": "PMDD ട്രാക്കർ: ചക്രത്തിന്റെ ഘട്ടം, ലക്ഷണങ്ങൾ, ദൈനംദിന ബാധ",
+ "Log PMDD: cycle phase, symptoms today (irritability, depression, anxiety, mood swings, fatigue, bloating, breast tenderness), impact on daily functioning, and medication. Free and private.": "PMDD രേഖപ്പെടുത്താം: ചക്രത്തിന്റെ ഘട്ടം, ഇന്നത്തെ ലക്ഷണങ്ങൾ (പെട്ടെന്ന് ദേഷ്യം, വിഷാദം, ഉത്കണ്ഠ, മൂഡ് മാറിമറിയൽ, ക്ഷീണം, വയർ വീർപ്പ്, സ്തനങ്ങളിൽ തൊട്ടാൽ വേദന), ദൈനംദിന കാര്യങ്ങളെ ബാധിച്ചത്, മരുന്ന്. സൗജന്യവും സ്വകാര്യവും.",
+ "Premenstrual dysphoric disorder": "പ്രീമെൻസ്ട്രൽ ഡിസ്ഫോറിക് ഡിസോർഡർ (PMDD)",
+ "PMDD symptom tracker by cycle phase": "ചക്രത്തിന്റെ ഘട്ടം അനുസരിച്ചുള്ള PMDD ലക്ഷണ ട്രാക്കർ",
+ "Surfacing is a free journal app for iPhone and Android with a PMDD condition. Each entry can record your cycle phase (luteal, menstrual, follicular, ovulation), symptoms today, the impact on daily functioning, and medication. Period tracking on the entry form is there too if you turn it on.": "iPhone-ലും Android-ലും സൗജന്യമായ, PMDD എന്ന അവസ്ഥയുള്ള ഒരു ജേണൽ app ആണ് Surfacing. ഓരോ എൻട്രിയിലും നിങ്ങളുടെ ചക്രത്തിന്റെ ഘട്ടം (ലൂട്ടിയൽ, ആർത്തവം, ഫോളിക്കുലാർ, അണ്ഡോത്പാദനം), ഇന്നത്തെ ലക്ഷണങ്ങൾ, ദൈനംദിന കാര്യങ്ങളെ ബാധിച്ചത്, മരുന്ന് എന്നിവ രേഖപ്പെടുത്താം. ഓണാക്കിയാൽ എൻട്രി ഫോമിൽ ആർത്തവ ട്രാക്കിങ്ങും ഉണ്ടാകും.",
+ "Over time the entries show which symptoms come in which phase, how much they affected daily life, and which skills you rated as helping.": "കാലക്രമേണ എൻട്രികളിൽ നിന്ന് ഏത് ഘട്ടത്തിൽ ഏതൊക്കെ ലക്ഷണങ്ങൾ വരുന്നു, അവ ദൈനംദിന ജീവിതത്തെ എത്രത്തോളം ബാധിച്ചു, ഏതൊക്കെ വിദ്യകൾ സഹായിച്ചെന്ന് നിങ്ങൾ വിലയിരുത്തി എന്നിവ കാണാം.",
+ "Snapped at my sister over nothing. Same week as last month.": "ഒരു കാര്യവുമില്ലാതെ ചേച്ചിയോട് ചൂടായി. കഴിഞ്ഞ മാസത്തെ അതേ ആഴ്ച തന്നെ."
+}

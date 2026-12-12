@@ -1,0 +1,16 @@
+{
+ "Gambling": "జూదం",
+ "Payday": "జీతం వచ్చిన రోజు",
+ "Deleted the app": "యాప్ డిలీట్ చేయడం",
+ "Is there an app to track gambling urges?": "జూదం ఆడాలనే కోరికలను ట్రాక్ చేసే యాప్ ఉందా?",
+ "Surfacing has a Gambling Disorder condition. Each entry can record the trigger, whether you gambled today, time spent, whether you tried to stop but could not, intensity, feelings and the coping skill you used. It is free on iPhone and Android.": "Surfacing లో జూద వ్యసన రుగ్మత అనే ఆరోగ్య స్థితి ఉంది. ప్రతి నమోదులో ట్రిగ్గర్, ఈరోజు జూదం ఆడారా, గడిపిన సమయం, ఆపాలని ప్రయత్నించినా ఆపలేకపోయారా, తీవ్రత స్థాయి, భావాలు, వాడిన నైపుణ్యాలు నమోదు చేయవచ్చు. iPhone, Android లో ఉచితం.",
+ "Does it track money lost?": "పోగొట్టుకున్న డబ్బును ట్రాక్ చేస్తుందా?",
+ "No. Its questions are about days, time and urges. If you want a money field, add a custom condition with your own questions.": "లేదు. దీని ప్రశ్నలు రోజులు, సమయం, కోరికల గురించే. డబ్బు కోసం ఒక ఫీల్డ్ కావాలంటే, మీ సొంత ప్రశ్నలతో కస్టమ్ ఆరోగ్య స్థితిని చేర్చుకోండి.",
+ "Gambling Urge Tracker: Log Triggers, Time Spent and Trying to Stop": "జూద కోరికల ట్రాకర్: ట్రిగ్గర్లు, గడిపిన సమయం, ఆపాలని ప్రయత్నించడం నమోదు చేయండి",
+ "Log gambling urges: the trigger, whether you gambled today, minutes spent, and whether you tried to stop but could not. Free, private, no account. Report for your counselor.": "జూదం ఆడాలనే కోరికలను నమోదు చేయండి: ట్రిగ్గర్, ఈరోజు జూదం ఆడారా, ఎన్ని నిమిషాలు గడిపారు, ఆపాలని ప్రయత్నించినా ఆపలేకపోయారా. ఉచితం, ప్రైవేట్, ఖాతా అవసరం లేదు. మీ కౌన్సెలర్ కోసం నివేదిక.",
+ "Gambling disorder": "జూద వ్యసనం",
+ "Gambling urge tracker": "జూద కోరికల ట్రాకర్",
+ "Surfacing is a free journal app for iPhone and Android with a Gambling Disorder condition. Each entry can record the trigger, whether you gambled today, and if you did, the minutes spent, plus whether you tried to stop but could not.": "Surfacing iPhone, Android కోసం ఉచిత జర్నల్ యాప్, జూద వ్యసన రుగ్మత ఆరోగ్య స్థితితో. ప్రతి నమోదులో ట్రిగ్గర్, ఈరోజు జూదం ఆడారా, ఆడితే ఎన్ని నిమిషాలు గడిపారు, అలాగే ఆపాలని ప్రయత్నించినా ఆపలేకపోయారా అనేవి నమోదు చేయవచ్చు.",
+ "Over time the entries show which triggers bring urges, gambling days by day, time spent, and which skills you rated as helping.": "కాలక్రమేణా నమోదులు ఏ ట్రిగ్గర్లు కోరికను తెస్తున్నాయో, రోజురోజుకూ జూదం ఆడిన రోజులు, గడిపిన సమయం, ఏ నైపుణ్యాలు సహాయపడ్డాయని మీరు అన్నారో చూపిస్తాయి.",
+ "Payday notification, then the game was on. Deleted the app before the first bet.": "జీతం పడిందని నోటిఫికేషన్ రాగానే ఆట మొదలైంది. మొదటి పందెం కాయకముందే యాప్ డిలీట్ చేశాను."
+}

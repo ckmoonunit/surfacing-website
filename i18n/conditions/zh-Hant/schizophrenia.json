@@ -1,0 +1,15 @@
+{
+ "Psychosis": "思覺失調",
+ "Reality check": "確認真假",
+ "Is there an app to track psychosis symptoms?": "有可以記錄精神病症狀的 App 嗎？",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing 有「思覺失調症 / 情感性思覺失調症」這個健康狀況。每筆紀錄可以記下症狀類型、你有沒有辦法確認它是不是真的、服藥情況、強度程度、感受、身體症狀，以及你使用的技巧。iPhone 和 Android 都可以免費使用。",
+ "Does the app send my entries anywhere?": "這個 App 會把我的紀錄傳到哪裡嗎？",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "不會。沒有帳號，也沒有伺服器。唯一的網路請求是向 App Store 或 Google Play 詢問有沒有更新，而且不會傳送你的任何資料。要不要匯出報告、什麼時候匯出，都由你決定。",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "思覺失調症狀日記：記錄症狀類型、確認真假、服藥情況",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "記錄思覺失調症與情感性思覺失調症的症狀：幻覺、妄想、思緒紊亂、負性症狀或多疑，以及你有沒有辦法確認它是不是真的和服藥情況。免費且私密。",
+ "Schizophrenia and schizoaffective disorder": "思覺失調症與情感性思覺失調症",
+ "Symptom journal for schizophrenia and psychosis": "思覺失調症與精神病症狀日記",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacing 是一款免費的日記 App，iPhone 和 Android 都能使用，內建「思覺失調症 / 情感性思覺失調症」健康狀況。每筆紀錄可以記下症狀類型（幻覺、妄想、思緒紊亂、負性症狀、多疑）、你有沒有辦法確認它是不是真的，以及今天有沒有服藥。",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "隨著時間累積，這些紀錄會呈現哪些症狀類型出現得最多、確認真假有多常奏效、症狀和服藥日之間的對應關係，以及哪些技巧是你評為有幫助的。",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "又聽到走廊有人叫我的名字。我問了室友，沒有人叫我。"
+}

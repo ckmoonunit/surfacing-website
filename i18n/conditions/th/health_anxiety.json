@@ -1,0 +1,15 @@
+{
+ "Health anxiety": "โรควิตกกังวลเรื่องสุขภาพ",
+ "Postponed checking": "เลื่อนการตรวจดูออกไป",
+ "Is there an app to track health anxiety?": "มีแอปสำหรับบันทึกความวิตกกังวลเรื่องสุขภาพไหม",
+ "Surfacing has a Health Anxiety / Illness Anxiety condition. Each entry can record reassurance seeking, body-checking, minutes spent on health worry, avoided medical information or appointments, medication, intensity, feelings and the coping skill you used. It is free on iPhone and Android.": "Surfacing มีภาวะสุขภาพ \"ความวิตกกังวลเรื่องสุขภาพ / ความกังวลว่าตนเองป่วย\" ในแต่ละรายการบันทึก คุณบันทึกได้ว่าขอให้คนอื่นช่วยยืนยันว่าสุขภาพไม่เป็นไรหรือไม่ มีพฤติกรรมตรวจดูร่างกายไหม ใช้เวลากับความกังวลเรื่องสุขภาพกี่นาที หลีกเลี่ยงข้อมูลทางการแพทย์หรือนัดหมอไหม กินยาหรือไม่ ระดับความรุนแรง ความรู้สึก และทักษะที่ใช้ ใช้ฟรีบน iPhone และ Android",
+ "Will the app tell me if a symptom is serious?": "แอปจะบอกไหมว่าอาการที่เป็นอยู่ร้ายแรงหรือเปล่า",
+ "No. Surfacing does not provide diagnosis or medical advice. It records what you log so you and your clinician can see the pattern.": "ไม่ Surfacing ไม่วินิจฉัยโรคและไม่ให้คำแนะนำทางการแพทย์ แอปเพียงเก็บสิ่งที่คุณบันทึก เพื่อให้คุณและแพทย์หรือผู้ดูแลด้านสุขภาพมองเห็นรูปแบบที่เกิดขึ้น",
+ "Health Anxiety Tracker: Log Reassurance Seeking, Body Checking, Time Spent": "แอปบันทึกความวิตกกังวลเรื่องสุขภาพ: ขอให้ช่วยยืนยันว่าไม่เป็นไร ตรวจดูร่างกาย และเวลาที่ใช้ไป",
+ "Log health anxiety: reassurance seeking, body-checking, minutes spent on health worry, avoiding medical information or appointments, and medication. Free, private, no account.": "บันทึกความวิตกกังวลเรื่องสุขภาพ การขอให้คนอื่นช่วยยืนยัน การตรวจดูร่างกาย เวลาที่ใช้ไปกับความกังวล การหลีกเลี่ยงข้อมูลทางการแพทย์หรือนัดหมอ และการกินยา ใช้ฟรี เป็นส่วนตัว ไม่ต้องสมัครบัญชี",
+ "Illness anxiety disorder": "โรควิตกกังวลว่าตนเองป่วย",
+ "Health anxiety tracker": "แอปบันทึกความวิตกกังวลเรื่องสุขภาพ",
+ "Surfacing is a free journal app for iPhone and Android with a Health Anxiety / Illness Anxiety condition. Each entry can record whether you sought reassurance about your health today, body-checking, the minutes spent on health worry, whether you avoided medical information or appointments, and medication.": "Surfacing เป็นแอปสมุดบันทึกฟรีบน iPhone และ Android ที่มีภาวะสุขภาพ \"ความวิตกกังวลเรื่องสุขภาพ / ความกังวลว่าตนเองป่วย\" ในแต่ละรายการบันทึก คุณบันทึกได้ว่าวันนี้ขอให้คนอื่นช่วยยืนยันว่าสุขภาพไม่เป็นไรหรือไม่ มีพฤติกรรมตรวจดูร่างกายไหม ใช้เวลากับความกังวลเรื่องสุขภาพกี่นาที หลีกเลี่ยงข้อมูลทางการแพทย์หรือนัดหมอหรือเปล่า และกินยาหรือไม่",
+ "Over time the entries show minutes spent on health worry by day, how often you sought reassurance or checked, and which skills you rated as helping.": "เมื่อบันทึกไปเรื่อย ๆ คุณจะเห็นจำนวนนาทีที่ใช้ไปกับความกังวลเรื่องสุขภาพในแต่ละวัน บ่อยแค่ไหนที่ขอให้คนอื่นช่วยยืนยันหรือตรวจดูร่างกาย และทักษะไหนที่คุณให้คะแนนว่าช่วยได้",
+ "Read one article about headaches and spent the evening checking my pulse.": "อ่านบทความเรื่องอาการปวดหัวไปหนึ่งชิ้น แล้วก็นั่งจับชีพจรตัวเองทั้งเย็น"
+}

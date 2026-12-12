@@ -1,0 +1,15 @@
+{
+ "Psychosis": "精神病性症状",
+ "Reality check": "分辨真假",
+ "Is there an app to track psychosis symptoms?": "有没有记录精神病性症状的应用？",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing 有“精神分裂症 / 分裂情感性障碍”这一健康状况。每条记录可以写下症状类型、你能否分辨出这是不是真的、服药情况、强度等级、感受、身体症状，以及用过的技巧。iPhone 和 Android 上都可以免费使用。",
+ "Does the app send my entries anywhere?": "这个应用会把我的记录发到别处吗？",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "不会。没有账号，也没有服务器。唯一的网络请求是向 App Store 或 Google Play 询问是否有更新，不会发送你的任何数据。要不要导出报告、什么时候导出，都由你决定。",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "精神病性症状日记：记录症状类型、分辨真假、服药情况",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "记录精神分裂症和分裂情感性障碍的症状：幻觉、妄想、思维混乱、阴性症状或多疑，你能否分辨出这是不是真的，以及服药情况。免费、私密。",
+ "Schizophrenia and schizoaffective disorder": "精神分裂症和分裂情感性障碍",
+ "Symptom journal for schizophrenia and psychosis": "精神分裂症和精神病性症状日记",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacing 是一款免费的日记应用，支持 iPhone 和 Android，设有“精神分裂症 / 分裂情感性障碍”这一健康状况。每条记录可以写下症状类型（幻觉、妄想、思维混乱、阴性症状、多疑）、你能否分辨出这是不是真的，以及今天是否服药。",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "记录积累下来，你可以看到哪类症状出现得最多、分辨真假有多少次奏效、症状与服药日子之间的对应关系，以及哪些技巧被你评为有帮助。",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "又听到走廊里有人叫我的名字。我去问室友，没有人叫过我。"
+}

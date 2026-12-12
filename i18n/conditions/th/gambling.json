@@ -1,0 +1,16 @@
+{
+ "Gambling": "การพนัน",
+ "Payday": "วันเงินเดือนออก",
+ "Deleted the app": "ลบแอป",
+ "Is there an app to track gambling urges?": "มีแอปบันทึกความอยากเล่นพนันไหม",
+ "Surfacing has a Gambling Disorder condition. Each entry can record the trigger, whether you gambled today, time spent, whether you tried to stop but could not, intensity, feelings and the coping skill you used. It is free on iPhone and Android.": "Surfacing มีภาวะสุขภาพ \"โรคติดการพนัน\" แต่ละรายการบันทึกสามารถระบุสิ่งกระตุ้น วันนี้เล่นพนันไหม เวลาที่ใช้ไปกับการเล่นพนัน พยายามหยุดแล้วแต่หยุดไม่ได้หรือไม่ ระดับความรุนแรง ความรู้สึก และทักษะที่ใช้ ใช้ฟรีบน iPhone และ Android",
+ "Does it track money lost?": "แอปบันทึกเงินที่เสียไปไหม",
+ "No. Its questions are about days, time and urges. If you want a money field, add a custom condition with your own questions.": "ไม่บันทึก คำถามของแอปเกี่ยวกับวัน เวลา และความอยาก ถ้าอยากมีช่องบันทึกเรื่องเงิน เพิ่มภาวะสุขภาพแบบกำหนดเองพร้อมคำถามของคุณเองได้",
+ "Gambling Urge Tracker: Log Triggers, Time Spent and Trying to Stop": "ตัวบันทึกความอยากเล่นพนัน: จดสิ่งกระตุ้น เวลาที่ใช้ และการพยายามหยุด",
+ "Log gambling urges: the trigger, whether you gambled today, minutes spent, and whether you tried to stop but could not. Free, private, no account. Report for your counselor.": "บันทึกความอยากเล่นพนัน ทั้งสิ่งกระตุ้น วันนี้เล่นพนันไหม ใช้เวลาไปกี่นาที และพยายามหยุดแล้วแต่หยุดไม่ได้หรือไม่ ใช้ฟรี เป็นส่วนตัว ไม่ต้องสมัครบัญชี มีรายงานไว้ให้ผู้ให้คำปรึกษาของคุณ",
+ "Gambling disorder": "โรคติดการพนัน",
+ "Gambling urge tracker": "แอปบันทึกความอยากเล่นพนัน",
+ "Surfacing is a free journal app for iPhone and Android with a Gambling Disorder condition. Each entry can record the trigger, whether you gambled today, and if you did, the minutes spent, plus whether you tried to stop but could not.": "Surfacing เป็นแอปบันทึกฟรีบน iPhone และ Android ที่มีภาวะสุขภาพ \"โรคติดการพนัน\" แต่ละรายการบันทึกสามารถระบุสิ่งกระตุ้น วันนี้เล่นพนันไหม และถ้าเล่น ใช้เวลาไปกี่นาที รวมถึงพยายามหยุดแล้วแต่หยุดไม่ได้หรือไม่",
+ "Over time the entries show which triggers bring urges, gambling days by day, time spent, and which skills you rated as helping.": "เมื่อบันทึกสะสมไปเรื่อย ๆ จะเห็นว่าสิ่งกระตุ้นอะไรทำให้เกิดความอยาก วันไหนที่เล่นพนันบ้าง เวลาที่ใช้ไป และทักษะไหนที่คุณให้คะแนนว่าช่วยได้",
+ "Payday notification, then the game was on. Deleted the app before the first bet.": "แจ้งเตือนว่าเงินเดือนเข้า แล้วความอยากเล่นก็มาทันที ฉันลบแอปก่อนจะวางเดิมพันครั้งแรก"
+}

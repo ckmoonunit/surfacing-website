@@ -1,0 +1,14 @@
+{
+ "Migraine": "편두통",
+ "Dark room": "어두운 방",
+ "Is there an app to track migraine triggers?": "편두통 유발 요인을 기록할 수 있는 앱이 있나요?",
+ "Surfacing has a Migraine Disorder condition. Each entry can record the trigger, whether you had an episode today, aura, duration in hours, severity, medication, intensity, feelings and body symptoms. It is free on iPhone and Android.": "Surfacing에는 편두통 건강 상태가 있어요. 기록할 때마다 유발 요인, 오늘 편두통이 있었는지, 전조 증상, 지속 시간(시간 단위), 심한 정도, 약, 강도 수준, 감정, 신체 증상을 남길 수 있어요. iPhone과 Android에서 무료로 쓸 수 있어요.",
+ "Can I use it as a headache diary for my doctor?": "진료 때 보여 줄 두통 일기로 쓸 수 있나요?",
+ "Yes. Export a report: a password-protected file that opens in any web browser, with a card for each question, the full entry history, and CSV and JSON downloads.": "네. 리포트를 내보낼 수 있어요. 비밀번호로 보호된 파일이고 어떤 웹 브라우저에서든 열려요. 질문마다 카드가 있고, 전체 기록 내역과 CSV, JSON 다운로드도 들어 있어요.",
+ "Migraine Tracker and Headache Diary: Triggers, Aura, Duration, Severity": "편두통 기록 앱과 두통 일기: 유발 요인, 전조 증상, 지속 시간, 심한 정도",
+ "Log migraines: triggers (stress, sleep, hormones, food or drink, light, sound, smell, weather), aura, duration in hours, severity, and medication. Free, private, no account.": "편두통을 기록해요: 유발 요인(스트레스, 수면, 호르몬, 음식이나 음료, 빛, 소리, 냄새, 날씨), 전조 증상, 지속 시간(시간 단위), 심한 정도, 약까지. 무료, 비공개, 계정 필요 없음.",
+ "Migraine tracker and headache diary": "편두통 기록 앱과 두통 일기",
+ "Surfacing is a free journal app for iPhone and Android with a Migraine Disorder condition. Each entry can record the trigger, with suggestions for stress, sleep disruption, hormones, food or drink, light, sound, smell and weather, whether you had a migraine episode today, aura, duration in hours, severity from 1 to 10, and medication.": "Surfacing은 편두통 건강 상태가 있는 무료 일기 앱으로, iPhone과 Android에서 쓸 수 있어요. 기록할 때마다 유발 요인을 남길 수 있고, 스트레스, 수면 방해, 호르몬, 음식이나 음료, 빛, 소리, 냄새, 날씨를 추천 항목으로 보여 줘요. 오늘 편두통이 있었는지, 전조 증상, 지속 시간(시간 단위), 1에서 10까지의 심한 정도, 약도 기록할 수 있어요.",
+ "Over time the entries show which triggers come before migraines, how often aura came first, duration and severity over time, and which skills you rated as helping.": "시간이 지나면 기록을 통해 편두통 전에 어떤 유발 요인이 있었는지, 전조 증상이 먼저 나타난 빈도, 지속 시간과 심한 정도의 변화, 어떤 대처 방법이 도움이 됐다고 평가했는지 볼 수 있어요.",
+ "Short night, then a bright afternoon on the patio. Started behind my right eye.": "잠을 짧게 잤고, 오후엔 밝은 테라스에 있었다. 오른쪽 눈 뒤에서 시작됐다."
+}

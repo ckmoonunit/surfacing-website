@@ -1,0 +1,16 @@
+{
+ "Car": "車",
+ "Anger outbursts": "怒りの爆発",
+ "Timeout": "その場を離れて落ち着いた",
+ "Is there an app to track anger outbursts?": "怒りの爆発を記録できるアプリはありますか?",
+ "Surfacing has an Intermittent Explosive Disorder condition. Each entry can record the trigger, the episode type, duration, regret level from 1 to 10, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacingには「間欠爆発症」の病気の項目があります。記録ごとに、きっかけ、症状の種類、続いた時間、1から10までの後悔の度合い、薬、強さのレベル、気持ち、体の症状、使った対処法を残せます。iPhoneとAndroidで無料です。",
+ "Can I log anger that I kept inside?": "心の中に抑えた怒りも記録できますか?",
+ "Yes. Internal only is one of the episode types.": "はい。「心の中だけ」は症状の種類のひとつです。",
+ "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret": "間欠爆発症の怒りの記録アプリ:きっかけ、症状の種類、後悔",
+ "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.": "怒りの爆発を記録できます。きっかけ(軽く見られたと感じた、いらだち、不公平さ、人間関係のもめごと)、言葉によるもの、身体的なもの、物の破損、心の中だけ、続いた時間、後悔の度合い。無料でプライバシー重視。",
+ "Intermittent explosive disorder": "間欠爆発症",
+ "Anger outburst tracker for intermittent explosive disorder": "間欠爆発症のための怒りの記録アプリ",
+ "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication.": "Surfacingは、「間欠爆発症」の病気の項目がある、iPhoneとAndroid向けの無料の日記アプリです。記録ごとに、きっかけ(軽く見られたと感じた、いらだち、不公平さ、人間関係のもめごとなどの候補があります)、症状の種類(言葉によるもの、身体的なもの、物の破損、心の中だけ)、続いた時間(分)、後悔の度合い、薬を残せます。",
+ "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.": "記録を重ねると、爆発の前にどんなきっかけがあるのか、どのくらい心の中だけで収まったか、後悔の度合いの移り変わり、そしてどの対処法が役に立ったと感じたかが見えてきます。",
+ "Got cut off in traffic and yelled until my throat hurt. Pulled over and waited it out.": "運転中に割り込まれて、のどが痛くなるまで怒鳴ってしまった。車を停めて、おさまるのを待った。"
+}

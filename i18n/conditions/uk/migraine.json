@@ -1,0 +1,14 @@
+{
+ "Migraine": "Мігрень",
+ "Dark room": "Темна кімната",
+ "Is there an app to track migraine triggers?": "Чи є застосунок для відстеження тригерів мігрені?",
+ "Surfacing has a Migraine Disorder condition. Each entry can record the trigger, whether you had an episode today, aura, duration in hours, severity, medication, intensity, feelings and body symptoms. It is free on iPhone and Android.": "У Surfacing є стан «Мігрень». У кожному записі можна вказати тригер, чи був сьогодні напад, ауру, тривалість у годинах, тяжкість, ліки, рівень інтенсивності, почуття й тілесні симптоми. Застосунок безкоштовний на iPhone і Android.",
+ "Can I use it as a headache diary for my doctor?": "Чи можна вести в ньому щоденник головного болю для лікаря?",
+ "Yes. Export a report: a password-protected file that opens in any web browser, with a card for each question, the full entry history, and CSV and JSON downloads.": "Так. Експортуй звіт: це файл із паролем, який відкривається в будь-якому браузері, з карткою для кожного питання, повною історією записів і завантаженням у форматах CSV та JSON.",
+ "Migraine Tracker and Headache Diary: Triggers, Aura, Duration, Severity": "Трекер мігрені та щоденник головного болю: тригери, аура, тривалість, тяжкість",
+ "Log migraines: triggers (stress, sleep, hormones, food or drink, light, sound, smell, weather), aura, duration in hours, severity, and medication. Free, private, no account.": "Записуй напади мігрені: тригери (стрес, сон, гормони, їжа чи напої, світло, звук, запах, погода), ауру, тривалість у годинах, тяжкість і ліки. Безкоштовно, приватно, без облікового запису.",
+ "Migraine tracker and headache diary": "Трекер мігрені та щоденник головного болю",
+ "Surfacing is a free journal app for iPhone and Android with a Migraine Disorder condition. Each entry can record the trigger, with suggestions for stress, sleep disruption, hormones, food or drink, light, sound, smell and weather, whether you had a migraine episode today, aura, duration in hours, severity from 1 to 10, and medication.": "Surfacing це безкоштовний застосунок-щоденник для iPhone і Android зі станом «Мігрень». У кожному записі можна вказати тригер (є підказки: стрес, порушений сон, гормони, їжа чи напої, світло, звук, запах і погода), чи був сьогодні напад мігрені, ауру, тривалість у годинах, тяжкість від 1 до 10 і ліки.",
+ "Over time the entries show which triggers come before migraines, how often aura came first, duration and severity over time, and which skills you rated as helping.": "З часом записи показують, які тригери передують мігрені, як часто першою з’являлася аура, як змінюються тривалість і тяжкість та які навички ти оцінив(ла) як корисні.",
+ "Short night, then a bright afternoon on the patio. Started behind my right eye.": "Коротка ніч, потім яскравий день на веранді. Почалося за правим оком."
+}

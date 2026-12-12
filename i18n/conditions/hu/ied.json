@@ -1,0 +1,16 @@
+{
+ "Car": "Autó",
+ "Anger outbursts": "Dühkitörések",
+ "Timeout": "Időkérés",
+ "Is there an app to track anger outbursts?": "Van olyan app, amivel a dühkitöréseket lehet követni?",
+ "Surfacing has an Intermittent Explosive Disorder condition. Each entry can record the trigger, the episode type, duration, regret level from 1 to 10, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "A Surfacingben van Intermittáló explozív zavar állapot. Minden bejegyzésben rögzítheted a kiváltó okot, az epizód típusát, az időtartamot, a megbánás mértékét 1-től 10-ig, a gyógyszert, az erősségi szintet, az érzéseket, a testi tüneteket és a használt készséget. Ingyenes iPhone-on és Androidon.",
+ "Can I log anger that I kept inside?": "Naplózhatom a magamban tartott haragot?",
+ "Yes. Internal only is one of the episode types.": "Igen. A Csak belül az egyik epizódtípus.",
+ "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret": "Dühkitörés követő IED-hez: kiváltó okok, epizód típusa, megbánás",
+ "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.": "Naplózd a dühkitöréseket: a kiváltó ok (tiszteletlenségnek érzett viselkedés, frusztráció, igazságtalanság, párkapcsolati konfliktus), szóbeli, testi, rongálás vagy csak belül, időtartam és a megbánás mértéke. Ingyenes és privát.",
+ "Intermittent explosive disorder": "Intermittáló explozív zavar",
+ "Anger outburst tracker for intermittent explosive disorder": "Dühkitörés követő intermittáló explozív zavarhoz",
+ "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication.": "A Surfacing ingyenes naplóapp iPhone-ra és Androidra, Intermittáló explozív zavar állapottal. Minden bejegyzésben rögzítheted a kiváltó okot, javaslatokkal a tiszteletlenségnek érzett viselkedésre, a frusztrációra, az igazságtalanságra és a párkapcsolati konfliktusra, az epizód típusát (szóbeli, testi, rongálás, csak belül), az időtartamot percben, a megbánás mértékét és a gyógyszert.",
+ "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.": "Idővel a bejegyzésekből látszik, mely kiváltó okok előzik meg a kitöréseket, milyen gyakran maradt belül a harag, hogyan alakul a megbánás, és mely készségeket értékelted segítőnek.",
+ "Got cut off in traffic and yelled until my throat hurt. Pulled over and waited it out.": "Belém vágtak a forgalomban, és addig kiabáltam, amíg el nem fájdult a torkom. Félreálltam, és megvártam, míg elmúlik."
+}

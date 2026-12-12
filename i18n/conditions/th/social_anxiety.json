@@ -1,0 +1,15 @@
+{
+ "Restaurant": "ร้านอาหาร",
+ "Social anxiety": "โรคกลัวสังคม",
+ "Is there an app to track social anxiety?": "มีแอปบันทึกโรคกลัวสังคมไหม",
+ "Surfacing has a Social Anxiety condition. Each entry can record the situation type (public speaking, group, one on one, strangers, dating, or your own), whether the anxiety was anticipatory or reactive, whether you avoided the situation entirely, intensity, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing มีภาวะสุขภาพ \"โรควิตกกังวลทางสังคม\" ในแต่ละรายการบันทึก คุณบันทึกประเภทของสถานการณ์ได้ (การพูดต่อหน้าสาธารณชน กลุ่ม แบบตัวต่อตัว คนแปลกหน้า การออกเดต หรือแบบที่คุณกำหนดเอง) ว่าความวิตกกังวลเป็นแบบกังวลล่วงหน้าหรือเกิดจากเหตุการณ์ตรงหน้า ว่าคุณหลีกเลี่ยงสถานการณ์นั้นทั้งหมดไหม ระดับความรุนแรง ความรู้สึก อาการทางร่างกาย และทักษะที่ใช้ ใช้ฟรีบน iPhone และ Android",
+ "Does it count situations I avoided?": "นับสถานการณ์ที่ฉันหลีกเลี่ยงด้วยไหม",
+ "Yes. \"Did you avoid the situation entirely?\" is a yes or no question, and the report charts the answers over time.": "นับ คำถาม \"คุณหลีกเลี่ยงสถานการณ์นั้นทั้งหมดไหม\" ตอบได้ว่าใช่หรือไม่ใช่ และรายงานจะแสดงคำตอบเป็นกราฟตามช่วงเวลา",
+ "Social Anxiety Tracker: Log Situations, Avoidance and Skills": "แอปบันทึกโรคกลัวสังคม: สถานการณ์ การหลีกเลี่ยง และทักษะที่ใช้",
+ "Log social anxiety: the situation (public speaking, groups, strangers, dating), anticipatory or reactive, whether you avoided it, and the skill you used. Free, private, no account.": "บันทึกความวิตกกังวลทางสังคม ได้แก่ สถานการณ์ (การพูดต่อหน้าสาธารณชน กลุ่ม คนแปลกหน้า การออกเดต) กังวลล่วงหน้าหรือเกิดจากเหตุการณ์ตรงหน้า ว่าคุณหลีกเลี่ยงหรือไม่ และทักษะที่ใช้ ฟรี เป็นส่วนตัว ไม่ต้องสมัครบัญชี",
+ "Social anxiety disorder": "โรควิตกกังวลทางสังคม (โรคกลัวสังคม)",
+ "Social anxiety tracker and journal": "แอปบันทึกและสมุดบันทึกโรคกลัวสังคม",
+ "Surfacing is a free journal app for iPhone and Android for logging social anxiety: the kind of situation, whether the anxiety came before it (anticipatory) or during and after (reactive), whether you avoided it entirely, and the coping skill you used and whether it helped.": "Surfacing เป็นแอปบันทึกประจำวันฟรีบน iPhone และ Android สำหรับบันทึกความวิตกกังวลทางสังคม ได้แก่ ประเภทของสถานการณ์ ว่าความวิตกกังวลเกิดก่อนเหตุการณ์ (กังวลล่วงหน้า) หรือเกิดระหว่างและหลังเหตุการณ์ (เกิดจากเหตุการณ์ตรงหน้า) ว่าคุณหลีกเลี่ยงสถานการณ์นั้นทั้งหมดหรือไม่ และทักษะที่ใช้ รวมถึงช่วยได้ไหม",
+ "Over time the entries show which situations bring the most anxiety, how much of it is anticipatory, how often you avoided, and which skills you rated as helping.": "เมื่อบันทึกไปเรื่อย ๆ จะเห็นว่าสถานการณ์ไหนทำให้วิตกกังวลมากที่สุด เป็นการกังวลล่วงหน้าเท่าไร คุณหลีกเลี่ยงบ่อยแค่ไหน และทักษะไหนที่คุณให้คะแนนว่าช่วยได้",
+ "Team lunch with people I barely know. Rehearsed what to say the whole drive there.": "มื้อเที่ยงกับทีมที่ฉันแทบไม่รู้จักใครเลย ฉันซ้อมสิ่งที่จะพูดตลอดทางที่ขับไป"
+}

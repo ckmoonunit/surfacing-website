@@ -1,0 +1,15 @@
+{
+ "PTSD": "PTSD",
+ "Loud bang": "Kova pamaus",
+ "Is there an app to track PTSD triggers and flashbacks?": "Onko olemassa sovellusta PTSD:n laukaisijoiden ja takaumien seuraamiseen?",
+ "Yes. Surfacing has a PTSD / Complex PTSD condition. Each entry can record whether something triggered it and what the trigger was, the flashback type (intrusive memory, emotional flood, physical sensation, dissociative episode), intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Kyllä. Surfacingissa on sairaus nimeltä PTSD / kompleksinen PTSD. Jokaiseen merkintään voi kirjata, laukaisiko jokin oireen ja mikä laukaisija oli, takaumatyypin (tunkeileva muisto, tunnetulva, fyysinen tuntemus, dissosiaatiojakso), voimakkuustason asteikolla 1 to 10, tunteet, kehon oireet ja käyttämäsi taidon. Sovellus on ilmainen iPhonella ja Androidilla.",
+ "Does it cover complex PTSD (C-PTSD)?": "Kattaako se kompleksisen PTSD:n (C-PTSD)?",
+ "The condition is listed in the app as PTSD / Complex PTSD, and searching for CPTSD or C-PTSD finds it. It asks the same questions for both.": "Sairaus on sovelluksessa nimellä PTSD / kompleksinen PTSD, ja haku sanoilla CPTSD tai C-PTSD löytää sen. Kysymykset ovat samat molemmille.",
+ "PTSD Symptom Tracker and Trigger Journal: Free, No Account": "PTSD-oireiden seuranta ja laukaisijapäiväkirja: ilmainen, ei tiliä",
+ "Log PTSD and complex PTSD episodes: triggers, flashback type, intensity, feelings, body symptoms, and the coping skill you used. Free, no account, stays on your phone. Export a report for your therapist.": "Kirjaa PTSD:n ja kompleksisen PTSD:n jaksot: laukaisijat, takaumatyyppi, voimakkuustaso, tunteet, kehon oireet ja käyttämäsi taito. Ilmainen, ei tiliä, pysyy puhelimessasi. Vie raportti terapeuttia varten.",
+ "Post-traumatic stress disorder": "Posttraumaattinen stressihäiriö",
+ "PTSD symptom tracker and trigger journal": "PTSD-oireiden seuranta ja laukaisijapäiväkirja",
+ "Surfacing is a free journal app for iPhone and Android for logging PTSD and complex PTSD episodes as they happen: what happened, how intense it was, what set it off, the type of flashback, and the coping skill you used and whether it helped.": "Surfacing on ilmainen päiväkirjasovellus iPhonelle ja Androidille PTSD:n ja kompleksisen PTSD:n jaksojen kirjaamiseen heti kun ne tapahtuvat: mitä tapahtui, kuinka voimakasta se oli, mikä sen laukaisi, millainen takauma oli, mitä taitoa käytit ja auttoiko se.",
+ "Over time the entries show which triggers come up most, which flashback types, and which skills you rated as helping.": "Ajan myötä merkinnöistä näkyy, mitkä laukaisijat toistuvat useimmin, mitä takaumatyyppejä on ollut ja mitkä taidot arvioit auttaviksi.",
+ "Fireworks two streets over. I was back there for a few minutes before I noticed the room again.": "Ilotulitusta parin kadun päässä. Olin siellä takaisin muutaman minuutin, ennen kuin huomasin taas huoneen."
+}

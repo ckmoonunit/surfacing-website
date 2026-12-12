@@ -1,0 +1,15 @@
+{
+ "Restaurant": "Εστιατόριο",
+ "Social anxiety": "Κοινωνικό άγχος",
+ "Is there an app to track social anxiety?": "Υπάρχει εφαρμογή για καταγραφή του κοινωνικού άγχους;",
+ "Surfacing has a Social Anxiety condition. Each entry can record the situation type (public speaking, group, one on one, strangers, dating, or your own), whether the anxiety was anticipatory or reactive, whether you avoided the situation entirely, intensity, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Το Surfacing έχει την πάθηση Κοινωνικό άγχος. Κάθε καταγραφή μπορεί να περιλαμβάνει το είδος κατάστασης (ομιλία μπροστά σε κοινό, ομάδα, με ένα άτομο, άγνωστοι, ραντεβού ή δική σου επιλογή), αν το άγχος ήταν εκ των προτέρων ή ως αντίδραση, αν απέφυγες εντελώς την κατάσταση, το επίπεδο έντασης, τα συναισθήματα, τα συμπτώματα στο σώμα και τη δεξιότητα που χρησιμοποίησες. Είναι δωρεάν για iPhone και Android.",
+ "Does it count situations I avoided?": "Μετράει τις καταστάσεις που απέφυγα;",
+ "Yes. \"Did you avoid the situation entirely?\" is a yes or no question, and the report charts the answers over time.": "Ναι. Το «Απέφυγες εντελώς την κατάσταση;» είναι ερώτηση με απάντηση ναι ή όχι, και η αναφορά απεικονίζει τις απαντήσεις με τον χρόνο.",
+ "Social Anxiety Tracker: Log Situations, Avoidance and Skills": "Εφαρμογή για Κοινωνικό άγχος: Καταστάσεις, Αποφυγή και Δεξιότητες",
+ "Log social anxiety: the situation (public speaking, groups, strangers, dating), anticipatory or reactive, whether you avoided it, and the skill you used. Free, private, no account.": "Κατέγραψε το κοινωνικό άγχος: την κατάσταση (ομιλία μπροστά σε κοινό, ομάδες, άγνωστοι, ραντεβού), αν ήταν εκ των προτέρων ή ως αντίδραση, αν την απέφυγες και ποια δεξιότητα χρησιμοποίησες. Δωρεάν, ιδιωτικό, χωρίς λογαριασμό.",
+ "Social anxiety disorder": "Κοινωνική αγχώδης διαταραχή",
+ "Social anxiety tracker and journal": "Εφαρμογή καταγραφής και ημερολόγιο για το κοινωνικό άγχος",
+ "Surfacing is a free journal app for iPhone and Android for logging social anxiety: the kind of situation, whether the anxiety came before it (anticipatory) or during and after (reactive), whether you avoided it entirely, and the coping skill you used and whether it helped.": "Το Surfacing είναι μια δωρεάν εφαρμογή ημερολογίου για iPhone και Android για την καταγραφή του κοινωνικού άγχους: το είδος της κατάστασης, αν το άγχος ήρθε πριν (εκ των προτέρων) ή κατά τη διάρκεια και μετά (ως αντίδραση), αν την απέφυγες εντελώς, και ποια δεξιότητα χρησιμοποίησες και αν βοήθησε.",
+ "Over time the entries show which situations bring the most anxiety, how much of it is anticipatory, how often you avoided, and which skills you rated as helping.": "Με τον καιρό, οι καταγραφές δείχνουν ποιες καταστάσεις φέρνουν το περισσότερο άγχος, πόσο από αυτό είναι εκ των προτέρων, πόσο συχνά απέφυγες και ποιες δεξιότητες έκρινες ότι βοήθησαν.",
+ "Team lunch with people I barely know. Rehearsed what to say the whole drive there.": "Μεσημεριανό της ομάδας με ανθρώπους που μετά βίας γνωρίζω. Έκανα πρόβα όλη τη διαδρομή για το τι θα πω."
+}

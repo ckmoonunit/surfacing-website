@@ -1,0 +1,16 @@
+{
+ "Gambling": "Szerencsejáték",
+ "Payday": "Fizetésnap",
+ "Deleted the app": "Letöröltem az appot",
+ "Is there an app to track gambling urges?": "Van olyan app, amivel követhetők a szerencsejáték-késztetések?",
+ "Surfacing has a Gambling Disorder condition. Each entry can record the trigger, whether you gambled today, time spent, whether you tried to stop but could not, intensity, feelings and the coping skill you used. It is free on iPhone and Android.": "A Surfacingben van Szerencsejáték-zavar állapot. Minden bejegyzésben rögzítheted a kiváltó okot, hogy játszottál-e ma szerencsejátékot, az eltöltött időt, hogy próbáltad-e abbahagyni, de nem sikerült, az erősségi szintet, az érzéseket és a használt készségeket. Ingyenes iPhone-on és Androidon.",
+ "Does it track money lost?": "Követi az elvesztett pénzt?",
+ "No. Its questions are about days, time and urges. If you want a money field, add a custom condition with your own questions.": "Nem. A kérdései a napokról, az időről és a késztetésekről szólnak. Ha pénzösszeg mezőt szeretnél, hozz létre saját állapotot a saját kérdéseiddel.",
+ "Gambling Urge Tracker: Log Triggers, Time Spent and Trying to Stop": "Szerencsejáték-késztetés követő: kiváltó okok, eltöltött idő és abbahagyási kísérlet naplózása",
+ "Log gambling urges: the trigger, whether you gambled today, minutes spent, and whether you tried to stop but could not. Free, private, no account. Report for your counselor.": "Naplózd a szerencsejáték-késztetéseket: a kiváltó okot, hogy játszottál-e ma, hány percet, és hogy próbáltad-e abbahagyni, de nem sikerült. Ingyenes, privát, fiók nélkül. Jelentés a tanácsadódnak.",
+ "Gambling disorder": "Szerencsejáték-zavar",
+ "Gambling urge tracker": "Szerencsejáték-késztetés követő",
+ "Surfacing is a free journal app for iPhone and Android with a Gambling Disorder condition. Each entry can record the trigger, whether you gambled today, and if you did, the minutes spent, plus whether you tried to stop but could not.": "A Surfacing ingyenes naplóapp iPhone-ra és Androidra, Szerencsejáték-zavar állapottal. Minden bejegyzésben rögzítheted a kiváltó okot, hogy játszottál-e ma szerencsejátékot, és ha igen, hány percet, továbbá hogy próbáltad-e abbahagyni, de nem sikerült.",
+ "Over time the entries show which triggers bring urges, gambling days by day, time spent, and which skills you rated as helping.": "Idővel a bejegyzésekből kiderül, mely kiváltó okok hoznak késztetést, mely napokon játszottál, mennyi időt töltöttél vele, és mely készségeket értékelted segítőnek.",
+ "Payday notification, then the game was on. Deleted the app before the first bet.": "Megjött a fizetésnapi értesítés, aztán indult a játék. Letöröltem az appot az első tét előtt."
+}

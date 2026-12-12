@@ -1,0 +1,15 @@
+{
+ "Restaurant": "உணவகம்",
+ "Social anxiety": "சமூகப் பதற்றம்",
+ "Is there an app to track social anxiety?": "சமூகப் பதற்றத்தைப் பதிவு செய்ய ஆப் உள்ளதா?",
+ "Surfacing has a Social Anxiety condition. Each entry can record the situation type (public speaking, group, one on one, strangers, dating, or your own), whether the anxiety was anticipatory or reactive, whether you avoided the situation entirely, intensity, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing ஆப்பில் சமூகப் பதற்றம் என்ற உடல்நல நிலை உள்ளது. ஒவ்வொரு பதிவிலும் சூழ்நிலை வகை (மேடைப் பேச்சு, குழு, ஒருவருடன் ஒருவர், அந்நியர்கள், காதல் பழக்கம், அல்லது நீங்களே சேர்த்தது), பதற்றம் எதிர்பார்ப்பால் வந்ததா அல்லது நடந்ததற்கான எதிர்வினையா என்பது, அந்தச் சூழலை முழுவதுமாகத் தவிர்த்தீர்களா என்பது, தீவிர அளவு, உணர்வுகள், உடல் அறிகுறிகள், நீங்கள் கையாண்ட திறன் ஆகியவற்றைப் பதிவு செய்யலாம். iPhone மற்றும் Android இரண்டிலும் இலவசம்.",
+ "Does it count situations I avoided?": "நான் தவிர்த்த சூழ்நிலைகளையும் இது கணக்கில் எடுக்குமா?",
+ "Yes. \"Did you avoid the situation entirely?\" is a yes or no question, and the report charts the answers over time.": "ஆம். \"அந்தச் சூழலை முழுவதுமாகத் தவிர்த்தீர்களா?\" என்பது ஆம் அல்லது இல்லை என்று பதில் சொல்லும் கேள்வி. அறிக்கை அந்தப் பதில்களைக் காலப்போக்கில் வரைபடமாகக் காட்டும்.",
+ "Social Anxiety Tracker: Log Situations, Avoidance and Skills": "சமூகப் பதற்றம் டிராக்கர்: சூழ்நிலைகள், தவிர்த்தல், திறன்கள்",
+ "Log social anxiety: the situation (public speaking, groups, strangers, dating), anticipatory or reactive, whether you avoided it, and the skill you used. Free, private, no account.": "சமூகப் பதற்றத்தைப் பதிவு செய்யுங்கள்: சூழ்நிலை (மேடைப் பேச்சு, குழுக்கள், அந்நியர்கள், காதல் பழக்கம்), முன்கூட்டியதா எதிர்வினையா, தவிர்த்தீர்களா, கையாண்ட திறன். இலவசம், தனிப்பட்டது, கணக்கு தேவையில்லை.",
+ "Social anxiety disorder": "சமூகப் பதற்றக் கோளாறு",
+ "Social anxiety tracker and journal": "சமூகப் பதற்றம் டிராக்கர் மற்றும் நாட்குறிப்பு",
+ "Surfacing is a free journal app for iPhone and Android for logging social anxiety: the kind of situation, whether the anxiety came before it (anticipatory) or during and after (reactive), whether you avoided it entirely, and the coping skill you used and whether it helped.": "Surfacing என்பது சமூகப் பதற்றத்தைப் பதிவு செய்வதற்கான iPhone மற்றும் Android இலவச நாட்குறிப்பு ஆப். எந்த வகைச் சூழ்நிலை, பதற்றம் அதற்கு முன்பே வந்ததா (முன்கூட்டிய) அல்லது அதன்போதும் அதற்குப் பின்னும் வந்ததா (எதிர்வினை), அதை முழுவதுமாகத் தவிர்த்தீர்களா, நீங்கள் கையாண்ட திறன் என்ன, அது உதவியதா என்பதைப் பதிவு செய்யலாம்.",
+ "Over time the entries show which situations bring the most anxiety, how much of it is anticipatory, how often you avoided, and which skills you rated as helping.": "காலப்போக்கில், எந்தச் சூழ்நிலைகள் அதிகப் பதற்றம் தருகின்றன, அதில் எவ்வளவு முன்கூட்டியே வருகிறது, எத்தனை முறை தவிர்த்தீர்கள், எந்தத் திறன்கள் உதவியதாக மதிப்பிட்டீர்கள் என்பதை பதிவுகள் காட்டும்.",
+ "Team lunch with people I barely know. Rehearsed what to say the whole drive there.": "எனக்கு அவ்வளவாகத் தெரியாதவர்களுடன் குழு மதிய உணவு. போகும் வழி முழுவதும் என்ன பேசுவது என்று மனதுக்குள் ஒத்திகை பார்த்தேன்."
+}

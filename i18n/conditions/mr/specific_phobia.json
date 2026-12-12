@@ -1,0 +1,15 @@
+{
+ "Phobia": "फोबिया",
+ "Park": "बाग",
+ "Is there an app to log phobia exposures?": "फोबियाचा सामना झाल्याच्या नोंदी ठेवणारे अॅप आहे का?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing मध्ये विशिष्ट फोबिया ही आरोग्य स्थिती आहे. प्रत्येक नोंदीत फोबियाचा प्रकार, आज फोबिया जागवणाऱ्या गोष्टीचा सामना झाला का, तुम्ही ट्रिगर टाळला का, 1 ते 10 पैकी तीव्रतेची पातळी, भावना, शरीरातील लक्षणे आणि वापरलेली कौशल्ये नोंदवता येतात. हे iPhone आणि Android वर मोफत आहे.",
+ "Can I log a phobia that is not on the list?": "यादीत नसलेल्या फोबियाची नोंद करता येते का?",
+ "Yes. Phobia type has an Other option where you type your own.": "होय. फोबियाचा प्रकार यात इतर हा पर्याय आहे, तिथे तुम्ही स्वतः लिहू शकता.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "फोबिया ट्रॅकर: सामना, टाळाटाळ आणि भीतीची तीव्रता नोंदवा",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "फोबियाच्या नोंदी ठेवा: फोबियाचा प्रकार, आज सामना झाला का, ट्रिगर टाळला का, भीतीची तीव्रता, शरीरातील लक्षणे आणि वापरलेले कौशल्य. मोफत, खासगी, खाते नको.",
+ "Specific phobia": "विशिष्ट फोबिया",
+ "Phobia tracker and exposure log": "फोबिया ट्रॅकर आणि सामन्याची नोंद",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacing हे iPhone आणि Android साठी मोफत जर्नल अॅप आहे, विशिष्ट फोबियाची नोंद ठेवण्यासाठी: प्रकार (प्राणी, नैसर्गिक वातावरण, रक्त / इजा / वैद्यकीय, परिस्थितीनुसार, किंवा तुमचा स्वतःचा), आज ट्रिगरचा सामना झाला का, तो टाळला का, भीती किती तीव्र होती आणि तुम्ही काय केले.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "कालांतराने नोंदींतून दिसते की तुम्हाला ट्रिगरचा किती वेळा सामना करावा लागतो, तो किती वेळा टाळता, तीव्रता बदलते का, आणि कोणत्या कौशल्यांनी मदत झाली असे तुम्ही नोंदवले.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "बागेत कुत्रा मोकळा होता. मी रस्ता ओलांडला, मग स्वतःला परत चालत जायला लावले."
+}

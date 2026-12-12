@@ -1,0 +1,15 @@
+{
+ "Psychosis": "روان‌پریشی",
+ "Reality check": "بررسی واقعیت",
+ "Is there an app to track psychosis symptoms?": "آیا اپلیکیشنی برای پیگیری علائم روان‌پریشی وجود دارد؟",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing بیماریِ «اسکیزوفرنی / اسکیزوافکتیو» را دارد. در هر ثبت می‌توانید نوع علامت، اینکه توانستید بررسی کنید که آیا واقعی است یا نه، دارو، میزان شدت، احساسات، علائم بدنی و مهارت اجراشده را بنویسید. روی آیفون و اندروید رایگان است.",
+ "Does the app send my entries anywhere?": "آیا اپلیکیشن ثبت‌های من را جایی می‌فرستد؟",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "نه. حساب کاربری و سروری در کار نیست. تنها درخواست شبکه‌ای این است که از App Store یا Google Play می‌پرسد به‌روزرسانی وجود دارد یا نه، و هیچ‌یک از داده‌های شما را نمی‌فرستد. اینکه گزارشی خروجی بگیرید یا نه و کی، به انتخاب خودتان است.",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "دفتر علائم روان‌پریشی: ثبت نوع علامت، بررسی واقعیت و دارو",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "علائم اسکیزوفرنی و اسکیزوافکتیو را ثبت کنید: توهم، هذیان، آشفتگی فکر، علامت منفی یا بدگمانی، اینکه توانستید بررسی کنید که آیا واقعی است یا نه، و دارو. رایگان و خصوصی.",
+ "Schizophrenia and schizoaffective disorder": "اسکیزوفرنی و اختلال اسکیزوافکتیو",
+ "Symptom journal for schizophrenia and psychosis": "دفتر علائم برای اسکیزوفرنی و روان‌پریشی",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacing یک اپلیکیشن دفتر خاطرات رایگان برای آیفون و اندروید است که بیماریِ «اسکیزوفرنی / اسکیزوافکتیو» را دارد. در هر ثبت می‌توانید نوع علامت (توهم، هذیان، آشفتگی فکر، علامت منفی، بدگمانی)، اینکه توانستید بررسی کنید که آیا واقعی است یا نه، و اینکه امروز دارویتان را مصرف کردید یا نه را بنویسید.",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "با گذشت زمان، ثبت‌ها نشان می‌دهند کدام نوع علامت بیشتر پیش می‌آید، بررسی واقعیت چند بار نتیجه داد، این موارد چطور با روزهای مصرف دارو هم‌زمان می‌شوند و کدام مهارت‌ها را کمک‌کننده ارزیابی کرده‌اید.",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "باز از راهرو صدایی شنیدم که اسمم را صدا می‌زد. از هم‌خانه‌ام پرسیدم. هیچ‌کس صدایم نکرده بود."
+}

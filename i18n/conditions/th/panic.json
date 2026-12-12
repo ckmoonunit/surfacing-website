@@ -1,0 +1,15 @@
+{
+ "Grocery store": "ซูเปอร์มาร์เก็ต",
+ "Panic disorder": "โรคแพนิก",
+ "Long line": "คิวยาว",
+ "Is there an app to log panic episodes?": "มีแอปสำหรับบันทึกช่วงที่มีอาการแพนิกไหม",
+ "Surfacing has a Panic Disorder condition. Each entry can record the duration in minutes, whether something triggered it and what, whether you left or avoided a situation because of it, intensity, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing มีภาวะสุขภาพ โรคแพนิก ในแต่ละรายการบันทึกได้ว่าอาการกินเวลากี่นาที มีสิ่งกระตุ้นหรือไม่และคืออะไร คุณออกจากสถานการณ์นั้นหรือหลีกเลี่ยงเพราะเรื่องนี้ไหม ระดับความรุนแรง ความรู้สึก อาการทางกาย และทักษะที่ใช้ ใช้ฟรีบน iPhone และ Android",
+ "What is the difference between Panic Disorder and Panic Attack in the app?": "ในแอป โรคแพนิก กับ อาการแพนิก ต่างกันอย่างไร",
+ "They are two separate conditions with their own questions. Panic Attack also asks for the attack context (unexpected, expected, nocturnal or situational). Turn on whichever matches how you and your clinician describe it.": "เป็นสองภาวะสุขภาพที่แยกกัน และมีคำถามของตัวเอง อาการแพนิกจะถามเพิ่มเรื่องสถานการณ์ตอนเกิดอาการ (ไม่คาดคิด คาดไว้อยู่แล้ว ช่วงกลางคืน หรือตามสถานการณ์) เลือกเปิดอันที่ตรงกับที่คุณและผู้ดูแลด้านสุขภาพใช้เรียกอาการของคุณ",
+ "Panic Disorder Tracker: Log Episodes, Duration and Triggers": "แอปบันทึกโรคแพนิก: จดช่วงที่มีอาการ ระยะเวลา และสิ่งกระตุ้น",
+ "Log panic episodes: how long they lasted, what set them off, whether you left the situation, body symptoms, and the skill you used. Free, no account, stays on your phone. Report for your therapist.": "บันทึกช่วงที่มีอาการแพนิก: กินเวลานานแค่ไหน อะไรเป็นตัวกระตุ้น คุณออกจากสถานการณ์นั้นไหม อาการทางกาย และทักษะที่ใช้ ฟรี ไม่ต้องสมัครบัญชี ข้อมูลอยู่ในโทรศัพท์ของคุณ มีรายงานสำหรับนักบำบัด",
+ "Panic disorder tracker and episode log": "แอปติดตามโรคแพนิกและบันทึกช่วงที่มีอาการ",
+ "Surfacing is a free journal app for iPhone and Android for logging panic episodes: how long it lasted, what set it off, whether you left or avoided a situation because of it, what your body did, and the coping skill you used and whether it helped.": "Surfacing เป็นแอปบันทึกประจำวันฟรีบน iPhone และ Android สำหรับจดช่วงที่มีอาการแพนิก: กินเวลานานแค่ไหน อะไรเป็นตัวกระตุ้น คุณออกจากสถานการณ์นั้นหรือหลีกเลี่ยงเพราะเรื่องนี้ไหม ร่างกายมีอาการอย่างไร และทักษะที่ใช้ช่วยได้ไหม",
+ "Over time the entries show how long episodes last, which triggers repeat, how often you left a situation, and which skills you rated as helping.": "เมื่อบันทึกสะสมไปเรื่อย ๆ รายการบันทึกจะแสดงให้เห็นว่าแต่ละช่วงอาการกินเวลานานแค่ไหน สิ่งกระตุ้นอะไรที่เกิดซ้ำ คุณออกจากสถานการณ์บ่อยแค่ไหน และทักษะไหนที่คุณให้คะแนนว่าช่วยได้",
+ "Checkout line at the grocery store. Chest went tight and I was sure I had to get out.": "ต่อคิวจ่ายเงินที่ซูเปอร์มาร์เก็ต หน้าอกแน่นขึ้นมา และรู้สึกว่าต้องออกไปจากตรงนั้นให้ได้"
+}

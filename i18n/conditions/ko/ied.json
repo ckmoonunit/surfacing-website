@@ -1,0 +1,16 @@
+{
+ "Car": "자동차",
+ "Anger outbursts": "분노 폭발",
+ "Timeout": "타임아웃",
+ "Is there an app to track anger outbursts?": "분노 폭발을 기록하는 앱이 있나요?",
+ "Surfacing has an Intermittent Explosive Disorder condition. Each entry can record the trigger, the episode type, duration, regret level from 1 to 10, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing에는 간헐적 폭발 장애 건강 상태가 있어요. 기록마다 유발 요인, 에피소드 유형, 지속 시간, 1에서 10까지의 후회 정도, 약, 강도 수준, 감정, 몸의 증상, 사용한 대처 방법을 남길 수 있어요. iPhone과 Android에서 무료예요.",
+ "Can I log anger that I kept inside?": "속으로 참은 분노도 기록할 수 있나요?",
+ "Yes. Internal only is one of the episode types.": "네. 속으로만이 에피소드 유형 중 하나예요.",
+ "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret": "분노 폭발 기록 앱 (간헐적 폭발 장애): 유발 요인, 에피소드 유형, 후회",
+ "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.": "분노 폭발을 기록해요. 유발 요인(무시당했다고 느낌, 좌절감, 부당함, 관계 갈등), 말로 하는, 신체, 물건 파손, 속으로만, 지속 시간, 후회 정도까지. 무료, 비공개.",
+ "Intermittent explosive disorder": "간헐적 폭발 장애",
+ "Anger outburst tracker for intermittent explosive disorder": "간헐적 폭발 장애 분노 폭발 기록 앱",
+ "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication.": "Surfacing은 iPhone과 Android에서 무료로 쓰는 일기 앱이고, 간헐적 폭발 장애 건강 상태가 있어요. 기록마다 유발 요인(무시당했다고 느낌, 좌절감, 부당함, 관계 갈등 같은 추천 항목이 있어요), 에피소드 유형(말로 하는, 신체, 물건 파손, 속으로만), 지속 시간(분), 후회 정도, 약을 남길 수 있어요.",
+ "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.": "시간이 지나면 기록을 통해 폭발 전에 어떤 유발 요인이 있었는지, 속으로만 지나간 적이 얼마나 많았는지, 후회 정도가 어떻게 달라지는지, 어떤 대처 방법이 도움이 됐다고 평가했는지 볼 수 있어요.",
+ "Got cut off in traffic and yelled until my throat hurt. Pulled over and waited it out.": "운전하다가 끼어들기를 당해서 목이 아플 때까지 소리를 질렀어요. 차를 세우고 가라앉기를 기다렸어요."
+}

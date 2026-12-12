@@ -250,8 +250,8 @@ document.querySelectorAll('.filter-pill').forEach(pill => {
   if (!L || !bar) return;
   const parts = location.pathname.split('/').filter(Boolean);
   const here = L.names[parts[0]] && parts[0] !== 'en' ? parts.shift() : 'en';
-  const page = parts.join('/') || 'index.html';
-  const url = (l, p) => `/${l === 'en' ? '' : l + '/'}${p === 'index.html' ? '' : p}`;
+  const page = (parts.join('/') + (parts.length && location.pathname.endsWith('/') ? '/' : '')).replace(/(^|\/)$/, '$1index.html'); // /conditions/ = conditions/index.html
+  const url = (l, p) => `/${l === 'en' ? '' : l + '/'}${p.replace(/(^|\/)index\.html$/, '$1')}`;
 
   // A page that exists only in English must not lose the visitor's language: remember it for this tab (sessionStorage,
   // never sent anywhere) and point the links back into it. Choosing English in the globe forgets it.
@@ -260,7 +260,7 @@ document.querySelectorAll('.filter-pill').forEach(pill => {
   if (here === 'en' && L.names[keep] && !(L.pages[page] || []).includes(keep)) {
     for (const a of document.querySelectorAll('a[href]')) {
       const u = new URL(a.getAttribute('href'), location.href); // the wheel's links are SVG, where a.href is an object if (u.origin !== location.origin) continue;
-      const p = u.pathname.replace(/^\//, '') || 'index.html';
+      const p = u.pathname.replace(/^\//, '').replace(/(^|\/)$/, '$1index.html');
       if (p !== page && L.pages[p]?.includes(keep)) a.setAttribute('href', url(keep, p) + u.search + u.hash);
     }
   } else keep = here;

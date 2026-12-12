@@ -1,0 +1,15 @@
+{
+ "Grocery store": "Élelmiszerbolt",
+ "Panic disorder": "Pánikzavar",
+ "Long line": "Hosszú sor",
+ "Is there an app to log panic episodes?": "Van olyan app, amivel pánikepizódokat lehet naplózni?",
+ "Surfacing has a Panic Disorder condition. Each entry can record the duration in minutes, whether something triggered it and what, whether you left or avoided a situation because of it, intensity, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "A Surfacingben van Pánikzavar állapot. Minden bejegyzésben rögzítheted az időtartamot percben, azt, hogy volt-e kiváltó ok és mi volt az, hogy elmentél vagy elkerültél-e egy helyzetet emiatt, az erősségi szintet, az érzéseket, a testi tüneteket és a használt készséget. Ingyenes iPhone-on és Androidon.",
+ "What is the difference between Panic Disorder and Panic Attack in the app?": "Mi a különbség a Pánikzavar és a Pánikroham között az appban?",
+ "They are two separate conditions with their own questions. Panic Attack also asks for the attack context (unexpected, expected, nocturnal or situational). Turn on whichever matches how you and your clinician describe it.": "Két külön állapotról van szó, mindkettőnek saját kérdései vannak. A Pánikroham a roham körülményeit is kérdezi (váratlan, várt, éjszakai vagy helyzetfüggő). Azt kapcsold be, amelyik jobban illik arra, ahogyan te és a kezelőorvosod vagy terapeutád leírjátok.",
+ "Panic Disorder Tracker: Log Episodes, Duration and Triggers": "Pánikzavar napló: epizódok, időtartam és kiváltó okok követése",
+ "Log panic episodes: how long they lasted, what set them off, whether you left the situation, body symptoms, and the skill you used. Free, no account, stays on your phone. Report for your therapist.": "Naplózd a pánikepizódokat: mennyi ideig tartottak, mi váltotta ki őket, elmentél-e a helyzetből, milyen testi tünetek voltak, és melyik készséget használtad. Ingyenes, fiók nélkül, a telefonodon marad. Összefoglaló a terapeutádnak.",
+ "Panic disorder tracker and episode log": "Pánikzavar napló és epizódkövető",
+ "Surfacing is a free journal app for iPhone and Android for logging panic episodes: how long it lasted, what set it off, whether you left or avoided a situation because of it, what your body did, and the coping skill you used and whether it helped.": "A Surfacing egy ingyenes naplóapp iPhone-ra és Androidra pánikepizódok naplózásához: mennyi ideig tartott, mi váltotta ki, elmentél vagy elkerültél-e emiatt egy helyzetet, mit csinált a tested, és melyik készséget használtad, és segített-e.",
+ "Over time the entries show how long episodes last, which triggers repeat, how often you left a situation, and which skills you rated as helping.": "Idővel a bejegyzésekből kirajzolódik, mennyi ideig tartanak az epizódok, mely kiváltó okok térnek vissza, milyen gyakran mentél el egy helyzetből, és mely készségeket értékelted segítőnek.",
+ "Checkout line at the grocery store. Chest went tight and I was sure I had to get out.": "Sor a pénztárnál a boltban. Összeszorult a mellkasom, és biztos voltam benne, hogy ki kell mennem."
+}

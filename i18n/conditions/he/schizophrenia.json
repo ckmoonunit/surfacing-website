@@ -1,0 +1,15 @@
+{
+ "Psychosis": "פסיכוזה",
+ "Reality check": "בדיקה מול המציאות",
+ "Is there an app to track psychosis symptoms?": "האם יש אפליקציה למעקב אחר תסמינים של פסיכוזה?",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "ב-Surfacing יש מצב רפואי בשם סכיזופרניה / הפרעה סכיזואפקטיבית. בכל רשומה אפשר לתעד את סוג התסמין, האם היה אפשר לבדוק את זה מול המציאות, תרופות, רמת עוצמה, רגשות, תסמינים בגוף ואת המיומנות שהופעלה. האפליקציה חינמית באייפון ובאנדרואיד.",
+ "Does the app send my entries anywhere?": "האם האפליקציה שולחת את הרשומות שלי למקום כלשהו?",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "לא. אין חשבון ואין שרת. הבקשה היחידה שנשלחת ברשת שואלת את App Store או את Google Play אם יש עדכון, והיא לא שולחת שום מידע שלך. אתה בוחר אם ומתי לייצא דוח.",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "יומן תסמינים של פסיכוזה: סוג התסמין, בדיקה מול המציאות ותרופות",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "תיעוד תסמינים של סכיזופרניה והפרעה סכיזואפקטיבית: הזיה, מחשבת שווא, חשיבה לא מאורגנת, תסמינים שליליים או פרנויה, האם היה אפשר לבדוק את זה מול המציאות, ותרופות. חינמי ופרטי.",
+ "Schizophrenia and schizoaffective disorder": "סכיזופרניה והפרעה סכיזואפקטיבית",
+ "Symptom journal for schizophrenia and psychosis": "יומן תסמינים לסכיזופרניה ופסיכוזה",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacing היא אפליקציית יומן חינמית לאייפון ולאנדרואיד, עם מצב רפואי בשם סכיזופרניה / הפרעה סכיזואפקטיבית. בכל רשומה אפשר לתעד את סוג התסמין (הזיה, מחשבת שווא, חשיבה לא מאורגנת, תסמין שלילי, פרנויה), האם היה אפשר לבדוק את זה מול המציאות, והאם התרופות נלקחו היום.",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "עם הזמן הרשומות מראות אילו סוגי תסמינים מופיעים הכי הרבה, כמה פעמים בדיקה מול המציאות עבדה, איך הם מתיישבים עם ימים שבהם נלקחו תרופות, ואילו מיומנויות דורגו כמועילות.",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "שוב שמעתי את השם שלי מהמסדרון. שאלתי את השותף שלי לדירה. אף אחד לא קרא לי."
+}

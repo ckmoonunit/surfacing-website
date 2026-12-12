@@ -1,5 +1,13 @@
 # Condition pages: plan
 
+STATUS 2026-12-11 (branch condition-pages-i18n): all 45 other languages translated and built, 46 pages each
+(45 + hub), 2,070 pages, hreflang on every copy, sitemap lang block. build-lang.mjs now runs build-conditions.mjs
+and needs SURFACING_APP (it stops before deleting anything without it). Strings: 37 reused per language (site,
+feelings, sample, app catalog), 633 translated per language (translate-new-lang.mjs <site> <lang> conditions).
+Search terms in titles: es/pt TEPT TDAH TOC TAG, de PTBS ADHS Zwangsstörung, fr TSPT TDAH TOC TAG, ja PTSD ADHD
+強迫性障害. The app's condition search matches English names only, so translated pages say so.
+ADHD, PMDD, ARFID have no app catalog entry in any language: the app shows them in English, so the pages do too.
+
 STATUS 2026-12-11: all 45 English pages + hub (conditions/index.html) built on branch condition-pages, not merged,
 not pushed. Linked from patients.html (only already-translated strings, so build-lang.mjs still publishes it in
 every language), llms.txt and sitemap.xml (hub + 45, hand-written block above the lang block). No hreflang yet.

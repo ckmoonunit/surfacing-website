@@ -1,0 +1,15 @@
+{
+ "Phobia": "ফোবিয়া",
+ "Park": "পার্ক",
+ "Is there an app to log phobia exposures?": "ফোবিয়ার মুখোমুখি হওয়া লিখে রাখার মতো কোনো অ্যাপ আছে কি?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing-এ নির্দিষ্ট ফোবিয়া নামে একটি স্বাস্থ্য সমস্যা আছে। প্রতিটি এন্ট্রিতে ফোবিয়ার ধরন, আজ ট্রিগারের মুখোমুখি হয়েছেন কি না, সেটি এড়িয়ে গেছেন কি না, ১ থেকে ১০ পর্যন্ত তীব্রতার মাত্রা, অনুভূতি, শরীরের লক্ষণ এবং ব্যবহৃত কৌশলগুলো লিখে রাখা যায়। iPhone ও Android-এ এটি বিনামূল্যে।",
+ "Can I log a phobia that is not on the list?": "তালিকায় নেই এমন ফোবিয়া কি লিখে রাখা যায়?",
+ "Yes. Phobia type has an Other option where you type your own.": "হ্যাঁ। ফোবিয়ার ধরনে \"অন্যান্য\" বিকল্প আছে, সেখানে নিজের মতো করে লিখতে পারবেন।",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "ফোবিয়া ট্র্যাকার: মুখোমুখি হওয়া, এড়িয়ে যাওয়া ও ভয়ের তীব্রতা লিখে রাখুন",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "ফোবিয়ার মুখোমুখি হওয়া লিখে রাখুন: ফোবিয়ার ধরন, আজ মুখোমুখি হয়েছেন কি না, ট্রিগার এড়িয়ে গেছেন কি না, ভয়ের তীব্রতা, শরীরের লক্ষণ এবং ব্যবহৃত কৌশল। বিনামূল্যে, ব্যক্তিগত, কোনো অ্যাকাউন্ট লাগে না।",
+ "Specific phobia": "নির্দিষ্ট ফোবিয়া",
+ "Phobia tracker and exposure log": "ফোবিয়া ট্র্যাকার ও মুখোমুখি হওয়ার লগ",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacing একটি বিনামূল্যের জার্নাল অ্যাপ (iPhone ও Android), যেখানে নির্দিষ্ট ফোবিয়া লিখে রাখা যায়: ধরন (প্রাণী, প্রাকৃতিক পরিবেশ, রক্ত, আঘাত বা চিকিৎসা, পরিস্থিতিগত, কিংবা আপনার নিজের), আজ ট্রিগারের মুখোমুখি হয়েছেন কি না, সেটি এড়িয়ে গেছেন কি না, ভয় কতটা তীব্র ছিল এবং আপনি কী করেছিলেন।",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "সময়ের সাথে এন্ট্রিগুলো দেখায় আপনি কত ঘন ঘন ট্রিগারের মুখোমুখি হন, কত ঘন ঘন এড়িয়ে যান, তীব্রতার মাত্রা বদলায় কি না, এবং কোন কৌশলগুলোকে আপনি সহায়ক বলে মনে করেছেন।",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "পার্কে একটা কুকুর বাঁধন ছাড়া ছিল। রাস্তা পার হয়ে গেলাম, তারপর নিজেকে বুঝিয়ে আবার ফিরে হাঁটলাম।"
+}

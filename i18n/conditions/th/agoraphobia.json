@@ -1,0 +1,14 @@
+{
+ "Agoraphobia": "โรคกลัวที่ชุมชน",
+ "Bus": "รถเมล์",
+ "Is there an app to track agoraphobia?": "มีแอปติดตามโรคกลัวที่ชุมชนไหม",
+ "Surfacing has an Agoraphobia condition. Each entry can record the situation type, whether you avoided it entirely, whether you used a safety person or object, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android, and it works offline, so you can log from home.": "Surfacing มีภาวะสุขภาพ โรคกลัวที่ชุมชน แต่ละรายการบันทึกจะเก็บประเภทของสถานการณ์ หลีกเลี่ยงสถานการณ์นั้นทั้งหมดไหม ใช้คนหรือสิ่งของที่ทำให้รู้สึกปลอดภัยหรือไม่ ระดับความรุนแรงตั้งแต่ 1 ถึง 10 ความรู้สึก อาการทางร่างกาย และทักษะที่ใช้ ใช้ฟรีบน iPhone และ Android และใช้งานแบบออฟไลน์ได้ จึงบันทึกจากที่บ้านได้",
+ "Does it track safety behaviors?": "ติดตามพฤติกรรมที่ใช้เพื่อความรู้สึกปลอดภัยด้วยไหม",
+ "Yes. \"Used a safety person or object?\" is asked on every Agoraphobia entry, and the report charts the yes and no answers over time.": "ได้ ทุกรายการบันทึกของโรคกลัวที่ชุมชนจะถามว่า \"ใช้คนหรือสิ่งของที่ทำให้รู้สึกปลอดภัยหรือไม่\" และรายงานจะแสดงคำตอบใช่และไม่ใช่เป็นกราฟตามช่วงเวลา",
+ "Agoraphobia Tracker: Log Situations, Avoidance and Safety Behaviors": "ตัวติดตามโรคกลัวที่ชุมชน: บันทึกสถานการณ์ การหลีกเลี่ยง และพฤติกรรมเพื่อความรู้สึกปลอดภัย",
+ "Log agoraphobia: public transport, open or enclosed spaces, crowds, being outside home alone, whether you avoided it, and whether you used a safety person or object. Free and private.": "บันทึกโรคกลัวที่ชุมชน: การขนส่งสาธารณะ ที่โล่งหรือที่แคบและปิด ฝูงชน การอยู่คนเดียวนอกบ้าน หลีกเลี่ยงหรือไม่ และใช้คนหรือสิ่งของที่ทำให้รู้สึกปลอดภัยหรือไม่ ใช้ฟรีและเป็นส่วนตัว",
+ "Agoraphobia tracker and journal": "ตัวติดตามและบันทึกโรคกลัวที่ชุมชน",
+ "Surfacing is a free journal app for iPhone and Android for logging agoraphobia: the situation (public transport, open spaces, enclosed spaces, crowds, alone outside home, or your own), whether you avoided it entirely, whether you used a safety person or object, and the coping skill you used.": "Surfacing เป็นแอปบันทึกใช้ฟรีบน iPhone และ Android สำหรับบันทึกโรคกลัวที่ชุมชน ได้แก่ สถานการณ์ (การขนส่งสาธารณะ ที่โล่ง ที่แคบและปิด ฝูงชน อยู่คนเดียวนอกบ้าน หรือสถานการณ์ที่คุณกำหนดเอง) หลีกเลี่ยงสถานการณ์นั้นทั้งหมดไหม ใช้คนหรือสิ่งของที่ทำให้รู้สึกปลอดภัยหรือไม่ และทักษะที่ใช้",
+ "Over time the entries show which situations are hardest, how often you avoided them, how often a safety person or object came along, and which skills you rated as helping.": "เมื่อเวลาผ่านไป รายการบันทึกจะช่วยให้เห็นว่าสถานการณ์ใดยากที่สุด หลีกเลี่ยงบ่อยแค่ไหน มีคนหรือสิ่งของที่ทำให้รู้สึกปลอดภัยไปด้วยบ่อยแค่ไหน และทักษะใดที่คุณให้คะแนนว่าช่วยได้",
+ "Took the bus two stops on my own. Got off early but I did get on.": "นั่งรถเมล์ไปสองป้ายคนเดียว ลงก่อนถึงที่หมาย แต่ก็ขึ้นไปได้แล้ว"
+}

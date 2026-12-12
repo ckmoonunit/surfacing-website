@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "パニック発作",
+ "Is there an app to track panic attacks?": "パニック発作を記録できるアプリはありますか?",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacingには「パニック発作」という病気の項目があります。記録ごとに、発作のときの状況、続いた時間(分)、きっかけ、その場を離れたり避けたりしたか、1から10の強さのレベル、気持ち、体の症状、使った対処法を残せます。iPhoneとAndroidで無料で使えます。",
+ "Can I log an attack that woke me up at night?": "夜中に発作で目が覚めたときも記録できますか?",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "はい。「夜間」は状況の選択肢のひとつです。朝になってから記録する場合は、日付と時刻を変更できます。",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "パニック発作の記録アプリ:状況、続いた時間、きっかけを記録",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "パニック発作を一回ずつ記録できます。予期していなかった、予期していた、夜間、状況による、といった状況、続いた時間、きっかけ、体の症状、役に立ったことを残せます。無料でプライベート、アカウントは不要です。カウンセラーや主治医に見せるレポートも作れます。",
+ "Panic attack": "パニック発作",
+ "Panic attack tracker and log": "パニック発作の記録とログ",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "Surfacingは、パニック発作を記録できる、iPhoneとAndroid向けの無料の日記アプリです。発作のときの状況(予期していなかった、予期していた、夜間、状況による)、続いた時間(分)、きっかけ、その場を離れたか、使った対処法を残せます。",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "記録を重ねると、どのタイプの発作が多いか、どのくらい続くか、一日のうちいつ起きやすいか、どの対処法が役に立ったと感じたかが見えてきます。",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "午前3時に動悸で目が覚めた。おさまるまで台所の床に座っていた。"
+}

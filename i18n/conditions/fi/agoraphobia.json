@@ -1,0 +1,14 @@
+{
+ "Agoraphobia": "Agorafobia",
+ "Bus": "Bussi",
+ "Is there an app to track agoraphobia?": "Onko olemassa sovellusta agorafobian seuraamiseen?",
+ "Does it track safety behaviors?": "Seuraako se turvakäyttäytymistä?",
+ "Yes. \"Used a safety person or object?\" is asked on every Agoraphobia entry, and the report charts the yes and no answers over time.": "Kyllä. Kysymys \"Turvauduitko turvahenkilöön tai turvaesineeseen?\" esitetään jokaisessa Agorafobia-merkinnässä, ja raportti näyttää kyllä- ja ei-vastaukset kaaviona ajan mittaan.",
+ "Agoraphobia Tracker: Log Situations, Avoidance and Safety Behaviors": "Agorafobia: kirjaa tilanteet, välttäminen ja turvakäyttäytyminen",
+ "Log agoraphobia: public transport, open or enclosed spaces, crowds, being outside home alone, whether you avoided it, and whether you used a safety person or object. Free and private.": "Kirjaa agorafobia: julkinen liikenne, avoimet tai ahtaat tilat, väkijoukot, yksin oleminen kodin ulkopuolella, vältitkö tilanteen ja turvauduitko turvahenkilöön tai turvaesineeseen. Ilmainen ja yksityinen.",
+ "Agoraphobia tracker and journal": "Agorafobian seuranta ja päiväkirja",
+ "Surfacing is a free journal app for iPhone and Android for logging agoraphobia: the situation (public transport, open spaces, enclosed spaces, crowds, alone outside home, or your own), whether you avoided it entirely, whether you used a safety person or object, and the coping skill you used.": "Surfacing on ilmainen päiväkirjasovellus iPhonelle ja Androidille agorafobian kirjaamiseen: tilanne (julkinen liikenne, avoimet tilat, ahtaat tilat, väkijoukot, yksin kodin ulkopuolella tai oma vaihtoehto), vältitkö sen kokonaan, turvauduitko turvahenkilöön tai turvaesineeseen ja mitä taitoa käytit.",
+ "Over time the entries show which situations are hardest, how often you avoided them, how often a safety person or object came along, and which skills you rated as helping.": "Ajan myötä merkinnöistä näkyy, mitkä tilanteet ovat vaikeimpia, kuinka usein vältit niitä, kuinka usein mukana oli turvahenkilö tai turvaesine ja mitkä taidot arvioit auttaviksi.",
+ "Took the bus two stops on my own. Got off early but I did get on.": "Menin bussilla kaksi pysäkkiä yksin. Jäin pois aikaisemmin, mutta nousin kuitenkin kyytiin.",
+ "Surfacing has an Agoraphobia condition. Each entry can record the situation type, whether you avoided it entirely, whether you used a safety person or object, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android, and it works offline, so you can log from home.": "Surfacingissa on Agorafobia-sairaus. Merkintään voi kirjata tilanteen tyypin, vältitkö tilanteen kokonaan, turvauduitko turvahenkilöön tai turvaesineeseen, voimakkuustason 1:stä 10:een, tunteet, kehon oireet ja käytetyn taidon. Sovellus on ilmainen iPhonelle ja Androidille, ja se toimii ilman verkkoyhteyttä, joten voit kirjata kotoa käsin."
+}

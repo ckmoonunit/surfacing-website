@@ -1,0 +1,16 @@
+{
+ "Substance use": "การใช้สาร",
+ "Friday after work": "เย็นวันศุกร์หลังเลิกงาน",
+ "Called sponsor": "โทรหาพี่เลี้ยง",
+ "Is there a private app to track cravings and sober days?": "มีแอปส่วนตัวสำหรับติดตามความอยากและวันที่ไม่ใช้สารไหม",
+ "Surfacing has a Substance Use Disorder condition. Each entry can record the trigger, substance, whether you used today, craving level, recovery or sober day, medication, intensity, feelings and the coping skill you used. It has no account and keeps entries on your phone. It is free on iPhone and Android.": "Surfacing มีภาวะสุขภาพโรคความผิดปกติจากการใช้สาร แต่ละรายการบันทึกสามารถบันทึกสิ่งกระตุ้น สารที่ใช้ วันนี้ใช้หรือไม่ ระดับความอยาก วันที่ฟื้นตัวหรือไม่ดื่มไม่ใช้สาร การกินยา ระดับความรุนแรง ความรู้สึก และทักษะที่ใช้ ไม่ต้องมีบัญชี และเก็บรายการบันทึกไว้ในโทรศัพท์ของคุณ ใช้ฟรีบน iPhone และ Android",
+ "Can I log a craving that did not lead to use?": "บันทึกความอยากที่ไม่ได้นำไปสู่การใช้สารได้ไหม",
+ "Yes. Answer no to \"Used today?\" and log the craving level. The report charts both over time.": "ได้ ตอบว่า “ไม่” ในข้อ “วันนี้ใช้หรือไม่” แล้วบันทึกระดับความอยาก รายงานจะแสดงกราฟของทั้งสองอย่างตามช่วงเวลา",
+ "Sobriety and Craving Tracker: Log Urges, Substance, Recovery Days": "ตัวติดตามการเลิกสารและความอยาก: บันทึกแรงอยาก สารที่ใช้ และวันที่ฟื้นตัว",
+ "Log cravings and use: the substance, whether you used today, craving level, whether it was a recovery or sober day, and the trigger. Free, private, no account, stays on your phone.": "บันทึกความอยากและการใช้สาร: สารที่ใช้ วันนี้ใช้หรือไม่ ระดับความอยาก เป็นวันที่ฟื้นตัวหรือไม่ใช้สารหรือไม่ และสิ่งกระตุ้น ฟรี เป็นส่วนตัว ไม่ต้องมีบัญชี ข้อมูลอยู่ในโทรศัพท์ของคุณ",
+ "Substance use disorder": "โรคความผิดปกติจากการใช้สาร",
+ "Craving and recovery tracker for substance use": "ตัวติดตามความอยากและการฟื้นตัวจากการใช้สาร",
+ "Surfacing is a free journal app for iPhone and Android with a Substance Use Disorder condition. Each entry can record the trigger, the substance (alcohol, cannabis, opioids, stimulants, sedatives, nicotine, other), whether you used today, craving level from 1 to 10, whether it is a recovery or sober day, and medication.": "Surfacing เป็นแอปบันทึกฟรีบน iPhone และ Android ที่มีภาวะสุขภาพโรคความผิดปกติจากการใช้สาร แต่ละรายการบันทึกสามารถบันทึกสิ่งกระตุ้น สารที่ใช้ (แอลกอฮอล์ กัญชา ยาโอปิออยด์ สารกระตุ้น ยาระงับประสาท นิโคติน อื่น ๆ) วันนี้ใช้หรือไม่ ระดับความอยาก 1 ถึง 10 เป็นวันที่ฟื้นตัวหรือไม่ใช้สารหรือไม่ และการกินยา",
+ "Over time the entries show which triggers bring cravings, craving level over time, recovery days by day, and which skills you rated as helping.": "เมื่อบันทึกไปเรื่อย ๆ จะเห็นว่าสิ่งกระตุ้นไหนทำให้เกิดความอยาก ระดับความอยากที่เปลี่ยนไปตามเวลา วันที่ฟื้นตัวในแต่ละวัน และทักษะไหนที่คุณให้คะแนนว่าช่วยได้",
+ "Friday after work, everyone headed to the bar. Went home and called my sponsor instead.": "เย็นวันศุกร์หลังเลิกงาน ทุกคนไปบาร์กัน เรากลับบ้านแล้วโทรหาพี่เลี้ยงแทน"
+}

@@ -1,0 +1,16 @@
+{
+ "Dissociation": "รู้สึกหลุดลอย",
+ "Store": "ร้านค้า",
+ "Bright lights": "แสงจ้า",
+ "Is there an app to track dissociation?": "มีแอปบันทึกอาการแยกตัวจากความเป็นจริงไหม",
+ "Surfacing has a Dissociative Disorders condition. Each entry can record the episode type, the duration in minutes, the trigger, whether you returned on your own or needed grounding, intensity, feelings, and body symptoms such as derealization or time distortion. It is free on iPhone and Android.": "Surfacing มีภาวะสุขภาพ \"กลุ่มโรคแยกตัวจากความเป็นจริง\" แต่ละรายการบันทึกสามารถระบุประเภทของอาการกำเริบ ระยะเวลาเป็นนาที สิ่งกระตุ้น หายไปเองหรือไม่ (ไม่ต้องใช้การดึงสติกลับมา) ระดับความรุนแรง ความรู้สึก และอาการทางกาย เช่น รอบตัวดูไม่จริง หรือรู้สึกว่าเวลาผิดเพี้ยนไป ใช้ฟรีบน iPhone และ Android",
+ "The writing prompts ask where I am and what day it is. Why?": "คำถามชวนเขียนถามว่าฉันอยู่ที่ไหนและวันนี้วันอะไร ทำไมถึงถามแบบนี้",
+ "The prompts for this condition are short orienting questions, such as \"Where are you right now?\" and \"What is today's date, as best you know?\". They are optional; turn writing prompts on or off in Settings.": "คำถามชวนเขียนของภาวะสุขภาพนี้เป็นคำถามสั้น ๆ ที่ช่วยให้รู้ตัวว่าอยู่ตรงไหน เช่น \"ตอนนี้คุณอยู่ที่ไหน\" และ \"วันนี้วันที่เท่าไร เท่าที่คุณนึกออก\" จะตอบหรือไม่ก็ได้ และเปิดหรือปิดคำถามชวนเขียนได้ใน ตั้งค่า",
+ "Dissociation Tracker: Log Depersonalization, Derealization and Duration": "ตัวบันทึกอาการแยกตัวจากความเป็นจริง: บันทึกอาการไม่รู้สึกเป็นตัวเอง รอบตัวดูไม่จริง และระยะเวลา",
+ "Log dissociative episodes: depersonalization, derealization, amnesia or identity confusion, how long it lasted, the trigger, and whether you came back on your own. Free, private, no account.": "บันทึกช่วงที่เกิดอาการแยกตัว ไม่ว่าจะเป็นไม่รู้สึกเป็นตัวเอง รอบตัวดูไม่จริง ความจำเสื่อม หรือสับสนในตัวตน นานแค่ไหน อะไรเป็นสิ่งกระตุ้น และหายไปเองหรือไม่ ใช้ฟรี เป็นส่วนตัว ไม่ต้องสมัครบัญชี",
+ "Dissociative disorders": "โรคแยกตัวจากความเป็นจริง",
+ "Dissociation tracker for depersonalization and derealization": "แอปบันทึกอาการแยกตัว ไม่รู้สึกเป็นตัวเอง และรอบตัวดูไม่จริง",
+ "Surfacing is a free journal app for iPhone and Android for logging dissociative episodes: the type (depersonalization, derealization, amnesia, identity confusion), how many minutes it lasted, what set it off, and whether you returned on your own or needed grounding.": "Surfacing เป็นแอปบันทึกฟรีบน iPhone และ Android สำหรับจดช่วงที่เกิดอาการแยกตัว ทั้งประเภท (ไม่รู้สึกเป็นตัวเอง รอบตัวดูไม่จริง ความจำเสื่อม สับสนในตัวตน) นานกี่นาที อะไรเป็นสิ่งกระตุ้น และหายไปเองหรือต้องใช้การดึงสติกลับมา",
+ "Over time the entries show which episode types come most, how long they last, which triggers repeat, and how often you came back on your own.": "เมื่อบันทึกสะสมไปเรื่อย ๆ จะเห็นว่าอาการประเภทไหนเกิดบ่อยที่สุด นานแค่ไหน สิ่งกระตุ้นอะไรที่เกิดซ้ำ และหายไปเองบ่อยแค่ไหน",
+ "Everything looked flat and far away in the store. Held a cold can until the room came back.": "ในร้านค้า ทุกอย่างดูแบนและไกลตัวไปหมด ฉันถือกระป๋องเย็น ๆ ไว้จนรู้สึกว่าห้องกลับมาอยู่รอบตัวอีกครั้ง"
+}

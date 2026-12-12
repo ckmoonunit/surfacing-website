@@ -1,0 +1,15 @@
+{
+ "Phobia": "Fobi",
+ "Park": "Park",
+ "Is there an app to log phobia exposures?": "Findes der en app til at registrere udsættelse for en fobi?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing har tilstanden Specifik fobi. Hver registrering kan indeholde fobiens art, om du var udsat for triggeren i dag, om du undgik den, intensitetsniveau fra 1 til 10, følelser, kropslige symptomer og den færdighed du brugte. Appen er gratis på iPhone og Android.",
+ "Can I log a phobia that is not on the list?": "Kan jeg registrere en fobi, der ikke står på listen?",
+ "Yes. Phobia type has an Other option where you type your own.": "Ja. Under Fobiens art findes valget Andet, hvor du selv skriver den.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "Fobitracker: Registrér udsættelse, undgåelse og intensitet af frygt",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "Registrér udsættelse for din fobi: fobiens art, om du var udsat i dag, om du undgik triggeren, intensiteten af frygten, kropslige symptomer og den færdighed du brugte. Gratis, privat, uden konto.",
+ "Specific phobia": "Specifik fobi",
+ "Phobia tracker and exposure log": "Fobitracker og log over udsættelse",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacing er en gratis journalapp til iPhone og Android, hvor du kan registrere en specifik fobi: arten (dyr, naturen, blod, skade eller lægelig, situationsbestemt eller din egen), om du var udsat for triggeren i dag, om du undgik den, hvor intens frygten var, og hvad du gjorde.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "Med tiden viser registreringerne, hvor ofte du møder triggeren, hvor ofte du undgår den, om intensiteten ændrer sig, og hvilke færdigheder du vurderede som hjælpsomme.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "En hund uden snor i parken. Gik over på den anden side af gaden, så tvang jeg mig selv til at gå tilbage."
+}

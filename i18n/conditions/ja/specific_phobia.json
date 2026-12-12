@@ -1,0 +1,15 @@
+{
+ "Phobia": "恐怖症",
+ "Park": "公園",
+ "Is there an app to log phobia exposures?": "恐怖症のきっかけに触れた記録をつけられるアプリはありますか?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacingには「特定の恐怖症」の病気があります。1件ごとに、恐怖症の種類、今日きっかけに触れたかどうか、きっかけを避けたかどうか、1から10の強さのレベル、気持ち、体の症状、使った対処法を記録できます。iPhoneとAndroidで無料です。",
+ "Can I log a phobia that is not on the list?": "一覧にない恐怖症も記録できますか?",
+ "Yes. Phobia type has an Other option where you type your own.": "はい。「恐怖症の種類」には「その他」があり、自分の言葉で入力できます。",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "恐怖症トラッカー: きっかけに触れたこと、避けたこと、恐怖の強さを記録",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "恐怖症の記録に。恐怖症の種類、今日きっかけに触れたか、避けたか、恐怖の強さ、体の症状、使った対処法を残せます。無料で、プライベート、アカウント不要です。",
+ "Specific phobia": "特定の恐怖症",
+ "Phobia tracker and exposure log": "恐怖症トラッカーと記録",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacingは、特定の恐怖症を記録するためのiPhone・Android用の無料ジャーナルアプリです。種類(動物、自然の中、血・けが・医療、状況による、または自分の言葉)、今日きっかけに触れたか、避けたか、恐怖の強さ、そのときどうしたかを残せます。",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "記録が重なると、きっかけにどのくらい触れているか、どのくらい避けているか、強さのレベルが変わっているか、どの対処法が役に立ったと評価したかが見えてきます。",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "公園でリードのない犬がいた。道の反対側に渡って、それから自分に言い聞かせて戻った。"
+}

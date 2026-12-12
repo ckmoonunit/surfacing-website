@@ -1,0 +1,15 @@
+{
+ "Phobia": "ஃபோபியா",
+ "Park": "பூங்கா",
+ "Is there an app to log phobia exposures?": "ஃபோபியாவைத் தூண்டும் விஷயத்தை எதிர்கொண்டதைப் பதிவு செய்ய app உள்ளதா?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing-இல் குறிப்பிட்ட அச்சம் என்ற உடல்நல நிலை உள்ளது. ஒவ்வொரு பதிவிலும் அதீத பயத்தின் வகை, இன்று பயம் தரும் விஷயத்தை எதிர்கொண்டீர்களா, அதைத் தவிர்த்தீர்களா, 1 முதல் 10 வரை தீவிர அளவு, உணர்வுகள், உடல் அறிகுறிகள், கையாண்ட திறன் ஆகியவற்றைப் பதிவு செய்யலாம். iPhone, Android இரண்டிலும் இலவசம்.",
+ "Can I log a phobia that is not on the list?": "பட்டியலில் இல்லாத ஃபோபியாவையும் பதிவு செய்யலாமா?",
+ "Yes. Phobia type has an Other option where you type your own.": "செய்யலாம். அதீத பயத்தின் வகையில் மற்றவை என்ற தேர்வு உள்ளது. அதில் உங்கள் சொந்த வார்த்தைகளில் எழுதலாம்.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "ஃபோபியா டிராக்கர்: எதிர்கொள்ளல், தவிர்த்தல், பயத்தின் தீவிரம் பதிவு",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "ஃபோபியா பதிவு: பயத்தின் வகை, இன்று எதிர்கொண்டீர்களா, தூண்டுதலைத் தவிர்த்தீர்களா, பயத்தின் தீவிரம், உடல் அறிகுறிகள், கையாண்ட திறன். இலவசம், தனிப்பட்டது, கணக்கு தேவையில்லை.",
+ "Specific phobia": "குறிப்பிட்ட அச்சம் (ஃபோபியா)",
+ "Phobia tracker and exposure log": "ஃபோபியா டிராக்கர், எதிர்கொள்ளல் பதிவு",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacing என்பது iPhone, Android-க்கான இலவச டைரி app. குறிப்பிட்ட அச்சத்தைப் பதிவு செய்யலாம்: வகை (விலங்கு, இயற்கைச் சூழல், இரத்தம் / காயம் / மருத்துவம், சூழ்நிலை சார்ந்தது, அல்லது உங்கள் சொந்தம்), இன்று தூண்டுதலை எதிர்கொண்டீர்களா, தவிர்த்தீர்களா, பயம் எவ்வளவு தீவிரமாக இருந்தது, நீங்கள் என்ன செய்தீர்கள்.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "காலப்போக்கில் பதிவுகள் காட்டுபவை: தூண்டுதலை எவ்வளவு அடிக்கடி எதிர்கொள்கிறீர்கள், எவ்வளவு அடிக்கடி தவிர்க்கிறீர்கள், தீவிர அளவு மாறுகிறதா, எந்தத் திறன்கள் உதவியதாக மதிப்பிட்டீர்கள்.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "பூங்காவில் கட்டவிழ்த்த நாய் ஒன்று. தெருவைக் கடந்து போனேன், பிறகு என்னை நானே திரும்ப நடக்க வைத்தேன்."
+}

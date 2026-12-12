@@ -1,0 +1,15 @@
+{
+ "Psychosis": "อาการทางจิต",
+ "Reality check": "ตรวจสอบกับความเป็นจริง",
+ "Is there an app to track psychosis symptoms?": "มีแอปบันทึกอาการทางจิตไหม",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing มีภาวะสุขภาพ \"โรคจิตเภท / โรคจิตเภทร่วมกับความผิดปกติทางอารมณ์\" ในแต่ละรายการบันทึก คุณบันทึกได้ทั้งประเภทของอาการ ว่าคุณลองตรวจสอบกับความเป็นจริงได้หรือไม่ การกินยา ระดับความรุนแรง ความรู้สึก อาการทางร่างกาย และทักษะที่ใช้ ใช้ฟรีบน iPhone และ Android",
+ "Does the app send my entries anywhere?": "แอปส่งรายการบันทึกของฉันไปที่ไหนไหม",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "ไม่ส่ง แอปไม่มีบัญชีและไม่มีเซิร์ฟเวอร์ คำขอเดียวที่ส่งผ่านเครือข่ายคือการถาม App Store หรือ Google Play ว่ามีอัปเดตหรือไม่ โดยไม่ส่งข้อมูลของคุณเลย คุณเป็นผู้เลือกว่าจะส่งออกรายงานหรือไม่ และเมื่อไร",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "สมุดบันทึกอาการทางจิต: ประเภทของอาการ การตรวจสอบกับความเป็นจริง และการกินยา",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "บันทึกอาการของโรคจิตเภทและโรคจิตเภทร่วมกับความผิดปกติทางอารมณ์ ได้แก่ ประสาทหลอน ความเชื่อผิดปกติ ความคิดสับสนไม่เป็นระเบียบ อาการด้านลบ หรือความหวาดระแวง ว่าคุณลองตรวจสอบกับความเป็นจริงได้หรือไม่ และการกินยา ฟรีและเป็นส่วนตัว",
+ "Schizophrenia and schizoaffective disorder": "โรคจิตเภทและโรคจิตเภทร่วมกับความผิดปกติทางอารมณ์",
+ "Symptom journal for schizophrenia and psychosis": "สมุดบันทึกอาการสำหรับโรคจิตเภทและอาการทางจิต",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacing เป็นแอปบันทึกประจำวันฟรีบน iPhone และ Android ที่มีภาวะสุขภาพ \"โรคจิตเภท / โรคจิตเภทร่วมกับความผิดปกติทางอารมณ์\" ในแต่ละรายการบันทึก คุณบันทึกประเภทของอาการได้ (ประสาทหลอน ความเชื่อผิดปกติ ความคิดสับสนไม่เป็นระเบียบ อาการด้านลบ ความหวาดระแวง) ว่าคุณลองตรวจสอบกับความเป็นจริงได้หรือไม่ และวันนี้กินยาแล้วหรือยัง",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "เมื่อบันทึกไปเรื่อย ๆ จะเห็นว่าอาการประเภทไหนเกิดบ่อยที่สุด การตรวจสอบกับความเป็นจริงได้ผลบ่อยแค่ไหน อาการสัมพันธ์กับวันที่กินยาอย่างไร และทักษะไหนที่คุณให้คะแนนว่าช่วยได้",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "ได้ยินเสียงเรียกชื่อฉันจากทางเดินอีกแล้ว ฉันถามเพื่อนร่วมห้อง ไม่มีใครเรียกเลย"
+}

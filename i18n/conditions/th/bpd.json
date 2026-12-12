@@ -1,0 +1,15 @@
+{
+ "BPD": "BPD",
+ "TIPP": "TIPP",
+ "Is there an app for BPD and DBT skills tracking?": "มีแอปสำหรับติดตามอาการ BPD และทักษะ DBT ไหม",
+ "Surfacing has a Borderline Personality Disorder condition. Each entry can record the trigger, whether you acted on the emotion and what you did, regret level, medication, intensity, feelings, and the skill you used with a 1 to 10 rating for how well it worked. Skills are in your own words, so DBT skill names work. It is free on iPhone and Android.": "Surfacing มีภาวะสุขภาพ โรคบุคลิกภาพผิดปกติแบบก้ำกึ่ง ในแต่ละรายการบันทึกคุณบันทึกได้ทั้งสิ่งกระตุ้น คุณทำตามอารมณ์นั้นไหมและทำอะไร ระดับความเสียใจ การกินยา ระดับความรุนแรง ความรู้สึก และทักษะที่ใช้พร้อมให้คะแนน 1 ถึง 10 ว่าช่วยได้มากแค่ไหน ทักษะพิมพ์เป็นคำของคุณเองได้ จึงใส่ชื่อทักษะ DBT ได้เลย ใช้ฟรีบน iPhone และ Android",
+ "Can I log urges I did not act on?": "บันทึกแรงผลักดันที่ฉันไม่ได้ทำตามได้ไหม",
+ "Yes. Answer no to \"Did you act on the emotion?\". \"What did you do?\" is asked only when the answer is yes.": "ได้ ตอบว่าไม่ในข้อ \"คุณทำตามอารมณ์นั้นไหม\" ส่วนข้อ \"คุณทำอะไร\" จะถามเฉพาะเมื่อคุณตอบว่าทำ",
+ "BPD Tracker and DBT Diary: Triggers, Urges, Actions, Regret": "แอปบันทึก BPD และไดอารี่ DBT: สิ่งกระตุ้น แรงผลักดัน การกระทำ ความเสียใจ",
+ "Log BPD moments: the trigger (abandonment cue, rejection, invalidation, identity confusion, relationship conflict), whether you acted on the emotion, what you did, regret level, and the DBT skill you used.": "บันทึกช่วงเวลา BPD ของคุณ: สิ่งกระตุ้น (สัญญาณถูกทอดทิ้ง การถูกปฏิเสธ การถูกปัดความรู้สึก ความสับสนในตัวตน ความขัดแย้งในความสัมพันธ์) คุณทำตามอารมณ์นั้นไหม คุณทำอะไร ระดับความเสียใจ และทักษะ DBT ที่ใช้",
+ "Borderline personality disorder": "โรคบุคลิกภาพผิดปกติแบบก้ำกึ่ง",
+ "BPD tracker and DBT skills diary": "แอปบันทึก BPD และไดอารี่ทักษะ DBT",
+ "Surfacing is a free journal app for iPhone and Android with a Borderline Personality Disorder condition. Each entry can record the trigger, with suggestions for abandonment cue, rejection, invalidation, identity confusion and relationship conflict, whether you acted on the emotion and what you did, the regret level, medication, and the skill you used and whether it helped.": "Surfacing เป็นแอปบันทึกฟรีบน iPhone และ Android ที่มีภาวะสุขภาพ โรคบุคลิกภาพผิดปกติแบบก้ำกึ่ง ในแต่ละรายการบันทึกคุณบันทึกได้ทั้งสิ่งกระตุ้น โดยมีตัวเลือกแนะนำ เช่น สัญญาณถูกทอดทิ้ง การถูกปฏิเสธ การถูกปัดความรู้สึก ความสับสนในตัวตน และความขัดแย้งในความสัมพันธ์ รวมถึงคุณทำตามอารมณ์นั้นไหมและทำอะไร ระดับความเสียใจ การกินยา และทักษะที่ใช้พร้อมบันทึกว่าช่วยได้ไหม",
+ "Over time the entries show which triggers come before the hardest moments, how often you acted on the emotion, regret over time, and which skills you rated as helping.": "เมื่อบันทึกไปเรื่อย ๆ รายการบันทึกจะแสดงให้เห็นว่าสิ่งกระตุ้นแบบไหนมักมาก่อนช่วงเวลาที่ยากที่สุด คุณทำตามอารมณ์บ่อยแค่ไหน ความเสียใจเปลี่ยนไปอย่างไร และทักษะไหนที่คุณให้คะแนนว่าช่วยได้",
+ "No reply for three hours and I was sure he was done with me. Wrote it here instead of sending five texts.": "ไม่มีข้อความตอบกลับมาสามชั่วโมง และฉันมั่นใจว่าเขาเลิกยุ่งกับฉันแล้ว เลยเขียนลงตรงนี้แทนที่จะส่งข้อความไปห้าข้อความ"
+}

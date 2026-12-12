@@ -1,0 +1,15 @@
+{
+ "Skin picking": "แกะผิวหนัง",
+ "Left the room": "ออกจากห้อง",
+ "Is there an app to track skin picking?": "มีแอปบันทึกการแกะผิวหนังไหม",
+ "Surfacing has an Excoriation (Skin Picking) condition. Each entry can record the trigger, whether you acted on the urge, duration, body location, awareness level, intensity, feelings and the coping skill you used. It is free on iPhone and Android.": "Surfacing มีภาวะสุขภาพ \"โรคแกะผิวหนัง\" แต่ละรายการบันทึกสามารถระบุสิ่งกระตุ้น คุณทำตามความอยากไหม ระยะเวลา ตำแหน่งบนร่างกาย ระดับการรับรู้ตัว ระดับความรุนแรง ความรู้สึก และทักษะที่ใช้ ใช้ฟรีบน iPhone และ Android",
+ "Does it ask for photos?": "แอปขอรูปถ่ายไหม",
+ "No. Entries are words, numbers and choices, stored on your phone.": "ไม่ขอ รายการบันทึกเป็นข้อความ ตัวเลข และตัวเลือก เก็บไว้ในโทรศัพท์ของคุณ",
+ "Skin Picking Tracker: Log Urges, Triggers, Body Location and Awareness": "ตัวบันทึกการแกะผิวหนัง: จดความอยาก สิ่งกระตุ้น ตำแหน่งบนร่างกาย และระดับการรับรู้ตัว",
+ "Log skin picking: the trigger (mirror, stress, boredom, grooming routine), whether you acted on the urge, how long, where on the body, and how aware you were. Free, private, no account.": "บันทึกการแกะผิวหนัง ทั้งสิ่งกระตุ้น (กระจก ความเครียด ความเบื่อ กิจวัตรดูแลตัวเอง) คุณทำตามความอยากไหม นานแค่ไหน แกะตรงไหนของร่างกาย และรู้ตัวมากน้อยเพียงใด ใช้ฟรี เป็นส่วนตัว ไม่ต้องสมัครบัญชี",
+ "Excoriation disorder": "โรคแกะผิวหนัง",
+ "Skin picking tracker for excoriation": "แอปบันทึกการแกะผิวหนัง สำหรับโรคแกะผิวหนัง",
+ "Surfacing is a free journal app for iPhone and Android with an Excoriation (Skin Picking) condition. Each entry can record the trigger, with suggestions for mirror, stress, boredom and grooming routine, whether you acted on the urge, and if so, for how many minutes and where (face, scalp, arms, back, chest, legs, other). It also asks how aware you were.": "Surfacing เป็นแอปบันทึกฟรีบน iPhone และ Android ที่มีภาวะสุขภาพ \"โรคแกะผิวหนัง\" แต่ละรายการบันทึกสามารถระบุสิ่งกระตุ้น โดยมีตัวเลือกแนะนำ เช่น กระจก ความเครียด ความเบื่อ และกิจวัตรดูแลตัวเอง ระบุว่าคุณทำตามความอยากไหม และถ้าทำ นานกี่นาที และตรงไหน (ใบหน้า หนังศีรษะ แขน หลัง หน้าอก ขา อื่น ๆ) แอปยังถามด้วยว่าคุณรู้ตัวมากน้อยแค่ไหน",
+ "Over time the entries show which triggers lead to picking, which body areas come up most, how aware you were, and which skills you rated as helping.": "เมื่อบันทึกสะสมไปเรื่อย ๆ จะเห็นว่าสิ่งกระตุ้นอะไรนำไปสู่การแกะ ตำแหน่งไหนของร่างกายที่เกิดบ่อยที่สุด คุณรู้ตัวมากน้อยแค่ไหน และทักษะไหนที่คุณให้คะแนนว่าช่วยได้",
+ "Bathroom mirror after the shower. Meant to check one spot.": "หน้ากระจกในห้องน้ำหลังอาบน้ำ ตั้งใจจะดูแค่จุดเดียว"
+}

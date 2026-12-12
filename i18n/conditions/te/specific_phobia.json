@@ -1,0 +1,15 @@
+{
+ "Phobia": "ఫోబియా",
+ "Park": "పార్క్",
+ "Is there an app to log phobia exposures?": "ఫోబియా ఎదురైన సందర్భాలను నమోదు చేయడానికి యాప్ ఉందా?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing లో నిర్దిష్ట ఫోబియా ఆరోగ్య స్థితి ఉంది. ప్రతి నమోదులో ఫోబియా రకం, ఈరోజు ట్రిగ్గర్ ఎదురైందా, దానికి దూరంగా ఉన్నారా, 1 నుంచి 10 వరకు తీవ్రత స్థాయి, భావాలు, శరీర లక్షణాలు, మీరు వాడిన నైపుణ్యం నమోదు చేయవచ్చు. iPhone, Android లో ఉచితం.",
+ "Can I log a phobia that is not on the list?": "జాబితాలో లేని ఫోబియాను నమోదు చేయవచ్చా?",
+ "Yes. Phobia type has an Other option where you type your own.": "అవును. ఫోబియా రకంలో ఇతరం ఎంపిక ఉంది, అక్కడ మీరే టైప్ చేయవచ్చు.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "ఫోబియా ట్రాకర్: భయం ఎదురైన సందర్భాలు, దూరంగా ఉండటం, భయం తీవ్రత నమోదు",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "ఫోబియా నమోదు: ఫోబియా రకం, ఈరోజు ట్రిగ్గర్ ఎదురైందా, దూరంగా ఉన్నారా, భయం తీవ్రత, శరీర లక్షణాలు, వాడిన నైపుణ్యం. ఉచితం, ప్రైవేట్, ఖాతా అవసరం లేదు.",
+ "Specific phobia": "నిర్దిష్ట ఫోబియా",
+ "Phobia tracker and exposure log": "ఫోబియా ట్రాకర్, భయం ఎదురైన సందర్భాల నమోదు",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacing iPhone, Android లకు ఉచిత జర్నల్ యాప్. నిర్దిష్ట ఫోబియాను నమోదు చేయడానికి: రకం (జంతువు, ప్రకృతి పరిసరాలు, రక్తం, గాయం లేదా వైద్యం, పరిస్థితి వల్ల, లేదా మీ సొంతం), ఈరోజు ట్రిగ్గర్ ఎదురైందా, దానికి దూరంగా ఉన్నారా, భయం ఎంత తీవ్రంగా ఉంది, మీరు ఏం చేశారు.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "కాలక్రమంలో ఈ నమోదులు మీకు ట్రిగ్గర్ ఎంత తరచుగా ఎదురవుతోందో, ఎంత తరచుగా దూరంగా ఉంటున్నారో, తీవ్రత స్థాయి మారుతోందో లేదో, మీకు సహాయపడ్డాయని మీరు రేట్ చేసిన నైపుణ్యాలేవో చూపిస్తాయి.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "పార్క్‌లో కుక్క గొలుసు లేకుండా తిరుగుతోంది. రోడ్డు దాటి అటు వెళ్లాను, తర్వాత ధైర్యం చేసి వెనక్కి నడిచాను."
+}

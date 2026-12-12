@@ -1,0 +1,15 @@
+{
+ "Restaurant": "రెస్టారెంట్",
+ "Social anxiety": "సామాజిక ఆందోళన",
+ "Is there an app to track social anxiety?": "సామాజిక ఆందోళనను నమోదు చేసుకోవడానికి యాప్ ఉందా?",
+ "Surfacing has a Social Anxiety condition. Each entry can record the situation type (public speaking, group, one on one, strangers, dating, or your own), whether the anxiety was anticipatory or reactive, whether you avoided the situation entirely, intensity, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing లో సామాజిక ఆందోళన అనే ఆరోగ్య స్థితి ఉంది. ప్రతి నమోదులో పరిస్థితి రకం (సభలో మాట్లాడటం, సమూహం, ఒక్కరితో ఒక్కరు, అపరిచితులు, డేటింగ్, లేదా మీ సొంతం), ఆందోళన ముందే ఊహించి వచ్చిందా లేదా వెంటనే స్పందించే రకమా, ఆ పరిస్థితిని పూర్తిగా తప్పించుకున్నారా, తీవ్రత స్థాయి, భావాలు, శరీర లక్షణాలు, వాడిన నైపుణ్యాలు రాసుకోవచ్చు. iPhone, Android రెండింటిలో ఉచితం.",
+ "Does it count situations I avoided?": "నేను తప్పించుకున్న పరిస్థితులను లెక్కిస్తుందా?",
+ "Yes. \"Did you avoid the situation entirely?\" is a yes or no question, and the report charts the answers over time.": "అవును. \"ఆ పరిస్థితిని పూర్తిగా తప్పించుకున్నారా?\" అనేది అవును లేదా కాదు అనే ప్రశ్న. రిపోర్ట్ ఆ జవాబులను కాలక్రమంలో చార్ట్ రూపంలో చూపిస్తుంది.",
+ "Social Anxiety Tracker: Log Situations, Avoidance and Skills": "సామాజిక ఆందోళన ట్రాకర్: పరిస్థితులు, తప్పించుకోవడం, నైపుణ్యాలు",
+ "Log social anxiety: the situation (public speaking, groups, strangers, dating), anticipatory or reactive, whether you avoided it, and the skill you used. Free, private, no account.": "సామాజిక ఆందోళనను నమోదు చేయండి: పరిస్థితి (సభలో మాట్లాడటం, సమూహాలు, అపరిచితులు, డేటింగ్), ముందే ఊహించి వచ్చిందా లేదా వెంటనే స్పందించే రకమా, తప్పించుకున్నారా, వాడిన నైపుణ్యం. ఉచితం, ప్రైవేట్, అకౌంట్ అవసరం లేదు.",
+ "Social anxiety disorder": "సామాజిక ఆందోళన (సోషల్ యాంగ్జైటీ డిజార్డర్)",
+ "Social anxiety tracker and journal": "సామాజిక ఆందోళన ట్రాకర్, జర్నల్",
+ "Surfacing is a free journal app for iPhone and Android for logging social anxiety: the kind of situation, whether the anxiety came before it (anticipatory) or during and after (reactive), whether you avoided it entirely, and the coping skill you used and whether it helped.": "Surfacing సామాజిక ఆందోళనను నమోదు చేసుకోవడానికి iPhone, Android కోసం ఉచిత జర్నల్ యాప్: ఎలాంటి పరిస్థితి, ఆందోళన ముందే వచ్చిందా (ముందే ఊహించి) లేదా ఆ సమయంలో, ఆ తర్వాత వచ్చిందా (వెంటనే స్పందించే), పూర్తిగా తప్పించుకున్నారా, వాడిన నైపుణ్యం ఏమిటి, అది సహాయపడిందా అనేవి రాసుకోవచ్చు.",
+ "Over time the entries show which situations bring the most anxiety, how much of it is anticipatory, how often you avoided, and which skills you rated as helping.": "కాలక్రమంలో నమోదులు చూపిస్తాయి: ఏ పరిస్థితులు ఎక్కువ ఆందోళన తెస్తున్నాయి, అందులో ఎంత ముందే ఊహించి వచ్చేది, ఎంత తరచుగా తప్పించుకున్నారు, ఏ నైపుణ్యాలు సహాయపడ్డాయని మీరు రేట్ చేశారు.",
+ "Team lunch with people I barely know. Rehearsed what to say the whole drive there.": "దాదాపు తెలియని వాళ్లతో టీమ్ లంచ్. అక్కడికి వెళ్లే దారంతా ఏం మాట్లాడాలో మనసులో రిహార్సల్ చేసుకున్నాను."
+}

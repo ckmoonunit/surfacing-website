@@ -1,0 +1,15 @@
+{
+ "Psychosis": "Psikoz",
+ "Reality check": "Gerçeklik kontrolü",
+ "Is there an app to track psychosis symptoms?": "Psikoz belirtilerini takip eden bir uygulama var mı?",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing'de Şizofreni / Şizoaffektif Bozukluk adlı bir Sağlık Durumu var. Her kayıtta Belirti türü, Gerçeklik kontrolü yapabilip yapamadığın, ilaç, Yoğunluk düzeyi, Duygular, bedensel Belirtiler ve Kullanılan Beceriler kaydedilebilir. iPhone ve Android'de ücretsiz.",
+ "Does the app send my entries anywhere?": "Uygulama Kayıtlarımı bir yere gönderiyor mu?",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "Hayır. Hesap yok, sunucu da yok. Tek ağ isteği, App Store'a ya da Google Play'e güncelleme olup olmadığını sormak için yapılıyor ve verilerinden hiçbirini göndermiyor. Rapor dışa aktarıp aktarmayacağına ve ne zaman aktaracağına sen karar verirsin.",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "Psikoz Belirti Günlüğü: Belirti Türünü, Gerçeklik Kontrollerini ve İlacı Kaydet",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "Şizofreni ve şizoaffektif bozukluk belirtilerini kaydet: halüsinasyon, sanrı, dağınık düşünce, negatif belirtiler ya da paranoya, gerçeklik kontrolü yapıp yapamadığın ve ilaç. Ücretsiz ve gizli.",
+ "Schizophrenia and schizoaffective disorder": "Şizofreni ve şizoaffektif bozukluk",
+ "Symptom journal for schizophrenia and psychosis": "Şizofreni ve psikoz için belirti günlüğü",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacing, iPhone ve Android için ücretsiz bir günlük uygulaması ve Şizofreni / Şizoaffektif Bozukluk adlı bir Sağlık Durumu içeriyor. Her kayıtta Belirti türü (halüsinasyon, sanrı, dağınık düşünce, negatif belirti, paranoya), Gerçeklik kontrolü yapabilip yapamadığın ve bugün ilacını alıp almadığın kaydedilebilir.",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "Zamanla kayıtlar, hangi Belirti türlerinin en sık geldiğini, Gerçeklik kontrolünün ne sıklıkla işe yaradığını, bunların ilaç alınan günlerle nasıl örtüştüğünü ve hangi becerilere işe yaradı dediğini gösterir.",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "Koridordan yine adımın seslenildiğini duydum. Ev arkadaşıma sordum. Kimse seslenmemişti."
+}

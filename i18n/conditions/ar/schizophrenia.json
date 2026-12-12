@@ -1,0 +1,15 @@
+{
+ "Psychosis": "الذهان",
+ "Reality check": "التحقق من الواقع",
+ "Is there an app to track psychosis symptoms?": "هل يوجد تطبيق لتتبع أعراض الذهان؟",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "يوفر Surfacing حالة صحية باسم الفصام / الاضطراب الفصامي العاطفي. يمكن لكل تدوينة أن تسجل نوع العرَض، وهل استطعت التحقق من مطابقته للواقع، والدواء، ومستوى الشدة، والمشاعر، والأعراض الجسدية، والمهارات المستخدمة. التطبيق مجاني على آيفون وأندرويد.",
+ "Does the app send my entries anywhere?": "هل يرسل التطبيق تدويناتي إلى أي مكان؟",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "لا. لا يوجد حساب ولا خادم. الطلب الوحيد عبر الشبكة يسأل App Store أو Google Play عما إذا كان هناك تحديث، ولا يرسل شيئًا من بياناتك. أنت من يقرر إن كنت ستصدّر تقريرًا ومتى.",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "يوميات أعراض الذهان: سجّل نوع العرَض والتحقق من الواقع والدواء",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "سجّل أعراض الفصام والاضطراب الفصامي العاطفي: هلوسة، أو اعتقاد وهمي، أو تفكير مشوش، أو أعراض سلبية، أو ارتياب، وهل استطعت التحقق من مطابقة ذلك للواقع، والدواء. مجاني وخاص.",
+ "Schizophrenia and schizoaffective disorder": "الفصام والاضطراب الفصامي العاطفي",
+ "Symptom journal for schizophrenia and psychosis": "يوميات الأعراض للفصام والذهان",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacing تطبيق يوميات مجاني لأجهزة آيفون وأندرويد، وفيه حالة صحية باسم الفصام / الاضطراب الفصامي العاطفي. يمكن لكل تدوينة أن تسجل نوع العرَض (هلوسة، اعتقاد وهمي، تفكير مشوش، عرض سلبي، ارتياب)، وهل استطعت التحقق من مطابقة ذلك للواقع، وهل تناولت دواءك اليوم.",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "مع الوقت تُظهر التدوينات أي أنواع الأعراض تتكرر أكثر، وكم مرة نجح التحقق من الواقع، وكيف ترتبط بأيام تناول الدواء، وأي المهارات قيّمتها على أنها ساعدتك.",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "سمعت اسمي من الممر مرة أخرى. سألت من يسكن معي. لم ينادني أحد."
+}

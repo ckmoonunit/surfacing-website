@@ -1,0 +1,15 @@
+{
+ "Phobia": "โรคกลัว",
+ "Park": "สวนสาธารณะ",
+ "Is there an app to log phobia exposures?": "มีแอปบันทึกการเผชิญสิ่งที่กลัวไหม",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing มีภาวะสุขภาพโรคกลัวเฉพาะอย่าง แต่ละรายการบันทึกสามารถบันทึกประเภทของโรคกลัว วันนี้เจอสิ่งที่กระตุ้นหรือไม่ หลีกเลี่ยงหรือไม่ ระดับความรุนแรง 1 ถึง 10 ความรู้สึก อาการทางร่างกาย และทักษะที่ใช้ ใช้ฟรีบน iPhone และ Android",
+ "Can I log a phobia that is not on the list?": "บันทึกโรคกลัวที่ไม่มีในรายการได้ไหม",
+ "Yes. Phobia type has an Other option where you type your own.": "ได้ ประเภทของโรคกลัวมีตัวเลือก “อื่น ๆ” ให้คุณพิมพ์เองได้",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "ตัวติดตามโรคกลัว: บันทึกการเผชิญสิ่งที่กลัว การหลีกเลี่ยง และระดับความกลัว",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "บันทึกการเผชิญสิ่งที่กลัว: ประเภทของโรคกลัว วันนี้เจอสิ่งกระตุ้นหรือไม่ หลีกเลี่ยงหรือไม่ ระดับความกลัว อาการทางร่างกาย และทักษะที่ใช้ ฟรี เป็นส่วนตัว ไม่ต้องมีบัญชี",
+ "Specific phobia": "โรคกลัวเฉพาะอย่าง",
+ "Phobia tracker and exposure log": "ตัวติดตามโรคกลัวและบันทึกการเผชิญสิ่งที่กลัว",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacing เป็นแอปบันทึกฟรีบน iPhone และ Android สำหรับบันทึกโรคกลัวเฉพาะอย่าง ได้แก่ ประเภท (สัตว์ ธรรมชาติ เลือด บาดแผล หรือการแพทย์ ตามสถานการณ์ หรือแบบที่คุณพิมพ์เอง) วันนี้เจอสิ่งกระตุ้นหรือไม่ หลีกเลี่ยงหรือไม่ ความกลัวรุนแรงแค่ไหน และคุณทำอะไรไป",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "เมื่อบันทึกไปเรื่อย ๆ จะเห็นว่าคุณเจอสิ่งกระตุ้นบ่อยแค่ไหน หลีกเลี่ยงบ่อยแค่ไหน ระดับความรุนแรงเปลี่ยนไปหรือไม่ และทักษะไหนที่คุณให้คะแนนว่าช่วยได้",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "มีหมาไม่ผูกสายที่สวนสาธารณะ ข้ามไปอีกฝั่งถนน แล้วบังคับตัวเองเดินกลับมา"
+}

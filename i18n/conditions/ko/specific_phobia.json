@@ -1,0 +1,15 @@
+{
+ "Phobia": "공포증",
+ "Park": "공원",
+ "Is there an app to log phobia exposures?": "공포증 노출을 기록하는 앱이 있나요?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing에는 특정 공포증 건강 상태가 있어요. 기록마다 공포증 유형, 오늘 유발 요인에 노출되었는지, 피했는지, 1에서 10까지의 강도 수준, 감정, 몸의 증상, 사용한 대처 방법을 남길 수 있어요. iPhone과 Android에서 무료로 쓸 수 있어요.",
+ "Can I log a phobia that is not on the list?": "목록에 없는 공포증도 기록할 수 있나요?",
+ "Yes. Phobia type has an Other option where you type your own.": "네. 공포증 유형에 기타 항목이 있어서 직접 입력할 수 있어요.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "공포증 기록 앱: 노출, 회피, 공포 강도 기록하기",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "공포증 노출을 기록해 보세요. 공포증 유형, 오늘 노출 여부, 유발 요인을 피했는지, 공포 강도, 몸의 증상, 사용한 대처 방법을 남길 수 있어요. 무료이고, 비공개이며, 계정이 필요 없어요.",
+ "Specific phobia": "특정 공포증",
+ "Phobia tracker and exposure log": "공포증 기록 앱과 노출 일지",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacing은 특정 공포증을 기록하는 무료 일기 앱으로, iPhone과 Android에서 쓸 수 있어요. 유형(동물, 자연 환경, 피 / 부상 / 의료, 상황에 따른, 또는 직접 입력), 오늘 유발 요인에 노출되었는지, 피했는지, 공포가 얼마나 강했는지, 그리고 어떻게 했는지를 남길 수 있어요.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "시간이 지나면 기록을 통해 유발 요인을 얼마나 자주 마주하는지, 얼마나 자주 피하는지, 강도 수준이 달라지는지, 어떤 대처 방법이 도움이 됐다고 평가했는지 볼 수 있어요.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "공원에서 목줄 풀린 개를 만났다. 길을 건너 피했다가, 마음을 다잡고 다시 걸어서 돌아왔다."
+}

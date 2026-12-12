@@ -1,0 +1,16 @@
+{
+ "Car": "Авто",
+ "Anger outbursts": "Спалахи гніву",
+ "Timeout": "Перерва",
+ "Is there an app to track anger outbursts?": "Чи є застосунок для відстеження спалахів гніву?",
+ "Surfacing has an Intermittent Explosive Disorder condition. Each entry can record the trigger, the episode type, duration, regret level from 1 to 10, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "У Surfacing є стан «Інтермітуючий експлозивний розлад». У кожному записі можна позначити тригер, тип епізоду, тривалість, рівень жалю від 1 до 10, ліки, рівень інтенсивності, почуття, симптоми в тілі і використані навички. Застосунок безкоштовний для iPhone і Android.",
+ "Can I log anger that I kept inside?": "Чи можна записати гнів, який я стримав або стримала в собі?",
+ "Yes. Internal only is one of the episode types.": "Так. «Лише всередині» є одним із типів епізоду.",
+ "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret": "Трекер спалахів гніву при ІЕР: тригери, тип епізоду, жаль",
+ "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.": "Записуй спалахи гніву: тригер (відчуття неповаги, роздратування, несправедливість, конфлікт у стосунках), словесний, фізичний, пошкодження майна чи лише всередині, тривалість і рівень жалю. Безкоштовно і приватно.",
+ "Intermittent explosive disorder": "Інтермітуючий експлозивний розлад",
+ "Anger outburst tracker for intermittent explosive disorder": "Трекер спалахів гніву при інтермітуючому експлозивному розладі",
+ "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication.": "Surfacing це безкоштовний застосунок-щоденник для iPhone і Android зі станом «Інтермітуючий експлозивний розлад». У кожному записі можна позначити тригер (є підказки: відчуття неповаги, роздратування, несправедливість і конфлікт у стосунках), тип епізоду (словесний, фізичний, пошкодження майна, лише всередині), тривалість у хвилинах, рівень жалю та ліки.",
+ "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.": "З часом записи показують, які тригери передують спалахам, як часто гнів залишався всередині, як змінювався жаль і які навички ти оцінив або оцінила як такі, що допомагають.",
+ "Got cut off in traffic and yelled until my throat hurt. Pulled over and waited it out.": "Мене підрізали на дорозі. Кричала, аж заболіло горло. Зупинилася на узбіччі й перечекала."
+}

@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "공황 발작",
+ "Is there an app to track panic attacks?": "공황 발작을 기록하는 앱이 있나요?",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing에는 공황 발작 건강 상태가 있어요. 기록마다 발작이 생긴 상황, 지속 시간(분), 유발 요인, 그 상황을 떠나거나 피했는지, 1에서 10까지의 강도 수준, 감정, 몸의 증상, 사용한 대처 방법을 남길 수 있어요. iPhone과 Android에서 무료로 쓸 수 있어요.",
+ "Can I log an attack that woke me up at night?": "밤에 자다가 깬 발작도 기록할 수 있나요?",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "네, 가능해요. 밤에 나타남이 발작이 생긴 상황 선택지 중 하나예요. 아침에 기록한다면 날짜와 시간을 바꿀 수 있어요.",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "공황 발작 기록 앱: 발생 상황, 지속 시간, 유발 요인 기록",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "공황 발작을 그때그때 기록해 보세요. 예상 밖, 예상된 경우, 밤에 나타남, 상황에 따른 발작인지, 얼마나 이어졌는지, 유발 요인, 몸의 증상, 도움이 된 것까지 남길 수 있어요. 무료이고 비공개이며 계정이 필요 없어요. 상담사에게 보여 줄 리포트도 만들 수 있어요.",
+ "Panic attack": "공황 발작",
+ "Panic attack tracker and log": "공황 발작 기록 앱, 발작 일지",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "Surfacing은 공황 발작을 기록하는 무료 일지 앱이에요. iPhone과 Android에서 쓸 수 있어요. 발작이 생긴 상황(예상 밖, 예상된 경우, 밤에 나타남, 상황에 따른), 몇 분 동안 이어졌는지, 무엇이 계기였는지, 그 상황을 떠났는지, 사용한 대처 방법을 남길 수 있어요.",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "기록이 쌓이면 어떤 유형의 발작이 가장 잦은지, 얼마나 이어지는지, 하루 중 언제 일어나는지, 어떤 대처 방법이 도움이 됐다고 평가했는지 볼 수 있어요.",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "새벽 3시에 심장이 쿵쾅거려서 깼어요. 가라앉을 때까지 부엌 바닥에 앉아 있었어요."
+}

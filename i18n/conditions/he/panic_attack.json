@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "התקפי פאניקה",
+ "Is there an app to track panic attacks?": "יש אפליקציה למעקב אחרי התקפי פאניקה?",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "ב-Surfacing יש מצב רפואי בשם התקף פאניקה. בכל רשומה אפשר לתעד את הנסיבות של ההתקף, את המשך בדקות, את הטריגר, אם היתה עזיבה של המצב או הימנעות ממנו, רמת עוצמה בין 1 ל-10, רגשות, תסמינים בגוף ואת המיומנות שהופעלה. האפליקציה חינמית ב-iPhone וב-Android.",
+ "Can I log an attack that woke me up at night?": "אפשר לתעד התקף שהעיר אותי בלילה?",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "כן. \"בלילה\" היא אחת האפשרויות בנסיבות ההתקף, ואם מתעדים רק בבוקר אפשר לשנות את התאריך והשעה.",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "מעקב התקפי פאניקה: תיעוד נסיבות, משך וטריגרים",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "תיעוד כל התקף פאניקה: לא צפוי, צפוי, בלילה או תלוי מצב, כמה זמן נמשך, הטריגר, תסמינים בגוף ומה עזר. חינמי ופרטי, בלי חשבון. אפשר לייצא דוח למטפל.",
+ "Panic attack": "התקף פאניקה",
+ "Panic attack tracker and log": "מעקב ויומן התקפי פאניקה",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "Surfacing היא אפליקציית יומן חינמית ל-iPhone ול-Android לתיעוד התקפי פאניקה: הנסיבות (לא צפוי, צפוי, בלילה או תלוי מצב), כמה דקות זה נמשך, מה עורר את זה, אם היתה עזיבה של המצב, והמיומנות שהופעלה.",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "עם הזמן הרשומות מראות איזה סוג התקף חוזר הכי הרבה, כמה זמן הם נמשכים, באילו שעות ביום הם קורים, ואילו מיומנויות סומנו כמועילות.",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "התעוררתי בשלוש בלילה והלב דפק חזק. ישבתי על רצפת המטבח עד שזה עבר."
+}

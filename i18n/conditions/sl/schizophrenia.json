@@ -1,0 +1,15 @@
+{
+ "Psychosis": "Psihoza",
+ "Reality check": "Preverjanje z resničnostjo",
+ "Is there an app to track psychosis symptoms?": "Ali obstaja aplikacija za spremljanje simptomov psihoze?",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing ima stanje Shizofrenija / shizoafektivna motnja. Vsak zapis lahko vsebuje vrsto simptoma, ali ti je uspelo to preveriti z resničnostjo, zdravila, stopnjo jakosti, čustva, telesne simptome in uporabljeno veščino. Aplikacija je brezplačna za iPhone in Android.",
+ "Does the app send my entries anywhere?": "Ali aplikacija pošilja moje zapise kamorkoli?",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "Ne. Računa ni in strežnika ni. Edina omrežna zahteva vpraša App Store ali Google Play, ali obstaja posodobitev, in ne pošlje nobenih tvojih podatkov. Ti izbereš, ali in kdaj izvoziš poročilo.",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "Dnevnik simptomov psihoze: vrsta simptoma, preverjanje z resničnostjo, zdravila",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "Beleži simptome shizofrenije in shizoafektivne motnje: halucinacijo, blodnjo, neurejeno razmišljanje, negativne simptome ali paranojo, ali ti je uspelo to preveriti z resničnostjo, in zdravila. Brezplačno in zasebno.",
+ "Schizophrenia and schizoaffective disorder": "Shizofrenija in shizoafektivna motnja",
+ "Symptom journal for schizophrenia and psychosis": "Dnevnik simptomov za shizofrenijo in psihozo",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacing je brezplačna aplikacija z dnevnikom za iPhone in Android, s stanjem Shizofrenija / shizoafektivna motnja. Vsak zapis lahko vsebuje vrsto simptoma (halucinacija, blodnja, neurejeno razmišljanje, negativni simptom, paranoja), ali ti je uspelo to preveriti z resničnostjo, in ali si danes vzel(a) zdravila.",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "Skozi čas zapisi pokažejo, katere vrste simptomov se pojavljajo najpogosteje, kako pogosto je preverjanje z resničnostjo uspelo, kako se ujemajo z dnevi jemanja zdravil in katere veščine si ocenil(a) kot pomagajoče.",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "Z hodnika se je spet zaslišalo moje ime. Vprašal(a) sem sostanovalca, a me nihče ni klical."
+}

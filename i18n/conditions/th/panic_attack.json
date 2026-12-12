@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "อาการแพนิก",
+ "Is there an app to track panic attacks?": "มีแอปสำหรับติดตามอาการแพนิกไหม",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing มีภาวะสุขภาพ อาการแพนิก ในแต่ละรายการบันทึกได้ว่าสถานการณ์ตอนเกิดอาการเป็นแบบไหน ระยะเวลาเป็นนาที สิ่งกระตุ้น คุณออกจากสถานการณ์นั้นหรือหลีกเลี่ยงไหม ระดับความรุนแรงตั้งแต่ 1 ถึง 10 ความรู้สึก อาการทางกาย และทักษะที่ใช้ ใช้ฟรีบน iPhone และ Android",
+ "Can I log an attack that woke me up at night?": "ถ้าอาการทำให้ตื่นกลางดึก บันทึกได้ไหม",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "ได้ ช่วงกลางคืนเป็นหนึ่งในตัวเลือกของสถานการณ์ตอนเกิดอาการ และถ้าคุณมาจดตอนเช้า ก็แก้วันที่และเวลาได้",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "แอปบันทึกอาการแพนิก: จดสถานการณ์ ระยะเวลา และสิ่งกระตุ้น",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "บันทึกอาการแพนิกแต่ละครั้ง: ไม่คาดคิด คาดไว้อยู่แล้ว ช่วงกลางคืน หรือตามสถานการณ์ กินเวลานานแค่ไหน สิ่งกระตุ้น อาการทางกาย และอะไรที่ช่วยได้ ฟรีและเป็นส่วนตัว ไม่ต้องสมัครบัญชี มีรายงานสำหรับนักบำบัด",
+ "Panic attack": "อาการแพนิก",
+ "Panic attack tracker and log": "แอปติดตามและบันทึกอาการแพนิก",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "Surfacing เป็นแอปบันทึกประจำวันฟรีบน iPhone และ Android สำหรับจดอาการแพนิก: สถานการณ์ตอนเกิดอาการ (ไม่คาดคิด คาดไว้อยู่แล้ว ช่วงกลางคืน หรือตามสถานการณ์) กินเวลากี่นาที อะไรเป็นตัวกระตุ้น คุณออกจากสถานการณ์นั้นไหม และทักษะที่ใช้",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "เมื่อบันทึกสะสมไปเรื่อย ๆ รายการบันทึกจะแสดงให้เห็นว่าอาการแบบไหนเกิดบ่อยที่สุด กินเวลานานแค่ไหน เกิดในช่วงไหนของวัน และทักษะไหนที่คุณให้คะแนนว่าช่วยได้",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "ตื่นตอนตีสามหัวใจเต้นแรงมาก นั่งอยู่บนพื้นครัวจนอาการผ่านไป"
+}

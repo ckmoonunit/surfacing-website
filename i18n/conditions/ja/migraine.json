@@ -1,0 +1,14 @@
+{
+ "Migraine": "片頭痛",
+ "Dark room": "暗い部屋",
+ "Is there an app to track migraine triggers?": "片頭痛のきっかけを記録できるアプリはありますか?",
+ "Surfacing has a Migraine Disorder condition. Each entry can record the trigger, whether you had an episode today, aura, duration in hours, severity, medication, intensity, feelings and body symptoms. It is free on iPhone and Android.": "Surfacingには「片頭痛」の病気があります。記録ごとに、きっかけ、今日片頭痛があったか、前兆、続いた時間(時間単位)、重さ、薬、強さのレベル、気持ち、体の症状を残せます。iPhoneでもAndroidでも無料で使えます。",
+ "Can I use it as a headache diary for my doctor?": "診察用の頭痛ダイアリーとして使えますか?",
+ "Yes. Export a report: a password-protected file that opens in any web browser, with a card for each question, the full entry history, and CSV and JSON downloads.": "はい。レポートを書き出せます。パスワードで保護されたファイルで、どのウェブブラウザでも開けます。質問ごとのカード、すべての記録の履歴、CSVとJSONのダウンロードが入っています。",
+ "Migraine Tracker and Headache Diary: Triggers, Aura, Duration, Severity": "片頭痛の記録アプリ・頭痛ダイアリー:きっかけ、前兆、続いた時間、重さ",
+ "Log migraines: triggers (stress, sleep, hormones, food or drink, light, sound, smell, weather), aura, duration in hours, severity, and medication. Free, private, no account.": "片頭痛を記録できます。きっかけ(ストレス、睡眠、ホルモン、飲食物、光、音、におい、天気)、前兆、続いた時間(時間単位)、重さ、薬。無料で、プライバシーも守られ、アカウントも不要です。",
+ "Migraine tracker and headache diary": "片頭痛の記録アプリ・頭痛ダイアリー",
+ "Surfacing is a free journal app for iPhone and Android with a Migraine Disorder condition. Each entry can record the trigger, with suggestions for stress, sleep disruption, hormones, food or drink, light, sound, smell and weather, whether you had a migraine episode today, aura, duration in hours, severity from 1 to 10, and medication.": "Surfacingは、iPhoneとAndroidで使える無料の日記アプリで、「片頭痛」の病気を選べます。記録ごとに、きっかけ(ストレス、睡眠の乱れ、ホルモン、飲食物、光、音、におい、天気などの候補から選べます)、今日片頭痛があったか、前兆、続いた時間(時間単位)、重さ(1から10)、薬を残せます。",
+ "Over time the entries show which triggers come before migraines, how often aura came first, duration and severity over time, and which skills you rated as helping.": "記録を重ねると、片頭痛の前にどんなきっかけがあるか、前兆が先に来た頻度、続いた時間と重さの移り変わり、役に立ったと評価した対処法が見えてきます。",
+ "Short night, then a bright afternoon on the patio. Started behind my right eye.": "寝不足のあと、まぶしい午後のテラスにいた。右目の奥から痛みが始まった。"
+}

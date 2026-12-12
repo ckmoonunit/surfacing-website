@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "Pánikrohamok",
+ "Is there an app to track panic attacks?": "Van olyan app, amivel a pánikrohamokat lehet követni?",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "A Surfacingben van Pánikroham állapot. Minden bejegyzésben rögzítheted a roham körülményeit, az időtartamot percben, a kiváltó okot, azt, hogy elmentél-e a helyzetből, vagy elkerülted-e, az erősségi szintet 1-től 10-ig, az érzéseket, a testi tüneteket és a használt készséget. Ingyenes iPhone-on és Androidon.",
+ "Can I log an attack that woke me up at night?": "Naplózhatok olyan rohamot, amelyik éjjel felébresztett?",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "Igen. Az Éjszakai az egyik körülmény-lehetőség, és ha csak reggel naplózod, átállíthatod a dátumot és az időpontot.",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "Pánikroham napló: körülmények, időtartam és kiváltó okok követése",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "Naplózz minden pánikrohamot: váratlan, várt, éjszakai vagy helyzetfüggő volt, mennyi ideig tartott, mi váltotta ki, milyen testi tünetek voltak, és mi segített. Ingyenes és privát, fiók nélkül. Összefoglaló a terapeutádnak.",
+ "Panic attack": "Pánikroham",
+ "Panic attack tracker and log": "Pánikroham napló és követő",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "A Surfacing egy ingyenes naplóapp iPhone-ra és Androidra pánikrohamok naplózásához: a körülmények (váratlan, várt, éjszakai vagy helyzetfüggő), hány percig tartott, mi váltotta ki, elmentél-e a helyzetből, és melyik készséget használtad.",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "Idővel a bejegyzésekből kiderül, melyik fajta roham jön leggyakrabban, mennyi ideig tartanak, a nap melyik szakaszában fordulnak elő, és mely készségeket értékelted segítőnek.",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "Hajnali háromkor ébredtem hevesen dobogó szívvel. A konyha földjén ültem, amíg el nem múlt."
+}

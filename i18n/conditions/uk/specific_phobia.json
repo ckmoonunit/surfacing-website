@@ -1,0 +1,15 @@
+{
+ "Phobia": "Фобія",
+ "Park": "Парк",
+ "Is there an app to log phobia exposures?": "Чи є застосунок, щоб записувати контакти з тим, чого боїшся (фобія)?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "У Surfacing є Стан «Специфічна фобія». У кожному записі можна вказати тип фобії, чи був сьогодні контакт із тригером, чи було уникання, рівень інтенсивності від 1 до 10, почуття, симптоми в тілі та використані навички. Застосунок безкоштовний на iPhone і Android.",
+ "Can I log a phobia that is not on the list?": "Чи можна записати фобію, якої немає в списку?",
+ "Yes. Phobia type has an Other option where you type your own.": "Так. У «Тип фобії» є варіант «Інше», де можна вписати свою.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "Трекер фобій: записуй контакти, уникання та інтенсивність страху",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "Записуй контакти з тим, чого боїшся: тип фобії, чи був сьогодні контакт, чи було уникання тригера, інтенсивність страху, симптоми в тілі та використану навичку. Безкоштовно, приватно, без акаунта.",
+ "Specific phobia": "Специфічна фобія",
+ "Phobia tracker and exposure log": "Трекер фобій і журнал контактів",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacing is a free journal app... ",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "З часом записи показують, як часто ти стикаєшся з тригером, як часто уникаєш його, чи змінюється інтенсивність і які навички ти оцінив(ла) як такі, що допомагають.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "Собака без повідка в парку. Довелося перейти на інший бік вулиці, а потім змусити себе повернутися."
+}

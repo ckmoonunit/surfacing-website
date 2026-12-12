@@ -1,0 +1,15 @@
+{
+ "Psychosis": "精神病(幻覚・妄想)",
+ "Reality check": "現実確認",
+ "Is there an app to track psychosis symptoms?": "精神病の症状を記録できるアプリはありますか?",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacingには「統合失調症/統合失調感情障害」という病気の項目があります。記録ごとに、症状の種類、現実かどうか確かめられたか、薬、強さのレベル、気持ち、体の症状、使った対処法を残せます。iPhoneとAndroidで無料です。",
+ "Does the app send my entries anywhere?": "記録はどこかに送信されますか?",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "いいえ。アカウントもサーバーもありません。ネットワークに出るのは、App StoreまたはGoogle Playにアップデートがあるかどうかを確認する通信だけで、あなたのデータは一切送られません。レポートを書き出すかどうか、いつ書き出すかは、あなたが決めます。",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "精神病の症状日記:症状の種類、現実確認、薬を記録",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "統合失調症や統合失調感情障害の症状を記録します。幻覚、妄想、考えがまとまらない、陰性症状、被害的な考え、現実かどうか確かめられたか、そして薬。無料でプライバシーも守られます。",
+ "Schizophrenia and schizoaffective disorder": "統合失調症と統合失調感情障害",
+ "Symptom journal for schizophrenia and psychosis": "統合失調症・精神病の症状日記",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacingは、iPhoneとAndroidで使える無料の日記アプリで、「統合失調症/統合失調感情障害」という病気の項目があります。記録ごとに、症状の種類(幻覚、妄想、考えがまとまらない、陰性症状、被害的な考え)、現実かどうか確かめられたか、今日、薬を飲んだかを残せます。",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "記録を重ねると、どの種類の症状がいちばん多いか、現実確認がどのくらいうまくいったか、薬を飲んだ日とどう重なるか、どの対処法が役に立ったと評価したかが見えてきます。",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "また廊下から自分の名前を呼ぶ声が聞こえた。同居人に聞いてみたけれど、誰も呼んでいなかった。"
+}

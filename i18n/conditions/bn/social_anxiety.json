@@ -1,0 +1,15 @@
+{
+ "Restaurant": "রেস্তোরাঁ",
+ "Social anxiety": "সামাজিক উদ্বেগ",
+ "Is there an app to track social anxiety?": "সামাজিক উদ্বেগ ট্র্যাক করার মতো কোনো অ্যাপ আছে কি?",
+ "Surfacing has a Social Anxiety condition. Each entry can record the situation type (public speaking, group, one on one, strangers, dating, or your own), whether the anxiety was anticipatory or reactive, whether you avoided the situation entirely, intensity, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing-এ সামাজিক উদ্বেগ নামে একটি স্বাস্থ্য সমস্যার বিকল্প আছে। প্রতিটি এন্ট্রিতে পরিস্থিতির ধরন (অনেকের সামনে কথা বলা, গ্রুপ, একান্তে দুজন, অপরিচিত মানুষ, ডেটিং, বা আপনার নিজের), উদ্বেগটি আগাম উদ্বেগ ছিল নাকি অল্পতেই প্রতিক্রিয়া, আপনি পরিস্থিতিটি পুরোপুরি এড়িয়ে গেছেন কি না, তীব্রতার মাত্রা, অনুভূতি, শরীরের লক্ষণ এবং ব্যবহৃত কৌশল লিখে রাখা যায়। iPhone ও Android-এ এটি বিনামূল্যে।",
+ "Does it count situations I avoided?": "যেসব পরিস্থিতি এড়িয়ে গেছি, সেগুলোও কি গোনা হয়?",
+ "Yes. \"Did you avoid the situation entirely?\" is a yes or no question, and the report charts the answers over time.": "হ্যাঁ। \"আপনি কি পরিস্থিতিটি পুরোপুরি এড়িয়ে গেছেন?\" একটি হ্যাঁ বা না প্রশ্ন, আর রিপোর্টে উত্তরগুলো সময়ের সাথে চার্টে দেখানো হয়।",
+ "Social Anxiety Tracker: Log Situations, Avoidance and Skills": "সামাজিক উদ্বেগ ট্র্যাকার: পরিস্থিতি, এড়িয়ে যাওয়া ও কৌশল লিখে রাখুন",
+ "Log social anxiety: the situation (public speaking, groups, strangers, dating), anticipatory or reactive, whether you avoided it, and the skill you used. Free, private, no account.": "সামাজিক উদ্বেগ লিখে রাখুন: পরিস্থিতি (অনেকের সামনে কথা বলা, গ্রুপ, অপরিচিত মানুষ, ডেটিং), আগাম উদ্বেগ নাকি অল্পতেই প্রতিক্রিয়া, আপনি সেটা এড়িয়ে গেছেন কি না, আর কোন কৌশল কাজে লাগিয়েছেন। বিনামূল্যে, ব্যক্তিগত, অ্যাকাউন্ট লাগে না।",
+ "Social anxiety disorder": "সামাজিক উদ্বেগজনিত সমস্যা (সোশ্যাল অ্যাংজাইটি ডিসঅর্ডার)",
+ "Social anxiety tracker and journal": "সামাজিক উদ্বেগ ট্র্যাকার ও জার্নাল",
+ "Surfacing is a free journal app for iPhone and Android for logging social anxiety: the kind of situation, whether the anxiety came before it (anticipatory) or during and after (reactive), whether you avoided it entirely, and the coping skill you used and whether it helped.": "Surfacing iPhone ও Android-এর জন্য একটি বিনামূল্যের জার্নাল অ্যাপ, যেখানে সামাজিক উদ্বেগ লিখে রাখা যায়: পরিস্থিতিটা কেমন ছিল, উদ্বেগ কি আগে থেকেই এসেছিল (আগাম উদ্বেগ) নাকি চলাকালীন ও পরে (অল্পতেই প্রতিক্রিয়া), আপনি সেটা পুরোপুরি এড়িয়ে গেছেন কি না, আর যে কৌশল কাজে লাগিয়েছেন তাতে কাজ হয়েছে কি না।",
+ "Over time the entries show which situations bring the most anxiety, how much of it is anticipatory, how often you avoided, and which skills you rated as helping.": "সময়ের সাথে এন্ট্রিগুলো দেখায় কোন পরিস্থিতিগুলো সবচেয়ে বেশি উদ্বেগ আনে, তার কতটা আগাম উদ্বেগ, কতবার আপনি এড়িয়ে গেছেন, আর কোন কৌশলগুলোকে আপনি সহায়ক বলে রেটিং দিয়েছেন।",
+ "Team lunch with people I barely know. Rehearsed what to say the whole drive there.": "যাদের প্রায় চিনিই না, তাদের সাথে টিম লাঞ্চ। যেতে যেতে পুরো রাস্তা ভেবে রাখছিলাম কী বলব।"
+}

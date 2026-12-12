@@ -1,0 +1,15 @@
+{
+ "Grocery store": "Market",
+ "Panic disorder": "Panik bozukluk",
+ "Long line": "Uzun kuyruk",
+ "Is there an app to log panic episodes?": "Panik nöbetlerini kaydedebileceğim bir uygulama var mı?",
+ "Surfacing has a Panic Disorder condition. Each entry can record the duration in minutes, whether something triggered it and what, whether you left or avoided a situation because of it, intensity, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing'de Panik Bozukluk adlı bir Sağlık Durumu var. Her kayıtta süreyi dakika olarak, bir şeyin tetikleyip tetiklemediğini ve neyin tetiklediğini, bu yüzden bir ortamdan ayrılıp ayrılmadığını ya da kaçınıp kaçınmadığını, yoğunluk düzeyini, duyguları, bedensel belirtileri ve kullandığın beceriyi kaydedebilirsin. iPhone ve Android'de ücretsizdir.",
+ "What is the difference between Panic Disorder and Panic Attack in the app?": "Uygulamada Panik Bozukluk ile Panik Atak arasındaki fark nedir?",
+ "They are two separate conditions with their own questions. Panic Attack also asks for the attack context (unexpected, expected, nocturnal or situational). Turn on whichever matches how you and your clinician describe it.": "İkisi ayrı Sağlık Durumu ve kendi soruları var. Panik Atak ayrıca atağın yaşandığı durumu sorar (beklenmedik, beklenen, gece görülen ya da duruma bağlı). Sen ve sağlık uzmanın yaşadığını nasıl tarif ediyorsanız, ona uyanı aç.",
+ "Panic Disorder Tracker: Log Episodes, Duration and Triggers": "Panik Bozukluk Takibi: Nöbetleri, Süreyi ve Tetikleyicileri Kaydet",
+ "Log panic episodes: how long they lasted, what set them off, whether you left the situation, body symptoms, and the skill you used. Free, no account, stays on your phone. Report for your therapist.": "Panik nöbetlerini kaydet: ne kadar sürdü, neyin tetiklediği, ortamdan ayrılıp ayrılmadığın, bedensel belirtiler ve kullandığın beceri. Ücretsiz, hesap gerekmez, verilerin telefonunda kalır. Terapistin için rapor.",
+ "Panic disorder tracker and episode log": "Panik bozukluk takibi ve nöbet kaydı",
+ "Surfacing is a free journal app for iPhone and Android for logging panic episodes: how long it lasted, what set it off, whether you left or avoided a situation because of it, what your body did, and the coping skill you used and whether it helped.": "Surfacing, panik nöbetlerini kaydetmek için iPhone ve Android'de ücretsiz bir günlük uygulamasıdır: ne kadar sürdü, neyin tetiklediği, bu yüzden bir ortamdan ayrılıp ayrılmadığın ya da kaçınıp kaçınmadığın, bedeninin neler yaptığı, kullandığın beceri ve işe yarayıp yaramadığı.",
+ "Over time the entries show how long episodes last, which triggers repeat, how often you left a situation, and which skills you rated as helping.": "Zamanla kayıtlar nöbetlerin ne kadar sürdüğünü, hangi tetikleyicilerin tekrar ettiğini, bir ortamdan kaç kez ayrıldığını ve işe yaradığını belirttiğin becerileri gösterir.",
+ "Checkout line at the grocery store. Chest went tight and I was sure I had to get out.": "Marketin kasa sırasındaydım. Göğsüm sıkıştı ve oradan çıkmam gerektiğinden emindim."
+}

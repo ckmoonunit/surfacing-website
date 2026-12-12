@@ -1,0 +1,15 @@
+{
+ "Restaurant": "Ravintola",
+ "Social anxiety": "Sosiaalisten tilanteiden pelko",
+ "Is there an app to track social anxiety?": "Onko olemassa sovellusta sosiaalisten tilanteiden pelon seurantaan?",
+ "Surfacing has a Social Anxiety condition. Each entry can record the situation type (public speaking, group, one on one, strangers, dating, or your own), whether the anxiety was anticipatory or reactive, whether you avoided the situation entirely, intensity, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacingissa on sairaus nimeltä Sosiaalisten tilanteiden pelko. Jokaiseen merkintään voi kirjata tilanteen tyypin (esiintyminen, ryhmä, yksi yhteen, tuntemattomat, seurustelu tai oma vaihtoehto), oliko kyse etukäteisjännityksestä vai reagoinnista, vältitkö tilanteen kokonaan, voimakkuustason, tunteet, kehon oireet ja käyttämäsi taidon. Sovellus on ilmainen iPhonelle ja Androidille.",
+ "Does it count situations I avoided?": "Lasketaanko myös välttämäni tilanteet?",
+ "Yes. \"Did you avoid the situation entirely?\" is a yes or no question, and the report charts the answers over time.": "Kyllä. \"Vältitkö tilanteen kokonaan?\" on kyllä tai ei -kysymys, ja raportti kuvaa vastaukset kaaviona ajan yli.",
+ "Social Anxiety Tracker: Log Situations, Avoidance and Skills": "Sosiaalisten tilanteiden pelon seuranta: kirjaa tilanteet, välttäminen ja taidot",
+ "Log social anxiety: the situation (public speaking, groups, strangers, dating), anticipatory or reactive, whether you avoided it, and the skill you used. Free, private, no account.": "Kirjaa sosiaalisten tilanteiden pelko: tilanne (esiintyminen, ryhmät, tuntemattomat, seurustelu), etukäteisjännitystä vai reagointia, vältitkö tilanteen ja käyttämäsi taito. Ilmainen, yksityinen, ei tiliä.",
+ "Social anxiety disorder": "Sosiaalisten tilanteiden pelko",
+ "Social anxiety tracker and journal": "Sosiaalisten tilanteiden pelon seuranta ja päiväkirja",
+ "Surfacing is a free journal app for iPhone and Android for logging social anxiety: the kind of situation, whether the anxiety came before it (anticipatory) or during and after (reactive), whether you avoided it entirely, and the coping skill you used and whether it helped.": "Surfacing on ilmainen päiväkirjasovellus iPhonelle ja Androidille sosiaalisten tilanteiden pelon kirjaamiseen: minkälainen tilanne oli, tuliko jännitys etukäteen vai tilanteen aikana ja jälkeen, vältitkö tilanteen kokonaan, mitä taitoa käytit ja auttoiko se.",
+ "Over time the entries show which situations bring the most anxiety, how much of it is anticipatory, how often you avoided, and which skills you rated as helping.": "Ajan myötä merkinnöistä näkyy, mitkä tilanteet tuovat eniten jännitystä, kuinka suuri osa siitä on etukäteisjännitystä, kuinka usein vältit tilanteen ja mitkä taidot arvioit auttaviksi.",
+ "Team lunch with people I barely know. Rehearsed what to say the whole drive there.": "Tiimilounas melkein tuntemattomien kanssa. Harjoittelin koko automatkan, mitä sanoisin."
+}

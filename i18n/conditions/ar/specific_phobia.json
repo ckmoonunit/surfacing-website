@@ -1,0 +1,15 @@
+{
+ "Phobia": "رهاب",
+ "Park": "الحديقة",
+ "Is there an app to log phobia exposures?": "هل يوجد تطبيق لتسجيل مرات التعرض لما يثير الرهاب؟",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "يحتوي Surfacing على حالة صحية اسمها رهاب محدد. يمكن أن تسجل كل تدوينة نوع الرهاب، وهل تعرضت اليوم لما يثير الرهاب، وهل تجنبت المحفز، ومستوى الشدة من 1 إلى 10، والمشاعر، والأعراض الجسدية، والمهارات المستخدمة. التطبيق مجاني على iPhone وAndroid.",
+ "Can I log a phobia that is not on the list?": "هل يمكنني تسجيل رهاب غير موجود في القائمة؟",
+ "Yes. Phobia type has an Other option where you type your own.": "نعم. في نوع الرهاب خيار «أخرى» تكتب فيه ما تريد بنفسك.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "متتبع الرهاب: سجّل التعرض والتجنب وشدة الخوف",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "سجّل مرات التعرض لما يثير الرهاب: نوع الرهاب، وهل تعرضت اليوم، وهل تجنبت المحفز، وشدة الخوف، والأعراض الجسدية، والمهارة التي استخدمتها. مجاني وخاص وبلا حساب.",
+ "Specific phobia": "رهاب محدد",
+ "Phobia tracker and exposure log": "متتبع الرهاب وسجل التعرض",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacing تطبيق يوميات مجاني لـ iPhone وAndroid لتسجيل رهاب محدد: النوع (حيوان، البيئة الطبيعية، الدم / الإصابات / الإجراءات الطبية، مرتبط بموقف، أو نوع تكتبه بنفسك)، وهل تعرضت اليوم لما يثير الرهاب، وهل تجنبته، ومدى شدة الخوف، وما فعلته.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "مع الوقت تُظهر التدوينات كم مرة تواجه المحفز، وكم مرة تتجنبه، وهل يتغير مستوى الشدة، وأي المهارات رأيت أنها ساعدتك.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "كلب غير مربوط في الحديقة. عبرت الشارع، ثم أجبرت نفسي على العودة."
+}

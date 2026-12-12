@@ -1,0 +1,16 @@
+{
+ "Car": "Auto",
+ "Anger outbursts": "Raivokohtaukset",
+ "Timeout": "Tauko",
+ "Is there an app to track anger outbursts?": "Onko olemassa sovellusta raivokohtausten seuraamiseen?",
+ "Can I log anger that I kept inside?": "Voinko kirjata vihan, jonka pidin sisälläni?",
+ "Yes. Internal only is one of the episode types.": "Kyllä. Vain sisäisesti on yksi kohtauksen tyypeistä.",
+ "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret": "Raivokohtausten seuranta: laukaisijat, kohtauksen tyyppi ja katumus",
+ "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.": "Kirjaa raivokohtaukset: laukaisija (koettu epäkunnioitus, turhautuminen, epäoikeudenmukaisuus, ihmissuhderiita), sanallinen, fyysinen, omaisuusvahinko tai vain sisäisesti, kesto ja katumuksen määrä. Ilmainen ja yksityinen.",
+ "Intermittent explosive disorder": "Ajoittainen raivohäiriö",
+ "Anger outburst tracker for intermittent explosive disorder": "Raivokohtausten seuranta ajoittaiseen raivohäiriöön",
+ "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication.": "Surfacing on ilmainen päiväkirjasovellus iPhonelle ja Androidille, jossa on sairaus nimeltä Ajoittainen raivohäiriö. Jokaiseen merkintään voi kirjata laukaisijan (ehdotuksina koettu epäkunnioitus, turhautuminen, epäoikeudenmukaisuus ja ihmissuhderiita), kohtauksen tyypin (sanallinen, fyysinen, omaisuusvahinko, vain sisäisesti), keston minuutteina, katumuksen määrän ja lääkkeen.",
+ "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.": "Ajan myötä merkinnöistä näkyy, mitkä laukaisijat edeltävät raivokohtauksia, kuinka usein viha pysyi sisäisenä, miten katumus muuttuu ajan myötä ja mitkä taidot arvioit auttaviksi.",
+ "Got cut off in traffic and yelled until my throat hurt. Pulled over and waited it out.": "Minut ajettiin liikenteessä ohi ja huusin, kunnes kurkkuun sattui. Pysähdyin tien sivuun ja odotin, että se meni ohi.",
+ "Surfacing has an Intermittent Explosive Disorder condition. Each entry can record the trigger, the episode type, duration, regret level from 1 to 10, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacingissa on sairausvalinta Ajoittainen raivohäiriö. Jokaiseen merkintään voi kirjata laukaisijan, kohtauksen tyypin, keston, katumuksen määrän (1 - 10), lääkkeen, voimakkuustason, tunteet, kehon oireet ja käytetyt taidot. Sovellus on ilmainen iPhonelle ja Androidille."
+}

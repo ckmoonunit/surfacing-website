@@ -1,0 +1,15 @@
+{
+ "Psychosis": "Психоз",
+ "Reality check": "Сверка с реальностью",
+ "Is there an app to track psychosis symptoms?": "Есть ли приложение для отслеживания симптомов психоза?",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "В Surfacing есть состояние «Шизофрения / Шизоаффективное расстройство». В каждой записи можно отметить тип симптома, удалось ли сверить это с реальностью, лекарства, уровень интенсивности, чувства, симптомы в теле и применённый навык. Приложение бесплатное, для iPhone и Android.",
+ "Does the app send my entries anywhere?": "Отправляет ли приложение мои записи куда-либо?",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "Нет. Нет ни аккаунта, ни сервера. Единственный сетевой запрос спрашивает у App Store или Google Play, есть ли обновление, и не передаёт никаких твоих данных. Ты сам(а) решаешь, экспортировать ли отчёт и когда.",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "Дневник симптомов психоза: тип симптома, сверка с реальностью, лекарства",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "Записывай симптомы шизофрении и шизоаффективного расстройства: галлюцинацию, бред, спутанное мышление, негативные симптомы или паранойю, удалось ли сверить это с реальностью, и лекарства. Бесплатно и приватно.",
+ "Schizophrenia and schizoaffective disorder": "Шизофрения и шизоаффективное расстройство",
+ "Symptom journal for schizophrenia and psychosis": "Дневник симптомов при шизофрении и психозе",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacing это бесплатный дневник для iPhone и Android с состоянием «Шизофрения / Шизоаффективное расстройство». В каждой записи можно указать тип симптома (галлюцинация, бред, спутанное мышление, негативный симптом, паранойя), удалось ли сверить это с реальностью и приняты ли сегодня лекарства.",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "Со временем записи показывают, какие типы симптомов бывают чаще всего, как часто сверка с реальностью помогала, как симптомы соотносятся с днями приёма лекарств и какие навыки ты оценил(а) как помогающие.",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "Из коридора снова послышалось моё имя. Я спросил(а) соседа по комнате. Никто не звал."
+}

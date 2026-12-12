@@ -1,0 +1,15 @@
+{
+ "Grocery store": "Ruokakauppa",
+ "Panic disorder": "Paniikkihäiriö",
+ "Long line": "Pitkä jono",
+ "Is there an app to log panic episodes?": "Onko olemassa sovellusta paniikkikohtausten kirjaamiseen?",
+ "Surfacing has a Panic Disorder condition. Each entry can record the duration in minutes, whether something triggered it and what, whether you left or avoided a situation because of it, intensity, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacingissa on sairaus nimeltä Paniikkihäiriö. Jokaiseen merkintään voi kirjata keston minuutteina, laukaisiko jokin kohtauksen ja mikä, poistuitko tilanteesta tai vältitkö sitä sen takia, voimakkuustason, tunteet, kehon oireet ja käyttämäsi taidon. Sovellus on ilmainen iPhonella ja Androidilla.",
+ "What is the difference between Panic Disorder and Panic Attack in the app?": "Mikä ero sovelluksessa on Paniikkihäiriöllä ja Paniikkikohtauksella?",
+ "They are two separate conditions with their own questions. Panic Attack also asks for the attack context (unexpected, expected, nocturnal or situational). Turn on whichever matches how you and your clinician describe it.": "Ne ovat kaksi erillistä sairautta, joilla on omat kysymyksensä. Paniikkikohtaus kysyy lisäksi kohtauksen tilanteen (odottamaton, odotettu, yöllinen tai tilannesidonnainen). Ota käyttöön se, joka vastaa sitä, miten sinä ja hoitajasi tai lääkärisi asiaa kuvaatte.",
+ "Panic Disorder Tracker: Log Episodes, Duration and Triggers": "Paniikkihäiriön seuranta: kirjaa kohtaukset, kesto ja laukaisijat",
+ "Log panic episodes: how long they lasted, what set them off, whether you left the situation, body symptoms, and the skill you used. Free, no account, stays on your phone. Report for your therapist.": "Kirjaa paniikkikohtaukset: kuinka kauan ne kestivät, mikä ne laukaisi, poistuitko tilanteesta, kehon oireet ja käyttämäsi taito. Ilmainen, ei tiliä, pysyy puhelimessasi. Raportti terapeuttia varten.",
+ "Panic disorder tracker and episode log": "Paniikkihäiriön seuranta ja kohtauspäiväkirja",
+ "Surfacing is a free journal app for iPhone and Android for logging panic episodes: how long it lasted, what set it off, whether you left or avoided a situation because of it, what your body did, and the coping skill you used and whether it helped.": "Surfacing on ilmainen päiväkirjasovellus iPhonelle ja Androidille paniikkikohtausten kirjaamiseen: kuinka kauan kohtaus kesti, mikä sen laukaisi, poistuitko tilanteesta tai vältitkö sitä sen takia, mitä kehosi teki, mitä taitoa käytit ja auttoiko se.",
+ "Over time the entries show how long episodes last, which triggers repeat, how often you left a situation, and which skills you rated as helping.": "Ajan myötä merkinnöistä näkyy, kuinka pitkiä kohtaukset ovat, mitkä laukaisijat toistuvat, kuinka usein poistuit tilanteesta ja mitkä taidot arvioit auttaviksi.",
+ "Checkout line at the grocery store. Chest went tight and I was sure I had to get out.": "Kaupan kassajonossa. Rintaa kiristi ja olin varma, että minun oli päästävä pois."
+}

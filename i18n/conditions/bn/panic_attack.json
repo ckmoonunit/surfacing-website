@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "প্যানিক অ্যাটাক",
+ "Is there an app to track panic attacks?": "প্যানিক অ্যাটাক লিখে রাখার মতো কোনো অ্যাপ আছে কি?",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing-এ প্যানিক অ্যাটাক নামে একটি স্বাস্থ্য সমস্যা আছে। প্রতিটি এন্ট্রিতে অ্যাটাকের পরিস্থিতি, মিনিটের হিসাবে স্থায়িত্ব, ট্রিগার, আপনি পরিস্থিতিটি ছেড়ে চলে এসেছেন বা এড়িয়ে গেছেন কি না, 1 থেকে 10 স্কেলে তীব্রতার মাত্রা, অনুভূতি, শারীরিক লক্ষণ এবং যে কৌশল ব্যবহার করেছেন তা লিখে রাখা যায়। iPhone ও Android-এ এটি বিনামূল্যে।",
+ "Can I log an attack that woke me up at night?": "যে অ্যাটাকে রাতে ঘুম ভেঙে গিয়েছিল, সেটি কি লিখে রাখা যায়?",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "হ্যাঁ। রাতের বেলা অ্যাটাকের পরিস্থিতির একটি অপশন, আর সকালে লিখলে তারিখ ও সময় বদলে নিতে পারবেন।",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "প্যানিক অ্যাটাক ট্র্যাকার: পরিস্থিতি, স্থায়িত্ব ও ট্রিগার লিখে রাখুন",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "প্রতিটি প্যানিক অ্যাটাক লিখে রাখুন: অপ্রত্যাশিত, প্রত্যাশিত, রাতের বেলা বা পরিস্থিতিগত, কতক্ষণ স্থায়ী হলো, ট্রিগার, শারীরিক লক্ষণ এবং কীসে কাজ হলো। বিনামূল্যে ও ব্যক্তিগত, অ্যাকাউন্ট লাগে না। থেরাপিস্টের জন্য রিপোর্ট।",
+ "Panic attack": "প্যানিক অ্যাটাক",
+ "Panic attack tracker and log": "প্যানিক অ্যাটাক ট্র্যাকার ও লগ",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "Surfacing iPhone ও Android-এর জন্য একটি বিনামূল্যের জার্নাল অ্যাপ, যেখানে প্যানিক অ্যাটাক লিখে রাখা যায়: পরিস্থিতি (অপ্রত্যাশিত, প্রত্যাশিত, রাতের বেলা বা পরিস্থিতিগত), কত মিনিট স্থায়ী হলো, কী থেকে শুরু হলো, আপনি পরিস্থিতিটি ছেড়ে চলে এসেছেন কি না, এবং কোন কৌশল কাজে লাগালেন।",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "সময়ের সাথে এন্ট্রিগুলো দেখায় কোন ধরনের অ্যাটাক সবচেয়ে বেশি আসে, কতক্ষণ স্থায়ী হয়, দিনের কোন সময়ে হয়, আর কোন কৌশলগুলোকে আপনি কাজের বলে মনে করেছেন।",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "রাত 3টায় বুক ধড়ফড় করতে করতে ঘুম ভেঙে গেল। কষ্টটা না কমা পর্যন্ত রান্নাঘরের মেঝেতে বসে ছিলাম।"
+}

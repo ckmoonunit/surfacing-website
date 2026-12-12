@@ -1,0 +1,15 @@
+{
+ "Psychosis": "సైకోసిస్",
+ "Reality check": "నిజమో కాదో సరిచూసుకోవడం",
+ "Is there an app to track psychosis symptoms?": "సైకోసిస్ లక్షణాలను నమోదు చేసుకోవడానికి యాప్ ఉందా?",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing లో స్కిజోఫ్రీనియా / స్కిజోఅఫెక్టివ్ అనే ఆరోగ్య స్థితి ఉంది. ప్రతి నమోదులో లక్షణం రకం, అది నిజమో కాదో సరిచూసుకోగలిగారా, మందులు, తీవ్రత స్థాయి, భావాలు, శరీర లక్షణాలు, వాడిన నైపుణ్యాలు రాసుకోవచ్చు. iPhone, Android రెండింటిలో ఉచితం.",
+ "Does the app send my entries anywhere?": "యాప్ నా నమోదులను ఎక్కడికైనా పంపుతుందా?",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "లేదు. అకౌంట్ లేదు, సర్వర్ లేదు. ఉన్న ఒకే నెట్‌వర్క్ అభ్యర్థన App Store లేదా Google Play ని అప్‌డేట్ ఉందా అని అడుగుతుంది, అది మీ డేటాలో ఏదీ పంపదు. రిపోర్ట్ ఎగుమతి చేయాలా, ఎప్పుడు చేయాలా అనేది మీరే నిర్ణయిస్తారు.",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "సైకోసిస్ లక్షణాల జర్నల్: లక్షణం రకం, నిజమో కాదో సరిచూసుకోవడం, మందులు",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "స్కిజోఫ్రీనియా, స్కిజోఅఫెక్టివ్ లక్షణాలను నమోదు చేయండి: భ్రాంతి, భ్రమ, ఆలోచనలు చెల్లాచెదురుగా ఉండటం, తగ్గుదల (నెగటివ్) లక్షణాలు లేదా అతి అనుమానం, అది నిజమో కాదో సరిచూసుకోగలిగారా, మందులు. ఉచితం, ప్రైవేట్.",
+ "Schizophrenia and schizoaffective disorder": "స్కిజోఫ్రీనియా, స్కిజోఅఫెక్టివ్ డిజార్డర్",
+ "Symptom journal for schizophrenia and psychosis": "స్కిజోఫ్రీనియా, సైకోసిస్ లక్షణాల జర్నల్",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacing iPhone, Android కోసం ఉచిత జర్నల్ యాప్. దీనిలో స్కిజోఫ్రీనియా / స్కిజోఅఫెక్టివ్ అనే ఆరోగ్య స్థితి ఉంది. ప్రతి నమోదులో లక్షణం రకం (భ్రాంతి, భ్రమ, ఆలోచనలు చెల్లాచెదురుగా ఉండటం, తగ్గుదల (నెగటివ్) లక్షణం, అతి అనుమానం), అది నిజమో కాదో సరిచూసుకోగలిగారా, ఈరోజు మందు వేసుకున్నారా అనేవి రాసుకోవచ్చు.",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "కాలక్రమంలో నమోదులు చూపిస్తాయి: ఏ రకం లక్షణాలు ఎక్కువగా వస్తున్నాయి, నిజమో కాదో సరిచూసుకోవడం ఎంత తరచుగా పనిచేసింది, అవి మందు వేసుకున్న రోజులతో ఎలా కలుస్తున్నాయి, ఏ నైపుణ్యాలు సహాయపడ్డాయని మీరు రేట్ చేశారు.",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "మళ్లీ వరండా నుంచి నా పేరు వినిపించింది. రూమ్‌మేట్‌ని అడిగాను. ఎవరూ పిలవలేదట."
+}

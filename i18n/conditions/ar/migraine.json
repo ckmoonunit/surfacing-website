@@ -1,0 +1,14 @@
+{
+ "Migraine": "صداع نصفي",
+ "Dark room": "غرفة مظلمة",
+ "Is there an app to track migraine triggers?": "هل يوجد تطبيق لتتبع محفزات الصداع النصفي؟",
+ "Surfacing has a Migraine Disorder condition. Each entry can record the trigger, whether you had an episode today, aura, duration in hours, severity, medication, intensity, feelings and body symptoms. It is free on iPhone and Android.": "يتضمن Surfacing حالة صحية باسم اضطراب الصداع النصفي. يمكن أن تسجل كل تدوينة المحفز، وهل حدثت نوبة اليوم، والهالة (الأورة)، والمدة بالساعات، والحدة، والدواء، ومستوى الشدة، والمشاعر، والأعراض الجسدية. التطبيق مجاني على iPhone وAndroid.",
+ "Can I use it as a headache diary for my doctor?": "هل يمكنني استخدامه كدفتر للصداع أعرضه على طبيبي؟",
+ "Yes. Export a report: a password-protected file that opens in any web browser, with a card for each question, the full entry history, and CSV and JSON downloads.": "نعم. يمكنك تصدير تقرير: ملف محمي بكلمة مرور يُفتح في أي متصفح ويب، وفيه بطاقة لكل سؤال، وسجل التدوينات كاملًا، وتنزيلات بصيغتي CSV وJSON.",
+ "Migraine Tracker and Headache Diary: Triggers, Aura, Duration, Severity": "متتبع الصداع النصفي ويوميات الصداع: المحفزات والهالة والمدة والحدة",
+ "Log migraines: triggers (stress, sleep, hormones, food or drink, light, sound, smell, weather), aura, duration in hours, severity, and medication. Free, private, no account.": "سجّل نوبات الصداع النصفي: المحفزات (التوتر، النوم، الهرمونات، الطعام أو الشراب، الضوء، الصوت، الرائحة، الطقس)، والهالة، والمدة بالساعات، والحدة، والدواء. مجاني وخاص وبلا حساب.",
+ "Migraine tracker and headache diary": "متتبع الصداع النصفي ويوميات الصداع",
+ "Surfacing is a free journal app for iPhone and Android with a Migraine Disorder condition. Each entry can record the trigger, with suggestions for stress, sleep disruption, hormones, food or drink, light, sound, smell and weather, whether you had a migraine episode today, aura, duration in hours, severity from 1 to 10, and medication.": "Surfacing تطبيق يوميات مجاني لـ iPhone وAndroid يتضمن حالة صحية باسم اضطراب الصداع النصفي. يمكن أن تسجل كل تدوينة المحفز، مع اقتراحات مثل التوتر، واضطراب النوم، والهرمونات، والطعام أو الشراب، والضوء، والصوت، والرائحة، والطقس، وهل حدثت نوبة صداع نصفي اليوم، والهالة، والمدة بالساعات، والحدة من 1 إلى 10، والدواء.",
+ "Over time the entries show which triggers come before migraines, how often aura came first, duration and severity over time, and which skills you rated as helping.": "مع الوقت تُظهر التدوينات أي المحفزات تسبق نوبات الصداع النصفي، وكم مرة سبقتها الهالة، والمدة والحدة عبر الوقت، وأي المهارات المستخدمة قيّمتها بأنها ساعدت.",
+ "Short night, then a bright afternoon on the patio. Started behind my right eye.": "نوم قصير في الليل، ثم ظهيرة ساطعة الضوء على الشرفة. بدأ الألم خلف عيني اليمنى."
+}

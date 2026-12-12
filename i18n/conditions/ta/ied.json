@@ -1,0 +1,16 @@
+{
+ "Car": "கார்",
+ "Anger outbursts": "கோப வெடிப்புகள்",
+ "Timeout": "சற்று ஓய்வு எடுத்தேன்",
+ "Is there an app to track anger outbursts?": "கோப வெடிப்புகளைப் பதிவு செய்ய app இருக்கிறதா?",
+ "Surfacing has an Intermittent Explosive Disorder condition. Each entry can record the trigger, the episode type, duration, regret level from 1 to 10, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing app-இல் இடைவிட்டு வரும் கோப வெடிப்புக் கோளாறு என்ற உடல்நல நிலை உள்ளது. ஒவ்வொரு பதிவிலும் தூண்டுதல், கட்டத்தின் வகை, கால அளவு, வருத்தத்தின் அளவு (1 முதல் 10 வரை), மருந்து, தீவிர அளவு, உணர்வுகள், உடல் அறிகுறிகள், நீங்கள் கையாண்ட திறன் ஆகியவற்றைப் பதிவு செய்யலாம். iPhone, Android இரண்டிலும் இலவசம்.",
+ "Can I log anger that I kept inside?": "உள்ளுக்குள் அடக்கிய கோபத்தையும் பதிவு செய்யலாமா?",
+ "Yes. Internal only is one of the episode types.": "செய்யலாம். உள்ளுக்குள் மட்டும் என்பது கட்டத்தின் வகைகளில் ஒன்று.",
+ "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret": "IED-க்கான கோப வெடிப்புப் பதிவேடு: தூண்டுதல்கள், கட்டத்தின் வகை, வருத்தம்",
+ "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.": "கோப வெடிப்புகளைப் பதிவு செய்யுங்கள்: தூண்டுதல் (அவமரியாதை செய்யப்பட்டதாக உணர்தல், விரக்தி, அநீதி, உறவுச் சிக்கல்), வாய்மொழி, உடல் சார்ந்தவை, பொருட்சேதம் அல்லது உள்ளுக்குள் மட்டும், கால அளவு, வருத்தத்தின் அளவு. இலவசம், தனிப்பட்டது.",
+ "Intermittent explosive disorder": "இடைவிட்டு வரும் கோப வெடிப்புக் கோளாறு",
+ "Anger outburst tracker for intermittent explosive disorder": "இடைவிட்டு வரும் கோப வெடிப்புக் கோளாறுக்கான கோப வெடிப்புப் பதிவேடு",
+ "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication.": "Surfacing என்பது iPhone, Android-க்கான இலவசக் குறிப்பேடு app. இதில் இடைவிட்டு வரும் கோப வெடிப்புக் கோளாறு என்ற உடல்நல நிலை உள்ளது. ஒவ்வொரு பதிவிலும் தூண்டுதல் (அவமரியாதை செய்யப்பட்டதாக உணர்தல், விரக்தி, அநீதி, உறவுச் சிக்கல் போன்ற பரிந்துரைகளுடன்), கட்டத்தின் வகை (வாய்மொழி, உடல் சார்ந்தவை, பொருட்சேதம், உள்ளுக்குள் மட்டும்), நிமிடங்களில் கால அளவு, வருத்தத்தின் அளவு, மருந்து ஆகியவற்றைப் பதிவு செய்யலாம்.",
+ "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.": "காலப்போக்கில், கோப வெடிப்புக்கு முன் எந்தத் தூண்டுதல்கள் வருகின்றன, எத்தனை முறை அது உள்ளுக்குள்ளேயே இருந்தது, வருத்தம் எப்படி மாறுகிறது, எந்தத் திறன்கள் உதவியதாக மதிப்பிட்டீர்கள் என்பதை இந்தப் பதிவுகள் காட்டும்.",
+ "Got cut off in traffic and yelled until my throat hurt. Pulled over and waited it out.": "போக்குவரத்தில் ஒருவர் குறுக்கே வந்தார். தொண்டை வலிக்கும் வரை கத்தினேன். வண்டியை ஓரமாக நிறுத்திக் கோபம் தணியும் வரை காத்திருந்தேன்."
+}

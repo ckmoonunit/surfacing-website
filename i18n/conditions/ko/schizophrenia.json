@@ -1,0 +1,15 @@
+{
+ "Psychosis": "정신증",
+ "Reality check": "현실 확인",
+ "Is there an app to track psychosis symptoms?": "정신증 증상을 기록하는 앱이 있나요?",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing에는 조현병 / 조현정동장애 건강 상태가 있어요. 기록 하나마다 증상 유형, 현실인지 확인해 볼 수 있었는지, 복약, 강도 수준, 감정, 몸의 증상, 사용한 대처 방법을 남길 수 있어요. iPhone과 Android에서 무료로 쓸 수 있어요.",
+ "Does the app send my entries anywhere?": "앱이 제 기록을 어딘가로 보내나요?",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "아니요. 계정도 없고 서버도 없어요. 네트워크 요청은 App Store나 Google Play에 업데이트가 있는지 묻는 것 하나뿐이고, 여러분의 데이터는 전혀 보내지 않아요. 리포트를 내보낼지, 언제 내보낼지는 직접 정해요.",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "정신증 증상 일기: 증상 유형, 현실 확인, 복약 기록",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "조현병과 조현정동장애 증상을 기록해 보세요. 환각, 망상, 생각이 흐트러짐, 음성 증상, 편집증, 현실인지 확인해 볼 수 있었는지, 복약을 남길 수 있어요. 무료이고 비공개예요.",
+ "Schizophrenia and schizoaffective disorder": "조현병과 조현정동장애",
+ "Symptom journal for schizophrenia and psychosis": "조현병과 정신증 증상 일기",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacing은 조현병 / 조현정동장애 건강 상태를 갖춘 무료 일기 앱이에요. iPhone과 Android에서 쓸 수 있어요. 기록 하나마다 증상 유형(환각, 망상, 생각이 흐트러짐, 음성 증상, 편집증), 현실인지 확인해 볼 수 있었는지, 오늘 약을 먹었는지를 남길 수 있어요.",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "시간이 지나면 기록을 통해 어떤 증상 유형이 가장 자주 나타나는지, 현실 확인이 얼마나 도움이 됐는지, 복약한 날과 어떻게 맞물리는지, 어떤 대처 방법이 도움이 됐다고 평가했는지 볼 수 있어요.",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "복도에서 또 내 이름이 들렸다. 룸메이트에게 물어봤다. 아무도 부르지 않았다고 했다."
+}

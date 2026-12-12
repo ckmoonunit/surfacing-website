@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "Paniikkikohtaukset",
+ "Is there an app to track panic attacks?": "Onko olemassa sovellusta paniikkikohtausten seuraamiseen?",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacingissa on sairaus nimeltä Paniikkikohtaus. Jokaiseen merkintään voi kirjata kohtauksen tilanteen, keston minuutteina, laukaisijan, poistuitko tilanteesta tai vältitkö sitä, voimakkuustason asteikolla 1 to 10, tunteet, kehon oireet ja käyttämäsi taidon. Sovellus on ilmainen iPhonella ja Androidilla.",
+ "Can I log an attack that woke me up at night?": "Voinko kirjata kohtauksen, joka herätti minut yöllä?",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "Kyllä. Yöllinen on yksi tilanteen vaihtoehdoista, ja voit muuttaa päivämäärän ja kellonajan, jos kirjaat kohtauksen vasta aamulla.",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "Paniikkikohtauksen seuranta: kirjaa tilanne, kesto ja laukaisijat",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "Kirjaa jokainen paniikkikohtaus: odottamaton, odotettu, yöllinen tai tilannesidonnainen, kuinka kauan se kesti, laukaisija, kehon oireet ja se, mikä auttoi. Ilmainen ja yksityinen, ei tiliä. Raportti terapeuttia varten.",
+ "Panic attack": "Paniikkikohtaus",
+ "Panic attack tracker and log": "Paniikkikohtausten seuranta ja päiväkirja",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "Surfacing on ilmainen päiväkirjasovellus iPhonelle ja Androidille paniikkikohtausten kirjaamiseen: tilanne (odottamaton, odotettu, yöllinen tai tilannesidonnainen), kuinka monta minuuttia kohtaus kesti, mikä sen laukaisi, poistuitko tilanteesta ja mitä taitoa käytit.",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "Ajan myötä merkinnöistä näkyy, millainen kohtaus tulee useimmin, kuinka kauan kohtaukset kestävät, mihin aikaan päivästä ne tulevat ja mitkä taidot arvioit auttaviksi.",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "Heräsin kolmelta yöllä sydän hakaten. Istuin keittiön lattialla, kunnes se meni ohi."
+}

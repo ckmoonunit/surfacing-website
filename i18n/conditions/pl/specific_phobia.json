@@ -1,0 +1,15 @@
+{
+ "Phobia": "Fobia",
+ "Park": "Park",
+ "Is there an app to log phobia exposures?": "Czy jest aplikacja do zapisywania kontaktów z wyzwalaczem fobii?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you were exposed to the trigger today, whether you avoided it, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing ma schorzenie Fobia specyficzna. Każdy wpis może zawierać rodzaj fobii, informację, czy dzisiaj wystąpił kontakt z wyzwalaczem, czy go unikałeś/aś, poziom nasilenia od 1 do 10, uczucia, objawy w ciele i użyte umiejętności. Aplikacja jest bezpłatna na iPhone'a i Androida.",
+ "Can I log a phobia that is not on the list?": "Czy mogę zapisać fobię, której nie ma na liście?",
+ "Yes. Phobia type has an Other option where you type your own.": "Tak. W polu „Rodzaj fobii” jest opcja „Inne”, w której wpisujesz własną.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "Dziennik fobii: zapisuj kontakt z wyzwalaczem, unikanie i nasilenie lęku",
+ "Log phobia exposures: phobia type, whether you were exposed today, whether you avoided the trigger, fear intensity, body symptoms and the skill you used. Free, private, no account.": "Zapisuj kontakty z wyzwalaczem fobii: rodzaj fobii, czy dzisiaj wystąpił kontakt, czy unikałeś/aś tego, co to wywołuje, nasilenie lęku, objawy w ciele i użytą umiejętność. Bezpłatnie, prywatnie, bez konta.",
+ "Specific phobia": "Fobia specyficzna",
+ "Phobia tracker and exposure log": "Dziennik fobii i kontaktów z wyzwalaczem",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you were exposed to the trigger today, whether you avoided it, how intense the fear was, and what you did.": "Surfacing to bezpłatny dziennik na iPhone'a i Androida do zapisywania fobii specyficznej: rodzaju (zwierzę, środowisko naturalne, krew, urazy lub zabiegi medyczne, sytuacyjny albo własny), tego, czy dzisiaj wystąpił kontakt z wyzwalaczem, czy go unikałeś/aś, jak silny był lęk i co zrobiłeś/aś.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "Z czasem wpisy pokazują, jak często spotykasz wyzwalacz, jak często go unikasz, czy nasilenie się zmienia i które umiejętności oceniasz jako pomocne.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "Pies bez smyczy w parku. Przeszedłem/Przeszłam na drugą stronę ulicy, potem zmusiłem/zmusiłam się, żeby wrócić."
+}

@@ -1,0 +1,15 @@
+{
+ "Psychosis": "सायकोसिस",
+ "Reality check": "खरे आहे का ते पडताळणे",
+ "Is there an app to track psychosis symptoms?": "सायकोसिसची लक्षणे नोंदवण्यासाठी अॅप आहे का?",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing मध्ये स्किझोफ्रेनिया / स्किझोअफेक्टिव्ह ही आरोग्य स्थिती आहे. प्रत्येक नोंदीत लक्षणाचा प्रकार, ते खरे आहे का हे तुम्हाला पडताळता आले का, औषध, तीव्रतेची पातळी, भावना, शरीरातील लक्षणे आणि वापरलेली कौशल्ये नोंदवता येतात. हे iPhone आणि Android वर मोफत आहे.",
+ "Does the app send my entries anywhere?": "अॅप माझ्या नोंदी कुठे पाठवते का?",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "नाही. खाते नाही आणि सर्व्हरही नाही. फक्त एकच नेटवर्क विनंती App Store किंवा Google Play ला अपडेट आहे का हे विचारते, आणि त्यात तुमचा कोणताही डेटा पाठवला जात नाही. अहवाल निर्यात करायचा की नाही आणि कधी, हे तुम्ही ठरवता.",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "सायकोसिस लक्षणे जर्नल: लक्षणाचा प्रकार, पडताळणी, औषध नोंदवा",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "स्किझोफ्रेनिया आणि स्किझोअफेक्टिव्ह लक्षणे नोंदवा: भास, भ्रम, विस्कळीत विचार, नकारात्मक लक्षणे किंवा संशय वाटणे, ते खरे आहे का हे पडताळता आले का, आणि औषध. मोफत आणि खाजगी.",
+ "Schizophrenia and schizoaffective disorder": "स्किझोफ्रेनिया आणि स्किझोअफेक्टिव्ह डिसऑर्डर",
+ "Symptom journal for schizophrenia and psychosis": "स्किझोफ्रेनिया आणि सायकोसिससाठी लक्षणे जर्नल",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacing हे iPhone आणि Android साठी मोफत जर्नल अॅप आहे, ज्यात स्किझोफ्रेनिया / स्किझोअफेक्टिव्ह ही आरोग्य स्थिती आहे. प्रत्येक नोंदीत लक्षणाचा प्रकार (भास, भ्रम, विस्कळीत विचार, नकारात्मक लक्षण, संशय वाटणे), ते खरे आहे का हे तुम्हाला पडताळता आले का, आणि आज औषध घेतले का हे नोंदवता येते.",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "कालांतराने नोंदींतून दिसते की कोणत्या प्रकारची लक्षणे सर्वात जास्त येतात, पडताळणी किती वेळा उपयोगी ठरली, ती औषध घेतलेल्या दिवसांशी कशी जुळतात आणि कोणत्या कौशल्यांनी मदत झाल्याचे तुम्ही नोंदवले.",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "पुन्हा passage मधून माझे नाव ऐकू आले. रूममेटला विचारले. कोणीही हाक मारली नव्हती."
+}

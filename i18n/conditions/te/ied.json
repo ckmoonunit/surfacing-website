@@ -1,0 +1,16 @@
+{
+ "Car": "కారు",
+ "Anger outbursts": "కోపం ఉప్పొంగడం",
+ "Timeout": "కాసేపు విరామం",
+ "Is there an app to track anger outbursts?": "కోపం ఉప్పొంగిన సందర్భాలను నమోదు చేసుకోవడానికి యాప్ ఉందా?",
+ "Surfacing has an Intermittent Explosive Disorder condition. Each entry can record the trigger, the episode type, duration, regret level from 1 to 10, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing లో అదుపు తప్పే కోపం సమస్య అనే ఆరోగ్య స్థితి ఉంది. ప్రతి నమోదులో ట్రిగ్గర్, ఎపిసోడ్ రకం, ఎంతసేపు, పశ్చాత్తాపం స్థాయి 1 నుంచి 10 వరకు, మందు, తీవ్రత స్థాయి, భావాలు, శరీర లక్షణాలు, వాడిన నైపుణ్యాలు నమోదు చేయవచ్చు. iPhone, Android లో ఉచితం.",
+ "Can I log anger that I kept inside?": "లోపలే అణచుకున్న కోపాన్ని కూడా నమోదు చేయవచ్చా?",
+ "Yes. Internal only is one of the episode types.": "అవును. లోపల మాత్రమే అనేది ఎపిసోడ్ రకాల్లో ఒకటి.",
+ "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret": "అదుపు తప్పే కోపం (IED) ట్రాకర్: ట్రిగ్గర్‌లు, ఎపిసోడ్ రకం, పశ్చాత్తాపం",
+ "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.": "కోపం ఉప్పొంగిన సందర్భాలను నమోదు చేయండి: ట్రిగ్గర్ (అవమానించారనే భావన, విసుగు, అన్యాయం, బంధాల్లో గొడవ), మాటల ద్వారా, శారీరకం, ఆస్తి నష్టం లేదా లోపల మాత్రమే, ఎంతసేపు, పశ్చాత్తాపం స్థాయి. ఉచితం, ప్రైవేట్.",
+ "Intermittent explosive disorder": "అదుపు తప్పే కోపం సమస్య",
+ "Anger outburst tracker for intermittent explosive disorder": "అదుపు తప్పే కోపం సమస్య కోసం కోపం ఉప్పొంగిన సందర్భాల ట్రాకర్",
+ "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication.": "Surfacing అనేది iPhone, Android కోసం ఉచిత జర్నల్ యాప్. దీనిలో అదుపు తప్పే కోపం సమస్య అనే ఆరోగ్య స్థితి ఉంది. ప్రతి నమోదులో ట్రిగ్గర్ (అవమానించారనే భావన, విసుగు, అన్యాయం, బంధాల్లో గొడవ అనే సూచనలతో), ఎపిసోడ్ రకం (మాటల ద్వారా, శారీరకం, ఆస్తి నష్టం, లోపల మాత్రమే), ఎన్ని నిమిషాలు, పశ్చాత్తాపం స్థాయి, మందు నమోదు చేయవచ్చు.",
+ "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.": "కాలక్రమేణా నమోదులు కోపం ఉప్పొంగే ముందు ఏ ట్రిగ్గర్‌లు వస్తున్నాయో, ఎంత తరచుగా అది లోపలే ఉండిపోయిందో, పశ్చాత్తాపం కాలంతో ఎలా మారిందో, ఏ నైపుణ్యాలు సహాయపడ్డాయని మీరు రేట్ చేశారో చూపిస్తాయి.",
+ "Got cut off in traffic and yelled until my throat hurt. Pulled over and waited it out.": "ట్రాఫిక్‌లో ఎవరో అడ్డం వచ్చారు, గొంతు నొప్పి వచ్చేవరకు అరిచాను. వాహనం పక్కకు ఆపి అది తగ్గేవరకు ఆగాను."
+}

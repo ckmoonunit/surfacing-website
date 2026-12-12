@@ -1,0 +1,14 @@
+{
+ "Migraine": "Migreeni",
+ "Dark room": "Pimeä huone",
+ "Is there an app to track migraine triggers?": "Onko olemassa sovellusta migreenin laukaisijoiden seuraamiseen?",
+ "Surfacing has a Migraine Disorder condition. Each entry can record the trigger, whether you had an episode today, aura, duration in hours, severity, medication, intensity, feelings and body symptoms. It is free on iPhone and Android.": "Surfacingissa on sairaus nimeltä Migreeni. Jokaiseen merkintään voi kirjata laukaisijan, oliko tänään migreenikohtaus, auran, keston tunteina, vaikeusasteen, lääkityksen, voimakkuustason, tunteet ja kehon oireet. Sovellus on ilmainen iPhonelle ja Androidille.",
+ "Can I use it as a headache diary for my doctor?": "Voinko käyttää sitä päänsärkypäiväkirjana lääkärilleni?",
+ "Yes. Export a report: a password-protected file that opens in any web browser, with a card for each question, the full entry history, and CSV and JSON downloads.": "Kyllä. Voit viedä raportin: salasanalla suojatun tiedoston, joka aukeaa missä tahansa selaimessa. Siinä on kortti jokaiselle kysymykselle, koko merkintähistoria sekä CSV- ja JSON-lataukset.",
+ "Migraine Tracker and Headache Diary: Triggers, Aura, Duration, Severity": "Migreenipäiväkirja ja päänsärkypäiväkirja: laukaisijat, aura, kesto, vaikeusaste",
+ "Log migraines: triggers (stress, sleep, hormones, food or drink, light, sound, smell, weather), aura, duration in hours, severity, and medication. Free, private, no account.": "Kirjaa migreenit: laukaisijat (stressi, uni, hormonit, ruoka tai juoma, valo, ääni, haju, sää), aura, kesto tunteina, vaikeusaste ja lääkitys. Ilmainen, yksityinen, ei tiliä.",
+ "Migraine tracker and headache diary": "Migreenipäiväkirja ja päänsärkypäiväkirja",
+ "Over time the entries show which triggers come before migraines, how often aura came first, duration and severity over time, and which skills you rated as helping.": "Ajan myötä merkinnöistä näkyy, mitkä laukaisijat edeltävät migreeniä, kuinka usein aura tuli ensin, miten kesto ja vaikeusaste muuttuvat ja mitkä taidot arvioit auttaviksi.",
+ "Short night, then a bright afternoon on the patio. Started behind my right eye.": "Lyhyt yö, sitten kirkas iltapäivä terassilla. Alkoi oikean silmän takaa.",
+ "Surfacing is a free journal app for iPhone and Android with a Migraine Disorder condition. Each entry can record the trigger, with suggestions for stress, sleep disruption, hormones, food or drink, light, sound, smell and weather, whether you had a migraine episode today, aura, duration in hours, severity from 1 to 10, and medication.": "Surfacing on ilmainen päiväkirjasovellus iPhonelle ja Androidille, jossa on Migreeni-sairaus. Jokaiseen merkintään voi kirjata laukaisijan, ja ehdotuksina ovat stressi, unen häiriintyminen, hormonit, ruoka tai juoma, valo, ääni, haju ja sää. Lisäksi voi kirjata, oliko tänään migreenikohtaus, onko aura, keston tunteina, vaikeusasteen 1:stä 10:een ja lääkkeen."
+}
