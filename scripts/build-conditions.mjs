@@ -158,7 +158,7 @@ function build(c) {
   ];
   const reportAll = ['Entries over time', 'Average Intensity over time', 'Highest Intensity over time', 'Entries by day (calendar)', 'Entries by hour of the day',
     'Entries by weekday and time of day', 'Feelings named', 'Body sensations by region', 'Skills used', 'Did it help, average', 'Numbing behaviors', 'Locations named',
-    'Medication timeline', 'Intensity before and after each medication change', 'Caffeine per day', 'Alcohol per day', 'Intensity by cycle phase', 'The week before your period'].map(s => a(chartTitle(s)));
+    'Medication timeline', 'Intensity before and after each medication change', 'Caffeine per day', 'Alcohol per day', 'Intensity by cycle phase', 'The week before your period', 'Period length history'].map(s => a(chartTitle(s)));
 
   // The example entry: the app's own labels, the condition file's invented answers
   const x = c.example, ans = x.answers, chips = (xs, tr = a) => `<span class="cp-chips">${xs.map(s => `<span>${esc(tr(s))}</span>`).join('')}</span>`;
