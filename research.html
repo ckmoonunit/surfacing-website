@@ -116,8 +116,8 @@
 <div class="page-hero">
   <div class="container-sm">
     <span class="badge badge-amber" style="margin-bottom:20px;">🔬 For Researchers &amp; Students</span>
-    <h1 class="h1">EMA-grade data. <br>Zero infrastructure cost.</h1>
-    <p class="lead" style="margin-top:16px;">Surfacing delivers ecological momentary assessment in a mobile app that participants actually use. No custom development. No server costs. No PII exposure. Just structured, exportable, condition-specific behavioral data.</p>
+    <h1 class="h1">In-the-moment data. <br>Zero infrastructure cost.</h1>
+    <p class="lead" style="margin-top:16px;">Surfacing supports event-based ecological momentary assessment in a free mobile app: participants log an episode when it happens. No custom development. No server costs. No PII exposure. Just structured, exportable, condition-specific self-report data.</p>
   </div>
 </div>
 
@@ -126,24 +126,24 @@
   <div class="container">
     <div class="section-head fade-up">
       <div class="label">Why Surfacing for Research</div>
-      <h2 class="h2">The EMA tool researchers have been waiting for</h2>
+      <h2 class="h2">Event-based self-report, ready to use</h2>
     </div>
     <div class="grid-2" style="gap:32px;">
       <div class="fade-up fade-up-delay-1">
         <div class="card" style="height:100%;">
           <div class="card-icon">📱</div>
           <h3 class="h3" style="margin-bottom:12px;">Real-time ecological capture</h3>
-          <p style="color:var(--text2);font-size:15px;line-height:1.75;">EMA is the gold standard for behavioral data collection precisely because it reduces retrospective bias. Participants log episodes as they occur - in the natural environment, at the moment of occurrence.</p>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">EMA is widely used because it reduces retrospective recall bias. Participants log episodes as they occur - in the natural environment, at the moment of occurrence.</p>
           <div style="margin-top:20px;" class="callout">
             <h4>Versus retrospective daily diaries</h4>
-            <p>EMA studies consistently show 40–60% divergence between real-time and retrospective self-report for high-affect states. Surfacing is built to narrow that gap.</p>
+            <p>Recall of intense states can differ from what people report in the moment. Logging at the time, rather than at the end of the day, is meant to narrow that gap.</p>
           </div>
         </div>
       </div>
       <div class="fade-up fade-up-delay-2">
         <div class="card" style="height:100%;">
           <div class="card-icon" style="background:rgba(245,158,11,0.15);">🔒</div>
-          <h3 class="h3" style="margin-bottom:12px;">Privacy architecture that IRBs love</h3>
+          <h3 class="h3" style="margin-bottom:12px;">A privacy design that is simple to describe to an IRB</h3>
           <p style="color:var(--text2);font-size:15px;line-height:1.75;">No server receives participant data. No account stores PII. The app collects nothing Surfacing can access. Data lives on the participant's device and is exported only when they choose, to whom they choose.</p>
           <div style="margin-top:20px;" class="callout amber">
             <h4>IRB data security statement</h4>
@@ -155,7 +155,7 @@
         <div class="card" style="height:100%;">
           <div class="card-icon" style="background:rgba(139,92,246,0.15);">⚙️</div>
           <h3 class="h3" style="margin-bottom:12px;">Custom condition &amp; field builder</h3>
-          <p style="color:var(--text2);font-size:15px;line-height:1.75;">Define exactly the fields you need for your study. Rating scales, categorical selects, numeric wheels, free text - any combination. Build a condition that matches your protocol, not a default clinical set.</p>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">Define the fields you need for your study: 1 to 10 ratings, single-choice selects, numeric wheels and yes or no checkboxes, in any combination. We can add free-text or multiple-choice fields for your study. Build a condition that matches your protocol, not a default clinical set.</p>
           <p style="color:var(--text2);font-size:15px;line-height:1.75;margin-top:12px;">Custom conditions appear alongside standard clinical conditions. Participants can track multiple conditions simultaneously - useful for comorbidity research.</p>
         </div>
       </div>
@@ -163,7 +163,7 @@
         <div class="card" style="height:100%;">
           <div class="card-icon" style="background:rgba(34,197,94,0.12);">📊</div>
           <h3 class="h3" style="margin-bottom:12px;">Structured JSON export</h3>
-          <p style="color:var(--text2);font-size:15px;line-height:1.75;">Every export contains structured JSON - no parsing HTML tables or PDF scraping. Each entry includes timestamp, condition type, all field values, skill data, and environmental context. Ready for R, Python, SPSS, or any analysis pipeline.</p>
+          <p style="color:var(--text2);font-size:15px;line-height:1.75;">Every export contains structured JSON - no parsing HTML tables or PDF scraping. Each entry includes timestamp, condition type, all field values, skill data, and the place when the participant includes locations. Ready for R, Python, SPSS, or any analysis pipeline.</p>
           <p style="color:var(--text2);font-size:15px;line-height:1.75;margin-top:12px;">The encrypted HTML export file's payload is standard JSON embedded in the file - extractable with a single decryption call if you have the participant's password.</p>
         </div>
       </div>
@@ -195,8 +195,8 @@
   <span class="c-teal">"skill_name"</span>:       <span class="c-green">"Grounding 5-4-3-2-1"</span>,
   <span class="c-teal">"skill_success"</span>:    <span class="c-amber">6</span>,
   <span class="c-teal">"condition_data"</span>: {
-    <span class="c-teal">"known_trigger"</span>:  <span class="c-amber">true</span>,
-    <span class="c-teal">"flashback_type"</span>: <span class="c-green">"Intrusive memory"</span>
+    <span class="c-teal">"medication_taken"</span>:  <span class="c-amber">true</span>,
+    <span class="c-teal">"flashback_type"</span>: <span class="c-green">["Intrusive memory"]</span>
   }
 }
       </div>
@@ -270,9 +270,9 @@
         <p style="color:var(--text2);font-size:15px;line-height:1.7;">Participants can track multiple conditions simultaneously. Study how PTSD and BPD episodes co-occur, or how ADHD symptoms interact with anxiety - with timestamped precision across weeks and months.</p>
       </div>
       <div class="card fade-up fade-up-delay-4">
-        <div class="badge badge-green" style="margin-bottom:14px;">Digital Phenotyping</div>
-        <h3 class="h3" style="margin-bottom:10px;">Passive + active data collection</h3>
-        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Surfacing captures environmental context (location type, social context, time of day) alongside symptom data - enabling correlational analysis between situational factors and episode severity without device sensor access.</p>
+        <div class="badge badge-green" style="margin-bottom:14px;">Situational Context</div>
+        <h3 class="h3" style="margin-bottom:10px;">Self-reported context, no sensors</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Surfacing records the context participants report (the kind of place, and for some conditions whether they were alone or with others) and the time of each entry, alongside symptom data. That supports correlational analysis between situational factors and episode severity. There is no passive data collection: no sensors, GPS or phone usage data.</p>
       </div>
       <div class="card fade-up fade-up-delay-1">
         <div class="badge badge-teal" style="margin-bottom:14px;">Longitudinal Studies</div>
@@ -282,7 +282,7 @@
       <div class="card fade-up fade-up-delay-2">
         <div class="badge badge-amber" style="margin-bottom:14px;">Thesis &amp; Dissertation Research</div>
         <h3 class="h3" style="margin-bottom:10px;">Zero-cost EMA for student researchers</h3>
-        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Commercial EMA platforms can cost thousands per study. Surfacing is free for participants and generates exportable structured data without any researcher-side server infrastructure - ideal for thesis-level research budgets.</p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Surfacing is free for participants and generates exportable structured data without any researcher-side server infrastructure - ideal for thesis-level research budgets.</p>
       </div>
     </div>
   </div>
@@ -306,7 +306,7 @@
       </div>
       <div class="accordion-item">
         <div class="accordion-header">Can we use a custom condition for our protocol? <span class="icon">+</span></div>
-        <div class="accordion-body">Yes. Surfacing includes a Custom Condition Builder that allows you to define your own field set. You can create rating scales, numeric wheels, categorical selects, boolean checkboxes, and free-text fields. Contact us to discuss building a protocol-specific condition configuration that participants can enable in the app.</div>
+        <div class="accordion-body">Yes. Surfacing includes a Custom Condition Builder that allows you to define your own field set. You can create 1 to 10 ratings, numeric wheels, single-choice selects and yes or no checkboxes. We can also add a condition built for your protocol to the app, for participants to turn on, and free-text fields if you need them.</div>
       </div>
       <div class="accordion-item">
         <div class="accordion-header">How do we verify participant compliance? <span class="icon">+</span></div>
@@ -314,7 +314,7 @@
       </div>
       <div class="accordion-item">
         <div class="accordion-header">Is there a way to prevent participants from editing past entries? <span class="icon">+</span></div>
-        <div class="accordion-body">Surfacing allows editing of past entries. For research purposes, we recommend in your protocol that participants understand editing undermines data quality, and you may consider using the export timestamps to identify edits relative to original entry timestamps (the app retains original created_at values). If entry immutability is a hard requirement, contact us to discuss a research-specific build.</div>
+        <div class="accordion-body">Not today. Participants can edit past entries, including an entry's time, and the export does not mark which entries were edited. The app keeps a log of edits on the phone, but that log is not in the export. For research purposes, we recommend in your protocol that participants understand editing undermines data quality. If your study needs it, we can add a setting that turns off editing past entries, or an edited time on each exported entry.</div>
       </div>
       <div class="accordion-item">
         <div class="accordion-header">Can we get support for our IRB application? <span class="icon">+</span></div>
@@ -329,8 +329,8 @@
   <div class="container">
     <div class="section-head fade-up">
       <div class="label">Customizable Compliance</div>
-      <h2 class="h2">We meet your research standard - not the other way around</h2>
-      <p class="lead">Every research context carries its own regulatory and ethical requirements. We offer customizable ways to work with researchers to conform to and apply across the specific standards that govern your study. Below are the frameworks we can help you align with.</p>
+      <h2 class="h2">How Surfacing fits common research standards</h2>
+      <p class="lead">Every research context carries its own regulatory and ethical requirements. Below is how Surfacing's design relates to the frameworks researchers ask about most, what we can add for a study, and what Surfacing does not support.</p>
     </div>
 
     <div class="grid-2" style="gap:24px;">
@@ -344,31 +344,31 @@
       <div class="card fade-up fade-up-delay-2">
         <div class="badge badge-teal" style="margin-bottom:14px;">HIPAA § 164.512(i) - Research Exception</div>
         <h3 class="h3" style="margin-bottom:10px;">Using PHI without individual authorization</h3>
-        <p style="color:var(--text2);font-size:15px;line-height:1.7;">The HIPAA Research Exception permits covered entities to use or disclose PHI for research under specific conditions, including IRB waiver or preparation documentation. Because Surfacing exports are participant-controlled and peer-to-peer, the standard covered entity / business associate framework is simplified - we can help you document this correctly.</p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">The HIPAA Research Exception permits covered entities to use or disclose PHI for research under specific conditions, including IRB waiver or preparation documentation. Surfacing exports are participant-controlled and go directly from participant to researcher, with no Surfacing server in between. We can describe that data flow for your documentation; whether and how the exception applies is for your institution to decide.</p>
       </div>
 
       <div class="card fade-up fade-up-delay-3">
         <div class="badge badge-purple" style="margin-bottom:14px;">FDA 21 CFR Part 11 - Electronic Records</div>
         <h3 class="h3" style="margin-bottom:10px;">Clinical trial data integrity requirements</h3>
-        <p style="color:var(--text2);font-size:15px;line-height:1.7;">FDA-regulated studies require that electronic records be trustworthy, reliable, and audit-trailed. Surfacing's on-device audit log captures all entry creation, modification, and export events with ISO timestamps. For studies requiring strict Part 11 conformance, we offer a research-specific build with enhanced immutability and audit features.</p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">FDA-regulated studies require that electronic records be trustworthy, reliable, and audit-trailed. Surfacing keeps a log on the phone of entry creation, edits, deletions and exports, with timestamps, but that log is not part of the export. Part 11 conformance is not supported.</p>
       </div>
 
       <div class="card fade-up fade-up-delay-4">
         <div class="badge badge-green" style="margin-bottom:14px;">NIH Data Sharing Policy</div>
         <h3 class="h3" style="margin-bottom:10px;">Structured data for repository submission</h3>
-        <p style="color:var(--text2);font-size:15px;line-height:1.7;">NIH's 2023 Data Management and Sharing Policy requires that scientific data from NIH-funded research be made available. Surfacing exports structured JSON compatible with data dictionary documentation, and we can help you prepare de-identified datasets conforming to NIMH Data Archive or similar repository requirements.</p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">NIH's 2023 Data Management and Sharing Policy requires that scientific data from NIH-funded research be made available. Surfacing exports structured JSON, and we can document every exported field for your data dictionary. Preparing datasets for the NIMH Data Archive or a similar repository is up to the research team.</p>
       </div>
 
       <div class="card fade-up fade-up-delay-1">
         <div class="badge badge-teal" style="margin-bottom:14px;">GDPR - EU General Data Protection Regulation</div>
         <h3 class="h3" style="margin-bottom:10px;">International research participant protections</h3>
-        <p style="color:var(--text2);font-size:15px;line-height:1.7;">For studies that include EU participants, GDPR's research exemptions (Art. 89) apply to processing personal data for scientific research under appropriate safeguards. Surfacing's architecture - no server, no collection, all data on participant device - is well-suited for GDPR-compliant research designs. We can advise on data minimization and participant rights documentation.</p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">For studies that include EU participants, GDPR's research exemptions (Art. 89) apply to processing personal data for scientific research under appropriate safeguards. Surfacing's design (no server, no collection, all data on the participant's device) keeps data minimization simple to describe. We can describe what the app stores and exports for your data protection documentation.</p>
       </div>
 
       <div class="card fade-up fade-up-delay-2">
         <div class="badge badge-amber" style="margin-bottom:14px;">ICH E6(R2) - Good Clinical Practice</div>
         <h3 class="h3" style="margin-bottom:10px;">International standard for clinical trials</h3>
-        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ICH GCP establishes standards for the design, conduct, recording, and reporting of clinical trials to ensure data integrity and participant protection. For clinical trial use cases, we offer enhanced audit trail exports, investigator site documentation, and can work with your sponsor or CRO to validate the Surfacing data collection instrument for trial use.</p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ICH GCP establishes standards for the design, conduct, recording, and reporting of clinical trials to ensure data integrity and participant protection. Surfacing has not been validated as a clinical trial data collection instrument. Audit trail exports, investigator site documentation and validation with a sponsor or CRO are not supported.</p>
       </div>
 
       <div class="card fade-up fade-up-delay-3">
@@ -380,14 +380,14 @@
       <div class="card fade-up fade-up-delay-4">
         <div class="badge badge-green" style="margin-bottom:14px;">PCORI Methodology Standards</div>
         <h3 class="h3" style="margin-bottom:10px;">Patient-centered outcomes research</h3>
-        <p style="color:var(--text2);font-size:15px;line-height:1.7;">PCORI-funded comparative effectiveness research requires patient engagement and rigorous methodology. Surfacing's EMA approach aligns with PCORI standards for capturing patient-reported outcomes in naturalistic settings. We can help customize condition-specific field sets to match the outcome measures your study uses and facilitate patient-engaged study design.</p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">PCORI-funded comparative effectiveness research requires patient engagement and rigorous methodology. Surfacing records patient-reported data in daily life, at the time it happens. We can add condition-specific field sets to match the outcome measures your study uses.</p>
       </div>
 
     </div>
 
     <div class="callout teal" style="margin-top:32px;" class="fade-up">
       <h4>Not sure which standards apply to your study?</h4>
-      <p>Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and how Surfacing can be configured to meet them. </p>
+      <p>Regulatory requirements vary depending on your funding source, participant population, institution, and country of operation. Use the contact form below to describe your study and we'll help you identify the relevant frameworks and what Surfacing can and cannot do for them. </p>
     </div>
     <div style="text-align:center;margin-top:24px;" class="fade-up">
       <p style="color:var(--text3);font-size:13px;"><em>Nothing on this page constitutes legal, compliance, or IRB advice. Regulatory determinations are the responsibility of the researcher, their institution, and qualified counsel. Contact us to discuss your specific protocol requirements.</em></p>
@@ -400,8 +400,8 @@
   <div class="container">
     <div class="section-head fade-up">
       <div class="label">Custom Research Tooling</div>
-      <h2 class="h2">Built around your protocol, not the other way around</h2>
-      <p class="lead">The consumer app handles individual self-tracking out of the box. For formal studies that need protocol-driven prompting, pseudonymized enrollment, or institution-specific data pipelines, we build custom tooling on top of the Surfacing core. Free for student and small academic studies. Fee-based for larger, industry-funded, or longitudinal work, scoped per project.</p>
+      <h2 class="h2">Small additions for your study</h2>
+      <p class="lead">The consumer app handles individual self-tracking out of the box. For formal studies, we can add small study features on request, such as reminders at set times, a study ID on every export, or a condition built for your protocol. Free for student and small academic studies. Fee-based for larger, industry-funded, or longitudinal work, scoped per project.</p>
     </div>
 
     <div class="grid-2" style="gap:24px;">
@@ -409,32 +409,32 @@
       <div class="card fade-up fade-up-delay-1">
         <div class="badge badge-teal" style="margin-bottom:14px;">Pseudonymized Participant IDs</div>
         <h3 class="h3" style="margin-bottom:10px;">No names in the export</h3>
-        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Participants enroll under a study ID (PARTICIPANT_56465, not their name or email). The mapping between study IDs and real identities lives only in the researcher's enrollment record under IRB protocols. Every entry Surfacing exports carries the study ID and nothing else, so de-identification is structural rather than a downstream cleanup step.</p>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Surfacing never asks for a name or email, so exports carry none. For a study, we can add a study ID (PARTICIPANT_56465) that the participant enters once and every export then carries. The mapping between study IDs and real identities lives only in the researcher's enrollment record under IRB protocols.</p>
       </div>
 
       <div class="card fade-up fade-up-delay-2">
         <div class="badge badge-amber" style="margin-bottom:14px;">Hosted Protocol Configs</div>
-        <h3 class="h3" style="margin-bottom:10px;">Your study definition, your hosting</h3>
-        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Publish a JSON study config to any static URL you control (GitHub Pages, your university web space, S3). The participant pastes the URL or scans a QR code, Surfacing pulls the config, and the app configures itself: prompt schedule, question set, validated scales, study duration, consent text. No Surfacing intermediary, no per-study setup fee on our end.</p>
+        <h3 class="h3" style="margin-bottom:10px;">Not supported</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Surfacing cannot load a study configuration from a URL or a QR code, and it has no consent screens or study duration setting. What we can add for a study: a condition with your question set, and reminders at set times of day.</p>
       </div>
 
       <div class="card fade-up fade-up-delay-3">
         <div class="badge badge-purple" style="margin-bottom:14px;">Direct-to-Researcher Data Flow</div>
-        <h3 class="h3" style="margin-bottom:10px;">Your data goes straight to you</h3>
-        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Encrypted exports go from the participant device directly to your institution's endpoint over HTTPS, with explicit consent at each upload. Surfacing's infrastructure never receives, stores, or processes participant data. Your institution decides its own HIPAA responsibilities, including whether it needs a Business Associate Agreement.</p>
+        <h3 class="h3" style="margin-bottom:10px;">Participants send exports themselves</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Surfacing uploads nothing: there is no upload to an institution endpoint, no central server and no researcher dashboard. Participants send their encrypted export files to you by a channel your IRB approves. Surfacing's infrastructure never receives, stores, or processes participant data. Your institution decides its own HIPAA responsibilities, including whether it needs a Business Associate Agreement.</p>
       </div>
 
       <div class="card fade-up fade-up-delay-4">
         <div class="badge badge-green" style="margin-bottom:14px;">Custom Builds for Protocol Needs</div>
-        <h3 class="h3" style="margin-bottom:10px;">Validated scales, immutable entries, pipeline integration</h3>
-        <p style="color:var(--text2);font-size:15px;line-height:1.7;">If your protocol needs standardized scales (PANAS, PHQ-9, GAD-7, Brief Pain Inventory), entry immutability for Part 11 conformance, scheduled multi-prompt EMA sampling, or direct integration with REDCap and similar institutional pipelines, we build research-specific variants of the app. Pricing depends on scope, study size, and whether your work is academic, government-funded, or industry-funded.</p>
+        <h3 class="h3" style="margin-bottom:10px;">Study conditions, reminders, export fields</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">If your protocol needs a standardized scale such as PHQ-9 or GAD-7 as a condition, reminders at several set times a day, or a field the CSV or JSON export lacks, we can add it for your study. Entry immutability for Part 11 and direct integration with REDCap or other institutional pipelines are not supported. Pricing depends on scope, study size, and whether your work is academic, government-funded, or industry-funded.</p>
       </div>
 
     </div>
 
     <div class="callout teal" style="margin-top:32px;" class="fade-up">
       <h4>Free for student and small academic studies</h4>
-      <p>If you're a graduate student, dissertation candidate, or a faculty researcher running a small unfunded or thesis-grant-funded study, we build the protocol config and any small customizations at no cost. We ask for an acknowledgment in any resulting publication and, where appropriate, an early look at outcomes that might inform the product. For larger studies, multi-site work, industry-funded research, or pivotal trials, contact us with a scope and we'll send pricing.</p>
+      <p>If you're a graduate student, dissertation candidate, or a faculty researcher running a small unfunded or thesis-grant-funded study, we set up the study condition and any small additions at no cost. We ask for an acknowledgment in any resulting publication and, where appropriate, an early look at outcomes that might inform the product. For larger studies, multi-site work, industry-funded research, or pivotal trials, contact us with a scope and we'll send pricing.</p>
     </div>
   </div>
 </section>
