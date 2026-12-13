@@ -2532,7 +2532,7 @@ function rShowBar(ctx) {
   var over = [], meds = items.filter(function(i){ return i.group !== 'rec'; }).map(pill), recs = items.filter(function(i){ return i.group === 'rec'; }).map(pill);
   if (ctx.skillCounts) over.push({ k: 'skl', label: T('Skills used'), on: R_SKILLS });
   if (typeof CYCLE_DAYS !== 'undefined' && CYCLE_DAYS.length) over.push({ k: 'cyc', label: T('Period phases'), on: R_SHOW_CYC });
-  if ((SEGMENTS || []).length) over.push({ k: 'seg', label: T('Segments'), on: R_SHOW_SEG });
+  // No Segments pill (operator 12/13): the Segment filter at the top already covers it; segment start lines stay drawn
   if (meds.length) meds.push({ k: 'chg', label: T('Dose changes'), on: R_SHOW_CHG }); // doses are medications only
   var pills = over.concat(meds, recs);
   // The (i) after the label opens the rows note above the charts (rShowNote), when there is one
@@ -2560,7 +2560,7 @@ function rShowInfo(btn) { R_SHOW_NOTE = btn.getAttribute('aria-expanded') !== 't
 function rShowToggle(btn) {
   var k = btn.getAttribute('data-k'), on = btn.getAttribute('aria-pressed') !== 'true';
   if (k.indexOf('m:') === 0) R_SHOW[k.slice(2)] = on;
-  else if (k === 'chg') R_SHOW_CHG = on; else if (k === 'seg') R_SHOW_SEG = on; else if (k === 'skl') R_SKILLS = on; else if (k === 'cyc') R_SHOW_CYC = on;
+  else if (k === 'chg') R_SHOW_CHG = on; else if (k === 'skl') R_SKILLS = on; else if (k === 'cyc') R_SHOW_CYC = on;
   renderAll();
 }
 
