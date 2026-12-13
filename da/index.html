@@ -62,65 +62,168 @@
 <meta property="og:title" content="Surfacing - En pause i øjeblikket, noter til terapien">
 <meta property="og:description" content="En privat symptomdagbog for mental sundhed, der virker offline. Notér på få sekunder, hvad der skete, se dine mønstre, og del en krypteret rapport med din terapeut.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
 <meta property="og:site_name" content="Surfacing">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Surfacing - En pause i øjeblikket, noter til terapien">
 <meta name="twitter:description" content="En hurtig status, der giver dig et øjeblik mellem trigger og reaktion, og private noter, som din behandler kan læse. Alle data bliver på enheden.">
 <meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta name="twitter:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
 <link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
 <link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
 <link rel="stylesheet" href="/css/style.css?v=20">
 <noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<!-- identity -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://surfacingapp.com/#org",
-      "name": "Surfacing",
-      "url": "https://surfacingapp.com/",
-      "logo": "https://surfacingapp.com/assets/icon-180.png",
-      "email": "service@surfacingapp.com",
-      "parentOrganization": { "@type": "Organization", "name": "Knight Developers LLC", "url": "https://knightdevelopers.com/" },
-      "sameAs": [
-        "https://www.instagram.com/surfacingapp/",
-        "https://x.com/SurfacingApp",
-        "https://www.reddit.com/user/SurfacingApp/",
-        "https://apps.apple.com/app/id6764362634",
-        "https://play.google.com/store/apps/details?id=com.surfacing.app"
-      ]
+      "@id": "https://knightdevelopers.com/#organization",
+      "name": "Knight Developers LLC",
+      "url": "https://knightdevelopers.com/",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "email": "service@surfacingapp.com"
+      }
     },
     {
       "@type": "WebSite",
-      "publisher": { "@id": "https://surfacingapp.com/#org" },
+      "@id": "https://surfacingapp.com/#website",
       "name": "Surfacing",
       "url": "https://surfacingapp.com/",
-      "description": "Private, offline mental health symptom tracker with encrypted reports a clinician can read"
+      "publisher": {
+        "@id": "https://knightdevelopers.com/#organization"
+      },
+      "about": {
+        "@id": "https://surfacingapp.com/#softwareapplication"
+      },
+      "description": "Surfacing, a private mental health symptom tracker by Knight Developers LLC: on-device journal entries and encrypted reports a clinician can read"
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://surfacingapp.com/#softwareapplication",
       "name": "Surfacing",
-      "description": "Private, offline mental health symptom tracker. Log what happened, how intense it was, the trigger and the skill used. Entries build an encrypted, password-protected report a clinician can read, with CSV and AI-readable JSON export. DBT/CBT/ACT skill logging, 40+ condition-specific field sets, AES-256 encryption, zero data collection.",
+      "alternateName": [
+        "Surfacing: Symptom Tracker",
+        "Surfacing mental health symptom tracker"
+      ],
+      "url": "https://surfacingapp.com/",
+      "description": "Surfacing is a mental health symptom tracker by Knight Developers LLC for iPhone and Android. A person logs what happened, how intense it was, the trigger and the coping skill they used, sees their patterns over time, and can share a password-protected report with their clinician. Free, no account, works offline, and the data stays on the phone.",
       "applicationCategory": "HealthApplication",
+      "applicationSubCategory": "Mental health symptom tracker",
       "operatingSystem": "iOS, Android",
+      "isAccessibleForFree": true,
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD"
       },
-      "url": "https://surfacingapp.com/",
-      "publisher": { "@id": "https://surfacingapp.com/#org" },
+      "publisher": {
+        "@id": "https://knightdevelopers.com/#organization"
+      },
+      "author": {
+        "@id": "https://knightdevelopers.com/#organization"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://surfacingapp.com/#icon",
+        "caption": "Surfacing app icon",
+        "url": "https://surfacingapp.com/assets/surfacing-mental-health-symptom-tracker-icon-1024.png",
+        "contentUrl": "https://surfacingapp.com/assets/surfacing-mental-health-symptom-tracker-icon-1024.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "screenshot": [
+        {
+          "@type": "ImageObject",
+          "caption": "Journal entry: what happened, where, the numbing behavior, an intensity from 1 to 10, feelings, symptoms and the skill used.",
+          "url": "https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-journal-entry.webp",
+          "contentUrl": "https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-journal-entry.webp",
+          "width": 658,
+          "height": 1241
+        },
+        {
+          "@type": "ImageObject",
+          "caption": "Dashboard: intensity over time with date, intensity and time-of-day filters.",
+          "url": "https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-dashboard.webp",
+          "contentUrl": "https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-dashboard.webp",
+          "width": 658,
+          "height": 1241
+        },
+        {
+          "@type": "ImageObject",
+          "caption": "History: every logged entry with its time, intensity and what happened.",
+          "url": "https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-history.webp",
+          "contentUrl": "https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-history.webp",
+          "width": 658,
+          "height": 1241
+        },
+        {
+          "@type": "ImageObject",
+          "caption": "Export: an AES-256 encrypted HTML report with charts, a sortable table, CSV and AI-readable JSON.",
+          "url": "https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-encrypted-report-export.webp",
+          "contentUrl": "https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-encrypted-report-export.webp",
+          "width": 658,
+          "height": 1241
+        },
+        {
+          "@type": "ImageObject",
+          "caption": "Charts: peak intensity over time, events per day and when episodes happen.",
+          "url": "https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-charts.webp",
+          "contentUrl": "https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-charts.webp",
+          "width": 658,
+          "height": 1241
+        },
+        {
+          "@type": "ImageObject",
+          "caption": "Skills and triggers: how well each coping skill worked and which triggers come up most.",
+          "url": "https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-skills-and-triggers.webp",
+          "contentUrl": "https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-skills-and-triggers.webp",
+          "width": 658,
+          "height": 1241
+        },
+        {
+          "@type": "ImageObject",
+          "caption": "Conditions: pick the conditions to track, grouped by type, or add your own.",
+          "url": "https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-conditions.webp",
+          "contentUrl": "https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-conditions.webp",
+          "width": 658,
+          "height": 1241
+        }
+      ],
       "installUrl": "https://surfacingapp.com/download.html",
-      "downloadUrl": ["https://apps.apple.com/app/id6764362634", "https://play.google.com/store/apps/details?id=com.surfacing.app"],
-      "screenshot": "https://surfacingapp.com/assets/og-image.png",
-      "featureList": "Structured Check-In Logging, AES-256 Encryption, DBT/CBT/ACT Skill Tracking, 40+ Clinical Conditions, Encrypted Clinical Export, CSV and AI-Readable JSON Export, Zero Data Collection, Fully Offline, HIPAA-Aligned Design, Custom Condition Builder"
+      "downloadUrl": [
+        "https://apps.apple.com/us/app/surfacing/id6764362634",
+        "https://play.google.com/store/apps/details?id=com.surfacing.app"
+      ],
+      "sameAs": [
+        "https://apps.apple.com/us/app/surfacing/id6764362634",
+        "https://play.google.com/store/apps/details?id=com.surfacing.app",
+        "https://www.instagram.com/surfacingapp/",
+        "https://x.com/SurfacingApp",
+        "https://www.reddit.com/user/SurfacingApp/"
+      ],
+      "featureList": [
+        "Quick check-ins: what happened, intensity from 1 to 10, the trigger, the coping skill used and whether it helped",
+        "Field sets for 40+ conditions (PTSD, anxiety, depression, OCD, ADHD, grief, period tracking and more), plus custom conditions",
+        "Feelings library and body sensations, with writing prompts",
+        "Charts, filters and segments that show patterns over time",
+        "Password-protected, AES-256 encrypted HTML report for clinicians, with CSV and AI-readable JSON downloads",
+        "Encrypted on-device storage, no account, works offline, no data collected",
+        "Available in 46 languages"
+      ]
     }
   ]
 }
 </script>
+<!-- /identity -->
 </head>
 <body>
 
@@ -326,19 +429,19 @@
     </div>
     <div class="shots fade-up">
       <figure class="shot">
-        <img src="/assets/shots/shot-entry.webp" alt="Registrering af et dagbogsindlæg med vurdering af intensitet i Surfacing" width="658" height="1241" loading="lazy">
+        <img src="/assets/shots/surfacing-symptom-tracker-screenshot-journal-entry.webp" alt="Registrering af et dagbogsindlæg med vurdering af intensitet i Surfacing" width="658" height="1241" loading="lazy">
         <figcaption>Registrér på få sekunder<span>Felter, der passer til tilstanden, hver gang</span></figcaption>
       </figure>
       <figure class="shot">
-        <img src="/assets/shots/shot-dashboard.webp" alt="Oversigten i Surfacing med diagram over symptomers intensitet over tid" width="658" height="1241" loading="lazy">
+        <img src="/assets/shots/surfacing-symptom-tracker-screenshot-dashboard.webp" alt="Oversigten i Surfacing med diagram over symptomers intensitet over tid" width="658" height="1241" loading="lazy">
         <figcaption>Se mønstrene<span>Udvikling i intensitet over flere uger</span></figcaption>
       </figure>
       <figure class="shot">
-        <img src="/assets/shots/shot-history.webp" alt="Historik i Surfacing over registrerede episoder med intensitetsmærker" width="658" height="1241" loading="lazy">
+        <img src="/assets/shots/surfacing-symptom-tracker-screenshot-history.webp" alt="Historik i Surfacing over registrerede episoder med intensitetsmærker" width="658" height="1241" loading="lazy">
         <figcaption>Hele historikken<span>Filtrér, markér og vend tilbage</span></figcaption>
       </figure>
       <figure class="shot">
-        <img src="/assets/shots/shot-export.webp" alt="Skærmen til eksport af krypteret rapport i Surfacing" width="658" height="1241" loading="lazy">
+        <img src="/assets/shots/surfacing-symptom-tracker-screenshot-encrypted-report-export.webp" alt="Skærmen til eksport af krypteret rapport i Surfacing" width="658" height="1241" loading="lazy">
         <figcaption>Krypteret eksport<span>Én fil til din behandler</span></figcaption>
       </figure>
     </div>
@@ -480,6 +583,7 @@
           <li><a href="/da/research.html">Til forskning</a></li>
           <li><a href="/da/feelings.html">Følelser</a></li>
           <li><a href="/da/mcp.html">Til AI-assistenter</a></li>
+          <li><a href="/press.html">Pressemateriale</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -507,7 +611,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 Surfacing. Alle rettigheder forbeholdes.</span> <span>Privat fra grunden · Ingen data indsamles · Nogensinde.</span>
+      <span>© 2026 Knight Developers LLC. Alle rettigheder forbeholdes.</span> <span>Privat fra grunden · Ingen data indsamles · Nogensinde.</span>
     </div>
   </div>
 </footer>
