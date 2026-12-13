@@ -65,6 +65,8 @@ if (ex > 0) { writeFileSync(1, JSON.stringify(Object.fromEntries(segments(proces
 // The condition pages read the app (SURFACING_APP); without it this script stops before it deletes anything.
 if (!process.env.SURFACING_APP) { console.error('Set SURFACING_APP to the app repo (the condition pages read it).'); process.exit(2); }
 const { conditionPages, conditionLangs, writeConditions } = await import('./build-conditions.mjs');
+// The app identity JSON-LD (scripts/identity.mjs) goes into the English pages first, so every language copies the same one.
+(await import('./identity.mjs')).writeIdentity();
 const url = (l, p) => `${SITE}/${l === 'en' ? '' : l + '/'}${p.replace(/(^|\/)index\.html$/, '$1')}`;
 const cats = Object.fromEntries(Object.keys(LANGS).filter(l => l !== 'en').map(l => [l, existsSync(join(ROOT, `i18n/${l}.json`)) ? JSON.parse(readFileSync(join(ROOT, `i18n/${l}.json`), 'utf8')) : {}]));
 const tagsOf = s => (s.match(/<\/?\d+\/?>/g) || []).sort().join('');

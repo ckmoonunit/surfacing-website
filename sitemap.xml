@@ -1,10 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://surfacingapp.com/</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <!-- images -->
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/hero.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-journal-entry.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-dashboard.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-history.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-encrypted-report-export.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/icon-180.png</image:loc>
+    </image:image>
+    <!-- /images -->
   </url>
   <url>
     <loc>https://surfacingapp.com/patients.html</loc>
@@ -56,7 +76,7 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/download.html</loc>
-    <lastmod>2026-06-13</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -67,6 +87,44 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://surfacingapp.com/press.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <!-- images -->
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/surfacing-mental-health-symptom-tracker-icon-1024.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/surfacing-mental-health-symptom-tracker-icon-512.png</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-journal-entry.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-dashboard.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-history.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-encrypted-report-export.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-charts.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-skills-and-triggers.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-conditions.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/og-image.png</image:loc>
+    </image:image>
+    <!-- /images -->
+  </url>
+  <url>
     <loc>https://surfacingapp.com/mcp.html</loc>
     <lastmod>2026-10-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -75,139 +133,139 @@
   <!-- feelings-families:start -->
   <url>
     <loc>https://surfacingapp.com/feelings-wheel.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/joy-and-energy.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/playful-and-light.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/self-and-identity.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/strong-and-capable.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/calm-and-grounded.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/seen-and-valued.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/connection-and-intimacy.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/spiritual-and-meaning.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/conflicted-and-uncertain.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/fear-and-anxiety.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/surprise-and-shock.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/shame-and-guilt.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/relational-hurt.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/contempt-and-malice.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/anger.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/disgust.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/activated-and-restless.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/overwhelmed.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/tired-and-depleted.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/numb-and-disconnected.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/sadness.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://surfacingapp.com/feelings/grief-and-longing.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

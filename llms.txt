@@ -3,6 +3,8 @@
 > Surfacing is a free mental health symptom tracker and journal for iPhone and Android. It covers PTSD, anxiety, depression, OCD, ADHD, BPD, bipolar, grief, period tracking, and 40+ other conditions. No account, works offline, and all data stays on the user's phone.
 
 ## Facts
+- Made by Knight Developers LLC (https://knightdevelopers.com/). Official icon, screenshots and descriptions: https://surfacingapp.com/press.html
+- Store listings: App Store https://apps.apple.com/us/app/surfacing/id6764362634 and Google Play https://play.google.com/store/apps/details?id=com.surfacing.app
 - HIPAA-aligned. Surfacing is not a HIPAA covered entity and does not claim to be HIPAA compliant.
 - No data collected. No account, no sign-in, no server holding entries.
 - Internally encrypted: the on-device database is encrypted.
@@ -34,3 +36,4 @@
 - [Privacy and data handling](https://surfacingapp.com/hipaa.html): data is stored on-device only; Surfacing is HIPAA-aligned, not a HIPAA covered entity.
 - [Terms of Service](https://surfacingapp.com/terms.html)
 - [Download](https://surfacingapp.com/download.html): App Store and Google Play, free.
+- [Press kit](https://surfacingapp.com/press.html): official app icon, screenshots, short and long descriptions, store links.

@@ -24,6 +24,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { APP as APP_LD, APP_ID, ORG } from './identity.mjs'; // the one app entity and its publisher, shared with index.html
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), SITE = 'https://surfacingapp.com', SUB = 'conditions';
 const APP = resolve(process.env.SURFACING_APP || '');
@@ -84,11 +85,6 @@ const chromeOf = l => (shells[l] ||= (() => {
 const up = s => s.replace(/(href|src)="(?!https?:|\/|#|mailto:|tel:)([^"]+)"/g, '$1="../$2"');
 const css = readFileSync(join(ROOT, 'css/conditions.css'), 'utf8');
 const cssV = [...css].reduce((x, c) => (x * 31 + c.charCodeAt(0)) >>> 0, 7).toString(16); // cache-buster that changes with the file
-const SOFTWARE = { // the same app facts as index.html's SoftwareApplication
-  '@type': 'SoftwareApplication', '@id': `${SITE}/#app`, name: 'Surfacing', applicationCategory: 'HealthApplication', operatingSystem: 'iOS, Android',
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, url: `${SITE}/`, installUrl: `${SITE}/download.html`,
-  downloadUrl: ['https://apps.apple.com/app/id6764362634', 'https://play.google.com/store/apps/details?id=com.surfacing.app'],
-};
 
 // ── One condition ────────────────────────────────────────────────────────────
 function build(c) {
@@ -184,9 +180,9 @@ function build(c) {
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'MedicalWebPage', '@id': url, url, name: p(c.title), description: p(c.description), inLanguage: LG.lang,
       about: { '@type': 'MedicalCondition', name: p(c.medicalName), alternateName: c.alternateNames }, audience: { '@type': 'Patient' },
-      mainEntity: { '@id': `${SITE}/#app` }, breadcrumb: { '@id': `${url}#crumbs` }, lastReviewed: new Date().toISOString().slice(0, 10) },
+      mainEntity: { '@id': APP_ID }, breadcrumb: { '@id': `${url}#crumbs` }, lastReviewed: new Date().toISOString().slice(0, 10) },
     { '@type': 'BreadcrumbList', '@id': `${url}#crumbs`, itemListElement: [['Surfacing', HOME_URL], [t('Conditions'), `${HOME_URL}${SUB}/`], [p(c.short), url]].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) },
-    { ...SOFTWARE, description: p(c.description) },
+    APP_LD, ORG,
     { '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
   ] };
 
@@ -207,6 +203,9 @@ function build(c) {
 <meta property="og:title" content="${esc(p(c.title))}">
 <meta property="og:description" content="${esc(p(c.description))}">
 <meta property="og:image" content="${SITE}/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
 <meta property="og:site_name" content="Surfacing">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
@@ -363,7 +362,7 @@ function buildHub(sample, linkable) {
     { '@type': 'CollectionPage', '@id': hubUrl, url: hubUrl, name: hubTitle, description: hubDesc, inLanguage: LG.lang, breadcrumb: { '@id': `${hubUrl}#crumbs` },
       mainEntity: { '@type': 'ItemList', itemListElement: groups.flatMap(x => x.cs).map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: LG.en || linkable(c) ? `${hubUrl}${c.slug}.html` : `${SITE}/${SUB}/${c.slug}.html`, name: h1Of(c) })) } },
     { '@type': 'BreadcrumbList', '@id': `${hubUrl}#crumbs`, itemListElement: [['Surfacing', home], [t('Conditions'), hubUrl]].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) },
-    { ...SOFTWARE, description: hubDesc },
+    APP_LD, ORG,
   ] };
   const hubMain = `<main class="cp-wrap">
   <div class="cp-crumbs" role="navigation" aria-label="${h('Breadcrumb')}"><a href="../">Surfacing</a><span aria-hidden="true">/</span><span aria-current="page">${h('Conditions')}</span></div>

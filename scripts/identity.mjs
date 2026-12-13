@@ -1,0 +1,104 @@
+#!/usr/bin/env node
+// Who Surfacing is, in one place: the app, its publisher, its icon and its screenshots, for search engines and AI search.
+// "surfacing" is a common word, so every page that describes the app points at ONE SoftwareApplication (@id below),
+// published by ONE Organization (Knight Developers LLC), with the real store icon and the store screenshots.
+//   node scripts/identity.mjs     rewrites the <!-- identity --> JSON-LD in the English pages below and the image entries
+//                                 in sitemap.xml. scripts/build-lang.mjs runs it first, so the translated pages copy it.
+// build-conditions.mjs imports APP and ORG from here. Facts only: no ratings, reviews, download counts or clinical claims.
+// The app is free with no in-app purchases (tips are optional), so the offer is price 0 and isAccessibleForFree is true.
+import { readFileSync, writeFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+export const SITE = 'https://surfacingapp.com';
+export const APP_ID = `${SITE}/#softwareapplication`;
+export const ORG_ID = 'https://knightdevelopers.com/#organization';
+export const APP_STORE = 'https://apps.apple.com/us/app/surfacing/id6764362634';
+export const PLAY_STORE = 'https://play.google.com/store/apps/details?id=com.surfacing.app';
+
+// The store icon (the app repo's assets/icon-fullbleed-1024.png and -512.png, which app.json uses).
+export const ICONS = [1024, 512].map(n => ({ file: `assets/surfacing-mental-health-symptom-tracker-icon-${n}.png`, width: n, height: n }));
+// The screenshots (the same files the site shows). Captions are plain descriptions of what each screen shows.
+export const SHOTS = [
+  ['journal-entry', 'Journal entry: what happened, where, the numbing behavior, an intensity from 1 to 10, feelings, symptoms and the skill used.'],
+  ['dashboard', 'Dashboard: intensity over time with date, intensity and time-of-day filters.'],
+  ['history', 'History: every logged entry with its time, intensity and what happened.'],
+  ['encrypted-report-export', 'Export: an AES-256 encrypted HTML report with charts, a sortable table, CSV and AI-readable JSON.'],
+  ['charts', 'Charts: peak intensity over time, events per day and when episodes happen.'],
+  ['skills-and-triggers', 'Skills and triggers: how well each coping skill worked and which triggers come up most.'],
+  ['conditions', 'Conditions: pick the conditions to track, grouped by type, or add your own.'],
+].map(([slug, caption]) => ({ file: `assets/shots/surfacing-symptom-tracker-screenshot-${slug}.webp`, width: 658, height: 1241, caption }));
+export const OG_IMAGE = { file: 'assets/og-image.png', width: 1200, height: 630, alt: 'Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.' };
+
+const image = (img, extra = {}) => ({ '@type': 'ImageObject', ...extra, url: `${SITE}/${img.file}`, contentUrl: `${SITE}/${img.file}`, width: img.width, height: img.height });
+
+export const ORG = {
+  '@type': 'Organization', '@id': ORG_ID, name: 'Knight Developers LLC', url: 'https://knightdevelopers.com/',
+  contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: 'service@surfacingapp.com' },
+};
+
+export const APP = {
+  '@type': 'SoftwareApplication', '@id': APP_ID, name: 'Surfacing',
+  alternateName: ['Surfacing: Symptom Tracker', 'Surfacing mental health symptom tracker'],
+  url: `${SITE}/`,
+  description: 'Surfacing is a mental health symptom tracker by Knight Developers LLC for iPhone and Android. A person logs what happened, how intense it was, the trigger and the coping skill they used, sees their patterns over time, and can share a password-protected report with their clinician. Free, no account, works offline, and the data stays on the phone.',
+  applicationCategory: 'HealthApplication', applicationSubCategory: 'Mental health symptom tracker', operatingSystem: 'iOS, Android',
+  isAccessibleForFree: true,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  publisher: { '@id': ORG_ID }, author: { '@id': ORG_ID },
+  image: image(ICONS[0], { '@id': `${SITE}/#icon`, caption: 'Surfacing app icon' }),
+  screenshot: SHOTS.map(s => image(s, { caption: s.caption })),
+  installUrl: `${SITE}/download.html`,
+  downloadUrl: [APP_STORE, PLAY_STORE],
+  sameAs: [APP_STORE, PLAY_STORE, 'https://www.instagram.com/surfacingapp/', 'https://x.com/SurfacingApp', 'https://www.reddit.com/user/SurfacingApp/'],
+  featureList: [
+    'Quick check-ins: what happened, intensity from 1 to 10, the trigger, the coping skill used and whether it helped',
+    'Field sets for 40+ conditions (PTSD, anxiety, depression, OCD, ADHD, grief, period tracking and more), plus custom conditions',
+    'Feelings library and body sensations, with writing prompts',
+    'Charts, filters and segments that show patterns over time',
+    'Password-protected, AES-256 encrypted HTML report for clinicians, with CSV and AI-readable JSON downloads',
+    'Encrypted on-device storage, no account, works offline, no data collected',
+    'Available in 46 languages',
+  ],
+};
+
+const WEBSITE = { '@type': 'WebSite', '@id': `${SITE}/#website`, name: 'Surfacing', url: `${SITE}/`, publisher: { '@id': ORG_ID }, about: { '@id': APP_ID },
+  description: 'Surfacing, a private mental health symptom tracker by Knight Developers LLC: on-device journal entries and encrypted reports a clinician can read' };
+
+// The English pages that carry the full app identity. build-lang.mjs copies their JSON-LD into every language unchanged.
+const PAGE_LD = {
+  'index.html': [ORG, WEBSITE, APP],
+  'download.html': [ORG, APP],
+  'press.html': [ORG, APP, { '@type': 'WebPage', '@id': `${SITE}/press.html`, url: `${SITE}/press.html`, name: 'Surfacing press kit', isPartOf: { '@id': `${SITE}/#website` }, about: { '@id': APP_ID }, publisher: { '@id': ORG_ID } }],
+};
+// Image entries for the sitemap: only images that are on that page (Google reads image:loc only; captions are notes).
+const PAGE_IMAGES = {
+  [`${SITE}/`]: [{ file: 'assets/hero.jpg', caption: 'Logging a mental health episode in the Surfacing app' }, ...SHOTS.slice(0, 4), { file: 'assets/icon-180.png', caption: 'Surfacing app icon' }],
+  [`${SITE}/press.html`]: [...ICONS.map(i => ({ ...i, caption: `Surfacing app icon, ${i.width} by ${i.width} PNG` })), ...SHOTS, { ...OG_IMAGE, caption: OG_IMAGE.alt }],
+};
+
+export const ldScript = nodes => `<script type="application/ld+json">\n${JSON.stringify({ '@context': 'https://schema.org', '@graph': nodes }, null, 2).replace(/</g, '\\u003c')}\n</script>`;
+
+export function writeIdentity() {
+  for (const [page, nodes] of Object.entries(PAGE_LD)) {
+    const f = join(ROOT, page), h = readFileSync(f, 'utf8');
+    const re = /<!-- identity -->[\s\S]*?<!-- \/identity -->/;
+    if (!re.test(h)) throw new Error(`${page}: no <!-- identity --> block`);
+    const next = h.replace(re, () => `<!-- identity -->\n${ldScript(nodes)}\n<!-- /identity -->`);
+    if (next !== h) writeFileSync(f, next);
+  }
+  const f = join(ROOT, 'sitemap.xml');
+  let sm = readFileSync(f, 'utf8').replace(/\n\s*<!-- images -->[\s\S]*?<!-- \/images -->/g, '');
+  for (const [loc, imgs] of Object.entries(PAGE_IMAGES)) {
+    const at = sm.indexOf(`<loc>${loc}</loc>`);
+    if (at < 0) throw new Error(`sitemap.xml: no <loc>${loc}</loc>`);
+    const end = sm.indexOf('</url>', at);
+    const block = `    <!-- images -->\n${imgs.map(i => `    <image:image>\n      <image:loc>${SITE}/${i.file}</image:loc>\n    </image:image>`).join('\n')}\n    <!-- /images -->\n  `;
+    sm = sm.slice(0, end).replace(/\s*$/, '\n') + block + sm.slice(end);
+  }
+  if (!sm.includes('xmlns:image=')) sm = sm.replace('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">');
+  writeFileSync(f, sm);
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) { writeIdentity(); console.log('identity: JSON-LD in', Object.keys(PAGE_LD).join(', '), '+ sitemap images'); }

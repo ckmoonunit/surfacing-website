@@ -319,6 +319,9 @@ ${hreflang(url)}<meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:image" content="${ORIGIN}/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
 <meta property="og:site_name" content="Surfacing">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${root(depth)}assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
@@ -538,7 +541,8 @@ const regionPanel = c => `
 const mainLd = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'WebPage', '@id': PAGE_URL, url: PAGE_URL, name: t('Feelings List and Feelings Wheel, Plus a Body Map'),
     description: t('A free, printable feelings list and feelings wheel: {feelings} feeling words in {families} families, plus {sensations} body sensations mapped to where people feel them.', NN),
-    isAccessibleForFree: true, inLanguage: lang, isPartOf: { '@type': 'WebSite', name: 'Surfacing', url: `${ORIGIN}/` },
+    isAccessibleForFree: true, inLanguage: lang, isPartOf: { '@type': 'WebSite', '@id': `${ORIGIN}/#website`, name: 'Surfacing', url: `${ORIGIN}/` },
+    publisher: { '@type': 'Organization', '@id': 'https://knightdevelopers.com/#organization', name: 'Knight Developers LLC' }, // as in scripts/identity.mjs
     breadcrumb: crumbsLd([['Surfacing', `${BASE}/`], [t('Feelings List'), PAGE_URL]]),
     hasPart: feelings.map(c => ({ '@type': 'WebPage', name: t('{family} words', fam(c)), url: `${BASE}/${SUB}/${c.slug}.html` })) },
   { '@type': 'DefinedTermSet', '@id': `${PAGE_URL}#feelings`, name: t('Feelings list'), description: t('{feelings} words for emotions, grouped into {families} families.', NN),
