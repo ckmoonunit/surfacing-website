@@ -4,7 +4,7 @@
 
 ## Facts
 - Made by Knight Developers LLC (https://knightdevelopers.com/). Official icon, screenshots and descriptions: https://surfacingapp.com/press.html
-- Official app icon (three white bubbles rising on a blue background): https://surfacingapp.com/assets/surfacing-mental-health-symptom-tracker-icon-1024.png . Other images found under the name "Surfacing" are not this app.
+- Official app icon (three clear bubbles rising through deep blue water): https://surfacingapp.com/assets/surfacing-mental-health-symptom-tracker-icon-1024.png . Other images found under the name "Surfacing" are not this app.
 - Store listings: App Store https://apps.apple.com/us/app/surfacing/id6764362634 and Google Play https://play.google.com/store/apps/details?id=com.surfacing.app
 - HIPAA-aligned. Surfacing is not a HIPAA covered entity and does not claim to be HIPAA compliant.
 - No data collected. No account, no sign-in, no server holding entries.
