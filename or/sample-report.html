@@ -686,7 +686,7 @@ function fieldLabel(k){
   return /_custom$/.test(k) ? T('{0} (custom)', s) : s;
 }
 function dVal(v){ return Array.isArray(v) ? v.map(D).join(', ') : typeof v === 'boolean' ? T('Yes') : D(String(v)); }
-function dList(s){ return String(s || '').split(', ').map(D).join(', '); }
+function dList(s){ return splitList(s).map(D).join(', '); }
 // Triggers on an entry: the Trigger row plus older per-condition trigger answers
 var LEGACY_TRIGGER_KEYS=["sensory_trigger","trigger","trigger_type","trigger_source","episode_trigger","triggers"];
 function isLegacyTriggerKey(k){
@@ -700,7 +700,7 @@ function entryTriggers(e){
     for(var i=0;i<out.length;i++){ if(out[i].toLowerCase()===s.toLowerCase())return; }
     out.push(s);
   }
-  if(e.triggers)String(e.triggers).split(', ').forEach(add);
+  if(e.triggers)splitList(e.triggers).forEach(add);
   var cd=e.condition_data;
   if(cd&&typeof cd==='string'){ try{cd=JSON.parse(cd);}catch(_){cd=null;} }
   if(cd&&typeof cd==='object'){
@@ -879,7 +879,7 @@ function renderCondEvents() {
 // whether anything was named.
 function wasTriggered(e) { return e.triggered != null ? !!e.triggered : entryTriggers(e).length > 0; }
 function numbingList(e) {
-  return e.numbing_behavior ? String(e.numbing_behavior).split(', ').filter(function(x){ return x && x !== 'Other'; }) : [];
+  return splitList(e.numbing_behavior).filter(function(x){ return x !== 'Other'; });
 }
 function usedNumbing(e) { return e.numbing_used != null ? !!e.numbing_used : numbingList(e).length > 0; }
 
@@ -1335,9 +1335,11 @@ function pressureInFilter() {
 function pressureElevM() { return PRESSURE_ELEV && typeof PRESSURE_ELEV.meters === 'number' && isFinite(PRESSURE_ELEV.meters) ? PRESSURE_ELEV.meters : null; }
 function seaLevelOf(h, m) { return h / Math.pow(1 - 0.0065 * m / 288.15, 5.25588); }
 
+// Lists are stored "A, B" now, but entries from early builds hold "A,B" (no space): split on the comma alone, as the
+// charts do (rList), or an old entry's feelings came out as one item (operator 12/13, AI JSON of his own log)
 function splitList(v) {
   if (Array.isArray(v)) return v;
-  return v ? String(v).split(', ').filter(Boolean) : [];
+  return v ? String(v).split(',').map(function(x){ return x.trim(); }).filter(Boolean) : [];
 }
 function cdObj(e) {
   var cd = e.condition_data;
@@ -1955,7 +1957,7 @@ function rRegOf(w) { return (R190.sensation_regions || {})[String(w).toLowerCase
 function rCats(e) { return rUniq(rFeel(e).map(rCatOf)); }
 function rRegs(e) { return rUniq(rSens(e).map(rRegOf)); }
 function rPlace(e) { return e.environment && String(e.environment).trim() ? [String(e.environment).trim()] : []; }
-function rNumb(e) { return e.numbing_behavior ? String(e.numbing_behavior).split(', ').map(function(s){ return s.trim(); }).filter(function(s){ return s && s !== 'Other'; }) : []; }
+function rNumb(e) { return rList(e.numbing_behavior).filter(function(s){ return s !== 'Other'; }); }
 function rCountWith(data, f) { var n = 0; data.forEach(function(e){ if (f(e)) n++; }); return n; }
 function rCountNamed(data, namesOf) {
   var map = {}, order = [];
@@ -3016,7 +3018,7 @@ function rMigraineDay(e, a) {
   if (Array.isArray(a.pain_location) && a.pain_location.length > 0) return true;
   if (typeof a.duration === 'number' && a.duration >= 1) return true;
   if (typeof a.severity === 'number' && a.severity >= 1) return true;
-  if (typeof e.triggers === 'string' && e.triggers.split(', ').some(rNamedTrigger)) return true;
+  if (typeof e.triggers === 'string' && rList(e.triggers).some(rNamedTrigger)) return true;
   return LEGACY_TRIGGER_KEYS.some(function(k){ return (Array.isArray(a[k]) && a[k].some(rNamedTrigger)) || rNamedTrigger(a[k + '_custom']); });
 }
 function rEpisodeDay(id, e, a) { return id === 'migraine' ? rMigraineDay(e, a) : false; }
@@ -4167,7 +4169,7 @@ function rEntryTriggers(e) {
     var x = String(t == null ? '' : t).trim();
     if (x && x !== 'Other' && R_NONE_TRIGGERS.indexOf(x.toLowerCase()) < 0 && !out.some(function(o){ return o.toLowerCase() === x.toLowerCase(); })) out.push(x);
   };
-  if (e.triggers) String(e.triggers).split(', ').forEach(add);
+  if (e.triggers) rList(e.triggers).forEach(add);
   var raw = rCdParse(e);
   if (raw && typeof raw === 'object') {
     var blocks = raw._v === 2 && Array.isArray(raw.conditions) ? raw.conditions.map(function(id){ return raw[id] || {}; }) : [raw];
