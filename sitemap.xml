@@ -13,13 +13,13 @@
       <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-journal-entry.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-dashboard.webp</image:loc>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-intensity-trend.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-history.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-encrypted-report-export.webp</image:loc>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-clinician-report.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://surfacingapp.com/assets/icon-180.png</image:loc>
@@ -102,22 +102,25 @@
       <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-journal-entry.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-dashboard.webp</image:loc>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-intensity-trend.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-sideways-chart.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-condition-charts.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-history.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-encrypted-report-export.webp</image:loc>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-clinician-report.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-charts.webp</image:loc>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-pin-lock.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-skills-and-triggers.webp</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-conditions.webp</image:loc>
+      <image:loc>https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-languages.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://surfacingapp.com/assets/og-image.png</image:loc>

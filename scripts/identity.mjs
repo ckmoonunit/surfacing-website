@@ -19,16 +19,18 @@ export const PLAY_STORE = 'https://play.google.com/store/apps/details?id=com.sur
 
 // The store icon (the app repo's assets/icon-fullbleed-1024.png and -512.png, which app.json uses).
 export const ICONS = [1024, 512].map(n => ({ file: `assets/surfacing-mental-health-symptom-tracker-icon-${n}.png`, width: n, height: n }));
-// The screenshots (the same files the site shows). Captions are plain descriptions of what each screen shows.
+// The store screenshots (set of 2026-11-24, release 1.5.7, Play frames with the caption band cropped off), in store order.
+// Captions are plain descriptions of what each screen shows.
 export const SHOTS = [
-  ['journal-entry', 'Journal entry: what happened, where, the numbing behavior, an intensity from 1 to 10, feelings, symptoms and the skill used.'],
-  ['dashboard', 'Dashboard: intensity over time with date, intensity and time-of-day filters.'],
-  ['history', 'History: every logged entry with its time, intensity and what happened.'],
-  ['encrypted-report-export', 'Export: an AES-256 encrypted HTML report with charts, a sortable table, CSV and AI-readable JSON.'],
-  ['charts', 'Charts: peak intensity over time, events per day and when episodes happen.'],
-  ['skills-and-triggers', 'Skills and triggers: how well each coping skill worked and which triggers come up most.'],
-  ['conditions', 'Conditions: pick the conditions to track, grouped by type, or add your own.'],
-].map(([slug, caption]) => ({ file: `assets/shots/surfacing-symptom-tracker-screenshot-${slug}.webp`, width: 658, height: 1241, caption }));
+  ['journal-entry', 'Journal entry: what happened, an intensity from 1 to 10, feelings, symptoms, location and the skills used.'],
+  ['intensity-trend', 'Dashboard: average and highest intensity week by week, with an option to show when skills were used.'],
+  ['sideways-chart', 'A chart turned sideways: slide the dates and group by anything from 1 hour to 1 year.'],
+  ['condition-charts', 'Charts for each condition the person tracks, such as PTSD and generalized anxiety disorder.'],
+  ['history', 'History: every entry in the person\'s own words, filtered by date, intensity, time or segment.'],
+  ['clinician-report', 'The clinician report: a password-protected file that opens offline in any browser, on a computer or a phone.'],
+  ['pin-lock', 'The app lock: a PIN, fingerprint or face unlock, and entries stay on the phone.'],
+  ['languages', 'The journal entry form in Simplified Chinese, one of the app\'s languages.'],
+].map(([slug, caption]) => ({ file: `assets/shots/surfacing-symptom-tracker-screenshot-${slug}.webp`, width: 720, height: 1045, caption }));
 export const OG_IMAGE = { file: 'assets/og-image.png', width: 1200, height: 630, alt: 'Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.' };
 
 const image = (img, extra = {}) => ({ '@type': 'ImageObject', ...extra, url: `${SITE}/${img.file}`, contentUrl: `${SITE}/${img.file}`, width: img.width, height: img.height });
@@ -74,7 +76,7 @@ const PAGE_LD = {
 };
 // Image entries for the sitemap: only images that are on that page (Google reads image:loc only; captions are notes).
 const PAGE_IMAGES = {
-  [`${SITE}/`]: [{ file: 'assets/hero.jpg', caption: 'Logging a mental health episode in the Surfacing app' }, ...SHOTS.slice(0, 4), { file: 'assets/icon-180.png', caption: 'Surfacing app icon' }],
+  [`${SITE}/`]: [{ file: 'assets/hero.jpg', caption: 'Logging a mental health episode in the Surfacing app' }, ...[0, 1, 4, 5].map(i => SHOTS[i]), { file: 'assets/icon-180.png', caption: 'Surfacing app icon' }],
   [`${SITE}/press.html`]: [...ICONS.map(i => ({ ...i, caption: `Surfacing app icon, ${i.width} by ${i.width} PNG` })), ...SHOTS, { ...OG_IMAGE, caption: OG_IMAGE.alt }],
 };
 
