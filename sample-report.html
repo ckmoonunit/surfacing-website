@@ -1769,7 +1769,7 @@ var R_MED_COLORS = [['#6aa8a2', '#8fc9c3'], ['#9a8ccf', '#b9aee6'], ['#c99a62', 
 var R_MCO = null;
 var R_UI = {};          // per-card switches (grouping, shading, calendar view)
 var R_MIN_N = 3, R_DOTS_MAX = 240;
-var R_STEPS = ['h1','h3','h6','h12','day','week','month','quarter','year'];
+var R_STEPS = ['h1','h3','h6','h12','day','d3','week','month','quarter','year'];
 var R_HOURS = { h1:1, h3:3, h6:6, h12:12 };
 var R_BLUE = ['#cde2fb','#b7d3f6','#9ec5f4','#86b6ef','#6da7ec','#5598e7','#3987e5','#2a78d6','#256abf','#1c5cab','#184f95','#104281','#0d366b'];
 function rC() {
@@ -1851,10 +1851,13 @@ function rYmd(d) { return d.getFullYear() + '-' + rPad(d.getMonth() + 1) + '-' +
 function rDateOf(ymd) { var p = ymd.slice(0, 10).split('-'); return new Date(+p[0], +p[1] - 1, +p[2]); }
 function rKeyDate(k) { var d = rDateOf(k); if (k.length > 10) d.setHours(+k.slice(11, 13)); return d; }
 function rIsHour(s) { return R_HOURS[s] != null; }
+// Twin of steps.ts dayNumber: 3-day blocks start on days whose calendar number is a multiple of 3
+function rDayNo(d) { return Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000); }
 function rBucketAt(at, step, ws) {
   var h = R_HOURS[step];
   if (h != null) return rYmd(at) + 'T' + rPad(Math.floor(at.getHours() / h) * h);
   if (step === 'day') return rYmd(at);
+  if (step === 'd3') return rYmd(new Date(at.getFullYear(), at.getMonth(), at.getDate() - (((rDayNo(at) % 3) + 3) % 3)));
   if (step === 'week') { var back = (at.getDay() - ws + 7) % 7; return rYmd(new Date(at.getFullYear(), at.getMonth(), at.getDate() - back)); }
   var m = at.getMonth(), f = step === 'month' ? m : step === 'quarter' ? m - (m % 3) : 0;
   return at.getFullYear() + '-' + rPad(f + 1) + '-01';
@@ -1865,6 +1868,7 @@ function rNextKey(k, step) {
   var d = rKeyDate(k), h = R_HOURS[step];
   if (h != null) { var n = new Date(d.getFullYear(), d.getMonth(), d.getDate(), d.getHours() + h); return rYmd(n) + 'T' + rPad(n.getHours()); }
   if (step === 'day') return rYmd(new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1));
+  if (step === 'd3') return rYmd(new Date(d.getFullYear(), d.getMonth(), d.getDate() + 3));
   if (step === 'week') return rYmd(new Date(d.getFullYear(), d.getMonth(), d.getDate() + 7));
   var months = step === 'month' ? 1 : step === 'quarter' ? 3 : 12;
   return rYmd(new Date(d.getFullYear(), d.getMonth() + months, 1));
@@ -1888,7 +1892,7 @@ function rAllowed(from, to, ws) {
 }
 function rDefaultStep(from, to, ws) {
   var span = rDaysIn(from, to), floor = span <= 2 ? 'h1' : span < 7 ? 'h6' : 'day';
-  var all = rAllowed(from, to, ws), ok = all.filter(function(s){ return R_STEPS.indexOf(s) >= R_STEPS.indexOf(floor); });
+  var all = rAllowed(from, to, ws), ok = all.filter(function(s){ return s !== 'd3' && R_STEPS.indexOf(s) >= R_STEPS.indexOf(floor); });
   if (!ok.length) return all[all.length - 1];
   for (var i = 0; i < ok.length; i++) if (rRange(from, to, ok[i], ws, 151).length <= 45) return ok[i];
   return ok[ok.length - 1];
@@ -1901,28 +1905,28 @@ function rFit(step, from, to, ws) {
 function rStepName(s) {
   switch (s) {
     case 'h1': return T('{0} hour', 1); case 'h3': return T('{0} hours', 3); case 'h6': return T('{0} hours', 6); case 'h12': return T('{0} hours', 12);
-    case 'day': return T('{0} day', 1); case 'week': return T('{0} week', 1); case 'month': return T('{0} month', 1);
+    case 'day': return T('{0} day', 1); case 'd3': return T('{0} days', 3); case 'week': return T('{0} week', 1); case 'month': return T('{0} month', 1);
     case 'quarter': return T('{0} months', 3); default: return T('{0} year', 1);
   }
 }
 function rWhen(s) {
   switch (s) {
     case 'h1': return T('in that hour'); case 'h3': return T('in that 3-hour block'); case 'h6': return T('in that 6-hour block');
-    case 'h12': return T('in that 12-hour block'); case 'day': return T('on that day'); case 'week': return T('in that week');
+    case 'h12': return T('in that 12-hour block'); case 'day': return T('on that day'); case 'd3': return T('in those 3 days'); case 'week': return T('in that week');
     case 'month': return T('in that month'); case 'quarter': return T('in that 3-month period'); default: return T('in that year');
   }
 }
 function rPer(s) {
   switch (s) {
     case 'h1': return T('per hour'); case 'h3': return T('per 3-hour block'); case 'h6': return T('per 6-hour block');
-    case 'h12': return T('per 12-hour block'); case 'day': return T('per day'); case 'week': return T('per week');
+    case 'h12': return T('per 12-hour block'); case 'day': return T('per day'); case 'd3': return T('per 3 days'); case 'week': return T('per week');
     case 'month': return T('per month'); case 'quarter': return T('per 3-month period'); default: return T('per year');
   }
 }
 function rTick(k, step, spanDays, withYear) {
   var d = rKeyDate(k);
   if (rIsHour(step)) { var t = rHour(d.getHours(), true); return spanDays <= 1 ? t : lf(d, { month:'numeric', day:'numeric' }) + ' ' + t; }
-  if (step === 'day' || step === 'week') return withYear ? lf(d, { month:'numeric', day:'numeric', year:'2-digit' }) : lf(d, { month:'short', day:'numeric' });
+  if (step === 'day' || step === 'd3' || step === 'week') return withYear ? lf(d, { month:'numeric', day:'numeric', year:'2-digit' }) : lf(d, { month:'short', day:'numeric' });
   if (step === 'month' || step === 'quarter') return lf(d, { month:'short', year:'numeric' });
   return String(d.getFullYear());
 }
@@ -1933,6 +1937,7 @@ function rLong(k, step) {
     return h === 1 ? T('{0}, {1}', day, rHour(d.getHours(), false)) : T('{0}, {1} to {2}', day, rHour(d.getHours(), false), rHour((d.getHours() + h) % 24, false));
   }
   if (step === 'day') return lf(d, { weekday:'short', month:'short', day:'numeric', year:'numeric' });
+  if (step === 'd3') return T('{0} to {1}', lf(d, { month:'short', day:'numeric' }), lf(new Date(d.getFullYear(), d.getMonth(), d.getDate() + 2), { month:'short', day:'numeric', year:'numeric' }));
   if (step === 'week') return T('Week of {0}', lf(d, { month:'short', day:'numeric', year:'numeric' }));
   if (step === 'month') return lf(d, { month:'long', year:'numeric' });
   if (step === 'quarter') return T('{0} to {1}', lf(d, { month:'short' }), lf(new Date(d.getFullYear(), d.getMonth() + 2, 1), { month:'short', year:'numeric' }));
