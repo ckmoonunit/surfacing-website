@@ -10113,7 +10113,8 @@ function rWithBars(lane, from, to, buckets, db) {
   return lane;
 }
 function rRecLabel(k) {
-  return T(k === 'other' ? 'Other' : R_REC_NAMES[k]);
+  // Literal T() calls so scripts/report/strings.mjs puts the names in every catalog (a lookup hid them: 'Caffeine' stayed English)
+  return k === 'caffeine' ? T('Caffeine') : k === 'alcohol' ? T('Alcohol') : k === 'nicotine' ? T('Nicotine') : k === 'cannabis' ? T('Cannabis') : k === 'other' ? T('Other') : T(R_REC_NAMES[k] || k);
 }
 // A row's name in the report: verbatim, "(as needed)" after an as needed medication (twin of medRail railLabel)
 function rRailLabel(it) {
@@ -10289,7 +10290,7 @@ function rStretchCard(ctx, list, days) {
   if (!picks.length) return false;
   var st = rStretches(days, picks.map(function(p){ return p.key; })).filter(function(x){ return x.days >= 3; });
   if (!st.length) return false;
-  var name = function(on){ return on.every(function(x){ return !x; }) ? T('None of them logged (days with an entry)') : picks.filter(function(_, i){ return on[i]; }).map(rRailLabel).join(' + ') + (on.every(Boolean) || picks.length === 1 ? '' : ' ' + T('only')); };
+  var name = function(on){ return on.every(function(x){ return !x; }) ? T('None of them logged (days with an entry)') : (on.every(Boolean) || picks.length === 1 ? picks.filter(function(_, i){ return on[i]; }).map(rRailLabel).join(' + ') : T('{0} only', picks.filter(function(_, i){ return on[i]; }).map(rRailLabel).join(' + '))); };
   var tb = { head: [T('From'), T('To'), T('Days with an entry'), T('Logged')], print: true, rows: st.map(function(x){ return [rDayYear(x.from), rDayYear(x.to), rN(x.days), name(x.on)]; }) };
   rCard('cR_st', T('Stretches: the same items logged, day after day'), [T('Stretches of 3 or more consecutive days with an entry that had the same rows logged.'),
     T('Days without an entry are skipped, not counted as a break.'), T('Rows: {0}.', picks.map(rRailLabel).join(', '))], rTableHtml(tb, 'cR_st'), tb, true);
@@ -10334,7 +10335,7 @@ function rCompare(ctx, group) {
   if (few.length) body += '<div class="r-note">' + esc(T('Too few days to compare (needs 7 on each side)') + ': ' + few.map(function(x){ return x.it.label; }).join(', ')) + '</div>';
   sides.forEach(function(x){
     var a = big(x.w['with'], x.w.other), b = big(x.d.after, x.d.afterOther);
-    rows.push([x.it.label + ': ' + T('logged')].concat(cells(x.w['with'], a)));
+    rows.push([T('{0}: logged', x.it.label)].concat(cells(x.w['with'], a)));
     rows.push([x.it.label + ': ' + T('other days with an entry')].concat(cells(x.w.other, a)));
     if (rec) {
       rows.push([x.it.label + ': ' + T('the day after it was logged')].concat(cells(x.d.after, b)));
@@ -10345,7 +10346,7 @@ function rCompare(ctx, group) {
   var keys = R190.rail_keys || [], picks = rec ? [] : railAll.filter(function(i){ return i.group !== 'as_needed' && keys.indexOf(i.key) >= 0; });
   var combos = picks.length >= 2 ? rCombos(list, picks.map(function(i){ return i.key; }), ctx.from, ctx.to) : [];
   combos.forEach(function(cb){
-    var name = cb.on.every(function(x){ return !x; }) ? T('Neither logged (days with an entry)') : picks.filter(function(_, i){ return cb.on[i]; }).map(function(i){ return i.label; }).join(' + ') + (cb.on.every(Boolean) ? '' : ' ' + T('only'));
+    var name = cb.on.every(function(x){ return !x; }) ? T('Neither logged (days with an entry)') : (cb.on.every(Boolean) ? picks.filter(function(_, i){ return cb.on[i]; }).map(function(i){ return i.label; }).join(' + ') : T('{0} only', picks.filter(function(_, i){ return cb.on[i]; }).map(function(i){ return i.label; }).join(' + ')));
     rows.push([name].concat(cells(cb.side, cb.side.days >= 7)));
   });
   var table = { head: [T('Item'), T('Days'), T('Average Intensity'), T('Lowest'), T('Highest'), T('First and last day')], rows: rows, print: true };
@@ -10414,7 +10415,7 @@ function rMedChanges(ctx) {
   });
   if (!wins.length) return false;
   var kindText = function(w){
-    return w.kind === 'started' ? T('started') : w.kind === 'dose' ? T('dose changed to {0}', w.text) : w.kind === 'stopped' ? T('switched off')
+    return w.kind === 'started' ? T('medication started') : w.kind === 'dose' ? T('dose changed to {0}', w.text) : w.kind === 'stopped' ? T('switched off')
       : w.kind === 'restarted' ? T('switched back on') : w.kind === 'first' ? T('first logged') : '';
   };
   var what = function(x){ return x.it.label + ': ' + kindText(x.w) + ', ' + rDayYear(x.w.day); };
@@ -11320,7 +11321,7 @@ function rRecText(e) {
       if (v.amount != null) bits.push(T('Amount') + ': ' + rNum(v.amount));
     } else if (v.amount) bits.push(String(v.amount));
     if (v.at) bits.push(v.at);
-    out.push((k === 'other' ? String(v.name || T('Other')) : T(R_REC_NAMES[k])) + (bits.length ? ': ' + bits.join(', ') : ''));
+    out.push((k === 'other' ? String(v.name || T('Other')) : rRecLabel(k)) + (bits.length ? ': ' + bits.join(', ') : ''));
   });
   return out.join('; ');
 }
