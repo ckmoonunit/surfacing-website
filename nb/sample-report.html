@@ -1678,6 +1678,8 @@ function renderAll() {
 .r190-bar{gap:8px 14px}
 .r-show{display:flex;flex-direction:column;align-items:flex-start;gap:6px;flex:1 1 100%;min-width:0}
 .r-showrow{display:flex;flex-wrap:wrap;gap:5px;align-items:center;min-width:0}
+.r-showcol{display:flex;flex-direction:column;align-items:flex-start;gap:6px;flex:1 1 220px;min-width:0}
+.r-showline{display:flex;flex-wrap:wrap;gap:5px;align-items:center;min-width:0}
 .r-show .lbl{margin-right:2px}
 .r190-bar .r-show button{padding:2px 9px;font-size:11px;background:transparent;border-color:var(--border);color:var(--text2)}
 .r190-bar .r-show button.on{background:#2a78d6;border-color:#2a78d6;color:#fff}
@@ -1765,7 +1767,7 @@ var R_SKILLS = false;   // the skills-used overlay on the time charts
 // The "Show on charts" pills (operator 12/12). Not saved anywhere. R_SHOW: a medication's row under the time charts,
 // by rail key (unset: on when it was picked on the export screen). The others: dose change lines, segment markers,
 // cycle marks (none drawn yet; wired for the cycle strip).
-var R_SHOW = {}, R_SHOW_CHG = true, R_SHOW_SEG = true, R_SHOW_CYC = false, R_SHOW_NOTE = false;
+var R_SHOW = {}, R_SHOW_CHG = false, R_SHOW_SEG = true, R_SHOW_CYC = false, R_SHOW_NOTE = false;
 // 1.6.24 medication colors (twin of palette.ts MED_COLORS, [light, dark]): one per medication, the same on every card
 var R_MED_COLORS = [['#6aa8a2', '#8fc9c3'], ['#9a8ccf', '#b9aee6'], ['#c99a62', '#e0bd8e'], ['#bf8bbf', '#d8b0d8'], ['#98a66e', '#bcc79a'], ['#b0907e', '#d0b4a6']];
 var R_MCO = null;
@@ -2188,7 +2190,9 @@ function rBarChanges(lanes) {
 function rChangePlugin(ctx, n, extra) {
   return { id:'rchanges', beforeDatasetsDraw: function(ch){
     var idx = extra || (rLanesOk(ctx, n) ? rBarChanges(ctx.lanes) : []);
-    if (!idx.length || !R_SHOW_CHG) return;
+    // 12/13 (operator): no lines on the time charts, the dose bar under them already steps at each change; the Dose
+    // over time chart (extra) keeps its lines, its caption names them
+    if (!idx.length || (!extra && !R_SHOW_CHG)) return;
     var x = ch.scales.x, a = ch.chartArea, g = ch.ctx, w = rStepW(ch, n);
     g.save(); g.strokeStyle = rC().tick; g.globalAlpha = 0.45; g.lineWidth = 1;
     idx.forEach(function(i){ var px = Math.round(x.getPixelForValue(i) - w / 2) + 0.5; g.beginPath(); g.moveTo(px, a.top); g.lineTo(px, a.bottom); g.stroke(); });
@@ -2531,8 +2535,7 @@ function rPhaseKeyAfter(id, ctx, n) {
   box.insertAdjacentHTML('afterend', rPhaseKey(ctx.phases, ctx.phaseEst));
 }
 // The chart pills, in rows like the app's MedRailChips (operator 12/12): "Show on charts:" Skills used, Period phases
-// (and Segments, the report's own); then "Under time charts:" the medications and Dose changes; then the substances on
-// their own row. A pill is a toggle button (aria-pressed); a press redraws every chart, the pills stay in place.
+// then "Under time charts:" the medications, and the substances on their own line lined up under them (12/13). A pill is a toggle button (aria-pressed); a press redraws every chart, the pills stay in place.
 function rShowBar(ctx) {
   var box = document.getElementById('rShow'); if (!box) return;
   var items = rShowItems(ctx), pill = function(i){ return { k: 'm:' + i.key, label: rRailLabel(i), on: rShowOn(i.key), color: rMedColor(i.key) }; };
@@ -2540,7 +2543,7 @@ function rShowBar(ctx) {
   if (ctx.skillCounts) over.push({ k: 'skl', label: T('Skills used'), on: R_SKILLS });
   if (typeof CYCLE_DAYS !== 'undefined' && CYCLE_DAYS.length) over.push({ k: 'cyc', label: T('Period phases'), on: R_SHOW_CYC });
   // No Segments pill (operator 12/13): the Segment filter at the top already covers it; segment start lines stay drawn
-  if (meds.length) meds.push({ k: 'chg', label: T('Dose changes'), on: R_SHOW_CHG }); // doses are medications only
+  // No Dose changes pill (operator 12/13): the medication's dose bar shows each change where it steps
   var pills = over.concat(meds, recs);
   // The (i) after the label opens the rows note above the charts (rShowNote), when there is one
   var note = !!(ctx.lanes.length || ctx.days || ctx.phases);
@@ -2558,8 +2561,10 @@ function rShowBar(ctx) {
   var info = note ? '<button type="button" class="r-info" data-k="info" aria-expanded="' + (R_SHOW_NOTE ? 'true' : 'false') + '" aria-controls="rShowNote" aria-label="' + esc(T('About these rows')) + '" title="' + esc(T('About these rows')) + '" onclick="rShowInfo(this)">i</button>' : '';
   var rows = [];
   if (over.length) rows.push((items.length ? '' : info) + '<span class="lbl">' + esc(T('Show on charts:')) + '</span>' + btns(over));
-  if (meds.length) rows.push(info + '<span class="lbl">' + esc(T('Under time charts:')) + '</span>' + btns(meds));
-  if (recs.length) rows.push((meds.length ? '' : info + '<span class="lbl">' + esc(T('Under time charts:')) + '</span>') + btns(recs));
+  // Medications, then substances on their own line, both in one column after the label so they start at the same
+  // place (12/13: the substances used to wrap back under the label)
+  var under = [meds, recs].filter(function(l){ return l.length; }).map(function(l){ return '<div class="r-showline">' + btns(l) + '</div>'; });
+  if (under.length) rows.push(info + '<span class="lbl">' + esc(T('Under time charts:')) + '</span><div class="r-showcol">' + under.join('') + '</div>');
   box.innerHTML = rows.map(function(r){ return '<div class="r-showrow">' + r + '</div>'; }).join('');
   if (had) { var bs = box.querySelectorAll('[data-k]'); for (var i = 0; i < bs.length; i++) if (bs[i].getAttribute('data-k') === had) bs[i].focus(); }
 }
