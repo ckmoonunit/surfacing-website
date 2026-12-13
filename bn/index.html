@@ -5,8 +5,8 @@
 <script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));else if(location.pathname.endsWith("/index.html"))location.replace(location.href.replace("/index.html","/"));</script>
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Surfacing - ব্যক্তিগত মানসিক স্বাস্থ্যের উপসর্গ ট্র্যাকার</title>
-<meta name="description" content="PTSD, উদ্বেগ ও 40+ ধরনের সমস্যার জন্য মানসিক স্বাস্থ্যের উপসর্গ লিখে রাখার একটি ব্যক্তিগত ট্র্যাকার। কী ঘটেছিল লিখে রাখুন, আপনার প্যাটার্নগুলো দেখুন, আর আপনার থেরাপিস্টের সঙ্গে একটি এনক্রিপ্ট করা রিপোর্ট শেয়ার করুন।">
+<title>Surfacing - ব্যক্তিগত উপসর্গ ট্র্যাকার ও মেজাজের লগ</title>
+<meta name="description" content="PTSD, উদ্বেগ ও 40+ ধরনের সমস্যার জন্য ব্যক্তিগত উপসর্গ ট্র্যাকার, মেজাজের লগ ও ওষুধ ট্র্যাকার। ডোজ বদল দেখুন আর আপনার থেরাপিস্টের সঙ্গে রিপোর্ট শেয়ার করুন।">
 <link rel="canonical" href="https://surfacingapp.com/bn/">
 <!-- lang -->
 <link rel="alternate" hreflang="en" href="https://surfacingapp.com/">
@@ -60,7 +60,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/bn/">
 <meta property="og:title" content="Surfacing: এই মুহূর্তে একটু বিরতি, থেরাপির জন্য একটি রেকর্ড">
-<meta property="og:description" content="মানসিক স্বাস্থ্যের উপসর্গ লিখে রাখার একটি ব্যক্তিগত, অফলাইন ট্র্যাকার। কয়েক সেকেন্ডে লিখে রাখুন কী ঘটেছিল, আপনার প্যাটার্নগুলো দেখুন, আর আপনার থেরাপিস্টের সঙ্গে একটি এনক্রিপ্ট করা রিপোর্ট শেয়ার করুন।">
+<meta property="og:description" content="ব্যক্তিগত উপসর্গ ট্র্যাকার, মেজাজের লগ ও ওষুধ ট্র্যাকার। কয়েক সেকেন্ডে কী ঘটেছে লিখে রাখুন, আপনার প্যাটার্ন ও ডোজ বদল দেখুন, আর এনক্রিপ্ট করা রিপোর্ট শেয়ার করুন।">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -115,7 +115,7 @@
         "Surfacing mental health symptom tracker"
       ],
       "url": "https://surfacingapp.com/",
-      "description": "Surfacing is a mental health symptom tracker by Knight Developers LLC for iPhone and Android. A person logs what happened, how intense it was, the trigger and the coping skill they used, sees their patterns over time, and can share a password-protected report with their clinician. Free, no account, works offline, and the data stays on the phone.",
+      "description": "Surfacing is a mental health symptom tracker by Knight Developers LLC for iPhone and Android. A person logs what happened, how intense it was, the trigger and the coping skill they used, keeps a mood log and a medication tracker with every dose change dated, sees their patterns over time, and can share a password-protected report with their clinician. Free, no account, works offline, and the data stays on the phone.",
       "applicationCategory": "HealthApplication",
       "applicationSubCategory": "Mental health symptom tracker",
       "operatingSystem": "iOS, Android",
@@ -221,6 +221,7 @@
       "featureList": [
         "Quick check-ins: what happened, intensity from 1 to 10, the trigger, the coping skill used and whether it helped",
         "Field sets for 40+ conditions (PTSD, anxiety, depression, OCD, ADHD, grief, period tracking and more), plus custom conditions",
+        "Mood log and medication tracker: medications with dose and schedule, every dose change dated on the charts and in the report, dose and refill reminders, as needed medications with \"Did it help?\"",
         "Feelings library and body sensations, with writing prompts",
         "Charts, filters and segments that show patterns over time",
         "Password-protected, AES-256 encrypted HTML report for clinicians, with CSV and AI-readable JSON downloads",
@@ -422,6 +423,34 @@
         <div class="card-icon teal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1='4' y1='21' x2='4' y2='14'/><line x1='4' y1='10' x2='4' y2='3'/><line x1='12' y1='21' x2='12' y2='12'/><line x1='12' y1='8' x2='12' y2='3'/><line x1='20' y1='21' x2='20' y2='16'/><line x1='20' y1='12' x2='20' y2='3'/><line x1='1' y1='14' x2='7' y2='14'/><line x1='9' y1='8' x2='15' y2='8'/><line x1='17' y1='16' x2='23' y2='16'/></svg></div>
         <h3 class="h3" style="margin-bottom:12px;">পুরোপুরি নিজের মতো সাজানো যায়</h3>
         <p style="color:var(--text2);font-size:15px;line-height:1.7;">নিজের মতো করে সমস্যা, দক্ষতা ও চার্ট তৈরি করুন। অ্যাপ আপনার সাথে মানিয়ে নেয়, আপনাকে অ্যাপের সাথে নয়।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Medication tracker and dose changes ─────────────────────────────────────── -->
+<section id="medications">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">ওষুধ ট্র্যাকার</div>
+      <h2 class="h2">মেজাজের লগ আর ওষুধ ট্র্যাকার, একটি অ্যাপেই</h2>
+      <p class="lead">আপনার কেমন লাগছে আর কী ওষুধ নিচ্ছেন, দুটোই এক জায়গায় লিখে রাখুন। প্রতিটি ডোজ বদলের তারিখ সংরক্ষিত থাকে, তাই আপনার চার্টে দেখা যায় কী বদলেছে আর কখন।</p>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="card-icon purple"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7z'/><path d='m8.5 8.5 7 7'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">ডোজ বদল, তারিখ অনুযায়ী সংরক্ষিত</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">প্রতিটি ওষুধ তার ডোজ ও সময়সূচিসহ যোগ করুন। ডোজ বদলালে তারিখটাও সঙ্গে থেকে যায়, আর আপনার চার্ট ও রিপোর্টে সময়ের চার্টগুলোর নিচে ওষুধের সময়রেখা দেখা যায়।</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="card-icon teal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9'/><path d='M10.3 21a1.94 1.94 0 0 0 3.4 0'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">রিমাইন্ডার আর প্রয়োজন হলে নেওয়া ডোজ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">আপনার ফোনে ডোজ ও রিফিলের রিমাইন্ডার সেট করুন। প্রয়োজন হলে নেওয়া ওষুধ কোনো এন্ট্রিতে লিখে রাখুন আর উত্তর দিন "এতে কি কাজ হয়েছে?"</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="card-icon amber"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1='3' y1='20' x2='21' y2='20'/><path d='M3 15h4l3-7 4 10 3-6h4'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">পুরো ছবির বাকি অংশ</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">ক্যাফেইন, অ্যালকোহল, নিকোটিন ও গাঁজার জন্য ঐচ্ছিক সারি থাকে আপনার উপসর্গের পাশেই। Surfacing কখনো ডোজ নিয়ে পরামর্শ দেয় না: কোনো পরিবর্তনের সিদ্ধান্ত আপনার আর যিনি আপনার ওষুধ লিখে দেন তাঁর মধ্যে।</p>
       </div>
     </div>
   </div>

@@ -5,8 +5,8 @@
 <script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));else if(location.pathname.endsWith("/index.html"))location.replace(location.href.replace("/index.html","/"));</script>
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Surfacing - Soukromý deník příznaků duševního zdraví</title>
-<meta name="description" content="Soukromá aplikace pro sledování příznaků při PTSD, úzkosti a 40+ potížích. Zaznamenej, co se stalo, objev své vzorce a sdílej šifrovanou zprávu se svým terapeutem.">
+<title>Surfacing - Soukromý deník příznaků a nálady</title>
+<meta name="description" content="Soukromý deník příznaků, nálady a léků pro PTSD, úzkost a 40+ potíží. Prohlédni si změny dávky a sdílej zprávu se svým terapeutem.">
 <link rel="canonical" href="https://surfacingapp.com/cs/">
 <!-- lang -->
 <link rel="alternate" hreflang="en" href="https://surfacingapp.com/">
@@ -60,7 +60,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/cs/">
 <meta property="og:title" content="Surfacing - Pauza v dané chvíli, záznam pro terapii">
-<meta property="og:description" content="Soukromá offline aplikace pro sledování příznaků duševního zdraví. Zaznamenej během pár sekund, co se stalo, objev své vzorce a sdílej šifrovanou zprávu se svým terapeutem.">
+<meta property="og:description" content="Soukromý deník příznaků, nálady a léků. Zaznamenej za pár sekund, co se stalo, objev své vzorce a změny dávky a sdílej šifrovanou zprávu.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -115,7 +115,7 @@
         "Surfacing mental health symptom tracker"
       ],
       "url": "https://surfacingapp.com/",
-      "description": "Surfacing is a mental health symptom tracker by Knight Developers LLC for iPhone and Android. A person logs what happened, how intense it was, the trigger and the coping skill they used, sees their patterns over time, and can share a password-protected report with their clinician. Free, no account, works offline, and the data stays on the phone.",
+      "description": "Surfacing is a mental health symptom tracker by Knight Developers LLC for iPhone and Android. A person logs what happened, how intense it was, the trigger and the coping skill they used, keeps a mood log and a medication tracker with every dose change dated, sees their patterns over time, and can share a password-protected report with their clinician. Free, no account, works offline, and the data stays on the phone.",
       "applicationCategory": "HealthApplication",
       "applicationSubCategory": "Mental health symptom tracker",
       "operatingSystem": "iOS, Android",
@@ -221,6 +221,7 @@
       "featureList": [
         "Quick check-ins: what happened, intensity from 1 to 10, the trigger, the coping skill used and whether it helped",
         "Field sets for 40+ conditions (PTSD, anxiety, depression, OCD, ADHD, grief, period tracking and more), plus custom conditions",
+        "Mood log and medication tracker: medications with dose and schedule, every dose change dated on the charts and in the report, dose and refill reminders, as needed medications with \"Did it help?\"",
         "Feelings library and body sensations, with writing prompts",
         "Charts, filters and segments that show patterns over time",
         "Password-protected, AES-256 encrypted HTML report for clinicians, with CSV and AI-readable JSON downloads",
@@ -422,6 +423,34 @@
         <div class="card-icon teal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1='4' y1='21' x2='4' y2='14'/><line x1='4' y1='10' x2='4' y2='3'/><line x1='12' y1='21' x2='12' y2='12'/><line x1='12' y1='8' x2='12' y2='3'/><line x1='20' y1='21' x2='20' y2='16'/><line x1='20' y1='12' x2='20' y2='3'/><line x1='1' y1='14' x2='7' y2='14'/><line x1='9' y1='8' x2='15' y2='8'/><line x1='17' y1='16' x2='23' y2='16'/></svg></div>
         <h3 class="h3" style="margin-bottom:12px;">Plně přizpůsobitelné</h3>
         <p style="color:var(--text2);font-size:15px;line-height:1.7;">Vytvoř si vlastní zdravotní potíže, dovednosti a grafy. Aplikace se přizpůsobí tobě, ne naopak.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Medication tracker and dose changes ─────────────────────────────────────── -->
+<section id="medications">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Deník léků</div>
+      <h2 class="h2">Deník nálady a léků v jedné aplikaci</h2>
+      <p class="lead">Zaznamenávej na jednom místě, jak se cítíš a co bereš. Každá změna dávky si drží své datum, takže grafy ukazují, co se změnilo a kdy.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="card-icon purple"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7z'/><path d='m8.5 8.5 7 7'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">Změny dávky, uložené s datem</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Přidej každý lék s dávkou a rozvrhem. Když se dávka změní, datum zůstane u ní a tvoje grafy i zpráva ukážou časovou osu léků pod časovými grafy.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="card-icon teal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9'/><path d='M10.3 21a1.94 1.94 0 0 0 3.4 0'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">Připomínky a dávky podle potřeby</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Nastav si v telefonu připomínky dávek a doplnění léků. Zapiš lék užitý podle potřeby do záznamu a odpověz na otázku „Pomohlo to?“</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="card-icon amber"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1='3' y1='20' x2='21' y2='20'/><path d='M3 15h4l3-7 4 10 3-6h4'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">Celý obrázek</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Volitelné řádky pro kofein, alkohol, nikotin a konopí jsou hned vedle tvých příznaků. Surfacing nikdy neradí s dávkováním: změny jsou věcí mezi tebou a tím, kdo ti léky předepisuje.</p>
       </div>
     </div>
   </div>

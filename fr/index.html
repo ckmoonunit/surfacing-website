@@ -5,8 +5,8 @@
 <script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));else if(location.pathname.endsWith("/index.html"))location.replace(location.href.replace("/index.html","/"));</script>
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Surfacing - Suivi privé des symptômes de santé mentale</title>
-<meta name="description" content="Un outil privé de suivi des symptômes de santé mentale pour le TSPT, l'anxiété et 40+ problèmes de santé. Note ce qui s'est passé, vois tes schémas et partage un rapport chiffré avec ton thérapeute.">
+<title>Surfacing - Suivi privé des symptômes et de l'humeur</title>
+<meta name="description" content="Suivi privé des symptômes, de l'humeur et des médicaments pour le TSPT, l'anxiété et 40+ problèmes de santé. Vois tes changements de dose et partage un rapport avec ton thérapeute.">
 <link rel="canonical" href="https://surfacingapp.com/fr/">
 <!-- lang -->
 <link rel="alternate" hreflang="en" href="https://surfacingapp.com/">
@@ -60,7 +60,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/fr/">
 <meta property="og:title" content="Surfacing - Une pause sur le moment, une trace pour la thérapie">
-<meta property="og:description" content="Un outil privé et hors ligne de suivi des symptômes de santé mentale. Note ce qui s'est passé en quelques secondes, vois tes schémas et partage un rapport chiffré avec ton thérapeute.">
+<meta property="og:description" content="Suivi privé des symptômes, de l'humeur et des médicaments. Note ce qui s'est passé en quelques secondes, vois tes schémas et tes changements de dose, et partage un rapport chiffré.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -115,7 +115,7 @@
         "Surfacing mental health symptom tracker"
       ],
       "url": "https://surfacingapp.com/",
-      "description": "Surfacing is a mental health symptom tracker by Knight Developers LLC for iPhone and Android. A person logs what happened, how intense it was, the trigger and the coping skill they used, sees their patterns over time, and can share a password-protected report with their clinician. Free, no account, works offline, and the data stays on the phone.",
+      "description": "Surfacing is a mental health symptom tracker by Knight Developers LLC for iPhone and Android. A person logs what happened, how intense it was, the trigger and the coping skill they used, keeps a mood log and a medication tracker with every dose change dated, sees their patterns over time, and can share a password-protected report with their clinician. Free, no account, works offline, and the data stays on the phone.",
       "applicationCategory": "HealthApplication",
       "applicationSubCategory": "Mental health symptom tracker",
       "operatingSystem": "iOS, Android",
@@ -221,6 +221,7 @@
       "featureList": [
         "Quick check-ins: what happened, intensity from 1 to 10, the trigger, the coping skill used and whether it helped",
         "Field sets for 40+ conditions (PTSD, anxiety, depression, OCD, ADHD, grief, period tracking and more), plus custom conditions",
+        "Mood log and medication tracker: medications with dose and schedule, every dose change dated on the charts and in the report, dose and refill reminders, as needed medications with \"Did it help?\"",
         "Feelings library and body sensations, with writing prompts",
         "Charts, filters and segments that show patterns over time",
         "Password-protected, AES-256 encrypted HTML report for clinicians, with CSV and AI-readable JSON downloads",
@@ -422,6 +423,34 @@
         <div class="card-icon teal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1='4' y1='21' x2='4' y2='14'/><line x1='4' y1='10' x2='4' y2='3'/><line x1='12' y1='21' x2='12' y2='12'/><line x1='12' y1='8' x2='12' y2='3'/><line x1='20' y1='21' x2='20' y2='16'/><line x1='20' y1='12' x2='20' y2='3'/><line x1='1' y1='14' x2='7' y2='14'/><line x1='9' y1='8' x2='15' y2='8'/><line x1='17' y1='16' x2='23' y2='16'/></svg></div>
         <h3 class="h3" style="margin-bottom:12px;">Entièrement personnalisable</h3>
         <p style="color:var(--text2);font-size:15px;line-height:1.7;">Crée tes propres problèmes de santé, stratégies et graphiques. C'est l'app qui s'adapte à toi, pas l'inverse.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Medication tracker and dose changes ─────────────────────────────────────── -->
+<section id="medications">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Suivi des médicaments</div>
+      <h2 class="h2">Journal d'humeur et suivi des médicaments dans une seule app</h2>
+      <p class="lead">Note ce que tu ressens et ce que tu prends au même endroit. Chaque changement de dose garde sa date, pour que tes graphiques montrent ce qui a changé et quand.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="card-icon purple"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7z'/><path d='m8.5 8.5 7 7'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">Changements de dose, classés par date</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Ajoute chaque médicament avec sa dose et ses horaires. Quand une dose change, la date reste associée, et tes graphiques et ton rapport affichent une chronologie des médicaments sous les graphiques temporels.</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="card-icon teal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9'/><path d='M10.3 21a1.94 1.94 0 0 0 3.4 0'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">Rappels et prises au besoin</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Programme des rappels de prise et de renouvellement sur ton téléphone. Note un médicament pris au besoin dans une entrée et réponds à « Ça a aidé ? »</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="card-icon amber"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1='3' y1='20' x2='21' y2='20'/><path d='M3 15h4l3-7 4 10 3-6h4'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">Le reste du tableau</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">Des lignes facultatives pour la caféine, l'alcool, la nicotine et le cannabis, à côté de tes symptômes. Surfacing ne donne jamais de conseils de dosage : les changements se décident entre toi et ton prescripteur.</p>
       </div>
     </div>
   </div>

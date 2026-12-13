@@ -5,8 +5,8 @@
 <script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));else if(location.pathname.endsWith("/index.html"))location.replace(location.href.replace("/index.html","/"));</script>
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Surfacing - プライベートなメンタルヘルス症状記録アプリ</title>
-<meta name="description" content="PTSD、不安、その他40以上の病気に対応した、プライベートなメンタルヘルス症状記録アプリ。起きたことを記録し、パターンを確認し、暗号化レポートをセラピストと共有できます。">
+<title>Surfacing - プライベートな症状・気分記録アプリ</title>
+<meta name="description" content="PTSD、不安など40以上の病気に対応した、プライベートな症状・気分・服薬記録アプリ。用量の変更を確認し、レポートをセラピストと共有できます。">
 <link rel="canonical" href="https://surfacingapp.com/ja/">
 <!-- lang -->
 <link rel="alternate" hreflang="en" href="https://surfacingapp.com/">
@@ -60,7 +60,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/ja/">
 <meta property="og:title" content="Surfacing - その瞬間にひと呼吸、セラピーには記録を">
-<meta property="og:description" content="プライベートでオフラインのメンタルヘルス症状記録アプリ。起きたことを数秒で記録し、パターンを確認し、暗号化レポートをセラピストと共有できます。">
+<meta property="og:description" content="プライベートな症状・気分・服薬記録アプリ。起きたことを数秒で記録し、パターンや用量の変更を確認して、暗号化レポートを共有できます。">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -115,7 +115,7 @@
         "Surfacing mental health symptom tracker"
       ],
       "url": "https://surfacingapp.com/",
-      "description": "Surfacing is a mental health symptom tracker by Knight Developers LLC for iPhone and Android. A person logs what happened, how intense it was, the trigger and the coping skill they used, sees their patterns over time, and can share a password-protected report with their clinician. Free, no account, works offline, and the data stays on the phone.",
+      "description": "Surfacing is a mental health symptom tracker by Knight Developers LLC for iPhone and Android. A person logs what happened, how intense it was, the trigger and the coping skill they used, keeps a mood log and a medication tracker with every dose change dated, sees their patterns over time, and can share a password-protected report with their clinician. Free, no account, works offline, and the data stays on the phone.",
       "applicationCategory": "HealthApplication",
       "applicationSubCategory": "Mental health symptom tracker",
       "operatingSystem": "iOS, Android",
@@ -221,6 +221,7 @@
       "featureList": [
         "Quick check-ins: what happened, intensity from 1 to 10, the trigger, the coping skill used and whether it helped",
         "Field sets for 40+ conditions (PTSD, anxiety, depression, OCD, ADHD, grief, period tracking and more), plus custom conditions",
+        "Mood log and medication tracker: medications with dose and schedule, every dose change dated on the charts and in the report, dose and refill reminders, as needed medications with \"Did it help?\"",
         "Feelings library and body sensations, with writing prompts",
         "Charts, filters and segments that show patterns over time",
         "Password-protected, AES-256 encrypted HTML report for clinicians, with CSV and AI-readable JSON downloads",
@@ -422,6 +423,34 @@
         <div class="card-icon teal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1='4' y1='21' x2='4' y2='14'/><line x1='4' y1='10' x2='4' y2='3'/><line x1='12' y1='21' x2='12' y2='12'/><line x1='12' y1='8' x2='12' y2='3'/><line x1='20' y1='21' x2='20' y2='16'/><line x1='20' y1='12' x2='20' y2='3'/><line x1='1' y1='14' x2='7' y2='14'/><line x1='9' y1='8' x2='15' y2='8'/><line x1='17' y1='16' x2='23' y2='16'/></svg></div>
         <h3 class="h3" style="margin-bottom:12px;">自由にカスタマイズ</h3>
         <p style="color:var(--text2);font-size:15px;line-height:1.7;">病気、対処法、グラフを自分で作れます。あなたがアプリに合わせるのではなく、アプリがあなたに合わせます。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Medication tracker and dose changes ─────────────────────────────────────── -->
+<section id="medications">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">服薬記録</div>
+      <h2 class="h2">気分の記録と服薬記録をひとつのアプリで</h2>
+      <p class="lead">気持ちと飲んでいる薬を同じ場所に記録できます。用量の変更はすべて日付つきで残るので、グラフで何がいつ変わったかがわかります。</p>
+    </div>
+    <div class="grid-3">
+      <div class="card fade-up fade-up-delay-1">
+        <div class="card-icon purple"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7z'/><path d='m8.5 8.5 7 7'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">用量の変更を日付ごとに記録</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">薬ごとに用量とスケジュールを登録します。用量が変わっても日付が残り、グラフとレポートでは時系列グラフの下に薬のタイムラインが表示されます。</p>
+      </div>
+      <div class="card fade-up fade-up-delay-2">
+        <div class="card-icon teal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d='M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9'/><path d='M10.3 21a1.94 1.94 0 0 0 3.4 0'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">リマインダーと頓服薬</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">服薬と再受取のリマインダーをスマホに設定できます。頓服薬は記録に追加して「役に立ちましたか?」に答えられます。</p>
+      </div>
+      <div class="card fade-up fade-up-delay-3">
+        <div class="card-icon amber"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1='3' y1='20' x2='21' y2='20'/><path d='M3 15h4l3-7 4 10 3-6h4'/></svg></div>
+        <h3 class="h3" style="margin-bottom:12px;">そのほかの要素</h3>
+        <p style="color:var(--text2);font-size:15px;line-height:1.7;">カフェイン、お酒、ニコチン、大麻の項目を必要に応じて症状の横に並べられます。Surfacingが用量について助言することは一切ありません。変更はあなたと処方者の間で決めることです。</p>
       </div>
     </div>
   </div>
