@@ -20,6 +20,8 @@ const FILE = 'Surfacing_Log';
 const DASH = new RegExp('[' + String.fromCharCode(0x2013, 0x2014) + ']'); // barred house-wide
 const list = v => (v ? v.split(', ') : []);
 // Strings the demo person typed (the app never translates those), then the sample's own lines. Names used everywhere stay as they are.
+// Medication names are proper nouns from the app's drug list: never collected here, shown as they are in every language.
+// builtin also holds custom chart titles that are the app's own template titles: the app catalog translates those.
 const KEEP = new Set(['5-4-3-2-1']), BUILTIN = new Set(DATA.builtin);
 const typed = [...new Set([
   ...DATA.entries.map(e => e.description), ...DATA.segments.map(s => s.name), ...DATA.custom_charts.map(c => c.title),
@@ -102,6 +104,9 @@ for (const L of LANGS) {
     conditionEvents: DATA.condition_events, trackingStarted: DATA.condition_tracking_started,
     selectedConditions: DATA.selected_conditions, customConditions: [], customCharts: DATA.custom_charts.map(c => ({ ...c, title: my(c.title) })),
     customFieldDefs: () => [], conditionName, includeLocations: false, tr: s => I.tr(s, L), feelLabel: s => I.feelLabel(s, L),
+    // 1.6.24: the medication list and its dose history, period days, and the substances (on, as if switched on at export)
+    medications: DATA.medications || [], medEvents: DATA.med_events || [], cycleDays: DATA.cycle_days || [], cycleHbc: DATA.cycle_hbc || [],
+    includeRecreational: DATA.include_recreational === true, railKeys: DATA.rail_keys || [],
   }, DATA.exported_at, DATA.time_zone, DATA.utc_offset_minutes);
   // What the demo person typed is already in their language: the app must not translate it a second time
   if (L !== 'en') for (const k of typed) delete payload.data_i18n[own[k]];
@@ -125,10 +130,14 @@ for (const L of LANGS) {
   const load = `    ALL = parsed.entries;
     CUSTOM_CHARTS = parsed.custom_charts || [];
     SELECTED_CONDITIONS = parsed.selected_conditions || [];
+    CUSTOM_CONDS = parsed.custom_conditions || [];
+    COMMON_TRIGGERS = parsed.common_triggers || [];
     SEGMENTS = parsed.segments || [];
     COND_EVENTS = parsed.condition_events || [];
     CYCLE_DAYS = parsed.cycle_days || [];
     CYCLE_HBC = parsed.hormonal_birth_control || [];
+    PRESSURE = parsed.pressure_readings || [];
+    PRESSURE_ELEV = parsed.pressure_elevation || null;
     COND_NAMES_X = parsed.condition_names || {};
     R190 = parsed.r190 || {};
     DATA_I18N = parsed.data_i18n || {};

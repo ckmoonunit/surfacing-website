@@ -34,6 +34,8 @@ const appText = p => readFileSync(join(APP, p), 'utf8');
 const { CONDITION_GROUPS, CONDITION_ALIASES, FEELINGS, PHYSICAL_SYMPTOMS } = await app('src/types/index.ts');
 const { builtInFieldsFor, TRIGGER_CONDITIONS, TRIGGER_SUGGESTIONS, SHARED_FIELD_KEYS } = await app('src/config/conditionFields.ts');
 const HOME = appText('src/screens/HomeScreen.tsx'), CHARTS = appText('src/charts/reportCharts.ts');
+// The conditions the live sample report has (scripts/sample-data.json): their pages say the sample has their cards
+const SAMPLE_CONDS = JSON.parse(readFileSync(join(ROOT, 'scripts/sample-data.json'), 'utf8')).selected_conditions;
 const DASH = new RegExp('[' + String.fromCharCode(0x2013, 0x2014) + ']'); // barred house-wide
 
 // ── Text ─────────────────────────────────────────────────────────────────────
@@ -155,7 +157,8 @@ function build(c) {
     ...fields.filter(f => f.type !== 'text').map(f => [a(f.label), card(f) + (f.dependsOn ? t(' Counts only entries that answered yes to "{q}".', { q: a(parentOf(f).label) }) : '')]),
   ];
   const reportAll = ['Entries over time', 'Average Intensity over time', 'Highest Intensity over time', 'Entries by day (calendar)', 'Entries by hour of the day',
-    'Entries by weekday and time of day', 'Feelings named', 'Body sensations by region', 'Skills used', 'Did it help, average', 'Numbing behaviors', 'Locations named'].map(s => a(chartTitle(s)));
+    'Entries by weekday and time of day', 'Feelings named', 'Body sensations by region', 'Skills used', 'Did it help, average', 'Numbing behaviors', 'Locations named',
+    'Medication timeline', 'Intensity before and after each medication change', 'Caffeine per day', 'Alcohol per day', 'Intensity by cycle phase', 'The week before your period'].map(s => a(chartTitle(s)));
 
   // The example entry: the app's own labels, the condition file's invented answers
   const x = c.example, ans = x.answers, chips = (xs, tr = a) => `<span class="cp-chips">${xs.map(s => `<span>${esc(tr(s))}</span>`).join('')}</span>`;
@@ -290,7 +293,9 @@ ${rows(reportMine)}
     <h3>${h('The rest of the report')}</h3>
     <p class="cp-note">${h('Each card shows when there are entries for it.')}</p>
     <ul class="cp-cards">${reportAll.map(s => `<li>${esc(s)}</li>`).join('')}</ul>
-    <p class="cp-note">${h('The live sample report uses invented data for anxiety, panic and depression, so it has no {name} cards. Every other part works the same.', S)} <a href="../sample-report.html">${h('Open the sample report')}</a></p>
+    <p class="cp-note">${SAMPLE_CONDS.includes(c.id)
+      ? h('The live sample report uses invented data: anxiety, panic and depression, three medications, caffeine, alcohol and logged periods. Its {name} cards are there to try.', S)
+      : h('The live sample report uses invented data: anxiety, panic and depression, three medications, caffeine, alcohol and logged periods. It has no {name} cards. Every other part works the same.', S)} <a href="../sample-report.html">${h('Open the sample report')}</a></p>
   </section>
 
   <section class="cp-sec" id="privacy">

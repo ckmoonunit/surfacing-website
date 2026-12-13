@@ -30,7 +30,6 @@
   "skill": "Dark room",
   "helped": 6,
   "answers": {
-   "episode_occurred": true,
    "aura": true,
    "duration": 6,
    "severity": 8,
