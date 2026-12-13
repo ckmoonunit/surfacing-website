@@ -122,6 +122,14 @@ for (const L of LANGS) {
   html = put(html, '<meta charset="utf-8">', m => m + '\n<meta name="robots" content="noindex">\n<link rel="icon" href="data:,">'); // the report's policy blocks /favicon.ico, and Firefox logs that
   // Phones: room above the header and the filters, so the help tips there fit without covering anything
   html = put(html, '</style>\n</head>', m => '@media screen and (max-width:640px){.wrap{padding-top:58px}.page-header{align-items:flex-start;margin-bottom:34px}}\n' + m);
+  // The sample never asks for a password, so it ships without the lock screen and the decryption library. With them in,
+  // anything that reads the file without running it (AI assistants, link previews) saw "Encrypted Report" and 214 KB of
+  // cipher code first, and said the sample was encrypted. It never was.
+  const cut = (h, from, to, past = false) => { const a = h.indexOf(from), b = h.indexOf(to, a); if (a < 0 || b < 0 || h.indexOf(from, a + 1) >= 0) throw new Error(`the builder changed: expected one ${from}`); return h.slice(0, a) + h.slice(past ? b + to.length : b); };
+  html = cut(html, '<script>;(function (root, factory) {', '</script>\n', true);
+  html = cut(html, '<!-- ── Lock screen', '<!-- ── Main app');
+  html = put(html, '<div id="appWrap" style="display:none">', () => '<div id="appWrap">');
+  if (/CryptoJS\.|id="lockScreen"/.test(html.slice(0, html.indexOf('function unlockInner')))) throw new Error('lock screen or cipher code left before unlockInner');
   html = put(html, '<body>\n', m => m + `<div id="sampleBanner" style="position:sticky;top:0;z-index:100000;background:#10243f;border-bottom:1px solid rgba(245,158,11,.45);color:#f3b44b;font:600 13px/1.45 -apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif;padding:9px 16px;text-align:center;">
 &#9888; ${esc(own[BANNER])} <a href="${page('reporting.html')}" style="color:#8fc7ff;text-decoration:underline;">&larr; surfacingapp.com</a>
 </div>
@@ -163,8 +171,7 @@ dl = function (name, content, mime) { dlNamed(name.replace('${FILE}', ${inScript
 ${rename}window.addEventListener('DOMContentLoaded', function () {
   try {
     var parsed = JSON.parse(document.getElementById('samplePayload').textContent);
-${load}    document.getElementById('lockScreen').style.display = 'none';
-    document.getElementById('appWrap').style.display = '';
+${load}    document.getElementById('appWrap').style.display = '';
     applyTheme(); initBuilder(); initCal(); renderCfFilters(); renderAll();
     if (typeof sfPlaceAnnos === 'function') setTimeout(sfPlaceAnnos, 60);
   } catch (e) { if (window.console) console.error(e); }
