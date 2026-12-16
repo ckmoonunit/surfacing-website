@@ -32,6 +32,7 @@
 - [Surfacing Feelings MCP server](https://surfacingapp.com/mcp.html): free remote MCP server (registry name com.surfacingapp/feelings) that gives AI assistants this same feelings list and body map. Endpoint https://surfacing-mcp.knightdevelopers.com/mcp, Streamable HTTP, no auth, read-only, stores nothing.
 - [Conditions](https://surfacingapp.com/conditions/): one page for each of the 45 conditions in the app (PTSD, panic, OCD, ADHD, grief and more), listing the questions it asks, its writing prompts, and what the clinician report shows.
 - [Live sample report](https://surfacingapp.com/sample-report.html): an interactive example of the report a patient can send a clinician. Invented data: anxiety, panic and depression, three medications with a dose change, caffeine, alcohol and logged periods.
+- [How to choose a private mental health app](https://surfacingapp.com/choose-private-mental-health-app.html): a patient checklist for judging any mental health app's privacy (accounts, data storage, trackers, store privacy labels, HIPAA claims, export and delete), with cited FTC and APA sources.
 
 ## About the app
 - [For patients](https://surfacingapp.com/patients.html)
