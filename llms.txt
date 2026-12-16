@@ -22,6 +22,7 @@
 - Feelings library: 833 feeling words in 22 categories and 537 body sensations, searchable, with no category labeled good or bad.
 - Mood log and medication tracker, with dose changes: add medications with their dose and schedule. Every dose change keeps its date and shows on the charts and in the report as a medication timeline under the time charts. Dose and refill reminders are set on the phone. As needed medications are logged on an entry with a "Did it help?" answer. Optional caffeine, alcohol, nicotine, and cannabis rows. Surfacing never gives dosing advice.
 - Conditions: PTSD, period tracking, grief, and 40+ others, each with its own fields. Users can build custom conditions.
+- Sleep tracking: hours slept on several conditions, and an insomnia sleep diary with hours slept, minutes to fall asleep, night waking, whether you felt rested, and medication.
 - Track progress over time: charts in steps from 1 hour to 1 year, filters, and segments that separate periods such as a run of episodes or a time of grief. Period tracking puts cycle phases behind every chart. Migraine charts show headache days per month, where it hurts, and air pressure from the phone's sensor (no location, no internet).
 - Customizable charts and tables.
 - Clinician reports: users export a password-protected, self-contained HTML report (charts, filters, full entry history) that opens in any browser, with CSV and AI-readable JSON downloads inside. The report can be read in English or the user's language.
