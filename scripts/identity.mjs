@@ -40,6 +40,16 @@ export const ORG = {
   contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', email: 'service@surfacingapp.com' },
 };
 
+// 12/16: the brand itself, on its own domain, with its logo (research: ChatGPT and search engines show a logo for a
+// brand they can pin down; "Surfacing" is also a novel, an album, songs and films). Knight Developers stays the publisher.
+export const BRAND_ID = `${SITE}/#organization`;
+export const BRAND = {
+  '@type': 'Organization', '@id': BRAND_ID, name: 'Surfacing', alternateName: ['Surfacing app', 'Surfacing: Symptom Tracker'],
+  url: `${SITE}/`, logo: image(ICONS[0], { '@id': `${SITE}/#logo`, caption: 'Surfacing app icon' }),
+  parentOrganization: { '@id': ORG_ID },
+  sameAs: [APP_STORE, PLAY_STORE, 'https://www.wikidata.org/wiki/Q142555720', 'https://alternativeto.net/software/surfacing/about/', 'https://www.instagram.com/surfacingapp/', 'https://x.com/SurfacingApp', 'https://www.reddit.com/user/SurfacingApp/'],
+};
+
 export const APP = {
   '@type': 'SoftwareApplication', '@id': APP_ID, name: 'Surfacing',
   alternateName: ['Surfacing: Symptom Tracker', 'Surfacing mental health symptom tracker'],
@@ -53,7 +63,10 @@ export const APP = {
   screenshot: SHOTS.map(s => image(s, { caption: s.caption })),
   installUrl: `${SITE}/download.html`,
   downloadUrl: [APP_STORE, PLAY_STORE],
-  sameAs: [APP_STORE, PLAY_STORE, 'https://www.instagram.com/surfacingapp/', 'https://x.com/SurfacingApp', 'https://www.reddit.com/user/SurfacingApp/'],
+  // 12/16: Wikidata + AlternativeTo tie this app to its third-party records (the name "Surfacing" is shared by a novel,
+  // an album, songs and films), and thumbnailUrl names the icon outright for engines that show one beside the name.
+  thumbnailUrl: `${SITE}/${ICONS[1].file}`,
+  sameAs: [APP_STORE, PLAY_STORE, 'https://www.wikidata.org/wiki/Q142555720', 'https://alternativeto.net/software/surfacing/about/', 'https://www.instagram.com/surfacingapp/', 'https://x.com/SurfacingApp', 'https://www.reddit.com/user/SurfacingApp/'],
   featureList: [
     'Quick check-ins: what happened, intensity from 1 to 10, the trigger, the coping skill used and whether it helped',
     'Field sets for 40+ conditions (PTSD, anxiety, depression, OCD, ADHD, grief, period tracking and more), plus custom conditions',
@@ -71,9 +84,9 @@ const WEBSITE = { '@type': 'WebSite', '@id': `${SITE}/#website`, name: 'Surfacin
 
 // The English pages that carry the full app identity. build-lang.mjs copies their JSON-LD into every language unchanged.
 const PAGE_LD = {
-  'index.html': [ORG, WEBSITE, APP],
-  'download.html': [ORG, APP],
-  'press.html': [ORG, APP, { '@type': 'WebPage', '@id': `${SITE}/press.html`, url: `${SITE}/press.html`, name: 'Surfacing press kit', isPartOf: { '@id': `${SITE}/#website` }, about: { '@id': APP_ID }, publisher: { '@id': ORG_ID } }],
+  'index.html': [ORG, BRAND, WEBSITE, APP],
+  'download.html': [ORG, BRAND, APP],
+  'press.html': [ORG, BRAND, APP, { '@type': 'WebPage', '@id': `${SITE}/press.html`, url: `${SITE}/press.html`, name: 'Surfacing press kit', isPartOf: { '@id': `${SITE}/#website` }, about: { '@id': APP_ID }, publisher: { '@id': ORG_ID } }],
 };
 // Image entries for the sitemap: only images that are on that page (Google reads image:loc only; captions are notes).
 const PAGE_IMAGES = {
