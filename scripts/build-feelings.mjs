@@ -326,6 +326,9 @@ ${hreflang(url)}<meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${root(depth)}assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
 <link rel="icon" href="${root(depth)}assets/favicon.ico?v=4" sizes="any">
+<link rel="icon" href="/assets/icon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="${root(depth)}assets/icon-180.png?v=4">
 <link rel="stylesheet" href="${root(depth)}css/style.css?v=20">
