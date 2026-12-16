@@ -221,6 +221,36 @@ document.querySelectorAll('.filter-pill').forEach(pill => {
     if (q && /^[a-z0-9-]{1,24}$/.test(q)) sessionStorage.setItem('surf_src', q);
     src = sessionStorage.getItem('surf_src');
   } catch (e) { /* storage blocked: no source */ }
+  // Tap counter (12/16, operator: "build the counter"). The stores hide sources at our volume, so the site counts
+  // its own store-button taps: one beacon per tap to surfacing-count.knightdevelopers.com (repo surfacing-counter),
+  // which adds 1 to that day's total for (store, page, the site the visit started from, ?src= tag). No cookie, no id:
+  // the start-of-visit host sits in sessionStorage for this tab only. 'none' = typed, bookmarked, or no referrer sent.
+  let from = 'none';
+  try {
+    from = sessionStorage.getItem('surf_ref') || '';
+    if (!from) {
+      let h = '';
+      try { h = new URL(document.referrer).hostname.toLowerCase().replace(/^www\./, ''); } catch (e) { /* no referrer */ }
+      from = h && !/(^|\.)surfacingapp\.com$/.test(h) ? h : 'none';
+      sessionStorage.setItem('surf_ref', from);
+    }
+  } catch (e) { from = 'none'; }
+  const COUNTER = 'https://surfacing-count.knightdevelopers.com/t';
+  const slug = page.toLowerCase().replace(/[^a-z0-9-]/g, '-').slice(0, 80);
+  const count = e => {
+    const a = e.target && e.target.closest && e.target.closest('a[href]');
+    if (!a || !navigator.sendBeacon) return;
+    const h = a.href;
+    if (/action=write-review|showAllReviews/.test(h)) return;
+    const store = /apps\.apple\.com\/.*id6764362634/.test(h) ? 'ios'
+      : /play\.google\.com\/store\/apps\/details\?id=com\.surfacing\.app/.test(h) ? 'android' : '';
+    if (!store) return;
+    const body = new URLSearchParams({ s: store, p: slug, r: from.slice(0, 80) });
+    if (src) body.set('c', src);
+    try { navigator.sendBeacon(COUNTER, body.toString()); } catch (e) { /* never block the link */ }
+  };
+  document.addEventListener('click', count, true);
+  document.addEventListener('auxclick', e => { if (e.button === 1) count(e); }, true);
   const tag = (a, share) => {
     const h = a.getAttribute('href') || '';
     if (/action=write-review|showAllReviews/.test(h)) return;

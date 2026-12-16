@@ -660,7 +660,7 @@ ${footer}
 </div>
 ${toast}
 <script src="${root('')}js/languages.js?v=5" defer></script>
-<script src="${root('')}js/main.js?v=11" defer></script>
+<script src="${root('')}js/main.js?v=12" defer></script>
 <script>
 (function () {
   var root = document.documentElement;
@@ -905,7 +905,7 @@ ${up(footer)}
 
 ${toast}
 <script src="${root('../')}js/languages.js?v=5" defer></script>
-<script src="${root('../')}js/main.js?v=11" defer></script>
+<script src="${root('../')}js/main.js?v=12" defer></script>
 <script>
 (function () {
   var toastEl = document.getElementById('toast'), toastT;
@@ -959,7 +959,7 @@ ${markActive(navHtml)}
 
 ${footer}
 <script src="${root('')}js/languages.js?v=5" defer></script>
-<script src="${root('')}js/main.js?v=11" defer></script>
+<script src="${root('')}js/main.js?v=12" defer></script>
 <script>document.getElementById('wp-print').addEventListener('click', function () { window.print(); });</script>
 </body>
 </html>
