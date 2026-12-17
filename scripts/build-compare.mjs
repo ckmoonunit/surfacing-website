@@ -60,6 +60,7 @@ const SKEY = {
   's-hipaa': ['Surfacing: privacy and data handling', `${SITE}/hipaa.html`],
   's-report': ['Surfacing: the clinician report', `${SITE}/reporting.html`],
   's-cond': ['Surfacing: conditions you can track', `${SITE}/conditions/`],
+  's-home': ['Surfacing home page (medications, dose and refill reminders)', `${SITE}/`],
 };
 const LABEL = {
   'https://bearable.app/pricing': 'Bearable pricing',
@@ -145,62 +146,63 @@ const surfacing = id => {
   return qs.length ? `<ul class="cmp-q">${qs.map(q => `<li>${esc(q)}</li>`).join('')}</ul>` : '<span class="cmp-muted">No questions of its own. Uses the entry every condition has.</span>';
 };
 
-// One app's row in a condition block
-const SURF_SRC = { price: ['s-as', 's-play'], account: ['s-hipaa'], data: ['s-hipaa'], apple: ['s-as'], play: ['s-play'], export: ['s-report'], platforms: ['s-as', 's-play'], languages: ['s-as'] };
-const S_LABEL = { match: 'Surfacing has it', partly: 'Partly', no: 'Not in Surfacing' };
-const appRow = (key, id, cond) => {
-  const a = BYKEY[key], c = a.conditions[id];
-  const refs = [];
-  const take = x => { refs.push(...(x?.src || [])); };
-  const svc = /Therapy service|Prescription program/.test(a.type.kind);
-  const name = `<strong>${esc(a.name)}</strong><span class="cmp-kind${svc ? ' cmp-kind-svc' : ''}">${esc(a.type.kind)}</span>`;
-  take(c); take(a.type);
-  if (!a.available) return `<tr class="cmp-gone">
-          <th scope="row"><strong>${esc(a.name)}</strong></th>
-          <td colspan="4" data-label="Status">${text(c.v)}</td>
-          <td data-label="Sources" class="cmp-src">${sup(refs, a.name)}</td>
-        </tr>`;
-  const feats = (c.features || []).map(f => {
-    if (!S_LABEL[f.s]) throw new Error(`${key}/${id}: feature status ${f.s}`);
-    take(f);
-    return `<li class="cmp-${f.s}"><span class="cmp-f">${text(f.f)}</span><span class="cmp-pill">${S_LABEL[f.s]}</span>${(n => n ? `<span class="cmp-snote">${text(n)}</span>` : '')(snote(f.note))}</li>`;
-  }).join('');
-  const edges = (a.edge || []).map(e => {
-    if (!SURF_SRC[e.field] || !a[e.field]) throw new Error(`${key}: edge field ${e.field}`);
-    if (/^Not confirmed/.test(a[e.field].v)) throw new Error(`${key}: edge on an unconfirmed ${e.field}`);
-    take(a[e.field]); refs.push(...SURF_SRC[e.field]);
-    return `<li>${text(e.v)}</li>`;
-  }).join('');
-  for (const f of ['platforms', 'price', 'account', 'apple', 'play']) take(a[f]);
-  refs.push(SKEY['s-cond'][1]);
-  return `<tr>
-          <th scope="row">${name}<span class="cmp-type">${text(a.type.v)}</span><span class="cmp-plat">${text(a.platforms.v)}</span></th>
-          <td data-label="For ${esc(cond)}"><p class="cmp-offer">${text(c.v)}</p>${feats ? `<ul class="cmp-feats">${feats}</ul>` : ''}${c.lacks ? `<p class="cmp-lacks">${text(c.lacks)}</p>` : ''}${edges ? `<div class="cmp-edge"><span>Where Surfacing differs</span><ul>${edges}</ul></div>` : ''}</td>
-          <td data-label="Price">${text(a.price.v)}</td>
-          <td data-label="Account">${text(a.account.v)}</td>
-          <td data-label="Privacy labels"><span class="cmp-lbl">App Store:</span> ${text(a.apple.v)}<br><span class="cmp-lbl">Google Play:</span> ${text(a.play.v)}</td>
-          <td data-label="Sources" class="cmp-src">${sup(refs, a.name)}</td>
-        </tr>`;
+// One comparison table per condition: Surfacing plus up to 3 other apps (competitors.json "named" is in the order to
+// show them), the same fixed rows for every condition. Delisted apps get one line under the table.
+const MAX_APPS = 3;
+// Surfacing's cells. Its questions come from the app; the rest from its own pages.
+const SURF_ROWS = {
+  what: ['Tracker and journal: a private symptom tracker with a form for each condition.', ['s-cond']],
+  feel: ['Yes: intensity 1 to 10, a feelings word list and body sensations on every entry.', ['s-cond']],
+  charts: ['Yes: charts in the app, Chart Builder (line, bar, pie), and charts in the report.', ['s-report']],
+  report: ['Yes: a password-protected report file with charts and the full entry history, opens in any browser; CSV and JSON inside. Free.', ['s-report']],
+  meds: ['Yes: your medications with doses, dose and refill reminders; dose changes show on the report charts.', ['s-home', 's-report']],
+  own: ['Yes: your own conditions with your own questions, write-in answers, your own triggers and skills.', ['s-cond']],
 };
-/** The feature note without what the pill already says: "Surfacing: partly. X" reads "X"; "does not have this." goes. */
-const snote = n => {
-  const t = n.replace(/^Surfacing:\s*/, '').replace(/^partly[.,:;]?\s*/i, '').replace(/^(does not have this|not in Surfacing)( for this condition)?\.?\s*/i, '').trim();
-  return t ? t[0].toUpperCase() + t.slice(1) : '';
-};
-const appOrder = (x, y) => BYKEY[x].name.localeCompare(BYKEY[y].name, 'en', { sensitivity: 'base' });
+const surfOv = label => OVERVIEW.find(r => r[0] === label)[1];
+const ROWS = [
+  // [label, Surfacing cell (id => [text or html, refs, isHtml]), other app's cell (app, cond) => value object]
+  ['What it is', () => SURF_ROWS.what, a => a.what],
+  ['Questions made for this condition', id => [surfacing(id), [slugOf[id] ? `${SITE}/conditions/${slugOf[id]}.html` : 's-cond'], true], (a, id) => a.conditions[id].asks],
+  ['Daily symptom log for this condition', id => [hasQs(id) ? 'Yes: the questions above, on every entry for it.' : 'Partly: the entry every condition has.', [slugOf[id] ? `${SITE}/conditions/${slugOf[id]}.html` : 's-cond']], (a, id) => a.conditions[id].log],
+  ['Intensity and feelings per entry', () => SURF_ROWS.feel, a => a.feel],
+  ['Charts over time', () => SURF_ROWS.charts, a => a.charts],
+  ['Report to share with a clinician (format)', () => SURF_ROWS.report, a => a.report],
+  ['Medication tracking', () => SURF_ROWS.meds, a => a.meds],
+  ['Add your own questions or symptoms', () => SURF_ROWS.own, a => a.own],
+  ['Price', () => surfOv('Price'), a => a.price],
+  ['Account required', () => surfOv('Account required'), a => a.account],
+  ['Where data lives', () => surfOv('Where data is stored'), a => a.data],
+  ['Apple privacy label', () => surfOv('Apple privacy label'), a => a.apple],
+  ['Languages (App Store count)', () => surfOv('Languages (App Store count)'), a => a.languages],
+];
+const hasQs = id => (TRIGGER_CONDITIONS.has(id) ? 1 : 0) + builtInFieldsFor(id).filter(f => !SKIP.has(f.key)).length > 0;
 const condBlock = c => {
   const slug = slugOf[c.id];
-  const keys = [...(DATA.named[c.id] || [])].sort(appOrder);
-  return `    <article class="cmp-cond" id="c-${c.id}">
+  const named = DATA.named[c.id] || [];
+  const shown = named.filter(k => BYKEY[k].available).slice(0, MAX_APPS).map(k => BYKEY[k]);
+  const gone = named.filter(k => !BYKEY[k].available).map(k => BYKEY[k]);
+  for (const a of shown) for (const [label, , get] of ROWS) { const v = get(a, c.id); if (!v || typeof v.v !== 'string') throw new Error(`${a.key}/${c.id}: no cell for ${label}`); }
+  const rows = ROWS.map(([label, surf, get]) => {
+    const [st, sk, isHtml] = surf(c.id);
+    const us = isHtml ? `${st} <sup class="cmp-src">${sup(sk)}</sup>` : cell(st, sk);
+    return `        <tr>
+          <th scope="row">${esc(label)}</th>
+          <td class="cmp-us">${us}</td>
+${shown.map(a => { const v = get(a, c.id); return `          <td>${cell(v.v, v.src || [], a.name)}</td>`; }).join('\n')}
+        </tr>`;
+  }).join('\n');
+  const goneLine = gone.length ? `      <p class="cmp-gone">Also suggested elsewhere but no longer in the stores: ${gone.map(a => `${esc(a.name)} <sup class="cmp-src">${sup(a.conditions[c.id].src, a.name)}</sup>`).join(', ')} (checked ${CHECKED}).</p>\n` : '';
+  return `    <div class="cmp-cond" id="c-${c.id}">
       <h4>${slug ? `<a href="conditions/${slug}.html">${esc(c.name)}</a>` : esc(c.name)}</h4>
-      <div class="cmp-surf"><span class="cmp-surf-h">Surfacing: ready-made questions</span>${surfacing(c.id)}</div>
-${keys.length ? `      <table class="cmp-table cmp-apps">
-        <thead><tr><th scope="col">App</th><th scope="col">For ${esc(c.name)}, and how Surfacing compares</th><th scope="col">Price</th><th scope="col">Account</th><th scope="col">Privacy labels</th><th scope="col">Sources</th></tr></thead>
+      <div class="cmp-scroll" tabindex="0" role="region" aria-label="${esc(c.name)}: comparison table, scrolls sideways">
+      <table class="cmp-table cmp-ctable cmp-n${shown.length}">
+        <thead><tr><th scope="col">&nbsp;</th><th scope="col">Surfacing</th>${shown.map(a => `<th scope="col">${esc(a.name)}</th>`).join('')}</tr></thead>
         <tbody>
-        ${keys.map(k => appRow(k, c.id, c.name)).join('\n        ')}
+${rows}
         </tbody>
-      </table>` : '      <p class="cmp-none">No other apps were checked for this condition.</p>'}
-    </article>`;
+      </table>
+      </div>
+${goneLine}${shown.length ? '' : '      <p class="cmp-none">No other apps were checked for this condition.</p>\n'}    </div>`;
 };
 const condBlocks = () => CONDITION_GROUPS.map(g => `    <h3 class="cmp-gh">${esc(g.name)}</h3>\n${g.subtypes.map(condBlock).join('\n')}`).join('\n');
 
@@ -211,7 +213,6 @@ const footer = shell.slice(shell.indexOf('<footer>'), shell.indexOf('</footer>')
 if (!navHtml.includes('mobile-menu') || !footer.includes('footer-bottom') || !footer.includes('footer-alt-badge')) throw new Error('site chrome not found in download.html');
 
 const URL_ = `${SITE}/compare.html`;
-const NAPPS = DATA.apps.length;
 const TITLE = 'Surfacing vs Bearable, Daylio, eMoods and How We Feel: Mental Health Tracker Comparison';
 const DESC = `Surfacing next to Bearable, Daylio, eMoods and How We Feel: price, accounts, where data is stored, store privacy labels, clinician export, and, for each of ${conds.length} conditions, the other apps checked for it and how Surfacing compares. Every fact is sourced.`;
 const ld = { '@context': 'https://schema.org', '@graph': [
@@ -275,37 +276,15 @@ const html = `<!DOCTYPE html>
 .cmp-overview th[scope="row"] { width: 150px; }
 .cmp-overview td { width: 18%; }
 .cmp-gh { margin: 44px 0 4px; color: var(--teal); font-size: 13px; letter-spacing: .6px; text-transform: uppercase; }
-.cmp-cond { margin: 18px 0 30px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg); padding: 18px 18px 6px; scroll-margin-top: calc(var(--nav-h) + 16px); }
-.cmp-cond h4 { font-size: 19px; margin: 0 0 12px; }
+.cmp-cond { margin: 16px 0 34px; scroll-margin-top: calc(var(--nav-h) + 16px); }
+.cmp-cond h4 { font-size: 19px; margin: 0; }
 .cmp-cond h4 a { color: var(--text); }
-.cmp-surf { background: #07172c; border: 1px solid var(--border2); border-radius: 8px; padding: 12px 14px; font-size: 13.5px; color: var(--text2); }
-.cmp-surf-h { display: block; font-weight: 700; color: var(--text); margin-bottom: 6px; }
-.cmp-surf .cmp-q { columns: 2 260px; column-gap: 28px; }
-.cmp-apps { margin: 14px 0 12px; font-size: 13px; }
-.cmp-apps thead th { position: static; }
-.cmp-apps tbody th[scope="row"] { position: static; width: 170px; }
-.cmp-apps td:nth-child(2) { width: 42%; }
-.cmp-apps td:nth-child(3) { width: 15%; }
-.cmp-apps td:nth-child(4) { width: 10%; }
-.cmp-apps td:nth-child(5) { width: 20%; }
-.cmp-kind { display: block; margin-top: 4px; font-size: 11.5px; font-weight: 600; color: var(--teal); }
-.cmp-kind-svc { color: var(--blue); }
-.cmp-type, .cmp-plat { display: block; margin-top: 4px; font-size: 12px; font-weight: 400; color: var(--text3); }
-.cmp-offer { margin: 0 0 8px; }
-.cmp-feats { list-style: none; margin: 0 0 8px; padding: 0; }
-.cmp-feats li { padding: 6px 0; border-top: 1px dashed var(--border2); }
-.cmp-f { display: block; color: var(--text); }
-.cmp-pill { display: inline-block; margin: 3px 8px 0 0; padding: 1px 8px; border-radius: 10px; font-size: 11px; font-weight: 700; border: 1px solid var(--border); color: var(--text2); }
-.cmp-match .cmp-pill { color: var(--teal); border-color: var(--teal); }
-.cmp-partly .cmp-pill { color: var(--text); }
-.cmp-no .cmp-pill { color: var(--text3); }
-.cmp-snote { color: var(--text2); }
-.cmp-lacks { margin: 4px 0 8px; color: var(--text2); }
-.cmp-edge { margin: 6px 0 4px; padding: 8px 10px; border-radius: 6px; background: #07172c; }
-.cmp-edge > span { font-weight: 700; color: var(--text); font-size: 12px; }
-.cmp-edge ul { margin: 4px 0 0; padding-left: 16px; }
-.cmp-lbl { font-weight: 600; color: var(--text); }
-.cmp-gone td { color: var(--text3); }
+.cmp-cond .cmp-scroll { margin-top: 12px; }
+.cmp-ctable { font-size: 13px; }
+.cmp-ctable.cmp-n3 { min-width: 980px; } .cmp-ctable.cmp-n2 { min-width: 780px; } .cmp-ctable.cmp-n1 { min-width: 580px; }
+.cmp-ctable th[scope="row"] { width: 150px; }
+.cmp-ctable td { width: 24%; }
+.cmp-gone { color: var(--text3); font-size: 13px; margin: 10px 0 0; }
 .cmp-none { color: var(--text3); font-size: 13.5px; margin: 12px 0; }
 .cmp-q { margin: 0; padding-left: 16px; }
 .cmp-q li { margin: 0 0 3px; }
@@ -347,7 +326,7 @@ ${navHtml}
   <div class="container-sm">
     <span class="badge badge-teal" style="margin-bottom:20px;">Comparison</span>
     <h1 class="h1">Surfacing, Bearable, Daylio, eMoods and How We Feel, side by side</h1>
-    <p class="lead" style="margin-top:16px;">What each app costs, where it keeps your data and what its store privacy labels say. Then, condition by condition, the other apps we checked for it, feature by feature, next to what Surfacing has. From each app's own store listings and pages.</p>
+    <p class="lead" style="margin-top:16px;">What each app costs, where it keeps your data and what its store privacy labels say. Then, condition by condition, a table of Surfacing next to the other apps we checked for it. From each app's own store listings and pages.</p>
     <p class="cmp-stamp"><strong>Facts checked on ${CHECKED}. Surfacing version ${VERSION}.</strong> We make Surfacing. Every fact about another app has a numbered source below; where no official source said it plainly, the cell says "Not confirmed". Store privacy labels are what each developer told the store, not an audit.</p>
   </div>
 </div>
@@ -372,8 +351,9 @@ ${OVERVIEW_HTML}
 <section class="cmp-sec" id="conditions" style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
   <div class="container cmp-wide">
     <h2 class="h2">Condition by condition</h2>
-    <p>All ${conds.length} conditions in Surfacing ${VERSION}, grouped as the app groups them. Each block starts with the questions Surfacing asks for that condition; the source is the condition's own page, linked in its name. Every entry also has a description, intensity from 1 to 10, feelings, body sensations, location, numbing behavior, and the coping skill used with how well it helped. Most conditions also ask "Medication taken today?" and "Were you alone or with others?"; those two are left out of the lists.</p>
-    <p>Then come the other apps we checked for that condition (${NAPPS} apps in all), each with its features for it. Next to each feature: "Surfacing has it", "Partly" (with what part), or "Not in Surfacing". "Where Surfacing differs" names points where Surfacing's own facts differ from the app's, such as price, account or privacy label. "Customizable: user can add it" means the app's source shows you can build a tracker for it yourself. Some apps are therapy services or need a clinician; their type says so.</p>
+    <p>All ${conds.length} conditions in Surfacing ${VERSION}, grouped as the app groups them. Each condition has one table: Surfacing and up to three other apps we checked for it, with the same rows every time. Surfacing's questions for each condition come from the app's code, through the condition's own page, linked in its name. Every entry also has a description, intensity from 1 to 10, feelings, body sensations, location, numbing behavior, and the coping skill used with how well it helped. Most conditions also ask "Medication taken today?" and "Were you alone or with others?"; those two are left out of the lists.</p>
+    <p>Cells read "Yes", "Partly", "No" or "Not confirmed" (no official source said it plainly). "Customizable: user can add it" means the app's source shows you can build a tracker for it yourself. Therapy services and prescription programs are marked as such in "What it is".</p>
+    <p class="cmp-hint">Swipe each table sideways to see every app.</p>
     <div class="cmp-index" role="navigation" aria-label="Jump to a condition">${CONDITION_GROUPS.map(g => `<strong>${esc(g.name)}:</strong> ${g.subtypes.map(c => `<a href="#c-${c.id}">${esc(c.name)}</a>`).join(', ')}`).join('<br>')}</div>
 ${CONDS_HTML}
   </div>
