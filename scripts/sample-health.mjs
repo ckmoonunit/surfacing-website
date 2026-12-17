@@ -1,11 +1,11 @@
 // The demo person's Health Connect data for the sample report (build-sample.mjs): invented, seeded, the same on every run.
-// 90 days up to the export: main sleep (some nights woken once, joined back into one sleep by the app), a few naps,
+// Every day of the report, first entry to the export: main sleep (some nights woken once, joined back into one sleep by the app), a few naps,
 // steps, exercise sessions (walks, yoga, a bike ride now and then) and resting heart rate. Rows are shaped like the app's
 // backup file (health_sleep, health_days, health_exercise): build-sample.mjs runs them through the app's own code.
 // Ties to the journal: worse nights on days the person logged trouble falling asleep, fewer steps on hard days, a walk on
 // the days they wrote about one, more exercise and better sleep as weekly therapy goes on, resting heart rate a little
 // higher in the week before a period. Nobody real.
-const DAYS = 90, SEED = 20261217;
+const SEED = 20261217;
 
 // mulberry32: a small seeded generator, so the sample is the same every run
 function rng(seed) {
@@ -20,7 +20,9 @@ const shift = (ymd, n) => ymdOf(at(ymd, n * 1440 + 720));
 /** Raw rows for the demo, from the sample data (entries, period days, export time). Local times in process.env.TZ. */
 export function sampleHealth(DATA) {
   const r = rng(SEED), gauss = () => { const u = 1 - r(), v = r(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
-  const exported = new Date(DATA.exported_at), last = ymdOf(exported), first = shift(last, -(DAYS - 1));
+  const exported = new Date(DATA.exported_at), last = ymdOf(exported);
+  const first = DATA.entries.map(e => ymdOf(new Date(e.created_at))).sort()[0];
+  const DAYS = Math.round((at(last, 720) - at(first, 720)) / 864e5) + 1;
   // The journal per day: average Intensity, trouble sleeping, a walk written about
   const log = {};
   for (const e of DATA.entries) {
