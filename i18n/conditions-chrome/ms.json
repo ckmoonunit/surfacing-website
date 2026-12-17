@@ -87,5 +87,13 @@
  "All {n} conditions": "Semua {n} keadaan",
  "Not a medical device.": "Bukan peranti perubatan.",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacing ialah alat penjejakan dan pemantauan diri yang peribadi. Ia tidak memberikan diagnosis, rawatan atau nasihat klinikal. Sentiasa bekerjasama dengan profesional kesihatan mental yang bertauliah untuk penjagaan anda.",
- "In crisis?": "Dalam krisis?"
+ "In crisis?": "Dalam krisis?",
+ "{n} languages": "{n} bahasa",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " Hanya mengira catatan yang jawapannya bagi \"{q}\" termasuk \"{o}\".",
+ " Counts only entries where \"{q}\" is above 0.": " Hanya mengira catatan yang jawapannya bagi \"{q}\" melebihi 0.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". Hanya ditanya apabila jawapan bagi \"{q}\" termasuk \"{o}\".",
+ ". Asked only when \"{q}\" is above 0.": ". Hanya ditanya apabila jawapan bagi \"{q}\" melebihi 0.",
+ ". Asked only when \"{q}\" has an answer.": ". Hanya ditanya apabila \"{q}\" sudah dijawab.",
+ " Counts only entries that answered \"{q}\".": " Hanya mengira catatan yang menjawab \"{q}\".",
+ "A number, in mg/dL or mmol/L": "Nombor, dalam mg/dL atau mmol/L"
 }

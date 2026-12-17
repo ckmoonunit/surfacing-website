@@ -87,5 +87,13 @@
  "All {n} conditions": "Les {n} afeccions",
  "Not a medical device.": "No és un dispositiu mèdic.",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacing és una eina de seguiment personal i d'autocontrol. No ofereix diagnòstic, tractament ni consells clínics. Per a la teva atenció, treballa sempre amb un professional de la salut mental qualificat.",
- "In crisis?": "Estàs en crisi?"
+ "In crisis?": "Estàs en crisi?",
+ "{n} languages": "{n} idiomes",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " Només compta les entrades en què \"{q}\" inclou \"{o}\".",
+ " Counts only entries where \"{q}\" is above 0.": " Només compta les entrades en què \"{q}\" és superior a 0.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". Només es pregunta quan \"{q}\" inclou \"{o}\".",
+ ". Asked only when \"{q}\" is above 0.": ". Només es pregunta quan \"{q}\" és superior a 0.",
+ ". Asked only when \"{q}\" has an answer.": ". Només es pregunta quan \"{q}\" té una resposta.",
+ " Counts only entries that answered \"{q}\".": " Només compta les entrades que han respost \"{q}\".",
+ "A number, in mg/dL or mmol/L": "Un número, en mg/dL o mmol/L"
 }

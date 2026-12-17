@@ -87,5 +87,13 @@
  "Surfacing is a free symptom tracker and journal for iPhone and Android. Turn on the conditions you track and the entry form adds their own questions. Each page below lists those questions, writing prompts, and what the clinician report shows. Don't see yours? Add a custom condition with your own questions.": "Surfacing - це безплатний трекер симптомів і щоденник для iPhone та Android. Увімкни стани, які ти відстежуєш, і форма запису додасть їхні власні запитання. На кожній сторінці нижче наведено ці запитання, підказки для письма та те, що показує звіт для лікаря. Не бачиш свого стану? Додай власний стан із власними запитаннями.",
  "Trigger, intensity, feelings, symptoms, skills": "Тригер, рівень інтенсивності, почуття, симптоми, використані навички",
  "Intensity, feelings, symptoms, skills, writing prompts": "Рівень інтенсивності, почуття, симптоми, використані навички, підказки для письма",
- "The app's condition search matches the English names: {names}.": "Пошук станів у застосунку працює за англійськими назвами: {names}."
+ "The app's condition search matches the English names: {names}.": "Пошук станів у застосунку працює за англійськими назвами: {names}.",
+ "{n} languages": "{n} мов",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " Враховує лише записи, де відповідь на «{q}» містить «{o}».",
+ " Counts only entries where \"{q}\" is above 0.": " Враховує лише записи, де відповідь на «{q}» більша за 0.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". Це питання з'являється, лише коли відповідь на «{q}» містить «{o}».",
+ ". Asked only when \"{q}\" is above 0.": ". Це питання з'являється, лише коли відповідь на «{q}» більша за 0.",
+ ". Asked only when \"{q}\" has an answer.": ". Це питання з'являється, лише коли на «{q}» є відповідь.",
+ " Counts only entries that answered \"{q}\".": " Враховує лише записи, де є відповідь на «{q}».",
+ "A number, in mg/dL or mmol/L": "Число, у mg/dL або mmol/L"
 }

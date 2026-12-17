@@ -87,5 +87,13 @@
  "Surfacing is a free symptom tracker and journal for iPhone and Android. Turn on the conditions you track and the entry form adds their own questions. Each page below lists those questions, writing prompts, and what the clinician report shows. Don't see yours? Add a custom condition with your own questions.": "Surfacing est un outil gratuit de suivi des symptômes et un journal pour iPhone et Android. Active les problèmes de santé que tu suis et le formulaire d'entrée ajoute leurs questions propres. Chaque page ci-dessous liste ces questions, les pistes d'écriture et ce que montre le rapport destiné aux soignants. Tu ne trouves pas le tien ? Ajoute un problème de santé personnalisé avec tes propres questions.",
  "Trigger, intensity, feelings, symptoms, skills": "Déclencheur, niveau d'intensité, ressentis, symptômes, stratégies utilisées",
  "Intensity, feelings, symptoms, skills, writing prompts": "Niveau d'intensité, ressentis, symptômes, stratégies utilisées, pistes d'écriture",
- "The app's condition search matches the English names: {names}.": "La recherche de problèmes de santé de l'app utilise les noms anglais : {names}."
+ "The app's condition search matches the English names: {names}.": "La recherche de problèmes de santé de l'app utilise les noms anglais : {names}.",
+ "{n} languages": "{n} langues",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " Ne compte que les entrées où la réponse à « {q} » inclut « {o} ».",
+ " Counts only entries where \"{q}\" is above 0.": " Ne compte que les entrées où la réponse à « {q} » est supérieure à 0.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". Demandé seulement quand la réponse à « {q} » inclut « {o} ».",
+ ". Asked only when \"{q}\" is above 0.": ". Demandé seulement quand la réponse à « {q} » est supérieure à 0.",
+ ". Asked only when \"{q}\" has an answer.": ". Demandé seulement quand « {q} » a une réponse.",
+ " Counts only entries that answered \"{q}\".": " Ne compte que les entrées avec une réponse à « {q} ».",
+ "A number, in mg/dL or mmol/L": "Un nombre, en mg/dL ou mmol/L"
 }

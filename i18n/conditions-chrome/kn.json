@@ -87,5 +87,13 @@
  "All {n} conditions": "ಎಲ್ಲ {n} ಆರೋಗ್ಯ ಸ್ಥಿತಿಗಳು",
  "Not a medical device.": "ವೈದ್ಯಕೀಯ ಸಾಧನವಲ್ಲ.",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacing ಒಂದು ವೈಯಕ್ತಿಕ ಟ್ರ್ಯಾಕಿಂಗ್ ಮತ್ತು ಸ್ವಯಂ ಗಮನಿಸುವ ಸಾಧನ. ಇದು ರೋಗನಿರ್ಣಯ, ಚಿಕಿತ್ಸೆ ಅಥವಾ ವೈದ್ಯಕೀಯ ಸಲಹೆ ನೀಡುವುದಿಲ್ಲ. ನಿಮ್ಮ ಆರೈಕೆಗಾಗಿ ಯಾವಾಗಲೂ ಅರ್ಹ ಮಾನಸಿಕ ಆರೋಗ್ಯ ತಜ್ಞರ ಜೊತೆ ಕೆಲಸ ಮಾಡಿ.",
- "In crisis?": "ಬಿಕ್ಕಟ್ಟಿನಲ್ಲಿ ಇದ್ದೀರಾ?"
+ "In crisis?": "ಬಿಕ್ಕಟ್ಟಿನಲ್ಲಿ ಇದ್ದೀರಾ?",
+ "{n} languages": "{n} ಭಾಷೆಗಳು",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " \"{q}\" ನಲ್ಲಿ \"{o}\" ಇರುವ ನಮೂದುಗಳನ್ನು ಮಾತ್ರ ಲೆಕ್ಕಿಸಲಾಗುತ್ತದೆ.",
+ " Counts only entries where \"{q}\" is above 0.": " \"{q}\" ಗೆ ಉತ್ತರ 0 ಗಿಂತ ಹೆಚ್ಚಿರುವ ನಮೂದುಗಳನ್ನು ಮಾತ್ರ ಲೆಕ್ಕಿಸಲಾಗುತ್ತದೆ.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". \"{q}\" ನಲ್ಲಿ \"{o}\" ಇದ್ದರೆ ಮಾತ್ರ ಕೇಳಲಾಗುತ್ತದೆ.",
+ ". Asked only when \"{q}\" is above 0.": ". \"{q}\" ಗೆ ಉತ್ತರ 0 ಗಿಂತ ಹೆಚ್ಚಿದ್ದರೆ ಮಾತ್ರ ಕೇಳಲಾಗುತ್ತದೆ.",
+ ". Asked only when \"{q}\" has an answer.": ". \"{q}\" ಗೆ ಉತ್ತರವಿದ್ದರೆ ಮಾತ್ರ ಕೇಳಲಾಗುತ್ತದೆ.",
+ " Counts only entries that answered \"{q}\".": " \"{q}\" ಗೆ ಉತ್ತರಿಸಿದ ನಮೂದುಗಳನ್ನು ಮಾತ್ರ ಲೆಕ್ಕಿಸಲಾಗುತ್ತದೆ.",
+ "A number, in mg/dL or mmol/L": "ಒಂದು ಸಂಖ್ಯೆ, mg/dL ಅಥವಾ mmol/L ನಲ್ಲಿ"
 }

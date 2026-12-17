@@ -87,5 +87,13 @@
  "All {n} conditions": "Toate cele {n} afecțiuni",
  "Not a medical device.": "Nu este un dispozitiv medical.",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacing este un instrument personal de urmărire și automonitorizare. Nu oferă diagnostic, tratament sau sfaturi clinice. Lucrează întotdeauna cu un specialist calificat în sănătate mintală pentru îngrijirea ta.",
- "In crisis?": "Ești în criză?"
+ "In crisis?": "Ești în criză?",
+ "{n} languages": "{n} de limbi",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " Se numără doar înregistrările în care \"{q}\" include \"{o}\".",
+ " Counts only entries where \"{q}\" is above 0.": " Se numără doar înregistrările în care \"{q}\" este peste 0.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". Se întreabă doar când \"{q}\" include \"{o}\".",
+ ". Asked only when \"{q}\" is above 0.": ". Se întreabă doar când \"{q}\" este peste 0.",
+ ". Asked only when \"{q}\" has an answer.": ". Se întreabă doar când \"{q}\" are un răspuns.",
+ " Counts only entries that answered \"{q}\".": " Se numără doar înregistrările în care s-a răspuns la \"{q}\".",
+ "A number, in mg/dL or mmol/L": "Un număr, în mg/dL sau mmol/L"
 }

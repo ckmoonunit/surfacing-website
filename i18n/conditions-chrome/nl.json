@@ -87,5 +87,13 @@
  "All {n} conditions": "Alle {n} aandoeningen",
  "Not a medical device.": "Geen medisch hulpmiddel.",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacing is een hulpmiddel om zelf bij te houden en in de gaten te houden hoe het gaat. Het geeft geen diagnose, behandeling of medisch advies. Werk voor je zorg altijd samen met een gekwalificeerde professional in de geestelijke gezondheidszorg.",
- "In crisis?": "In crisis?"
+ "In crisis?": "In crisis?",
+ "{n} languages": "{n} talen",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " Telt alleen notities waarin \"{q}\" \"{o}\" bevat.",
+ " Counts only entries where \"{q}\" is above 0.": " Telt alleen notities waarin \"{q}\" hoger is dan 0.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". Wordt alleen gevraagd als \"{q}\" \"{o}\" bevat.",
+ ". Asked only when \"{q}\" is above 0.": ". Wordt alleen gevraagd als \"{q}\" hoger is dan 0.",
+ ". Asked only when \"{q}\" has an answer.": ". Wordt alleen gevraagd als \"{q}\" is beantwoord.",
+ " Counts only entries that answered \"{q}\".": " Telt alleen notities waarin \"{q}\" is beantwoord.",
+ "A number, in mg/dL or mmol/L": "Een getal, in mg/dL of mmol/L"
 }

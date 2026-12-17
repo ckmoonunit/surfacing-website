@@ -87,5 +87,13 @@
  "All {n} conditions": "Alle {n} tilstande",
  "Not a medical device.": "Ikke medicinsk udstyr.",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacing er et personligt værktøj til registrering og selvobservation. Det giver ikke diagnose, behandling eller klinisk rådgivning. Samarbejd altid med en kvalificeret behandler inden for mental sundhed om din behandling.",
- "In crisis?": "I krise?"
+ "In crisis?": "I krise?",
+ "{n} languages": "{n} sprog",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " Tæller kun registreringer, hvor svaret på \"{q}\" omfatter \"{o}\".",
+ " Counts only entries where \"{q}\" is above 0.": " Tæller kun registreringer, hvor svaret på \"{q}\" er over 0.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". Spørges kun, når svaret på \"{q}\" omfatter \"{o}\".",
+ ". Asked only when \"{q}\" is above 0.": ". Spørges kun, når svaret på \"{q}\" er over 0.",
+ ". Asked only when \"{q}\" has an answer.": ". Spørges kun, når \"{q}\" er besvaret.",
+ " Counts only entries that answered \"{q}\".": " Tæller kun registreringer, hvor \"{q}\" er besvaret.",
+ "A number, in mg/dL or mmol/L": "Et tal i mg/dL eller mmol/L"
 }

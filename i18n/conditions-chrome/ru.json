@@ -87,5 +87,13 @@
  "All {n} conditions": "Все состояния: {n}",
  "Not a medical device.": "Не медицинское изделие.",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacing служит инструментом личного отслеживания и самонаблюдения. Он не ставит диагноз, не назначает лечение и не даёт клинических советов. Для лечения всегда обращайся к квалифицированному специалисту в области психического здоровья.",
- "In crisis?": "Вы в кризисе?"
+ "In crisis?": "Вы в кризисе?",
+ "{n} languages": "{n} языков",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " Учитываются только записи, в которых ответ на «{q}» включает «{o}».",
+ " Counts only entries where \"{q}\" is above 0.": " Учитываются только записи, в которых ответ на «{q}» больше 0.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". Спрашивается только если ответ на «{q}» включает «{o}».",
+ ". Asked only when \"{q}\" is above 0.": ". Спрашивается только если ответ на «{q}» больше 0.",
+ ". Asked only when \"{q}\" has an answer.": ". Спрашивается только если на «{q}» есть ответ.",
+ " Counts only entries that answered \"{q}\".": " Учитываются только записи, в которых есть ответ на «{q}».",
+ "A number, in mg/dL or mmol/L": "Число, в mg/dL или mmol/L"
 }

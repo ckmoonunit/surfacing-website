@@ -87,5 +87,13 @@
  "Surfacing is a free symptom tracker and journal for iPhone and Android. Turn on the conditions you track and the entry form adds their own questions. Each page below lists those questions, writing prompts, and what the clinician report shows. Don't see yours? Add a custom condition with your own questions.": "Surfacing on ilmainen oireseuranta ja päiväkirja iPhonelle ja Androidille. Ota käyttöön sairaudet, joita seuraat, niin merkintälomakkeeseen tulevat niiden omat kysymykset. Jokaisella alla olevalla sivulla on nämä kysymykset, apukysymykset ja se, mitä lääkärin tai hoitajan raportti näyttää. Etkö löydä omaasi? Lisää oma sairaus omilla kysymyksillä.",
  "Trigger, intensity, feelings, symptoms, skills": "Laukaisija, voimakkuustaso, tunteet, oireet, käytetyt taidot",
  "Intensity, feelings, symptoms, skills, writing prompts": "Voimakkuustaso, tunteet, oireet, käytetyt taidot, apukysymykset",
- "The app's condition search matches the English names: {names}.": "Sovelluksen sairaushaku tunnistaa englanninkieliset nimet: {names}."
+ "The app's condition search matches the English names: {names}.": "Sovelluksen sairaushaku tunnistaa englanninkieliset nimet: {names}.",
+ "{n} languages": "{n} kieltä",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " Lasketaan vain merkinnät, joissa kysymyksen \"{q}\" vastauksiin sisältyy \"{o}\".",
+ " Counts only entries where \"{q}\" is above 0.": " Lasketaan vain merkinnät, joissa vastaus kysymykseen \"{q}\" on yli 0.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". Kysytään vain, kun kysymyksen \"{q}\" vastauksiin sisältyy \"{o}\".",
+ ". Asked only when \"{q}\" is above 0.": ". Kysytään vain, kun vastaus kysymykseen \"{q}\" on yli 0.",
+ ". Asked only when \"{q}\" has an answer.": ". Kysytään vain, kun kysymykseen \"{q}\" on vastattu.",
+ " Counts only entries that answered \"{q}\".": " Lasketaan vain merkinnät, joissa kysymykseen \"{q}\" on vastattu.",
+ "A number, in mg/dL or mmol/L": "Luku, yksikkönä mg/dL tai mmol/L"
 }

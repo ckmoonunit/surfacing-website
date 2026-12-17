@@ -87,5 +87,13 @@
  "All {n} conditions": "Mind a(z) {n} állapot",
  "Not a medical device.": "Nem orvostechnikai eszköz.",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "A Surfacing személyes követő és önmegfigyelő eszköz. Nem ad diagnózist, kezelést vagy klinikai tanácsot. Az ellátásodhoz mindig képzett mentálhigiénés szakemberrel dolgozz.",
- "In crisis?": "Krízisben vagy?"
+ "In crisis?": "Krízisben vagy?",
+ "{n} languages": "{n} nyelv",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " Csak azokat a bejegyzéseket számolja, ahol a(z) \"{q}\" válaszai között szerepel: \"{o}\".",
+ " Counts only entries where \"{q}\" is above 0.": " Csak azokat a bejegyzéseket számolja, ahol a(z) \"{q}\" válasza 0-nál nagyobb.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". Csak akkor kérdezi, ha a(z) \"{q}\" válaszai között szerepel: \"{o}\".",
+ ". Asked only when \"{q}\" is above 0.": ". Csak akkor kérdezi, ha a(z) \"{q}\" válasza 0-nál nagyobb.",
+ ". Asked only when \"{q}\" has an answer.": ". Csak akkor kérdezi, ha a(z) \"{q}\" kérdésre van válasz.",
+ " Counts only entries that answered \"{q}\".": " Csak azokat a bejegyzéseket számolja, ahol a(z) \"{q}\" kérdésre van válasz.",
+ "A number, in mg/dL or mmol/L": "Egy szám, mg/dL-ben vagy mmol/L-ben"
 }

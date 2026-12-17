@@ -87,5 +87,13 @@
  "Not a medical device.": "医療機器ではありません。",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacingは、個人の記録とセルフモニタリングのためのツールです。診断、治療、医学的な助言は行いません。ケアについては、必ず資格のある心の健康の専門家とご相談ください。",
  "In crisis?": "今、危機的な状況ですか?",
- "Turn on {cond} and the entry form adds its questions to the ones every entry has. Every answer is optional.": "{cond}をオンにすると、すべての記録に共通する質問に加えて、記録の入力画面にこの病気向けの質問が加わります。どの質問も、答えるかどうかは自由です。"
+ "Turn on {cond} and the entry form adds its questions to the ones every entry has. Every answer is optional.": "{cond}をオンにすると、すべての記録に共通する質問に加えて、記録の入力画面にこの病気向けの質問が加わります。どの質問も、答えるかどうかは自由です。",
+ "{n} languages": "{n}言語",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " 「{q}」に「{o}」が含まれる記録だけを数えます。",
+ " Counts only entries where \"{q}\" is above 0.": " 「{q}」が0より大きい記録だけを数えます。",
+ ". Asked only when \"{q}\" includes \"{o}\".": "。「{q}」に「{o}」が含まれるときだけ聞きます。",
+ ". Asked only when \"{q}\" is above 0.": "。「{q}」が0より大きいときだけ聞きます。",
+ ". Asked only when \"{q}\" has an answer.": "。「{q}」に回答があるときだけ聞きます。",
+ " Counts only entries that answered \"{q}\".": " 「{q}」に回答した記録だけを数えます。",
+ "A number, in mg/dL or mmol/L": "数値（mg/dLまたはmmol/L）"
 }

@@ -87,5 +87,13 @@
  "All {n} conditions": "সব {n}টি স্বাস্থ্য সমস্যা",
  "Not a medical device.": "এটি কোনো চিকিৎসা যন্ত্র নয়।",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacing একটি ব্যক্তিগত ট্র্যাকিং ও নিজেকে পর্যবেক্ষণের টুল। এটি রোগ নির্ণয়, চিকিৎসা বা ক্লিনিক্যাল পরামর্শ দেয় না। আপনার যত্নের জন্য সবসময় একজন যোগ্য মানসিক স্বাস্থ্য পেশাদারের সঙ্গে কাজ করুন।",
- "In crisis?": "সংকটে আছেন?"
+ "In crisis?": "সংকটে আছেন?",
+ "{n} languages": "{n}টি ভাষা",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " শুধু সেই এন্ট্রিগুলো গণনা করা হয় যেখানে \"{q}\" এর উত্তরে \"{o}\" আছে।",
+ " Counts only entries where \"{q}\" is above 0.": " শুধু সেই এন্ট্রিগুলো গণনা করা হয় যেখানে \"{q}\" এর উত্তর 0 এর বেশি।",
+ ". Asked only when \"{q}\" includes \"{o}\".": "। শুধু তখনই জিজ্ঞাসা করা হয় যখন \"{q}\" এর উত্তরে \"{o}\" থাকে।",
+ ". Asked only when \"{q}\" is above 0.": "। শুধু তখনই জিজ্ঞাসা করা হয় যখন \"{q}\" এর উত্তর 0 এর বেশি।",
+ ". Asked only when \"{q}\" has an answer.": "। শুধু তখনই জিজ্ঞাসা করা হয় যখন \"{q}\" এর উত্তর দেওয়া হয়েছে।",
+ " Counts only entries that answered \"{q}\".": " শুধু সেই এন্ট্রিগুলো গণনা করা হয় যেখানে \"{q}\" এর উত্তর দেওয়া হয়েছে।",
+ "A number, in mg/dL or mmol/L": "একটি সংখ্যা, mg/dL বা mmol/L এককে"
 }

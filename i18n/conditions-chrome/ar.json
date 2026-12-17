@@ -87,5 +87,13 @@
  "All {n} conditions": "جميع الحالات الصحية ({n})",
  "Not a medical device.": "ليس جهازًا طبيًا.",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacing أداة للتتبع الشخصي والمراقبة الذاتية. لا تقدم تشخيصًا ولا علاجًا ولا نصيحة سريرية. استعن دائمًا بأخصائي صحة نفسية مؤهل لرعايتك.",
- "In crisis?": "هل أنت في أزمة؟"
+ "In crisis?": "هل أنت في أزمة؟",
+ "{n} languages": "{n} لغة",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " يحتسب التدوينات التي تتضمن فيها إجابة \"{q}\" الخيار \"{o}\" فقط.",
+ " Counts only entries where \"{q}\" is above 0.": " يحتسب التدوينات التي تكون فيها إجابة \"{q}\" أكبر من 0 فقط.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". يُطرح هذا السؤال فقط عندما تتضمن إجابة \"{q}\" الخيار \"{o}\".",
+ ". Asked only when \"{q}\" is above 0.": ". يُطرح هذا السؤال فقط عندما تكون إجابة \"{q}\" أكبر من 0.",
+ ". Asked only when \"{q}\" has an answer.": ". يُطرح هذا السؤال فقط عند وجود إجابة عن \"{q}\".",
+ " Counts only entries that answered \"{q}\".": " يحتسب التدوينات التي أجابت عن \"{q}\" فقط.",
+ "A number, in mg/dL or mmol/L": "رقم، بوحدة mg/dL أو mmol/L"
 }

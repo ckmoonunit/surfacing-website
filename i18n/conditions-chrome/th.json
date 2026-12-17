@@ -87,5 +87,13 @@
  "All {n} conditions": "ภาวะสุขภาพทั้ง {n} ภาวะ",
  "Not a medical device.": "ไม่ใช่อุปกรณ์ทางการแพทย์",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacing เป็นเครื่องมือสำหรับติดตามและสังเกตตนเอง ไม่ได้ให้การวินิจฉัย การรักษา หรือคำแนะนำทางคลินิก ควรปรึกษาผู้เชี่ยวชาญด้านสุขภาพจิตที่มีคุณสมบัติเหมาะสมเสมอสำหรับการดูแลของคุณ",
- "In crisis?": "กำลังอยู่ในภาวะวิกฤตหรือไม่"
+ "In crisis?": "กำลังอยู่ในภาวะวิกฤตหรือไม่",
+ "{n} languages": "{n} ภาษา",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " นับเฉพาะรายการบันทึกที่ \"{q}\" มีคำตอบ \"{o}\" รวมอยู่ด้วย",
+ " Counts only entries where \"{q}\" is above 0.": " นับเฉพาะรายการบันทึกที่ \"{q}\" มีค่ามากกว่า 0",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". ถามเฉพาะเมื่อ \"{q}\" มีคำตอบ \"{o}\" รวมอยู่ด้วย",
+ ". Asked only when \"{q}\" is above 0.": ". ถามเฉพาะเมื่อ \"{q}\" มีค่ามากกว่า 0",
+ ". Asked only when \"{q}\" has an answer.": ". ถามเฉพาะเมื่อ \"{q}\" มีคำตอบแล้ว",
+ " Counts only entries that answered \"{q}\".": " นับเฉพาะรายการบันทึกที่ตอบ \"{q}\"",
+ "A number, in mg/dL or mmol/L": "ตัวเลข ในหน่วย mg/dL หรือ mmol/L"
 }

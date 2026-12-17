@@ -87,5 +87,13 @@
  "All {n} conditions": "全部 {n} 种健康状况",
  "Not a medical device.": "不是医疗器械。",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacing 是一款个人记录和自我观察的工具，不提供诊断、治疗或临床建议。请始终与有资质的心理健康专业人员一起处理你的健康问题。",
- "In crisis?": "正处于危机中吗？"
+ "In crisis?": "正处于危机中吗？",
+ "{n} languages": "支持 {n} 种语言",
+ " Counts only entries where \"{q}\" includes \"{o}\".": "只统计“{q}”的回答中包含“{o}”的记录。",
+ " Counts only entries where \"{q}\" is above 0.": "只统计“{q}”的回答大于 0 的记录。",
+ ". Asked only when \"{q}\" includes \"{o}\".": "。只有当“{q}”的回答中包含“{o}”时才会询问。",
+ ". Asked only when \"{q}\" is above 0.": "。只有当“{q}”的回答大于 0 时才会询问。",
+ ". Asked only when \"{q}\" has an answer.": "。只有当“{q}”有回答时才会询问。",
+ " Counts only entries that answered \"{q}\".": "只统计回答了“{q}”的记录。",
+ "A number, in mg/dL or mmol/L": "一个数值，单位为 mg/dL 或 mmol/L"
 }

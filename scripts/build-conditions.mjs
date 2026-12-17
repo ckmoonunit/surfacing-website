@@ -24,7 +24,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { APP as APP_LD, APP_ID, ORG } from './identity.mjs'; // the one app entity and its publisher, shared with index.html
+import { APP as APP_LD, APP_ID, ORG, APP_LANGS } from './identity.mjs'; // the one app entity and its publisher, shared with index.html
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), SITE = 'https://surfacingapp.com', SUB = 'conditions';
 const APP = resolve(process.env.SURFACING_APP || '');
@@ -237,7 +237,7 @@ ${LG.en ? up(navHtml) : navHtml}
     <h1>${esc(p(c.h1))}</h1>
     <p class="cp-lede">${esc(p(c.lede))}</p>
     <ul class="cp-facts">
-      <li>${h('Free')}</li><li>${h('No ads')}</li><li>${h('No account')}</li><li>${h('No data collected')}</li><li>${h('HIPAA-aligned')}</li><li>${h('Works offline')}</li><li>${h('46 languages')}</li>
+      <li>${h('Free')}</li><li>${h('No ads')}</li><li>${h('No account')}</li><li>${h('No data collected')}</li><li>${h('HIPAA-aligned')}</li><li>${h('Works offline')}</li><li>${h('{n} languages', { n: APP_LANGS })}</li>
     </ul>
     <div class="cp-get">
       ${badges}
@@ -381,7 +381,7 @@ function buildHub(sample, linkable) {
     <h1>${h('Conditions you can track in Surfacing')}</h1>
     <p class="cp-lede">${h('Surfacing is a free symptom tracker and journal for iPhone and Android. Turn on the conditions you track and the entry form adds their own questions. Each page below lists those questions, writing prompts, and what the clinician report shows. Don\'t see yours? Add a custom condition with your own questions.')}</p>
     <ul class="cp-facts">
-      <li>${h('Free')}</li><li>${h('No ads')}</li><li>${h('No account')}</li><li>${h('No data collected')}</li><li>${h('HIPAA-aligned')}</li><li>${h('Works offline')}</li><li>${h('46 languages')}</li>
+      <li>${h('Free')}</li><li>${h('No ads')}</li><li>${h('No account')}</li><li>${h('No data collected')}</li><li>${h('HIPAA-aligned')}</li><li>${h('Works offline')}</li><li>${h('{n} languages', { n: APP_LANGS })}</li>
     </ul>
   </header>
 ${groups.map(({ g, cs }) => `  <section class="cp-sec">

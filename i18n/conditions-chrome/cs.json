@@ -87,5 +87,13 @@
  "All {n} conditions": "Všech {n} zdravotních potíží",
  "Not a medical device.": "Není to zdravotnický prostředek.",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacing je nástroj pro osobní sledování a sebemonitorování. Neposkytuje diagnózu, léčbu ani klinické poradenství. Se svou péčí se vždy obracej na kvalifikovaného odborníka na duševní zdraví.",
- "In crisis?": "Jsi v krizi?"
+ "In crisis?": "Jsi v krizi?",
+ "{n} languages": "{n} jazyků",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " Počítají se jen záznamy, u kterých odpověď na „{q}“ zahrnuje „{o}“.",
+ " Counts only entries where \"{q}\" is above 0.": " Počítají se jen záznamy, u kterých je odpověď na „{q}“ vyšší než 0.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". Ptáme se jen tehdy, když odpověď na „{q}“ zahrnuje „{o}“.",
+ ". Asked only when \"{q}\" is above 0.": ". Ptáme se jen tehdy, když je odpověď na „{q}“ vyšší než 0.",
+ ". Asked only when \"{q}\" has an answer.": ". Ptáme se jen tehdy, když je na „{q}“ nějaká odpověď.",
+ " Counts only entries that answered \"{q}\".": " Počítají se jen záznamy, u kterých je na „{q}“ nějaká odpověď.",
+ "A number, in mg/dL or mmol/L": "Číslo, v mg/dL nebo mmol/L"
 }

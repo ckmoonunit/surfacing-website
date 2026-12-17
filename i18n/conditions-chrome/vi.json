@@ -87,5 +87,13 @@
  "All {n} conditions": "Tất cả {n} tình trạng sức khỏe",
  "Not a medical device.": "Không phải thiết bị y tế.",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacing là công cụ cá nhân để theo dõi và tự quan sát bản thân. Ứng dụng không đưa ra chẩn đoán, điều trị hay lời khuyên lâm sàng. Hãy luôn làm việc với một chuyên gia sức khỏe tâm thần có chuyên môn để được chăm sóc.",
- "In crisis?": "Bạn đang trong khủng hoảng?"
+ "In crisis?": "Bạn đang trong khủng hoảng?",
+ "{n} languages": "{n} ngôn ngữ",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " Chỉ tính các ghi chép mà câu trả lời cho \"{q}\" có \"{o}\".",
+ " Counts only entries where \"{q}\" is above 0.": " Chỉ tính các ghi chép mà câu trả lời cho \"{q}\" lớn hơn 0.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". Chỉ hỏi khi câu trả lời cho \"{q}\" có \"{o}\".",
+ ". Asked only when \"{q}\" is above 0.": ". Chỉ hỏi khi câu trả lời cho \"{q}\" lớn hơn 0.",
+ ". Asked only when \"{q}\" has an answer.": ". Chỉ hỏi khi \"{q}\" đã có câu trả lời.",
+ " Counts only entries that answered \"{q}\".": " Chỉ tính các ghi chép đã trả lời \"{q}\".",
+ "A number, in mg/dL or mmol/L": "Một con số, tính bằng mg/dL hoặc mmol/L"
 }

@@ -87,5 +87,13 @@
  "All {n} conditions": "Vseh {n} stanj",
  "Not a medical device.": "Ni medicinski pripomoček.",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacing je orodje za osebno beleženje in spremljanje samega sebe. Ne postavlja diagnoz, ne zdravi in ne daje kliničnih nasvetov. Za oskrbo vedno sodeluj z usposobljenim strokovnjakom za duševno zdravje.",
- "In crisis?": "Si v krizi?"
+ "In crisis?": "Si v krizi?",
+ "{n} languages": "{n} jezikov",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " Upošteva samo zapise, kjer odgovor na \"{q}\" vključuje \"{o}\".",
+ " Counts only entries where \"{q}\" is above 0.": " Upošteva samo zapise, kjer je odgovor na \"{q}\" več kot 0.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". Vprašanje se pojavi samo, kadar odgovor na \"{q}\" vključuje \"{o}\".",
+ ". Asked only when \"{q}\" is above 0.": ". Vprašanje se pojavi samo, kadar je odgovor na \"{q}\" več kot 0.",
+ ". Asked only when \"{q}\" has an answer.": ". Vprašanje se pojavi samo, kadar je na \"{q}\" podan odgovor.",
+ " Counts only entries that answered \"{q}\".": " Upošteva samo zapise, kjer je na \"{q}\" podan odgovor.",
+ "A number, in mg/dL or mmol/L": "Število, v mg/dL ali mmol/L"
 }

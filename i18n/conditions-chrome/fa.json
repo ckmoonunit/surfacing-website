@@ -87,5 +87,13 @@
  "All {n} conditions": "همهٔ {n} بیماری",
  "Not a medical device.": "یک دستگاه پزشکی نیست.",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacing ابزاری برای ثبت و پایش شخصی است. تشخیص، درمان یا توصیهٔ بالینی ارائه نمی‌دهد. برای مراقبت از خودتان همیشه با یک متخصص سلامت روان واجد صلاحیت کار کنید.",
- "In crisis?": "در بحران هستید؟"
+ "In crisis?": "در بحران هستید؟",
+ "{n} languages": "{n} زبان",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " فقط ثبت‌هایی که پاسخ «{q}» در آن‌ها شامل «{o}» بوده حساب می‌شوند.",
+ " Counts only entries where \"{q}\" is above 0.": " فقط ثبت‌هایی که پاسخ «{q}» در آن‌ها بیشتر از 0 بوده حساب می‌شوند.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". فقط وقتی پرسیده می‌شود که پاسخ «{q}» شامل «{o}» باشد.",
+ ". Asked only when \"{q}\" is above 0.": ". فقط وقتی پرسیده می‌شود که پاسخ «{q}» بیشتر از 0 باشد.",
+ ". Asked only when \"{q}\" has an answer.": ". فقط وقتی پرسیده می‌شود که به «{q}» پاسخ داده شده باشد.",
+ " Counts only entries that answered \"{q}\".": " فقط ثبت‌هایی که در آن‌ها به «{q}» پاسخ داده شده حساب می‌شوند.",
+ "A number, in mg/dL or mmol/L": "یک عدد، بر حسب mg/dL یا mmol/L"
 }

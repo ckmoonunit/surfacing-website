@@ -6,12 +6,16 @@
 //                                 in sitemap.xml. scripts/build-lang.mjs runs it first, so the translated pages copy it.
 // build-conditions.mjs imports APP and ORG from here. Facts only: no ratings, reviews, download counts or clinical claims.
 // The app is free with no in-app purchases (tips are optional), so the offer is price 0 and isAccessibleForFree is true.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 export const SITE = 'https://surfacingapp.com';
+// The app's language count: every language marked shipped in the app's src/i18n/i18n.ts when SURFACING_APP points at
+// the app (build-lang, build-conditions and build-compare need it anyway); 52 (1.6.29) when run on its own.
+const APP_I18N = process.env.SURFACING_APP && join(process.env.SURFACING_APP, 'src/i18n/i18n.ts');
+export const APP_LANGS = APP_I18N && existsSync(APP_I18N) ? (readFileSync(APP_I18N, 'utf8').match(/shipped: true/g) || []).length : 52;
 export const APP_ID = `${SITE}/#softwareapplication`;
 export const ORG_ID = 'https://knightdevelopers.com/#organization';
 export const APP_STORE = 'https://apps.apple.com/us/app/surfacing/id6764362634';
@@ -75,7 +79,7 @@ export const APP = {
     'Charts, filters and segments that show patterns over time',
     'Password-protected, AES-256 encrypted HTML report for clinicians, with CSV and AI-readable JSON downloads',
     'Encrypted on-device storage, no account, works offline, no data collected',
-    'Available in 46 languages',
+    `Available in ${APP_LANGS} languages`,
   ],
 };
 

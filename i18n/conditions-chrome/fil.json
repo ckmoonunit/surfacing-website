@@ -87,5 +87,13 @@
  "All {n} conditions": "Lahat ng {n} kondisyon",
  "Not a medical device.": "Hindi ito medikal na aparato.",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Ang Surfacing ay kasangkapan para sa personal na pagtatala at pagsubaybay sa sarili. Hindi ito nagbibigay ng diyagnosis, panggagamot, o payong klinikal. Laging makipagtulungan sa kwalipikadong propesyonal sa kalusugang pangkaisipan para sa iyong pangangalaga.",
- "In crisis?": "Nasa krisis po ba kayo?"
+ "In crisis?": "Nasa krisis po ba kayo?",
+ "{n} languages": "{n} na wika",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " Mga tala lang kung saan kasama ang \"{o}\" sa sagot sa \"{q}\" ang binibilang.",
+ " Counts only entries where \"{q}\" is above 0.": " Mga tala lang na mas mataas sa 0 ang sagot sa \"{q}\" ang binibilang.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". Itinatanong lang kapag kasama ang \"{o}\" sa sagot sa \"{q}\".",
+ ". Asked only when \"{q}\" is above 0.": ". Itinatanong lang kapag mas mataas sa 0 ang sagot sa \"{q}\".",
+ ". Asked only when \"{q}\" has an answer.": ". Itinatanong lang kapag may sagot sa \"{q}\".",
+ " Counts only entries that answered \"{q}\".": " Mga tala lang na may sagot sa \"{q}\" ang binibilang.",
+ "A number, in mg/dL or mmol/L": "Isang numero, sa mg/dL o mmol/L"
 }

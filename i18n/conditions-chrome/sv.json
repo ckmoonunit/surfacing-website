@@ -87,5 +87,13 @@
  "All {n} conditions": "Alla {n} tillstånd",
  "Not a medical device.": "Inte en medicinteknisk produkt.",
  "Surfacing is a personal tracking and self-monitoring tool. It does not provide diagnosis, treatment, or clinical advice. Always work with a qualified mental health professional for your care.": "Surfacing är ett personligt verktyg för att följa och hålla koll på dig själv. Det ger ingen diagnos, behandling eller klinisk rådgivning. Ta alltid hjälp av en utbildad psykiatrisk eller psykologisk yrkesperson för din vård.",
- "In crisis?": "I kris?"
+ "In crisis?": "I kris?",
+ "{n} languages": "{n} språk",
+ " Counts only entries where \"{q}\" includes \"{o}\".": " Räknar bara inlägg där svaret på \"{q}\" innehåller \"{o}\".",
+ " Counts only entries where \"{q}\" is above 0.": " Räknar bara inlägg där svaret på \"{q}\" är över 0.",
+ ". Asked only when \"{q}\" includes \"{o}\".": ". Frågas bara när svaret på \"{q}\" innehåller \"{o}\".",
+ ". Asked only when \"{q}\" is above 0.": ". Frågas bara när svaret på \"{q}\" är över 0.",
+ ". Asked only when \"{q}\" has an answer.": ". Frågas bara när \"{q}\" har ett svar.",
+ " Counts only entries that answered \"{q}\".": " Räknar bara inlägg där \"{q}\" har besvarats.",
+ "A number, in mg/dL or mmol/L": "Ett tal, i mg/dL eller mmol/L"
 }
