@@ -1,0 +1,16 @@
+{
+ "Can I log blood sugar in mmol/L?": "血糖値をmmol/Lで記録できますか？",
+ "Yes. Readings can be entered in mg/dL or mmol/L; the unit is a setting, and the report shows readings in the unit you chose.": "はい。血糖値はmg/dLでもmmol/Lでも入力できます。単位は設定で選べて、レポートにも選んだ単位で表示されます。",
+ "Does it replace my glucose meter or CGM app?": "血糖測定器やCGMのアプリの代わりになりますか？",
+ "No. Surfacing does not connect to meters, pumps or CGMs and gives no dosing advice. You type in a reading when you want one next to how the day felt. It is a journal for the emotional side, alongside your care team.": "いいえ。Surfacingは血糖測定器、インスリンポンプ、CGMには接続せず、薬やインスリンの量についてのアドバイスもしません。その日の気持ちと並べて残しておきたいときに、血糖値をご自分で入力します。医師や医療スタッフによるケアと並行して使う、気持ちの面のための日記です。",
+ "Type 2 diabetes": "2型糖尿病",
+ "Is there an app to track diabetes distress?": "糖尿病のつらさを記録できるアプリはありますか？",
+ "Surfacing has a Type 2 Diabetes condition. Each entry can record how heavy diabetes felt today on a 1 to 10 scale, what made it heavy (numbers you couldn't explain, food and eating, blame, doctor visits or lab numbers, cost and more), intensity, feelings and body symptoms. It is free on iPhone and Android.": "Surfacingには、病気の項目として「2型糖尿病」があります。それぞれの記録には、今日、糖尿病をどのくらい負担に感じたか（1から10まで）、何が負担になったか（理由のわからない数値、食べ物と食事、自分を責めたり責められたと感じたりすること、診察や検査の数値、費用など）、強さのレベル、気持ち、体の症状を残せます。iPhoneとAndroidで無料で使えます。",
+ "Type 2 Diabetes Journal: Diabetes Distress, Blood Sugar, Food, Mood": "2型糖尿病の日記：糖尿病のつらさ、血糖値、食事、気分の記録",
+ "Log life with type 2 diabetes: how heavy diabetes felt today, what made it heavy, blood sugar readings and when, lows, and mood. Free, private, no account.": "2型糖尿病とともにある毎日を記録。今日、糖尿病をどのくらい負担に感じたか、何が負担になったか、血糖値と測った時間、低血糖、気分を残せます。無料、プライベート、アカウント不要。",
+ "Type 2 diabetes mellitus": "2型糖尿病",
+ "Type 2 diabetes journal": "2型糖尿病の日記",
+ "Surfacing is a free journal app for iPhone and Android with a Type 2 Diabetes condition. It tracks the emotional side of diabetes care. Each entry can record how heavy diabetes felt today and what made it heavy, a blood sugar reading and when it was taken, a low and how it went, and what you did because of diabetes today, with the feelings and body symptoms that came with it.": "Surfacingは、病気の項目に「2型糖尿病」がある、iPhoneとAndroid向けの無料の日記アプリです。糖尿病のケアの、気持ちの面を記録します。それぞれの記録には、今日、糖尿病をどのくらい負担に感じたかと何が負担になったか、血糖値と測った時間、低血糖とそのときの様子、今日糖尿病のためにしたことを、そのときの気持ちや体の症状と一緒に残せます。",
+ "Over time the entries show how heavy diabetes felt by day with low days shaded, what made it heavy, blood sugar readings against intensity, and which skills you rated as helping.": "記録を続けていくと、日ごとの糖尿病の負担（低血糖のあった日は色つきで表示）、何が負担になったか、血糖値と強さのレベルの関係、どの対処法が役に立ったと感じたかが見えてきます。",
+ "Fasting number was high again even though I did everything right yesterday. Felt like a failure before breakfast.": "昨日はちゃんとやったのに、空腹時の血糖値がまた高かった。朝ごはんの前から、自分はだめだなと感じた。"
+}

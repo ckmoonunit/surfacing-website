@@ -1,0 +1,16 @@
+{
+ "Type 1 diabetes": "제1형 당뇨병",
+ "Is there an app to track diabetes distress and burnout?": "당뇨 스트레스와 번아웃을 기록할 수 있는 앱이 있나요?",
+ "Surfacing has a Type 1 Diabetes condition. Each entry can record how heavy diabetes felt today on a 1 to 10 scale, what made it heavy (numbers you couldn't explain, keeping up with all of it, food, devices or alarms, cost and more), worry about going low, intensity, feelings and body symptoms. It is free on iPhone and Android.": "Surfacing에는 '제1형 당뇨병' 건강 상태가 있어요. 기록마다 오늘 당뇨병이 얼마나 버거웠는지 1부터 10까지로 남기고, 무엇 때문에 버거웠는지(이유를 알 수 없는 수치, 이 모든 걸 계속 챙기는 것, 음식, 기기나 알람, 비용 등), 저혈당 걱정, 강도 수준, 감정, 신체 증상을 적을 수 있어요. iPhone과 Android에서 무료예요.",
+ "Can I log blood sugar in mmol/L?": "혈당을 mmol/L 단위로 기록할 수 있나요?",
+ "Yes. Readings can be entered in mg/dL or mmol/L; the unit is a setting, and the report shows readings in the unit you chose.": "네. 혈당 수치는 mg/dL 또는 mmol/L로 입력할 수 있어요. 단위는 설정에서 고를 수 있고, 리포트에는 선택한 단위로 수치가 표시돼요.",
+ "Does it replace my glucose meter or CGM app?": "혈당측정기나 CGM(연속혈당측정기) 앱을 대신할 수 있나요?",
+ "No. Surfacing does not connect to meters, pumps or CGMs and gives no dosing advice. You type in a reading when you want one next to how the day felt. It is a journal for the emotional side, alongside your care team.": "아니요. Surfacing은 혈당측정기, 인슐린 펌프, CGM과 연동되지 않고 투여량에 대한 조언도 하지 않아요. 그날의 기분 옆에 혈당 수치를 남기고 싶을 때 직접 입력하면 돼요. 의료진의 진료와 함께 쓰는, 마음의 측면을 위한 일기예요.",
+ "Type 1 Diabetes Journal: Diabetes Distress, Lows, Blood Sugar, Mood": "제1형 당뇨 일기: 당뇨 스트레스, 저혈당, 혈당, 기분",
+ "Log life with type 1 diabetes: how heavy diabetes felt today, what made it heavy, blood sugar readings, lows and what came after, worry about going low, and mood. Free, private, no account.": "제1형 당뇨병과 함께하는 일상을 기록해요. 오늘 당뇨병이 얼마나 버거웠는지, 무엇 때문에 버거웠는지, 혈당 수치, 저혈당과 그 후의 일, 저혈당 걱정, 기분까지. 무료이고, 비공개이며, 계정이 필요 없어요.",
+ "Type 1 diabetes mellitus": "제1형 당뇨병",
+ "Type 1 diabetes journal": "제1형 당뇨 일기",
+ "Surfacing is a free journal app for iPhone and Android with a Type 1 Diabetes condition. It tracks the emotional side of diabetes care. Each entry can record how heavy diabetes felt today and what made it heavy, a blood sugar reading and when it was taken, a low and how it went, worry about going low, and what you did because of diabetes today, with the feelings and body symptoms that came with it.": "Surfacing은 '제1형 당뇨병' 건강 상태가 있는 iPhone 및 Android용 무료 일기 앱이에요. 당뇨 관리의 감정적인 측면을 기록해요. 기록마다 오늘 당뇨병이 얼마나 버거웠는지와 무엇 때문에 버거웠는지, 혈당 수치와 잰 시점, 저혈당과 그때 어땠는지, 저혈당 걱정, 오늘 당뇨병 때문에 한 일을 그에 따른 감정 및 신체 증상과 함께 남길 수 있어요.",
+ "Over time the entries show how heavy diabetes felt by day with low days shaded, what made it heavy, blood sugar readings against intensity, how lows went, and which skills you rated as helping.": "기록이 쌓이면 날짜별로 당뇨병이 얼마나 버거웠는지(저혈당이 있던 날은 음영 표시), 무엇 때문에 버거웠는지, 강도 수준과 비교한 혈당 수치, 저혈당일 때 어땠는지, 어떤 대처 방법이 도움이 됐다고 평가했는지 볼 수 있어요.",
+ "Went low in the afternoon meeting. Had juice at my desk and couldn't focus after.": "오후 회의 중에 저혈당이 왔어요. 자리에서 주스를 마셨는데 그 뒤로 집중이 안 됐어요."
+}

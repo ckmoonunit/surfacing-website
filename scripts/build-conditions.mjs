@@ -137,9 +137,9 @@ function build(c) {
   const UNIT = { hrs: t('hours'), min: t('minutes'), meals: t('meals') };
   const parentOf = f => fields.find(x => x.key === f.dependsOn);
   // When a follow-up is asked, by the app's rule (conditionFields.ts parentOn, 1.6.29): a yes/no parent that is yes, chips
-  // that include showIfOption, a number above 0, or any other answer.
+  // that include showIfOption, a wheel above 0 (it starts at 0), or any other answer (a rating, a typed number: 20 and up).
   const when = (f, yes, opt, above, any) => { const pf = parentOf(f), q = a(pf.label);
-    return pf.type === 'checkbox' ? t(yes, { q }) : f.showIfOption ? t(opt, { q, o: a(f.showIfOption) }) : pf.type === 'number-wheel' || pf.type === 'number-input' ? t(above, { q }) : t(any, { q }); };
+    return pf.type === 'checkbox' ? t(yes, { q }) : f.showIfOption ? t(opt, { q, o: a(f.showIfOption) }) : pf.type === 'number-wheel' ? t(above, { q }) : t(any, { q }); };
   const kind = f => kindOf(f) + (f.customOther ? t(', or your own') : '') + (f.dependsOn ? when(f, '. Asked only when "{q}" is yes.', '. Asked only when "{q}" includes "{o}".', '. Asked only when "{q}" is above 0.', '. Asked only when "{q}" has an answer.') : '');
   const opts = f => list(f.options.filter(o => !(f.customOther && o === 'Other')).map(a)); // "Other" with its own text box reads as "or your own"
   const kindOf = f => f.type === 'checkbox' ? t('Yes or no') : f.type === 'multi-select' ? t('Pick any: {o}', { o: opts(f) })

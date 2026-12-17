@@ -1,0 +1,16 @@
+{
+ "Can I log blood sugar in mmol/L?": "可以用 mmol/L 記錄血糖嗎？",
+ "Yes. Readings can be entered in mg/dL or mmol/L; the unit is a setting, and the report shows readings in the unit you chose.": "可以。血糖值可以用 mg/dL 或 mmol/L 輸入。單位可以在設定中選擇，報告會以你選的單位顯示血糖值。",
+ "Does it replace my glucose meter or CGM app?": "它可以取代我的血糖機或 CGM（連續血糖監測）App 嗎？",
+ "No. Surfacing does not connect to meters, pumps or CGMs and gives no dosing advice. You type in a reading when you want one next to how the day felt. It is a journal for the emotional side, alongside your care team.": "不行。Surfacing 不會連接血糖機、胰島素幫浦或 CGM，也不提供劑量建議。當你想把血糖值和這一天的感受記在一起時，可以自己輸入數值。它是記錄情緒這一面的日記，與你的醫療團隊並行使用。",
+ "Type 2 diabetes": "第2型糖尿病",
+ "Is there an app to track diabetes distress?": "有可以記錄糖尿病心理壓力的 App 嗎？",
+ "Surfacing has a Type 2 Diabetes condition. Each entry can record how heavy diabetes felt today on a 1 to 10 scale, what made it heavy (numbers you couldn't explain, food and eating, blame, doctor visits or lab numbers, cost and more), intensity, feelings and body symptoms. It is free on iPhone and Android.": "Surfacing 有「第2型糖尿病」這項健康狀況。每則紀錄都可以用 1 到 10 分記下今天糖尿病讓你覺得有多沉重、是什麼讓你覺得沉重（無法解釋的數字、食物和飲食、責怪、看診或檢驗數字、費用等等），以及強度程度、感受和身體症狀。iPhone 和 Android 都可以免費使用。",
+ "Type 2 Diabetes Journal: Diabetes Distress, Blood Sugar, Food, Mood": "第2型糖尿病日記：糖尿病心理壓力、血糖、飲食、心情",
+ "Log life with type 2 diabetes: how heavy diabetes felt today, what made it heavy, blood sugar readings and when, lows, and mood. Free, private, no account.": "記錄與第2型糖尿病共處的生活：今天糖尿病讓你覺得有多沉重、是什麼讓你覺得沉重、血糖值和測量時間、低血糖，以及心情。免費、私密、不需要帳號。",
+ "Type 2 diabetes mellitus": "第2型糖尿病",
+ "Type 2 diabetes journal": "第2型糖尿病日記",
+ "Surfacing is a free journal app for iPhone and Android with a Type 2 Diabetes condition. It tracks the emotional side of diabetes care. Each entry can record how heavy diabetes felt today and what made it heavy, a blood sugar reading and when it was taken, a low and how it went, and what you did because of diabetes today, with the feelings and body symptoms that came with it.": "Surfacing 是適用於 iPhone 和 Android 的免費日記 App，內有「第2型糖尿病」這項健康狀況，記錄糖尿病照護中情緒的這一面。每則紀錄都可以記下今天糖尿病讓你覺得有多沉重、是什麼讓你覺得沉重、血糖值和測量的時間、低血糖和當時的情況，以及你今天因為糖尿病做了什麼，還有隨之而來的感受和身體症狀。",
+ "Over time the entries show how heavy diabetes felt by day with low days shaded, what made it heavy, blood sugar readings against intensity, and which skills you rated as helping.": "一段時間下來，這些紀錄會呈現每天糖尿病讓你覺得有多沉重（有低血糖的日子會以陰影標示）、是什麼讓你覺得沉重、血糖值與強度程度的對照，以及你認為有幫助的使用的技巧。",
+ "Fasting number was high again even though I did everything right yesterday. Felt like a failure before breakfast.": "昨天明明什麼都做對了，空腹血糖還是又偏高。早餐都還沒吃，就覺得自己好失敗。"
+}
