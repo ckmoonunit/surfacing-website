@@ -750,6 +750,20 @@
     ],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Yes: supplements, logged with medications and treatments, with reminders. Peptides: Not confirmed.",
+    "src": [
+     "https://apps.apple.com/us/app/id1482581097"
+    ],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Partly: time asleep and sleep quality, entered in the app. Activity data: Not confirmed.",
+    "src": [
+     "https://bearable.app/support/howto/configure-and-enter-data-into-bearable/"
+    ],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Yes: customizable (custom symptoms, factors, feelings).",
     "src": [
@@ -1202,6 +1216,16 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Yes: customizable (custom activities and moods).",
     "src": [
@@ -1404,6 +1428,18 @@
     "src": [
      "https://play.google.com/store/apps/details?id=my.tracker&hl=en_US",
      "https://apps.apple.com/us/app/id1184456130"
+    ],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Partly: sleep in the daily entry. Activity data: Not confirmed.",
+    "src": [
+     "https://play.google.com/store/apps/details?id=my.tracker&hl=en_US"
     ],
     "checked": "2026-12-17"
    },
@@ -1621,6 +1657,18 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Yes: sleep, exercise and health trends from Apple Health (HealthKit), on iPhone.",
+    "src": [
+     "https://apps.apple.com/us/app/id1562706384"
+    ],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Not confirmed",
     "src": [],
@@ -1768,6 +1816,16 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Not confirmed. Play mentions personal notes only.",
     "src": [
@@ -1910,6 +1968,16 @@
     "src": [
      "https://apps.apple.com/us/app/id6478482276"
     ],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
     "checked": "2026-12-17"
    },
    "own": {
@@ -2058,6 +2126,16 @@
    },
    "meds": {
     "v": "Not confirmed.",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
     "src": [],
     "checked": "2026-12-17"
    },
@@ -2212,6 +2290,16 @@
     ],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Yes: custom symptoms (Play).",
     "src": [
@@ -2354,6 +2442,16 @@
    },
    "meds": {
     "v": "Not confirmed.",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
     "src": [],
     "checked": "2026-12-17"
    },
@@ -2504,6 +2602,16 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Partly: your own common situations.",
     "src": [
@@ -2647,6 +2755,16 @@
    },
    "meds": {
     "v": "Not confirmed.",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
     "src": [],
     "checked": "2026-12-17"
    },
@@ -2794,6 +2912,16 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Not confirmed.",
     "src": [],
@@ -2931,6 +3059,16 @@
    },
    "meds": {
     "v": "Not confirmed.",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
     "src": [],
     "checked": "2026-12-17"
    },
@@ -3081,6 +3219,18 @@
     ],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Partly: optional Apple Health sleep.",
+    "src": [
+     "https://apps.apple.com/us/app/flare-chronic-pain-tracker/id6761330069"
+    ],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Yes: any symptom, own descriptors, activities and treatments.",
     "src": [
@@ -3218,6 +3368,16 @@
    },
    "meds": {
     "v": "Not confirmed.",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
     "src": [],
     "checked": "2026-12-17"
    },
@@ -3364,6 +3524,16 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Yes: own body parts, situations and which questions are asked.",
     "src": [
@@ -3505,6 +3675,16 @@
    },
    "meds": {
     "v": "Not confirmed.",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
     "src": [],
     "checked": "2026-12-17"
    },
@@ -3653,6 +3833,16 @@
     "checked": "2026-12-17"
    },
    "meds": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
     "v": "Not confirmed",
     "src": [],
     "checked": "2026-12-17"
@@ -3809,6 +3999,19 @@
     ],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Partly: a daily activity log. Sleep: Not confirmed.",
+    "src": [
+     "https://apps.apple.com/us/app/manage-my-pain/id1444320523",
+     "https://managemypainapp.com"
+    ],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Not confirmed",
     "src": [],
@@ -3949,6 +4152,19 @@
    },
    "meds": {
     "v": "Yes: medication trial log.",
+    "src": [
+     "https://apps.apple.com/us/app/migraine-insight-tracker/id1364291643",
+     "https://play.google.com/store/apps/details?id=com.shinynewapp.migraineinsight2&hl=en_US&gl=US"
+    ],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Yes: sleep, steps and workouts imported from Apple Health and Health Connect.",
     "src": [
      "https://apps.apple.com/us/app/migraine-insight-tracker/id1364291643",
      "https://play.google.com/store/apps/details?id=com.shinynewapp.migraineinsight2&hl=en_US&gl=US"
@@ -4157,6 +4373,16 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Not confirmed",
     "src": [],
@@ -4351,6 +4577,18 @@
     ],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Partly: insights on sleep and exercise. Where that data comes from: Not confirmed.",
+    "src": [
+     "https://apps.apple.com/us/app/id1054458809"
+    ],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Yes: custom activity tracking and customizable tools.",
     "src": [
@@ -4504,6 +4742,16 @@
     ],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Partly: own activity, people and place tags; custom symptoms not confirmed.",
     "src": [
@@ -4647,6 +4895,18 @@
     "src": [
      "https://apps.apple.com/us/app/mypmdd-pmdd-cycle-tracker/id6816928988"
     ],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Yes: supplements, with luteal-only reminders. Peptides: Not confirmed.",
+    "src": [
+     "https://apps.apple.com/us/app/mypmdd-pmdd-cycle-tracker/id6816928988"
+    ],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
     "checked": "2026-12-17"
    },
    "own": {
@@ -4794,6 +5054,19 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Partly: quick sleep logs. Activity data: Not confirmed.",
+    "src": [
+     "https://apps.apple.com/us/app/nello-autism-behavior-tracker/id6784738384",
+     "https://nello.adelyons.com/"
+    ],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Not confirmed. Custom tracker fields not stated.",
     "src": [],
@@ -4932,6 +5205,16 @@
     "src": [
      "https://play.google.com/store/apps/details?id=com.codewithkin.neurotrace"
     ],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
     "checked": "2026-12-17"
    },
    "own": {
@@ -5098,6 +5381,16 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Not confirmed",
     "src": [],
@@ -5230,6 +5523,16 @@
     "checked": "2026-12-17"
    },
    "meds": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
     "v": "Not confirmed",
     "src": [],
     "checked": "2026-12-17"
@@ -5384,6 +5687,19 @@
     ],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Partly: activity in the journal. Sleep: Not confirmed.",
+    "src": [
+     "https://apps.apple.com/us/app/id6752376815",
+     "https://play.google.com/store/apps/details?id=com.litfinger.nourish"
+    ],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Not confirmed",
     "src": [],
@@ -5529,6 +5845,19 @@
    "meds": {
     "v": "Not confirmed",
     "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Partly: sleep and activity tracking in the app.",
+    "src": [
+     "https://apps.apple.com/us/app/nourishly-nutrition-diet/id1182819968",
+     "https://play.google.com/store/apps/details?id=com.nourishly"
+    ],
     "checked": "2026-12-17"
    },
    "own": {
@@ -5727,6 +6056,16 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Not confirmed.",
     "src": [],
@@ -5862,6 +6201,16 @@
    },
    "meds": {
     "v": "Not confirmed.",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
     "src": [],
     "checked": "2026-12-17"
    },
@@ -6125,6 +6474,18 @@
     ],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Partly: sleep in the log. Activity data: Not confirmed.",
+    "src": [
+     "https://apps.apple.com/us/app/id6743565010"
+    ],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Not confirmed. Has categories and your own exposures.",
     "src": [
@@ -6267,6 +6628,16 @@
     "src": [
      "https://apps.apple.com/us/app/paniclog-anxiety-journal/id6762559700"
     ],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
     "checked": "2026-12-17"
    },
    "own": {
@@ -6444,6 +6815,16 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Not confirmed.",
     "src": [],
@@ -6586,6 +6967,16 @@
    },
    "meds": {
     "v": "Not confirmed.",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
     "src": [],
     "checked": "2026-12-17"
    },
@@ -6738,6 +7129,16 @@
      "https://apps.apple.com/us/app/pmdd-tracker/id6443989675",
      "https://pmddtracker.com/"
     ],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
     "checked": "2026-12-17"
    },
    "own": {
@@ -6898,6 +7299,19 @@
     ],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Partly: a sleep log. Activity data: Not confirmed.",
+    "src": [
+     "https://apps.apple.com/us/app/ptsd-tracker/id6743565352",
+     "https://play.google.com/store/apps/details?id=ptsd.trauma.stress.disorder.coach.tracker.therapy.symptom.tracker.journal"
+    ],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Yes: custom symptoms and triggers.",
     "src": [
@@ -7040,6 +7454,16 @@
    },
    "meds": {
     "v": "Not confirmed.",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
     "src": [],
     "checked": "2026-12-17"
    },
@@ -7276,6 +7700,16 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Not confirmed.",
     "src": [],
@@ -7418,6 +7852,16 @@
    },
    "meds": {
     "v": "Not confirmed.",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
     "src": [],
     "checked": "2026-12-17"
    },
@@ -7571,6 +8015,19 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Partly: a daily sleep diary. Activity data: Not confirmed.",
+    "src": [
+     "https://play.google.com/store/apps/details?id=cbt4you.sleepdiary&hl=en_US&gl=US",
+     "https://apps.apple.com/us/app/cbt4you-sleep-diary/id6837960284"
+    ],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Not confirmed.",
     "src": [],
@@ -7716,6 +8173,16 @@
    },
    "meds": {
     "v": "Not confirmed.",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
     "src": [],
     "checked": "2026-12-17"
    },
@@ -7871,6 +8338,16 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Not confirmed. Emotion list appears fixed.",
     "src": [
@@ -8009,6 +8486,16 @@
    },
    "meds": {
     "v": "Not confirmed.",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
     "src": [],
     "checked": "2026-12-17"
    },
@@ -8161,6 +8648,16 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Partly: custom tags (paid, Steady Plus).",
     "src": [
@@ -8300,6 +8797,18 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Partly: a one-tap sleep rating; exercise as a context factor.",
+    "src": [
+     "https://apps.apple.com/us/app/id6759267079"
+    ],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Partly: context factors (3 free, unlimited in Pro); user-defined: Not confirmed.",
     "src": [
@@ -8435,6 +8944,18 @@
    "meds": {
     "v": "Not confirmed.",
     "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Yes: optional Apple Health sleep, steps and workouts.",
+    "src": [
+     "https://apps.apple.com/us/app/id6739474061"
+    ],
     "checked": "2026-12-17"
    },
    "own": {
@@ -8581,6 +9102,19 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Partly: sleep and activities in the log.",
+    "src": [
+     "https://apps.apple.com/us/app/id6755763347",
+     "https://tictracker.com/privacy.html"
+    ],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Not confirmed.",
     "src": [],
@@ -8718,6 +9252,18 @@
    "meds": {
     "v": "Not confirmed.",
     "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Partly: poor sleep as a daily factor. Activity data: Not confirmed.",
+    "src": [
+     "https://www.trace.care/condition/track-autism-sensory-overload/"
+    ],
     "checked": "2026-12-17"
    },
    "own": {
@@ -8869,6 +9415,16 @@
     "src": [],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Yes: your own triggers and strategies.",
     "src": [
@@ -9015,6 +9571,16 @@
    },
    "meds": {
     "v": "Not confirmed.",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
     "src": [],
     "checked": "2026-12-17"
    },
@@ -9247,6 +9813,16 @@
     ],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Partly: switch on condition-specific event types.",
     "src": [
@@ -9387,6 +9963,18 @@
    },
    "meds": {
     "v": "Yes: medications recorded with each attack.",
+    "src": [
+     "https://apps.apple.com/us/app/id975074413"
+    ],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Yes: automatic sleep recording and Health app integration.",
     "src": [
      "https://apps.apple.com/us/app/id975074413"
     ],
@@ -9542,6 +10130,18 @@
     "src": [
      "https://apps.apple.com/us/app/id655918660",
      "https://www.ptsd.va.gov/appvid/mobile/cbticoach_app_public.asp"
+    ],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Partly: a daily sleep diary, naps included. Activity data: Not confirmed.",
+    "src": [
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4795288"
     ],
     "checked": "2026-12-17"
    },
@@ -9772,6 +10372,16 @@
     ],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Yes: customize log questions, meal plans, coping tactics and goals.",
     "src": [
@@ -9951,6 +10561,16 @@
     ],
     "checked": "2026-12-17"
    },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
    "own": {
     "v": "Not confirmed. Coping tools can use your own contacts, photos and music.",
     "src": [
@@ -10099,6 +10719,18 @@
    },
    "meds": {
     "v": "Yes: medicines log with e-mail reminders; side-effects check-in.",
+    "src": [
+     "https://fridaneuro.com/en/features/"
+    ],
+    "checked": "2026-12-17"
+   },
+   "supplements": {
+    "v": "Not confirmed",
+    "src": [],
+    "checked": "2026-12-17"
+   },
+   "activity": {
+    "v": "Partly: sleep in the daily check-in. Activity data: Not confirmed.",
     "src": [
      "https://fridaneuro.com/en/features/"
     ],

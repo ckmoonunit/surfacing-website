@@ -64,7 +64,7 @@ const SKEY = {
   's-hipaa': ['Surfacing: privacy and data handling', `${SITE}/hipaa.html`],
   's-report': ['Surfacing: the clinician report', `${SITE}/reporting.html`],
   's-cond': ['Surfacing: conditions you can track', `${SITE}/conditions/`],
-  's-home': ['Surfacing home page (medications, dose and refill reminders)', `${SITE}/`],
+  's-home': ['Surfacing home page (medications, supplements and peptides, sleep and activity from Health Connect, reminders)', `${SITE}/`],
 };
 const LABEL = {
   'https://bearable.app/pricing': 'Bearable pricing',
@@ -144,6 +144,8 @@ const OVERVIEW = [
   ['Account required', ['No. No login, email or username.', ['s-hipaa']], 'account'],
   ['Where data is stored', ['On the phone, in an encrypted database. No server and no cloud backup.', ['s-hipaa']], 'data'],
   ['Works offline', ['Yes.', ['s-hipaa']], 'offline'],
+  ['Supplements and peptides', ['Yes: supplements and peptides, logged next to your medications.', ['s-home']], 'supplements'],
+  ['Sleep and activity data', ['Yes, on Android from Health Connect: sleep, naps, steps, exercise and resting heart rate, read only and off unless you turn it on. Not on iPhone yet.', ['s-home']], 'activity'],
   ['Export for clinicians', ['A password-protected report file with charts, filters and the full entry history, which opens in any browser. CSV and JSON downloads inside. Free and unlimited.', ['s-report']], 'export'],
   ['Apple privacy label', ['Data Not Collected.', ['s-as']], 'apple'],
   ['Google Play data safety', ['No data collected. No data shared with third parties.', ['s-play']], 'play'],
@@ -187,6 +189,8 @@ const ROWS = [
   ['Charts over time', () => SURF_ROWS.charts, a => a.charts],
   ['Report to share with a clinician (format)', () => SURF_ROWS.report, a => a.report],
   ['Medication tracking', () => SURF_ROWS.meds, a => a.meds],
+  ['Supplements and peptides', () => surfOv('Supplements and peptides'), a => a.supplements],
+  ['Sleep and activity data', () => surfOv('Sleep and activity data'), a => a.activity],
   ['Add your own questions or symptoms', () => SURF_ROWS.own, a => a.own],
   ['Price', () => surfOv('Price'), a => a.price],
   ['Account required', () => surfOv('Account required'), a => a.account],
