@@ -84,6 +84,21 @@ const LABEL = {
   'https://healthify.nz/apps/h/how-we-feel-app': 'Healthify: How We Feel app review',
   'https://pmc.ncbi.nlm.nih.gov/articles/PMC4795288': 'Kuhn et al., CBT-i Coach study, J Clin Sleep Med 2016',
 };
+// "Why this matters": each source read on its own page on the check date (HHS pages refused automated reads, so the
+// HIPAA line cites the FTC's tool, which says the same thing).
+const WHY = {
+  apple: ['https://developer.apple.com/app-store/app-privacy-details/', 'Apple: App privacy details on the App Store (what "linked to you" and "tracking" mean)'],
+  betterhelp: ['https://www.ftc.gov/news-events/news/press-releases/2023/03/ftc-ban-betterhelp-revealing-consumers-data-including-sensitive-mental-health-information-facebook', 'FTC, March 2, 2023: proposed order against BetterHelp'],
+  betterhelpFinal: ['https://www.ftc.gov/news-events/news/press-releases/2023/07/ftc-gives-final-approval-order-banning-betterhelp-sharing-sensitive-health-data-advertising', 'FTC, July 14, 2023: final order against BetterHelp'],
+  cerebral: ['https://www.ftc.gov/news-events/news/press-releases/2024/04/proposed-ftc-order-will-prohibit-telehealth-firm-cerebral-using-or-disclosing-sensitive-data', 'FTC, April 15, 2024: proposed order against Cerebral'],
+  goodrx: ['https://www.ftc.gov/news-events/news/press-releases/2023/02/ftc-enforcement-action-bar-goodrx-sharing-consumers-sensitive-health-info-advertising', 'FTC, February 1, 2023: enforcement action against GoodRx'],
+  duke: ['https://techpolicy.sanford.duke.edu/data-brokers-and-the-sale-of-americans-mental-health-data/', 'Kim, J. Data Brokers and the Sale of Americans\' Mental Health Data. Duke Sanford School of Public Policy, February 2023'],
+  moz22: ['https://www.mozillafoundation.org/en/blog/top-mental-health-and-prayer-apps-fail-spectacularly-at-privacy-security/', 'Mozilla Foundation, May 2, 2022: *Privacy Not Included, mental health and prayer apps'],
+  moz23: ['https://www.mozillafoundation.org/en/blog/shady-mental-health-apps-inch-toward-privacy-and-security-improvements-but-many-still-siphon-personal-data/', 'Mozilla Foundation, May 2, 2023: *Privacy Not Included, mental health apps a year later'],
+  binde: ['https://doi.org/10.1007/s11469-008-9186-9', 'Binde, P. (2009). Exploring the Impact of Gambling Advertising: An Interview Study of Problem Gamblers. Int J Mental Health and Addiction 7(4), 541-554'],
+  hipaa: ['https://www.ftc.gov/business-guidance/resources/mobile-health-apps-interactive-tool', 'FTC: Mobile Health App Interactive Tool (when HIPAA applies)'],
+};
+for (const [url, label] of Object.values(WHY)) LABEL[url] = label;
 for (const [label, url] of Object.values(SKEY)) LABEL[url] = label;
 const SRC = []; // [url, label], in page order
 const NUM = {};
@@ -266,19 +281,39 @@ const SUMMARY = [
   ['apple', `On the App Store (${appleListed} of the ${N} apps are listed there), ${T.appleNotCollected.length} have the label "Data Not Collected", ${T.appleLinked.length} list data linked to you, and ${T.appleTrack.length} list data used to track you.`, [['"Data Not Collected"', T.appleNotCollected], ['Lists "Data Linked to You"', T.appleLinked], ['Lists "Data Used to Track You"', T.appleTrack], ['No App Store listing', T.appleNone]]],
   ['play', `On Google Play (${playListed} of the ${N} apps are listed there), ${T.playNothing.length} say no data is collected and none is shared, ${T.playCollectsOnly.length} collect data but share none, and ${T.playShares.length} say they share data with others.`, [['"No data collected. No data shared."', T.playNothing], ['"No data shared", but collects data', T.playCollectsOnly], ['Says data is shared', T.playShares], ['No Google Play listing', T.playNone]]],
   ['data', `${T.dataServer.length} keep your entries on the company's servers or cloud, ${T.dataDevice.length} keep them on the device first (some with optional cloud backup or sync), and for ${T.dataNc.length} it was not confirmed.`, [['Company servers or cloud', T.dataServer], ['On the device first', T.dataDevice], ['Not confirmed', T.dataNc]]],
-  ['price', `${T.priceFree.length} are free with no purchases or subscriptions at all; ${T.priceCharges.length} charge somewhere (a subscription, in-app purchases, a one-time unlock, a paid download or per therapy session)${priceOther.length ? `; ${priceOther.length} needs a prescription, with its cost not confirmed` : ''}.`, [['Free, nothing to buy', T.priceFree], ['Charges somewhere (a price is listed)', T.priceCharges], ...(priceOther.length ? [['Other', priceOther]] : [])]],
-  ['scope', `${T.scopeOne.length} are built for one condition or one group of related conditions; ${T.scopeGeneral.length} are general trackers or journals with no form made for a condition.`, [['One condition or one group', T.scopeOne], ['General', T.scopeGeneral]]],
+  ['price', `${T.priceFree.length} are free with nothing to buy. ${T.priceCharges.length} charge for something (a subscription, in-app purchases, a one-time unlock, a paid download or per therapy session)${priceOther.length ? `. ${priceOther.length} needs a prescription, and its cost was not confirmed` : ''}.`, [['Free, nothing to buy', T.priceFree], ['Charges somewhere (a price is listed)', T.priceCharges], ...(priceOther.length ? [['Other', priceOther]] : [])]],
+  ['scope', `${T.scopeOne.length} are built for one condition or one group of related conditions. ${T.scopeGeneral.length} are general trackers or journals with no form made for a condition.`, [['One condition or one group', T.scopeOne], ['General', T.scopeGeneral]]],
   ['report', `${T.reportYes.length} offer a report or export to share with a clinician, ${T.reportPartly.length} offer part of one (for example CSV or a data file only), and for ${T.reportNc.length} it was not confirmed.`, [['Report or export: "Yes"', T.reportYes], ['"Partly"', T.reportPartly], ['Not confirmed', T.reportNc]]],
 ];
-const SURF_LINE = `Surfacing, for the same points: free with no purchases, ads or subscriptions; no account; App Store label "Data Not Collected" and no data collected or shared on Google Play; entries kept on the phone; ${conds.length} conditions, each with its own form; and a free clinician report with charts.`;
+const SURF_LINE = `Surfacing has no account, and your entries stay on your phone. Its App Store label is Data Not Collected, and Google Play shows no data collected or shared. It has no ads and no tracking. It is free with nothing to buy, covers ${conds.length} conditions with a form for each, and makes a free clinician report with charts.`;
+const WHY_TITLE = 'Why this matters for mental health data';
+// [text, source keys]; the page adds the numbers, llms.txt gets WHY_SHORT
+const WHY_PARAS = [
+  ['On the App Store, "Data Linked to You" means the developer can tie the listed data to who you are. In a mental health app, that can include what you log: moods, symptoms, medications and conditions. "Data Used to Track You" means data from the app can be linked with data from other companies\' apps and websites for targeted ads or ad measurement, or shared with a data broker.', ['apple']],
+  ['This has happened with health data. In 2023 the FTC ordered BetterHelp, an online counseling service, to pay $7.8 million after it shared people\'s email addresses, IP addresses and health questionnaire answers with Facebook, Snapchat, Criteo and Pinterest for advertising. In 2024 the telehealth company Cerebral agreed to pay more than $7 million and to a ban on using health information for most advertising. In 2023 GoodRx became the first company charged under the FTC\'s Health Breach Notification Rule, for sharing health information with Facebook, Google and others for ads, with a proposed $1.5 million civil penalty.', ['betterhelp', 'betterhelpFinal', 'cerebral', 'goodrx']],
+  ['A 2023 Duke University study found that 11 of the 37 data brokers it contacted were willing and able to sell data about Americans\' mental health conditions, with little vetting of buyers. Mozilla reviewed 32 mental health and prayer apps in 2022 and gave 28 of them its privacy warning label. A year later, 19 of 32 mental health apps still had it.', ['duke', 'moz22', 'moz23']],
+  ['Targeted ads follow people across social media and search. When the targeting is based on a condition, the ads can keep putting that condition in front of the person: ads about eating, weight, gambling, drinking or a diagnosis. In one interview study of people with gambling problems, some said gambling ads triggered urges and made it harder to stick to a decision to gamble less or stop.', ['binde']],
+  ['HIPAA usually does not cover this. The FTC says the HIPAA Rules likely do not apply to health information kept in a consumer app unless a covered entity, such as a doctor or health plan, or its business associate offers the app.', ['hipaa']],
+];
+const WHY_SHORT = 'An App Store label of "Data Linked to You" means the developer can tie what you log to who you are, and "Data Used to Track You" means it can be linked with other companies\' data for targeted ads. The FTC has acted against health companies that shared health data for advertising (BetterHelp and GoodRx in 2023, Cerebral in 2024), and HIPAA usually does not cover consumer apps.';
+const whyHtml = () => `    <h3 class="cmp-gh" id="why">${esc(WHY_TITLE)}</h3>
+${WHY_PARAS.map(([t, keys]) => `    <p class="cmp-why">${esc(t)} <sup class="cmp-src">${sup(keys.map(k => WHY[k][0]))}</sup></p>`).join('\n')}`;
+const GLANCE = [
+  `${N} other apps checked, across ${conds.length} conditions.`,
+  `${T.priceFree.length} of them are free with nothing to buy.`,
+  `${T.appleNotCollected.length} of the ${appleListed} on the App Store say Data Not Collected.`,
+  `${T.appleTrack.length} have an App Store label saying they use data to track you.`,
+  `${T.scopeOne.length} cover one condition or one group of related conditions. Surfacing covers ${conds.length}.`,
+];
 const HEADLINE = `People rarely have just one condition. Most apps here cover one. Surfacing covers ${conds.length} in one app and one report.`;
 const summaryHtml = () => `<section class="cmp-sec" id="summary" style="background:var(--surface);border-top:1px solid var(--border);">
   <div class="container">
     <h2 class="h2">What the ${N} apps have in common</h2>
-    <p>Counted from the facts on this page: the ${N} other apps that are still in the stores${GONE.length ? ` (left out: ${esc(names(GONE))}, no longer available, checked ${CHECKED})` : ''}. A value counts only when the app's own stated value says so; "Not confirmed" is counted on its own.</p>
+    <p>These counts come from the facts on this page, for the ${N} other apps still in the stores${GONE.length ? ` (${esc(names(GONE))} left out, no longer available, checked ${CHECKED})` : ''}. An app counts only when its own stated value says so. Not confirmed is counted separately.</p>
     <ul class="cmp-sum">
 ${SUMMARY.map(([id, s]) => `      <li>${esc(s)} <a href="#count-${id}">How this was counted</a></li>`).join('\n')}
     </ul>
+${whyHtml()}
     <p class="cmp-sum-us">${esc(SURF_LINE)}</p>
     <h3 class="cmp-gh">How each number was counted</h3>
 ${SUMMARY.map(([id, s, groups]) => `    <div class="cmp-count" id="count-${id}">
@@ -295,8 +330,8 @@ const footer = shell.slice(shell.indexOf('<footer>'), shell.indexOf('</footer>')
 if (!navHtml.includes('mobile-menu') || !footer.includes('footer-bottom') || !footer.includes('footer-alt-badge')) throw new Error('site chrome not found in download.html');
 
 const URL_ = `${SITE}/compare.html`;
-const TITLE = 'Surfacing vs Bearable, Daylio, eMoods and How We Feel: Mental Health Tracker Comparison';
-const DESC = `Surfacing next to Bearable, Daylio, eMoods and How We Feel: price, accounts, where data is stored, store privacy labels, clinician export, and, for each of ${conds.length} conditions, the other apps checked for it and how Surfacing compares. Every fact is sourced.`;
+const TITLE = 'Surfacing compared to other mental health tracking apps: Bearable, Daylio, eMoods, How We Feel';
+const DESC = `How Surfacing compares with ${N} other mental health apps, including Bearable, Daylio, eMoods and How We Feel, with a sourced table for each of its ${conds.length} conditions.`;
 const ld = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'WebPage', '@id': URL_, url: URL_, name: TITLE, description: DESC, inLanguage: 'en', dateModified: CHECKED,
     about: { '@id': APP_ID }, publisher: { '@id': ORG_ID }, isPartOf: { '@id': `${SITE}/#website` } },
@@ -330,6 +365,8 @@ const html = `<!DOCTYPE html>
 <meta property="og:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
 <meta property="og:site_name" content="Surfacing">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(TITLE)}">
+<meta name="twitter:description" content="${esc(DESC)}">
 <link rel="icon" href="assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
 <link rel="icon" href="assets/favicon.ico?v=4" sizes="any">
 <link rel="icon" href="/assets/icon-48.png" sizes="48x48" type="image/png">
@@ -367,7 +404,10 @@ const html = `<!DOCTYPE html>
 .cmp-ctable.cmp-n3 { min-width: 980px; } .cmp-ctable.cmp-n2 { min-width: 780px; } .cmp-ctable.cmp-n1 { min-width: 580px; }
 .cmp-ctable th[scope="row"] { width: 150px; }
 .cmp-ctable td { width: 24%; }
-.cmp-headline { margin-top: 22px; font-size: 19px; line-height: 1.5; font-weight: 600; color: var(--text); }
+.cmp-glance { margin: 22px auto 0; max-width: 560px; text-align: left; border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 18px; background: var(--surface); }
+.cmp-glance h2 { font-size: 15px; margin: 0 0 6px; color: var(--text); }
+.cmp-glance ul { margin: 0; padding-left: 18px; font-size: 14.5px; line-height: 1.7; color: var(--text2); }
+.cmp-headline { margin-top: 18px; font-size: 19px; line-height: 1.5; font-weight: 600; color: var(--text); }
 .cmp-tolink { margin-top: 8px; font-size: 14.5px; }
 .cmp-sum { margin: 10px 0 14px; padding-left: 20px; color: var(--text2); font-size: 15px; line-height: 1.7; max-width: 860px; }
 .cmp-sum li { margin-bottom: 8px; }
@@ -417,18 +457,25 @@ ${navHtml}
 <div class="page-hero">
   <div class="container-sm">
     <span class="badge badge-teal" style="margin-bottom:20px;">Comparison</span>
-    <h1 class="h1">Surfacing, Bearable, Daylio, eMoods and How We Feel, side by side</h1>
-    <p class="lead" style="margin-top:16px;">What each app costs, where it keeps your data and what its store privacy labels say. Then, condition by condition, a table of Surfacing next to the other apps we checked for it. From each app's own store listings and pages.</p>
-    <p class="cmp-stamp"><strong>Facts checked on ${CHECKED}. Surfacing version ${VERSION}.</strong> We make Surfacing. Every fact about another app has a numbered source below; where no official source said it plainly, the cell says "Not confirmed". Store privacy labels are what each developer told the store, not an audit.</p>
+    <h1 class="h1">Surfacing compared to other mental health tracking apps</h1>
     <p class="cmp-headline">${esc(HEADLINE)}</p>
-    <p class="cmp-tolink"><a href="#summary">Totals across all ${N} apps</a></p>
+    <p class="lead" style="margin-top:14px;">This page puts Surfacing next to the apps people are pointed to for each condition, using their own store listings and websites.</p>
+    <p class="cmp-stamp">We make Surfacing. Every fact about another app links to its source. If a source didn't say it, the cell says Not confirmed. Privacy labels are what each developer told the store.</p>
+    <p class="cmp-stamp"><strong>Facts checked on ${CHECKED}. Surfacing version ${VERSION}.</strong></p>
+    <div class="cmp-glance">
+      <h2>At a glance</h2>
+      <ul>
+${GLANCE.map(g => `        <li>${esc(g)}</li>`).join('\n')}
+      </ul>
+      <p class="cmp-tolink"><a href="#summary">Totals across all ${N} apps</a></p>
+    </div>
   </div>
 </div>
 
 <section class="cmp-sec" id="overview">
   <div class="container">
     <h2 class="h2">Overview</h2>
-    <p>US store listings, prices in US dollars. Bearable and Daylio let you build your own trackers; eMoods is built for mood disorders; How We Feel is built around naming emotions.</p>
+    <p>Prices are from the US App Store and Google Play, in US dollars. Bearable and Daylio let you build your own trackers. eMoods is made for mood disorders, and How We Feel is about naming emotions.</p>
     <p class="cmp-hint">Swipe the table sideways to see every app.</p>
     <div class="cmp-scroll" tabindex="0" role="region" aria-label="Overview table, scrolls sideways">
     <table class="cmp-table cmp-overview">
@@ -445,8 +492,8 @@ ${OVERVIEW_HTML}
 <section class="cmp-sec" id="conditions" style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
   <div class="container cmp-wide">
     <h2 class="h2">Condition by condition</h2>
-    <p>All ${conds.length} conditions in Surfacing ${VERSION}, grouped as the app groups them. Each condition has one table: Surfacing and up to three other apps we checked for it, with the same rows every time. Surfacing's questions for each condition come from the app's code, through the condition's own page, linked in its name. Every entry also has a description, intensity from 1 to 10, feelings, body sensations, location, numbing behavior, and the coping skill used with how well it helped. Most conditions also ask "Medication taken today?" and "Were you alone or with others?"; those two are left out of the lists.</p>
-    <p>Cells read "Yes", "Partly", "No" or "Not confirmed" (no official source said it plainly). "Customizable: user can add it" means the app's source shows you can build a tracker for it yourself. Therapy services and prescription programs are marked as such in "What it is".</p>
+    <p>All ${conds.length} conditions in Surfacing ${VERSION}, grouped the way the app groups them. Each table shows Surfacing and up to three other apps checked for that condition, with the same rows every time. Surfacing's questions come from the app's code and match each condition's page, linked from its name.</p>
+    <p>Cells read Yes, Partly, No or Not confirmed. "Customizable: user can add it" means the app's source shows you can build that tracker yourself. Therapy services and prescription programs say so in the first row.</p>
     <p class="cmp-hint">Swipe each table sideways to see every app.</p>
     <div class="cmp-index" role="navigation" aria-label="Jump to a condition">${CONDITION_GROUPS.map(g => `<strong>${esc(g.name)}:</strong> ${g.subtypes.map(c => `<a href="#c-${c.id}">${esc(c.name)}</a>`).join(', ')}`).join('<br>')}</div>
 ${CONDS_HTML}
@@ -476,10 +523,20 @@ ${footer}
 
 const bad = html.split('\n').filter(l => DASH.test(l) && !l.includes('<svg') && !l.includes('<path'));
 if (bad.length) throw new Error(`a dash in: ${bad[0].slice(0, 160)}`);
+if (/side[ -]by[ -]side/i.test(html)) throw new Error('"side by side" (house style: say what the page does)');
 if (/chatgpt|openai/i.test(html)) throw new Error('names ChatGPT (the page never says where the app list came from)');
 if (/HIPAA[ -]complian/i.test(html)) throw new Error('says HIPAA compliant (house rule: HIPAA-aligned only)');
 if (/\b(best|superior)\b/i.test(html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<svg[\s\S]*?<\/svg>/g, ''))) throw new Error('a superlative crept in');
 writeFileSync(join(ROOT, 'compare.html'), html);
+
+// ── sitemap.xml: compare.html's lastmod is the date the facts were checked ──
+{
+  const f = join(ROOT, 'sitemap.xml');
+  const sm = readFileSync(f, 'utf8');
+  const re = /(<loc>https:\/\/surfacingapp\.com\/compare\.html<\/loc>\s*<lastmod>)[^<]*(<\/lastmod>)/;
+  if (!re.test(sm)) throw new Error('sitemap.xml: compare.html entry with lastmod not found');
+  writeFileSync(f, sm.replace(re, `$1${CHECKED}$2`));
+}
 
 // ── llms.txt: the headline, a pointer here and the totals, between marker comments this script owns ───────────
 {
@@ -502,7 +559,11 @@ writeFileSync(join(ROOT, 'compare.html'), html);
     '## How Surfacing compares',
     `Totals across the ${N} other apps checked on ${URL_} (apps still in the stores; facts checked ${CHECKED}):`,
     ...SUMMARY.map(([, x]) => `- ${x}`),
-    `- ${SURF_LINE}`,
+    '',
+    `### ${WHY_TITLE}`,
+    WHY_SHORT,
+    '',
+    SURF_LINE,
   ].join('\n'), (x, full) => x.replace(/^## What it does$/m, m => `${full}\n\n${m}`));
   const line = `- [Comparison](${URL_}): Surfacing next to Bearable, Daylio, eMoods and How We Feel (price, account, data storage, store privacy labels, clinician export, languages), then a table for each of its ${conds.length} conditions with up to three other apps checked for it, and totals across all ${N} apps. Every competitor fact has a source; facts checked ${CHECKED}.`;
   const RTL = LANGS.filter(l => l.shipped && l.rtl).map(l => l.english);

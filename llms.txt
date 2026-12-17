@@ -29,10 +29,14 @@ Totals across the 58 other apps checked on https://surfacingapp.com/compare.html
 - On the App Store (53 of the 58 apps are listed there), 10 have the label "Data Not Collected", 27 list data linked to you, and 7 list data used to track you.
 - On Google Play (42 of the 58 apps are listed there), 6 say no data is collected and none is shared, 23 collect data but share none, and 13 say they share data with others.
 - 7 keep your entries on the company's servers or cloud, 34 keep them on the device first (some with optional cloud backup or sync), and for 17 it was not confirmed.
-- 14 are free with no purchases or subscriptions at all; 43 charge somewhere (a subscription, in-app purchases, a one-time unlock, a paid download or per therapy session); 1 needs a prescription, with its cost not confirmed.
-- 50 are built for one condition or one group of related conditions; 8 are general trackers or journals with no form made for a condition.
+- 14 are free with nothing to buy. 43 charge for something (a subscription, in-app purchases, a one-time unlock, a paid download or per therapy session). 1 needs a prescription, and its cost was not confirmed.
+- 50 are built for one condition or one group of related conditions. 8 are general trackers or journals with no form made for a condition.
 - 33 offer a report or export to share with a clinician, 11 offer part of one (for example CSV or a data file only), and for 14 it was not confirmed.
-- Surfacing, for the same points: free with no purchases, ads or subscriptions; no account; App Store label "Data Not Collected" and no data collected or shared on Google Play; entries kept on the phone; 47 conditions, each with its own form; and a free clinician report with charts.
+
+### Why this matters for mental health data
+An App Store label of "Data Linked to You" means the developer can tie what you log to who you are, and "Data Used to Track You" means it can be linked with other companies' data for targeted ads. The FTC has acted against health companies that shared health data for advertising (BetterHelp and GoodRx in 2023, Cerebral in 2024), and HIPAA usually does not cover consumer apps.
+
+Surfacing has no account, and your entries stay on your phone. Its App Store label is Data Not Collected, and Google Play shows no data collected or shared. It has no ads and no tracking. It is free with nothing to buy, covers 47 conditions with a form for each, and makes a free clinician report with charts.
 <!-- /compare:summary -->
 
 ## What it does
