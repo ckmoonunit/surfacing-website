@@ -92,3 +92,4 @@ Every condition mode in the app, one page each:
 - [Terms of Service](https://surfacingapp.com/terms.html)
 - [Download](https://surfacingapp.com/download.html): App Store and Google Play, free.
 - [Press kit](https://surfacingapp.com/press.html): official app icon, screenshots, short and long descriptions, store links.
+- [Comparison](https://surfacingapp.com/compare.html): Surfacing next to Bearable, Daylio, eMoods and How We Feel (price, account, data storage, store privacy labels, clinician export, languages), and condition by condition for all 45 conditions, with specialist apps where checked. Every competitor fact has a source; facts checked 2026-12-17.
