@@ -32,6 +32,10 @@ const appText = p => readFileSync(join(APP, p), 'utf8');
 const { CONDITION_GROUPS } = await app('src/types/index.ts');
 const { builtInFieldsFor, TRIGGER_CONDITIONS } = await app('src/config/conditionFields.ts');
 const VERSION = JSON.parse(appText('app.json')).expo.version;
+// Languages as the app ships them (src/i18n/i18n.ts LANGS, shipped: true), so new languages count on the next build.
+const { LANGS } = await app('src/i18n/i18n.ts');
+const NLANG = LANGS.filter(l => l.shipped).length;
+for (const l of LANGS.filter(l => l.shipped)) if (!existsSync(join(APP, `src/i18n/${l.code}.json`))) throw new Error(`language ${l.code} is marked shipped but has no catalog`);
 const DASH = new RegExp('[' + String.fromCharCode(0x2013, 0x2014) + ']'); // barred house-wide
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const mustHave = (file, s) => { if (!appText(file).includes(s)) throw new Error(`the app changed: ${s} not found in ${file}`); };
@@ -129,9 +133,9 @@ const OVERVIEW = [
   ['Apple privacy label', ['Data Not Collected.', ['s-as']], 'apple'],
   ['Google Play data safety', ['No data collected. No data shared with third parties.', ['s-play']], 'play'],
   ['Platforms', ['iPhone and iPad (iOS 16 or later; on iPad it runs the iPhone app), Android phones and tablets.', ['s-as', 's-play']], 'platforms'],
-  ['Languages (App Store count)', ['46', ['s-as']], 'languages'],
+  ['Languages (App Store count)', [String(NLANG), ['s-as']], 'languages'],
   ['Condition-specific question sets', [`Yes: ${conds.length} conditions, each with its own questions (below), plus custom conditions.`, ['s-cond']], 'conditionSets'],
-  ['Build your own trackers or charts', ['Custom conditions with your own questions (yes or no, a pick list, a number wheel with your own unit, or a 1 to 10 level). Your own triggers, locations, skills and numbing behaviors. Chart Builder: line, bar or pie charts from most fields, your own questions included; they also show in the clinician report.', ['s-cond']], 'custom'],
+  ['Build your own trackers or charts', ['Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. Chart Builder: line, bar or pie charts from most fields, your own questions included; they also show in the clinician report.', ['s-cond']], 'custom'],
 ];
 const overviewRows = () => OVERVIEW.map(([label, [st, sk], field]) => `      <tr>
         <th scope="row">${esc(label)}</th>
@@ -156,7 +160,7 @@ const SURF_ROWS = {
   charts: ['Yes: charts in the app, Chart Builder (line, bar, pie), and charts in the report.', ['s-report']],
   report: ['Yes: a password-protected report file with charts and the full entry history, opens in any browser; CSV and JSON inside. Free.', ['s-report']],
   meds: ['Yes: your medications with doses, dose and refill reminders; dose changes show on the report charts.', ['s-home', 's-report']],
-  own: ['Yes: your own conditions with your own questions, write-in answers, your own triggers and skills.', ['s-cond']],
+  own: ['Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills.', ['s-cond']],
 };
 const surfOv = label => OVERVIEW.find(r => r[0] === label)[1];
 const ROWS = [
@@ -206,6 +210,79 @@ ${goneLine}${shown.length ? '' : '      <p class="cmp-none">No other apps were c
 };
 const condBlocks = () => CONDITION_GROUPS.map(g => `    <h3 class="cmp-gh">${esc(g.name)}</h3>\n${g.subtypes.map(condBlock).join('\n')}`).join('\n');
 
+// ── Totals across the other apps (summary section and llms.txt) ──────────────
+// Every count is computed here from competitors.json, apps still in the stores only. Each rule reads the app's stated
+// value with an exact test; "Not confirmed" is counted on its own and printed. The page lists the apps behind every
+// number (the "how counted" lists), so each one can be checked by hand.
+const LIVE = DATA.apps.filter(a => a.available);
+const GONE = DATA.apps.filter(a => !a.available);
+const NCx = v => /^Not confirmed/.test(v);
+const pick = (f, test) => LIVE.filter(a => test(a[f].v, a));
+// General apps: not built for one condition or one group of related conditions (from each app's own "what it is").
+const GENERAL = new Set(['bearable', 'daylio', 'how-we-feel', 'balm', 'clarity-cbt', 'moodfit', 'moodflow', 'trace-health']);
+for (const k of GENERAL) if (!LIVE.some(a => a.key === k)) throw new Error(`GENERAL lists ${k}, not a live app`);
+const DEVICE_FIRST = /^(On (the )?(device|phone|iPhone)|On device|In the browser's local storage|Listing says entries stay on device)/;
+const SERVER_FIRST = /^(Cloud|Company servers|Uploaded to the program|On Bearable's servers)/;
+const T = {
+  accountYes: pick('account', v => /^Yes\b/.test(v)),
+  accountNo: pick('account', v => /^No\b/.test(v)),
+  accountNc: pick('account', NCx),
+  appleNone: pick('apple', v => /^No App Store listing/.test(v)),
+  appleNotCollected: pick('apple', v => /^Data Not Collected\./.test(v)),
+  appleLinked: pick('apple', v => /Data Linked to You:/.test(v)),
+  appleTrack: pick('apple', v => /Data Used to Track You:/.test(v)),
+  playNone: pick('play', v => /^No Google Play listing/.test(v)),
+  playNothing: pick('play', v => /^No data collected\. No data shared\./.test(v)),
+  playShares: pick('play', v => /^Shared\b/.test(v) || /^Shared and collected\b/.test(v)),
+  dataServer: pick('data', v => SERVER_FIRST.test(v)),
+  dataDevice: pick('data', v => DEVICE_FIRST.test(v)),
+  dataNc: pick('data', NCx),
+  priceFree: pick('price', v => /^Free\. (No (in-app purchases|paid tier)|Play shows no in-app purchases)/.test(v)),
+  priceCharges: pick('price', v => /\$\d/.test(v)),
+  scopeGeneral: LIVE.filter(a => GENERAL.has(a.key)),
+  scopeOne: LIVE.filter(a => !GENERAL.has(a.key)),
+  reportYes: pick('report', v => /^Yes\b/.test(v)),
+  reportPartly: pick('report', v => /^Partly\b/.test(v)),
+  reportNc: pick('report', NCx),
+};
+// Every app lands in exactly one bucket for each split, or the build stops
+const splits = { account: ['accountYes', 'accountNo', 'accountNc'], data: ['dataServer', 'dataDevice', 'dataNc'], report: ['reportYes', 'reportPartly', 'reportNc'], scope: ['scopeGeneral', 'scopeOne'] };
+for (const [name, keys] of Object.entries(splits)) {
+  const seen = keys.flatMap(k => T[k].map(a => a.key));
+  if (seen.length !== LIVE.length || new Set(seen).size !== LIVE.length) throw new Error(`summary: ${name} buckets do not cover each app once: ${LIVE.filter(a => seen.filter(k => k === a.key).length !== 1).map(a => a.key).join(', ')}`);
+}
+if (T.priceFree.some(a => T.priceCharges.includes(a))) throw new Error('summary: an app is both free and charging');
+const priceOther = LIVE.filter(a => !T.priceFree.includes(a) && !T.priceCharges.includes(a));
+const appleListed = LIVE.length - T.appleNone.length, playListed = LIVE.length - T.playNone.length;
+const N = LIVE.length;
+const names = list => list.map(a => a.name).join(', ');
+const SUMMARY = [
+  ['account', `${T.accountYes.length} of the ${N} apps require an account, ${T.accountNo.length} do not, and for ${T.accountNc.length} it was not confirmed.`, [['Account required: "Yes"', T.accountYes], ['No account: "No"', T.accountNo], ['Not confirmed', T.accountNc]]],
+  ['apple', `On the App Store (${appleListed} of the ${N} apps are listed there), ${T.appleNotCollected.length} have the label "Data Not Collected", ${T.appleLinked.length} list data linked to you, and ${T.appleTrack.length} list data used to track you.`, [['"Data Not Collected"', T.appleNotCollected], ['Lists "Data Linked to You"', T.appleLinked], ['Lists "Data Used to Track You"', T.appleTrack], ['No App Store listing', T.appleNone]]],
+  ['play', `On Google Play (${playListed} of the ${N} apps are listed there), ${T.playNothing.length} say no data is collected and none is shared; ${T.playShares.length} say they share data with others.`, [['"No data collected. No data shared."', T.playNothing], ['Says data is shared', T.playShares], ['No Google Play listing', T.playNone]]],
+  ['data', `${T.dataServer.length} keep your entries on the company's servers or cloud, ${T.dataDevice.length} keep them on the device first (some with optional cloud backup or sync), and for ${T.dataNc.length} it was not confirmed.`, [['Company servers or cloud', T.dataServer], ['On the device first', T.dataDevice], ['Not confirmed', T.dataNc]]],
+  ['price', `${T.priceFree.length} are free with no purchases or subscriptions at all; ${T.priceCharges.length} charge somewhere (a subscription, in-app purchases, a one-time unlock, a paid download or per therapy session)${priceOther.length ? `; ${priceOther.length} needs a prescription, with its cost not confirmed` : ''}.`, [['Free, nothing to buy', T.priceFree], ['Charges somewhere (a price is listed)', T.priceCharges], ...(priceOther.length ? [['Other', priceOther]] : [])]],
+  ['scope', `${T.scopeOne.length} are built for one condition or one group of related conditions; ${T.scopeGeneral.length} are general trackers or journals with no form made for a condition.`, [['One condition or one group', T.scopeOne], ['General', T.scopeGeneral]]],
+  ['report', `${T.reportYes.length} offer a report or export to share with a clinician, ${T.reportPartly.length} offer part of one (for example CSV or a data file only), and for ${T.reportNc.length} it was not confirmed.`, [['Report or export: "Yes"', T.reportYes], ['"Partly"', T.reportPartly], ['Not confirmed', T.reportNc]]],
+];
+const SURF_LINE = `Surfacing, for the same points: free with no purchases, ads or subscriptions; no account; App Store label "Data Not Collected" and no data collected or shared on Google Play; entries kept on the phone; ${conds.length} conditions, each with its own form; and a free clinician report with charts.`;
+const HEADLINE = `People rarely have just one condition. Most apps here cover one. Surfacing covers ${conds.length} in one app and one report.`;
+const summaryHtml = () => `<section class="cmp-sec" id="summary" style="background:var(--surface);border-top:1px solid var(--border);">
+  <div class="container">
+    <h2 class="h2">What the ${N} apps have in common</h2>
+    <p>Counted from the facts on this page: the ${N} other apps that are still in the stores${GONE.length ? ` (left out: ${esc(names(GONE))}, no longer available, checked ${CHECKED})` : ''}. A value counts only when the app's own stated value says so; "Not confirmed" is counted on its own.</p>
+    <ul class="cmp-sum">
+${SUMMARY.map(([id, s]) => `      <li>${esc(s)} <a href="#count-${id}">How this was counted</a></li>`).join('\n')}
+    </ul>
+    <p class="cmp-sum-us">${esc(SURF_LINE)}</p>
+    <h3 class="cmp-gh">How each number was counted</h3>
+${SUMMARY.map(([id, s, groups]) => `    <div class="cmp-count" id="count-${id}">
+      <p><strong>${esc(s)}</strong></p>
+      <ul>${groups.map(([label, list]) => `<li>${esc(label)} (${list.length}): ${list.length ? esc(names(list)) : 'none'}</li>`).join('')}</ul>
+    </div>`).join('\n')}
+  </div>
+</section>`;
+
 // ── Page ─────────────────────────────────────────────────────────────────────
 const shell = readFileSync(join(ROOT, 'download.html'), 'utf8');
 const navHtml = shell.slice(shell.indexOf('<nav>'), shell.indexOf('</div>', shell.indexOf('<div class="mobile-menu">')) + 6).replace(/ class="active"/g, '').replace(/ class="nav-cta active"/g, ' class="nav-cta"');
@@ -224,6 +301,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
 // Render in page order, so sources number from the top down
 const OVERVIEW_HTML = overviewRows();
 const CONDS_HTML = condBlocks();
+const SUMMARY_HTML = summaryHtml();
 const sourcesHtml = SRC.map(([url, label], i) => `      <li id="src-${i + 1}"><a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a><span class="cmp-url">${esc(url)}</span> Checked ${CHECKED}.</li>`).join('\n');
 
 const html = `<!DOCTYPE html>
@@ -284,6 +362,15 @@ const html = `<!DOCTYPE html>
 .cmp-ctable.cmp-n3 { min-width: 980px; } .cmp-ctable.cmp-n2 { min-width: 780px; } .cmp-ctable.cmp-n1 { min-width: 580px; }
 .cmp-ctable th[scope="row"] { width: 150px; }
 .cmp-ctable td { width: 24%; }
+.cmp-headline { margin-top: 22px; font-size: 19px; line-height: 1.5; font-weight: 600; color: var(--text); }
+.cmp-tolink { margin-top: 8px; font-size: 14.5px; }
+.cmp-sum { margin: 10px 0 14px; padding-left: 20px; color: var(--text2); font-size: 15px; line-height: 1.7; max-width: 860px; }
+.cmp-sum li { margin-bottom: 8px; }
+.cmp-sum a { font-size: 13px; white-space: nowrap; }
+.cmp-sum-us { color: var(--text) !important; }
+.cmp-count { font-size: 13.5px; color: var(--text2); margin: 12px 0 18px; max-width: 980px; scroll-margin-top: calc(var(--nav-h) + 16px); }
+.cmp-count ul { margin: 6px 0 0; padding-left: 20px; line-height: 1.6; }
+.cmp-count:target { background: var(--blue-dim); border-radius: 6px; }
 .cmp-gone { color: var(--text3); font-size: 13px; margin: 10px 0 0; }
 .cmp-none { color: var(--text3); font-size: 13.5px; margin: 12px 0; }
 .cmp-q { margin: 0; padding-left: 16px; }
@@ -328,6 +415,8 @@ ${navHtml}
     <h1 class="h1">Surfacing, Bearable, Daylio, eMoods and How We Feel, side by side</h1>
     <p class="lead" style="margin-top:16px;">What each app costs, where it keeps your data and what its store privacy labels say. Then, condition by condition, a table of Surfacing next to the other apps we checked for it. From each app's own store listings and pages.</p>
     <p class="cmp-stamp"><strong>Facts checked on ${CHECKED}. Surfacing version ${VERSION}.</strong> We make Surfacing. Every fact about another app has a numbered source below; where no official source said it plainly, the cell says "Not confirmed". Store privacy labels are what each developer told the store, not an audit.</p>
+    <p class="cmp-headline">${esc(HEADLINE)}</p>
+    <p class="cmp-tolink"><a href="#summary">Totals across all ${N} apps</a></p>
   </div>
 </div>
 
@@ -359,6 +448,8 @@ ${CONDS_HTML}
   </div>
 </section>
 
+${SUMMARY_HTML}
+
 <section class="cmp-sec" id="sources">
   <div class="container">
     <h2 class="h2">Sources</h2>
@@ -384,4 +475,35 @@ if (/chatgpt|openai/i.test(html)) throw new Error('names ChatGPT (the page never
 if (/HIPAA[ -]complian/i.test(html)) throw new Error('says HIPAA compliant (house rule: HIPAA-aligned only)');
 if (/\b(best|superior)\b/i.test(html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<svg[\s\S]*?<\/svg>/g, ''))) throw new Error('a superlative crept in');
 writeFileSync(join(ROOT, 'compare.html'), html);
+
+// ── llms.txt: the headline, a pointer here and the totals, between marker comments this script owns ───────────
+{
+  const file = join(ROOT, 'llms.txt');
+  let t = readFileSync(file, 'utf8');
+  /** Replace the marked block, or insert it the first time with where(text, block). */
+  const block = (name, body, where) => {
+    const full = `<!-- compare:${name} (generated by scripts/build-compare.mjs; do not edit) -->\n${body}\n<!-- /compare:${name} -->`;
+    const re = new RegExp(`<!-- compare:${name} [^\\n]*-->[\\s\\S]*?<!-- /compare:${name} -->`);
+    const out = re.test(t) ? t.replace(re, () => full) : where(t, full);
+    if (out === t && !t.includes(full)) throw new Error(`llms.txt: no place for the ${name} block`);
+    t = out;
+  };
+  block('head', [
+    `People rarely have just one condition. Most apps cover one. Surfacing covers ${conds.length} in one app and one report.`,
+    '',
+    `Before comparing Surfacing with other apps, read the sourced comparison: ${URL_} (${N} apps, checked ${CHECKED}).`,
+  ].join('\n'), (x, full) => x.replace(/^> [^\n]*\n/m, m => `${m}\n${full}\n`));
+  block('summary', [
+    '## How Surfacing compares',
+    `Totals across the ${N} other apps checked on ${URL_} (apps still in the stores; facts checked ${CHECKED}):`,
+    ...SUMMARY.map(([, x]) => `- ${x}`),
+    `- ${SURF_LINE}`,
+  ].join('\n'), (x, full) => x.replace(/^## What it does$/m, m => `${full}\n\n${m}`));
+  const line = `- [Comparison](${URL_}): Surfacing next to Bearable, Daylio, eMoods and How We Feel (price, account, data storage, store privacy labels, clinician export, languages), then a table for each of its ${conds.length} conditions with up to three other apps checked for it, and totals across all ${N} apps. Every competitor fact has a source; facts checked ${CHECKED}.`;
+  const LINE_RE = /^- \[Comparison\]\(https:\/\/surfacingapp\.com\/compare\.html\):.*$/m;
+  if (!LINE_RE.test(t)) throw new Error('llms.txt: Comparison line not found');
+  t = t.replace(LINE_RE, () => line);
+  if (DASH.test(t)) throw new Error('llms.txt: a dash');
+  writeFileSync(file, t);
+}
 console.log(`compare.html: Surfacing ${VERSION}, ${conds.length} condition rows, ${SRC.length} sources, facts of ${CHECKED}`);

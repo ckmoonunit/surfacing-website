@@ -56,6 +56,15 @@
 .cmp-ctable.cmp-n3 { min-width: 980px; } .cmp-ctable.cmp-n2 { min-width: 780px; } .cmp-ctable.cmp-n1 { min-width: 580px; }
 .cmp-ctable th[scope="row"] { width: 150px; }
 .cmp-ctable td { width: 24%; }
+.cmp-headline { margin-top: 22px; font-size: 19px; line-height: 1.5; font-weight: 600; color: var(--text); }
+.cmp-tolink { margin-top: 8px; font-size: 14.5px; }
+.cmp-sum { margin: 10px 0 14px; padding-left: 20px; color: var(--text2); font-size: 15px; line-height: 1.7; max-width: 860px; }
+.cmp-sum li { margin-bottom: 8px; }
+.cmp-sum a { font-size: 13px; white-space: nowrap; }
+.cmp-sum-us { color: var(--text) !important; }
+.cmp-count { font-size: 13.5px; color: var(--text2); margin: 12px 0 18px; max-width: 980px; scroll-margin-top: calc(var(--nav-h) + 16px); }
+.cmp-count ul { margin: 6px 0 0; padding-left: 20px; line-height: 1.6; }
+.cmp-count:target { background: var(--blue-dim); border-radius: 6px; }
 .cmp-gone { color: var(--text3); font-size: 13px; margin: 10px 0 0; }
 .cmp-none { color: var(--text3); font-size: 13.5px; margin: 12px 0; }
 .cmp-q { margin: 0; padding-left: 16px; }
@@ -131,6 +140,8 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
     <h1 class="h1">Surfacing, Bearable, Daylio, eMoods and How We Feel, side by side</h1>
     <p class="lead" style="margin-top:16px;">What each app costs, where it keeps your data and what its store privacy labels say. Then, condition by condition, a table of Surfacing next to the other apps we checked for it. From each app's own store listings and pages.</p>
     <p class="cmp-stamp"><strong>Facts checked on 2026-12-17. Surfacing version 1.6.29.</strong> We make Surfacing. Every fact about another app has a numbered source below; where no official source said it plainly, the cell says "Not confirmed". Store privacy labels are what each developer told the store, not an audit.</p>
+    <p class="cmp-headline">People rarely have just one condition. Most apps here cover one. Surfacing covers 47 in one app and one report.</p>
+    <p class="cmp-tolink"><a href="#summary">Totals across all 58 apps</a></p>
   </div>
 </div>
 
@@ -225,7 +236,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
       </tr>
       <tr>
         <th scope="row">Build your own trackers or charts</th>
-        <td class="cmp-us">Custom conditions with your own questions (yes or no, a pick list, a number wheel with your own unit, or a 1 to 10 level). Your own triggers, locations, skills and numbing behaviors. Chart Builder: line, bar or pie charts from most fields, your own questions included; they also show in the clinician report. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+        <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. Chart Builder: line, bar or pie charts from most fields, your own questions included; they also show in the clinician report. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
         <td>Yes. Custom symptoms, symptom groups, factors, feelings and sleep factors. <sup class="cmp-src"><a href="#src-5">5</a> <a href="#src-29">29</a></sup></td>
         <td>Yes. Custom activities, and custom moods inside the five mood categories. <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
         <td>Toggle which data points you track. Custom symptoms with eMoods Pro. <sup class="cmp-src"><a href="#src-8">8</a> <a href="#src-31">31</a></sup></td>
@@ -296,7 +307,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>. Coping tools can use your own contacts, photos and music. <sup class="cmp-src"><a href="#src-32">32</a></sup></td>
           <td>Yes: custom symptoms and triggers. <sup class="cmp-src"><a href="#src-38">38</a></sup></td>
         </tr>
@@ -391,7 +402,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>. Coping tools can use your own contacts, photos and music. <sup class="cmp-src"><a href="#src-32">32</a></sup></td>
@@ -492,7 +503,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span></td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
@@ -586,7 +597,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span></td>
         </tr>
@@ -674,7 +685,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: custom symptoms (Play). <sup class="cmp-src"><a href="#src-49">49</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>. Symptom checklist is a fixed 16 items. <sup class="cmp-src"><a href="#src-50">50</a></sup></td>
         </tr>
@@ -762,7 +773,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
           <td>Partly: your own practices and free-text emotions. <sup class="cmp-src"><a href="#src-54">54</a></sup></td>
         </tr>
@@ -850,7 +861,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
         </tr>
@@ -945,7 +956,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
           <td>Yes: custom symptoms and custom triggers. <sup class="cmp-src"><a href="#src-59">59</a></sup></td>
@@ -1046,7 +1057,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>.</td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
@@ -1148,7 +1159,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
           <td>Yes: custom activity tracking and customizable tools. <sup class="cmp-src"><a href="#src-67">67</a> <a href="#src-68">68</a></sup></td>
@@ -1249,7 +1260,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Partly: toggle data points; custom symptoms with eMoods Pro. <sup class="cmp-src"><a href="#src-8">8</a> <a href="#src-31">31</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
@@ -1350,7 +1361,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span></td>
@@ -1451,7 +1462,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Partly: toggle data points; custom symptoms with eMoods Pro. <sup class="cmp-src"><a href="#src-8">8</a> <a href="#src-31">31</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
@@ -1552,7 +1563,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span></td>
@@ -1653,7 +1664,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span></td>
           <td>Yes: your own symptoms and treatments (unlimited with Premium). <sup class="cmp-src"><a href="#src-77">77</a> <a href="#src-78">78</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
@@ -1754,7 +1765,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
           <td>Yes: custom activity tracking and customizable tools. <sup class="cmp-src"><a href="#src-67">67</a> <a href="#src-68">68</a></sup></td>
@@ -1855,7 +1866,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>. Emotion list appears fixed. <sup class="cmp-src"><a href="#src-83">83</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
@@ -1957,7 +1968,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td>Yes: custom symptoms. <sup class="cmp-src"><a href="#src-86">86</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>. Fixed slider set described.</td>
@@ -2058,7 +2069,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>. Custom tracker fields not stated.</td>
           <td>Yes: create your own symptoms (paid, Premium). <sup class="cmp-src"><a href="#src-94">94</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>. Triggers are a preset multi-select list. <sup class="cmp-src"><a href="#src-95">95</a></sup></td>
@@ -2159,7 +2170,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Partly: personalized tracking factors; extent <span class="cmp-nc">Not confirmed</span>. <sup class="cmp-src"><a href="#src-99">99</a></sup></td>
           <td>Partly: context factors (3 free, unlimited in Pro); user-defined: <span class="cmp-nc">Not confirmed</span>. <sup class="cmp-src"><a href="#src-100">100</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>.</td>
@@ -2261,7 +2272,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: your own triggers and strategies. <sup class="cmp-src"><a href="#src-105">105</a></sup></td>
           <td>Partly: add your own situations to the default list. <sup class="cmp-src"><a href="#src-109">109</a></sup></td>
           <td>Partly: behavior can be &quot;other&quot;; custom triggers not confirmed. <sup class="cmp-src"><a href="#src-110">110</a> <a href="#src-111">111</a></sup></td>
@@ -2355,7 +2366,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: own body parts, situations and which questions are asked. <sup class="cmp-src"><a href="#src-115">115</a></sup></td>
           <td>Yes: choose what to log; &quot;Make the questions your own&quot;. <sup class="cmp-src"><a href="#src-117">117</a></sup></td>
         </tr>
@@ -2450,7 +2461,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Partly: custom tags (paid, Steady Plus). <sup class="cmp-src"><a href="#src-122">122</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
@@ -2551,7 +2562,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>.</td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
@@ -2646,7 +2657,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customize log questions, meal plans, coping tactics and goals. <sup class="cmp-src"><a href="#src-130">130</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span></td>
         </tr>
@@ -2735,7 +2746,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customize log questions, meal plans, coping tactics and goals. <sup class="cmp-src"><a href="#src-130">130</a></sup></td>
           <td>Yes: customizable symptom, mood, thought, meal and activity tracking. <sup class="cmp-src"><a href="#src-141">141</a> <a href="#src-142">142</a></sup></td>
         </tr>
@@ -2817,7 +2828,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customize log questions, meal plans, coping tactics and goals. <sup class="cmp-src"><a href="#src-130">130</a></sup></td>
         </tr>
         <tr>
@@ -2907,7 +2918,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Partly: own safe-food list; custom fields not confirmed. <sup class="cmp-src"><a href="#src-146">146</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>.</td>
           <td>Yes: customize log questions, meal plans, coping tactics and goals. <sup class="cmp-src"><a href="#src-130">130</a></sup></td>
@@ -3009,7 +3020,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>. Has categories and your own exposures. <sup class="cmp-src"><a href="#src-151">151</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span></td>
           <td><span class="cmp-nc">Not confirmed</span>.</td>
@@ -3110,7 +3121,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>.</td>
@@ -3204,7 +3215,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>. Has categories and your own exposures. <sup class="cmp-src"><a href="#src-151">151</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>.</td>
         </tr>
@@ -3299,7 +3310,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>.</td>
           <td><span class="cmp-nc">Not confirmed</span>. Has categories and your own exposures. <sup class="cmp-src"><a href="#src-151">151</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>.</td>
@@ -3400,7 +3411,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>. Has categories and your own exposures. <sup class="cmp-src"><a href="#src-151">151</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span></td>
           <td>Partly: tags in the daily check-in. <sup class="cmp-src"><a href="#src-172">172</a></sup></td>
@@ -3494,7 +3505,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>. Has categories and your own exposures. <sup class="cmp-src"><a href="#src-151">151</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span></td>
         </tr>
@@ -3582,7 +3593,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>. Has categories and your own exposures. <sup class="cmp-src"><a href="#src-151">151</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>.</td>
         </tr>
@@ -3678,7 +3689,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customize the attack log with your own migraine attributes. <sup class="cmp-src"><a href="#src-177">177</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td>Yes: &quot;Track anything you want.&quot; <sup class="cmp-src"><a href="#src-178">178</a> <a href="#src-179">179</a></sup></td>
@@ -3779,7 +3790,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>. <sup class="cmp-src"><a href="#src-185">185</a> <a href="#src-186">186</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>.</td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
@@ -3880,7 +3891,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span></td>
           <td>Yes: any symptom, own descriptors, activities and treatments. <sup class="cmp-src"><a href="#src-193">193</a></sup></td>
@@ -3967,7 +3978,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
 
         </tr>
         <tr>
@@ -4043,7 +4054,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
 
         </tr>
         <tr>
@@ -4134,7 +4145,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span></td>
@@ -4228,7 +4239,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Partly: switch on condition-specific event types. <sup class="cmp-src"><a href="#src-198">198</a></sup></td>
           <td>Partly: your own common situations. <sup class="cmp-src"><a href="#src-199">199</a></sup></td>
         </tr>
@@ -4324,7 +4335,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Partly: custom fields (subscription); details <span class="cmp-nc">Not confirmed</span>. <sup class="cmp-src"><a href="#src-208">208</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>. Play mentions personal notes only. <sup class="cmp-src"><a href="#src-210">210</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>.</td>
@@ -4425,7 +4436,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>.</td>
           <td>Partly: your own personal goals. <sup class="cmp-src"><a href="#src-220">220</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>. Check-in questions appear fixed by the program. <sup class="cmp-src"><a href="#src-221">221</a></sup></td>
@@ -4513,7 +4524,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span>. Own goals and routine steps only. <sup class="cmp-src"><a href="#src-231">231</a></sup></td>
         </tr>
         <tr>
@@ -4603,7 +4614,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
           <td>Yes: customizable (custom activities and moods). <sup class="cmp-src"><a href="#src-28">28</a> <a href="#src-30">30</a></sup></td>
           <td><span class="cmp-nc">Not confirmed</span></td>
@@ -4697,7 +4708,7 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tr>
         <tr>
           <th scope="row">Add your own questions or symptoms</th>
-          <td class="cmp-us">Yes: your own conditions with your own questions, write-in answers, your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
+          <td class="cmp-us">Yes: add a custom condition with any questions you want, and they appear on the same entry form. Plus write-in answers and your own triggers and skills. <sup class="cmp-src"><a href="#src-27">27</a></sup></td>
           <td>Partly: own activity, people and place tags; custom symptoms not confirmed. <sup class="cmp-src"><a href="#src-238">238</a> <a href="#src-239">239</a></sup></td>
           <td>Yes: customizable (custom symptoms, factors, feelings). <sup class="cmp-src"><a href="#src-29">29</a></sup></td>
         </tr>
@@ -4734,6 +4745,52 @@ td.cmp-src { font-size: 12px; line-height: 1.7; white-space: normal; }
         </tbody>
       </table>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="cmp-sec" id="summary" style="background:var(--surface);border-top:1px solid var(--border);">
+  <div class="container">
+    <h2 class="h2">What the 58 apps have in common</h2>
+    <p>Counted from the facts on this page: the 58 other apps that are still in the stores (left out: Rise Up + Recover, Understood: Support ADHD Kids, no longer available, checked 2026-12-17). A value counts only when the app's own stated value says so; "Not confirmed" is counted on its own.</p>
+    <ul class="cmp-sum">
+      <li>5 of the 58 apps require an account, 28 do not, and for 25 it was not confirmed. <a href="#count-account">How this was counted</a></li>
+      <li>On the App Store (53 of the 58 apps are listed there), 10 have the label &quot;Data Not Collected&quot;, 27 list data linked to you, and 7 list data used to track you. <a href="#count-apple">How this was counted</a></li>
+      <li>On Google Play (42 of the 58 apps are listed there), 6 say no data is collected and none is shared; 13 say they share data with others. <a href="#count-play">How this was counted</a></li>
+      <li>7 keep your entries on the company's servers or cloud, 34 keep them on the device first (some with optional cloud backup or sync), and for 17 it was not confirmed. <a href="#count-data">How this was counted</a></li>
+      <li>14 are free with no purchases or subscriptions at all; 43 charge somewhere (a subscription, in-app purchases, a one-time unlock, a paid download or per therapy session); 1 needs a prescription, with its cost not confirmed. <a href="#count-price">How this was counted</a></li>
+      <li>50 are built for one condition or one group of related conditions; 8 are general trackers or journals with no form made for a condition. <a href="#count-scope">How this was counted</a></li>
+      <li>33 offer a report or export to share with a clinician, 11 offer part of one (for example CSV or a data file only), and for 14 it was not confirmed. <a href="#count-report">How this was counted</a></li>
+    </ul>
+    <p class="cmp-sum-us">Surfacing, for the same points: free with no purchases, ads or subscriptions; no account; App Store label &quot;Data Not Collected&quot; and no data collected or shared on Google Play; entries kept on the phone; 47 conditions, each with its own form; and a free clinician report with charts.</p>
+    <h3 class="cmp-gh">How each number was counted</h3>
+    <div class="cmp-count" id="count-account">
+      <p><strong>5 of the 58 apps require an account, 28 do not, and for 25 it was not confirmed.</strong></p>
+      <ul><li>Account required: &quot;Yes&quot; (5): Bearable, Ground Me: Dissociation Aid, MindShift CBT - Anxiety Relief, PursueCare RESET, Frida Neuro</li><li>No account: &quot;No&quot; (28): Daylio, How We Feel, Addiction Stopper, Balm: CBT Thought Diary, Behavior Tracker ABC, Clarity: CBT Self Help Journal, Flare - Chronic Pain Tracker, Gentleskin: Skin Picking, Hair Pulling Tracker: BFRB, Manage My Pain, Moodflow: Mood Tracker &amp; Diary, myPMDD: PMDD &amp; Cycle Tracker, Nello: Autism Behavior Tracker, NeuroTrace: ADHD Symptom Log, Nourish: ARFID Support, Nourish - Eating Disorder Help, OCD Tracker - ERP &amp; CBT, PanicLog - Anxiety Journal, Patterns: OCD &amp; ERP Journal, ARFID &amp; Picky Eaters - Pitaya, CBT4YOU Sleep Diary, Spectrum Unlocked Free Meltdown &amp; Behavior Tracker, Steady: Stop Nail Biting, TicFlow - Trigger Diary, TicTracker: Tic &amp; Tourette Log, Trace Health: Symptom Tracker, Trich &amp; Pick: BFRB Tracker, ABC Behavior Tracker: Vindra</li><li>Not confirmed (25): eMoods, ADHD Tracker, Anxiety-Tracker, Anxiety Tracker: Mood Journal, Evive: Gambling Support, Exclaim Recovery, GL: In-The-Moment, Migraine Insight: Tracker, Moodfit: Mental Health Tools, NOCD: OCD Therapy and Tools, Nourishly - Nutrition &amp; Diet, OCD.app: Intrusive Thoughts, OCD Tracker Journal (Ocetra), PMDD Tracker, PTSD-Tracker, Rootd: Panic Attacks &amp; Anxiety, SkinAware - Stop Skin Picking, SobrietyBuddy App, Solace: Grief Journal &amp; Guide, Tic Journal - Track &amp; Control, TrichStop Trichotillomania App, Migraine Buddy: Track Headache, CBT-i Coach, RR: Eating Disorder Management, PTSD Coach</li></ul>
+    </div>
+    <div class="cmp-count" id="count-apple">
+      <p><strong>On the App Store (53 of the 58 apps are listed there), 10 have the label &quot;Data Not Collected&quot;, 27 list data linked to you, and 7 list data used to track you.</strong></p>
+      <ul><li>&quot;Data Not Collected&quot; (10): eMoods, Ground Me: Dissociation Aid, Nourish: ARFID Support, PanicLog - Anxiety Journal, CBT4YOU Sleep Diary, Solace: Grief Journal &amp; Guide, Steady: Stop Nail Biting, TicFlow - Trigger Diary, TicTracker: Tic &amp; Tourette Log, Trich &amp; Pick: BFRB Tracker</li><li>Lists &quot;Data Linked to You&quot; (27): Bearable, How We Feel, ADHD Tracker, Anxiety-Tracker, Anxiety Tracker: Mood Journal, Clarity: CBT Self Help Journal, Evive: Gambling Support, Exclaim Recovery, GL: In-The-Moment, Gentleskin: Skin Picking, Hair Pulling Tracker: BFRB, Manage My Pain, MindShift CBT - Anxiety Relief, Moodfit: Mental Health Tools, Moodflow: Mood Tracker &amp; Diary, Nello: Autism Behavior Tracker, NOCD: OCD Therapy and Tools, Nourish - Eating Disorder Help, Nourishly - Nutrition &amp; Diet, OCD Tracker Journal (Ocetra), Patterns: OCD &amp; ERP Journal, PTSD-Tracker, PursueCare RESET, Rootd: Panic Attacks &amp; Anxiety, SkinAware - Stop Skin Picking, SobrietyBuddy App, RR: Eating Disorder Management</li><li>Lists &quot;Data Used to Track You&quot; (7): Bearable, Anxiety Tracker: Mood Journal, Clarity: CBT Self Help Journal, Hair Pulling Tracker: BFRB, Migraine Insight: Tracker, OCD.app: Intrusive Thoughts, Rootd: Panic Attacks &amp; Anxiety</li><li>No App Store listing (5): Addiction Stopper, NeuroTrace: ADHD Symptom Log, OCD Tracker - ERP &amp; CBT, Spectrum Unlocked Free Meltdown &amp; Behavior Tracker, Frida Neuro</li></ul>
+    </div>
+    <div class="cmp-count" id="count-play">
+      <p><strong>On Google Play (42 of the 58 apps are listed there), 6 say no data is collected and none is shared; 13 say they share data with others.</strong></p>
+      <ul><li>&quot;No data collected. No data shared.&quot; (6): eMoods, Addiction Stopper, NeuroTrace: ADHD Symptom Log, Nourish - Eating Disorder Help, OCD Tracker - ERP &amp; CBT, CBT4YOU Sleep Diary</li><li>Says data is shared (13): Bearable, How We Feel, Anxiety Tracker: Mood Journal, Clarity: CBT Self Help Journal, Hair Pulling Tracker: BFRB, Manage My Pain, Moodflow: Mood Tracker &amp; Diary, NOCD: OCD Therapy and Tools, Nourishly - Nutrition &amp; Diet, OCD.app: Intrusive Thoughts, PMDD Tracker, TrichStop Trichotillomania App, RR: Eating Disorder Management</li><li>No Google Play listing (16): Flare - Chronic Pain Tracker, Gentleskin: Skin Picking, Ground Me: Dissociation Aid, myPMDD: PMDD &amp; Cycle Tracker, Nourish: ARFID Support, PanicLog - Anxiety Journal, Solace: Grief Journal &amp; Guide, Spectrum Unlocked Free Meltdown &amp; Behavior Tracker, Steady: Stop Nail Biting, TicFlow - Trigger Diary, Tic Journal - Track &amp; Control, TicTracker: Tic &amp; Tourette Log, Trace Health: Symptom Tracker, Trich &amp; Pick: BFRB Tracker, ABC Behavior Tracker: Vindra, Frida Neuro</li></ul>
+    </div>
+    <div class="cmp-count" id="count-data">
+      <p><strong>7 keep your entries on the company's servers or cloud, 34 keep them on the device first (some with optional cloud backup or sync), and for 17 it was not confirmed.</strong></p>
+      <ul><li>Company servers or cloud (7): Bearable, MindShift CBT - Anxiety Relief, NOCD: OCD Therapy and Tools, PursueCare RESET, Migraine Buddy: Track Headache, RR: Eating Disorder Management, Frida Neuro</li><li>On the device first (34): Daylio, eMoods, How We Feel, Addiction Stopper, ADHD Tracker, Anxiety-Tracker, Anxiety Tracker: Mood Journal, Balm: CBT Thought Diary, Behavior Tracker ABC, Clarity: CBT Self Help Journal, Flare - Chronic Pain Tracker, Gentleskin: Skin Picking, Hair Pulling Tracker: BFRB, Manage My Pain, Moodflow: Mood Tracker &amp; Diary, myPMDD: PMDD &amp; Cycle Tracker, Nello: Autism Behavior Tracker, NeuroTrace: ADHD Symptom Log, Nourish: ARFID Support, Nourish - Eating Disorder Help, OCD Tracker - ERP &amp; CBT, OCD Tracker Journal (Ocetra), PanicLog - Anxiety Journal, Patterns: OCD &amp; ERP Journal, PMDD Tracker, CBT4YOU Sleep Diary, SobrietyBuddy App, Solace: Grief Journal &amp; Guide, Spectrum Unlocked Free Meltdown &amp; Behavior Tracker, Steady: Stop Nail Biting, TicTracker: Tic &amp; Tourette Log, Trace Health: Symptom Tracker, Trich &amp; Pick: BFRB Tracker, ABC Behavior Tracker: Vindra</li><li>Not confirmed (17): Evive: Gambling Support, Exclaim Recovery, GL: In-The-Moment, Ground Me: Dissociation Aid, Migraine Insight: Tracker, Moodfit: Mental Health Tools, Nourishly - Nutrition &amp; Diet, OCD.app: Intrusive Thoughts, ARFID &amp; Picky Eaters - Pitaya, PTSD-Tracker, Rootd: Panic Attacks &amp; Anxiety, SkinAware - Stop Skin Picking, TicFlow - Trigger Diary, Tic Journal - Track &amp; Control, TrichStop Trichotillomania App, CBT-i Coach, PTSD Coach</li></ul>
+    </div>
+    <div class="cmp-count" id="count-price">
+      <p><strong>14 are free with no purchases or subscriptions at all; 43 charge somewhere (a subscription, in-app purchases, a one-time unlock, a paid download or per therapy session); 1 needs a prescription, with its cost not confirmed.</strong></p>
+      <ul><li>Free, nothing to buy (14): How We Feel, Addiction Stopper, Evive: Gambling Support, Exclaim Recovery, GL: In-The-Moment, MindShift CBT - Anxiety Relief, NeuroTrace: ADHD Symptom Log, Nourish: ARFID Support, Nourishly - Nutrition &amp; Diet, ARFID &amp; Picky Eaters - Pitaya, CBT4YOU Sleep Diary, Spectrum Unlocked Free Meltdown &amp; Behavior Tracker, CBT-i Coach, PTSD Coach</li><li>Charges somewhere (a price is listed) (43): Bearable, Daylio, eMoods, ADHD Tracker, Anxiety-Tracker, Anxiety Tracker: Mood Journal, Balm: CBT Thought Diary, Behavior Tracker ABC, Clarity: CBT Self Help Journal, Flare - Chronic Pain Tracker, Gentleskin: Skin Picking, Ground Me: Dissociation Aid, Hair Pulling Tracker: BFRB, Manage My Pain, Migraine Insight: Tracker, Moodfit: Mental Health Tools, Moodflow: Mood Tracker &amp; Diary, myPMDD: PMDD &amp; Cycle Tracker, Nello: Autism Behavior Tracker, NOCD: OCD Therapy and Tools, Nourish - Eating Disorder Help, OCD.app: Intrusive Thoughts, OCD Tracker - ERP &amp; CBT, OCD Tracker Journal (Ocetra), PanicLog - Anxiety Journal, Patterns: OCD &amp; ERP Journal, PMDD Tracker, PTSD-Tracker, Rootd: Panic Attacks &amp; Anxiety, SkinAware - Stop Skin Picking, SobrietyBuddy App, Solace: Grief Journal &amp; Guide, Steady: Stop Nail Biting, TicFlow - Trigger Diary, Tic Journal - Track &amp; Control, TicTracker: Tic &amp; Tourette Log, Trace Health: Symptom Tracker, Trich &amp; Pick: BFRB Tracker, TrichStop Trichotillomania App, ABC Behavior Tracker: Vindra, Migraine Buddy: Track Headache, RR: Eating Disorder Management, Frida Neuro</li><li>Other (1): PursueCare RESET</li></ul>
+    </div>
+    <div class="cmp-count" id="count-scope">
+      <p><strong>50 are built for one condition or one group of related conditions; 8 are general trackers or journals with no form made for a condition.</strong></p>
+      <ul><li>One condition or one group (50): eMoods, Addiction Stopper, ADHD Tracker, Anxiety-Tracker, Anxiety Tracker: Mood Journal, Behavior Tracker ABC, Evive: Gambling Support, Exclaim Recovery, Flare - Chronic Pain Tracker, GL: In-The-Moment, Gentleskin: Skin Picking, Ground Me: Dissociation Aid, Hair Pulling Tracker: BFRB, Manage My Pain, Migraine Insight: Tracker, MindShift CBT - Anxiety Relief, myPMDD: PMDD &amp; Cycle Tracker, Nello: Autism Behavior Tracker, NeuroTrace: ADHD Symptom Log, NOCD: OCD Therapy and Tools, Nourish: ARFID Support, Nourish - Eating Disorder Help, Nourishly - Nutrition &amp; Diet, OCD.app: Intrusive Thoughts, OCD Tracker - ERP &amp; CBT, OCD Tracker Journal (Ocetra), PanicLog - Anxiety Journal, Patterns: OCD &amp; ERP Journal, ARFID &amp; Picky Eaters - Pitaya, PMDD Tracker, PTSD-Tracker, PursueCare RESET, Rootd: Panic Attacks &amp; Anxiety, SkinAware - Stop Skin Picking, CBT4YOU Sleep Diary, SobrietyBuddy App, Solace: Grief Journal &amp; Guide, Spectrum Unlocked Free Meltdown &amp; Behavior Tracker, Steady: Stop Nail Biting, TicFlow - Trigger Diary, Tic Journal - Track &amp; Control, TicTracker: Tic &amp; Tourette Log, Trich &amp; Pick: BFRB Tracker, TrichStop Trichotillomania App, ABC Behavior Tracker: Vindra, Migraine Buddy: Track Headache, CBT-i Coach, RR: Eating Disorder Management, PTSD Coach, Frida Neuro</li><li>General (8): Bearable, Daylio, How We Feel, Balm: CBT Thought Diary, Clarity: CBT Self Help Journal, Moodfit: Mental Health Tools, Moodflow: Mood Tracker &amp; Diary, Trace Health: Symptom Tracker</li></ul>
+    </div>
+    <div class="cmp-count" id="count-report">
+      <p><strong>33 offer a report or export to share with a clinician, 11 offer part of one (for example CSV or a data file only), and for 14 it was not confirmed.</strong></p>
+      <ul><li>Report or export: &quot;Yes&quot; (33): eMoods, ADHD Tracker, Anxiety-Tracker, Anxiety Tracker: Mood Journal, Balm: CBT Thought Diary, Behavior Tracker ABC, Flare - Chronic Pain Tracker, Gentleskin: Skin Picking, Manage My Pain, Migraine Insight: Tracker, MindShift CBT - Anxiety Relief, Moodflow: Mood Tracker &amp; Diary, myPMDD: PMDD &amp; Cycle Tracker, Nello: Autism Behavior Tracker, NeuroTrace: ADHD Symptom Log, Nourish: ARFID Support, OCD Tracker Journal (Ocetra), PanicLog - Anxiety Journal, Patterns: OCD &amp; ERP Journal, PMDD Tracker, PTSD-Tracker, CBT4YOU Sleep Diary, SobrietyBuddy App, Solace: Grief Journal &amp; Guide, Spectrum Unlocked Free Meltdown &amp; Behavior Tracker, Steady: Stop Nail Biting, TicFlow - Trigger Diary, Tic Journal - Track &amp; Control, TicTracker: Tic &amp; Tourette Log, Trace Health: Symptom Tracker, ABC Behavior Tracker: Vindra, Migraine Buddy: Track Headache, Frida Neuro</li><li>&quot;Partly&quot; (11): Bearable, Daylio, How We Feel, Clarity: CBT Self Help Journal, Hair Pulling Tracker: BFRB, Nourish - Eating Disorder Help, Nourishly - Nutrition &amp; Diet, OCD Tracker - ERP &amp; CBT, SkinAware - Stop Skin Picking, Trich &amp; Pick: BFRB Tracker, RR: Eating Disorder Management</li><li>Not confirmed (14): Addiction Stopper, Evive: Gambling Support, Exclaim Recovery, GL: In-The-Moment, Ground Me: Dissociation Aid, Moodfit: Mental Health Tools, NOCD: OCD Therapy and Tools, OCD.app: Intrusive Thoughts, ARFID &amp; Picky Eaters - Pitaya, PursueCare RESET, Rootd: Panic Attacks &amp; Anxiety, TrichStop Trichotillomania App, CBT-i Coach, PTSD Coach</li></ul>
     </div>
   </div>
 </section>
