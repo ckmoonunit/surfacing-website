@@ -1,5 +1,5 @@
 {
- "_note": "The invented person behind sample-report.html (scripts/build-sample.mjs). 120 days: GAD, panic and depression, easing after weekly therapy starts. Sertraline (dose raised once), Bupropion XL, Hydroxyzine as needed, coffee and weekend drinks, period days logged. Nobody real.",
+ "_note": "The invented person behind sample-report.html (scripts/build-sample.mjs). 120 days: GAD, panic and depression, easing after weekly therapy starts. Sertraline (dose raised once), Bupropion XL, Hydroxyzine as needed, coffee and weekend drinks, period days logged. Health Connect sleep, naps, steps, exercise and resting heart rate for the last 90 days come from scripts/sample-health.mjs (seeded). Nobody real.",
  "exported_at": "2026-11-24T20:27:39.372Z",
  "time_zone": "America/Denver",
  "utc_offset_minutes": -420,
