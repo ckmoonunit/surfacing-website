@@ -42,7 +42,7 @@
   },
   {
    "q": "What does the condition ask?",
-   "a": "The Relationship OCD condition has no questions of its own beyond \"Were you alone or with others?\". What it adds is its own set of writing prompts. Everything else is the part every entry has. If you want more, add a custom condition with your own questions, such as \"Did you ask your partner for reassurance?\"."
+   "a": "The Relationship OCD condition asks what kind of thought it was, what the urge pushed you to do (checking your feelings, comparing, asking for reassurance, going over memories, avoiding closeness), how many times you asked for reassurance today, whether you did it right away, waited or held off, the minutes spent on it, and whether you practiced facing a fear, with your distress at the start and at the end from 0 to 10. It also adds its own writing prompts."
   }
  ],
  "slug": "relationship-ocd"

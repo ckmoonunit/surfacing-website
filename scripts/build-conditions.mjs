@@ -32,7 +32,7 @@ if (!process.env.SURFACING_APP || !existsSync(join(APP, 'src/config/conditionFie
 const app = p => import(pathToFileURL(join(APP, p)).href);
 const appText = p => readFileSync(join(APP, p), 'utf8');
 const { CONDITION_GROUPS, CONDITION_ALIASES, FEELINGS, PHYSICAL_SYMPTOMS } = await app('src/types/index.ts');
-const { builtInFieldsFor, TRIGGER_CONDITIONS, TRIGGER_SUGGESTIONS, SHARED_FIELD_KEYS } = await app('src/config/conditionFields.ts');
+const { builtInFieldsFor, TRIGGER_CONDITIONS, TRIGGER_SUGGESTIONS, SHARED_FIELD_KEYS, parentOn } = await app('src/config/conditionFields.ts');
 const HOME = appText('src/screens/HomeScreen.tsx'), CHARTS = appText('src/charts/reportCharts.ts');
 // The conditions the live sample report has (scripts/sample-data.json): their pages say the sample has their cards
 const SAMPLE_CONDS = JSON.parse(readFileSync(join(ROOT, 'scripts/sample-data.json'), 'utf8')).selected_conditions;
@@ -109,8 +109,8 @@ function build(c) {
     const f = fields.find(x => x.key === k); if (!f) throw new Error(`${c.id}: example answers ${k}, which ${c.id} does not ask`);
     if (f.options) nope(k, [v].flat(), f.options);
     if (f.type === 'checkbox' && typeof v !== 'boolean') throw new Error(`${c.id}: ${k} is yes/no`);
-    if ((f.type === 'rating' && !(v >= 1 && v <= 10)) || (f.type === 'number-wheel' && !(v >= f.min && v <= f.max))) throw new Error(`${c.id}: ${k} out of range`);
-    if (f.dependsOn && c.example.answers[f.dependsOn] !== true) throw new Error(`${c.id}: ${k} is only asked when ${f.dependsOn} is yes`);
+    if ((f.type === 'rating' && !(v >= 1 && v <= 10)) || ((f.type === 'number-wheel' || f.type === 'number-input') && !(v >= f.min && v <= f.max))) throw new Error(`${c.id}: ${k} out of range`);
+    if (f.dependsOn && !parentOn(f, c.example.answers[f.dependsOn])) throw new Error(`${c.id}: ${k} is only asked when ${f.dependsOn} is on`);
   }
   if (c.example.trigger && !hasTrigger) throw new Error(`${c.id}: example has a trigger, but ${c.id} has no Trigger row`);
   const HOME_URL = LG.en ? `${SITE}/` : `${SITE}/${LG.lang}/`, url = `${HOME_URL}${SUB}/${c.slug}.html`, S = { name: p(c.short) };
@@ -136,11 +136,17 @@ function build(c) {
   ];
   const UNIT = { hrs: t('hours'), min: t('minutes'), meals: t('meals') };
   const parentOf = f => fields.find(x => x.key === f.dependsOn);
-  const kind = f => kindOf(f) + (f.customOther ? t(', or your own') : '') + (f.dependsOn ? t('. Asked only when "{q}" is yes.', { q: a(parentOf(f).label) }) : '');
+  // When a follow-up is asked, by the app's rule (conditionFields.ts parentOn, 1.6.29): a yes/no parent that is yes, chips
+  // that include showIfOption, a number above 0, or any other answer.
+  const when = (f, yes, opt, above, any) => { const pf = parentOf(f), q = a(pf.label);
+    return pf.type === 'checkbox' ? t(yes, { q }) : f.showIfOption ? t(opt, { q, o: a(f.showIfOption) }) : pf.type === 'number-wheel' || pf.type === 'number-input' ? t(above, { q }) : t(any, { q }); };
+  const kind = f => kindOf(f) + (f.customOther ? t(', or your own') : '') + (f.dependsOn ? when(f, '. Asked only when "{q}" is yes.', '. Asked only when "{q}" includes "{o}".', '. Asked only when "{q}" is above 0.', '. Asked only when "{q}" has an answer.') : '');
   const opts = f => list(f.options.filter(o => !(f.customOther && o === 'Other')).map(a)); // "Other" with its own text box reads as "or your own"
   const kindOf = f => f.type === 'checkbox' ? t('Yes or no') : f.type === 'multi-select' ? t('Pick any: {o}', { o: opts(f) })
     : f.type === 'single-select' ? t('Pick one: {o}', { o: opts(f) }) : f.type === 'rating' ? t('1 to 10')
-    : f.type === 'number-wheel' ? t('{min} to {max} {unit}', { min: f.min, max: f.max, unit: UNIT[f.unit] || f.unit || '' }).trim() : t('Your own words');
+    : f.type === 'number-wheel' ? t('{min} to {max} {unit}', { min: f.min, max: f.max, unit: UNIT[f.unit] || f.unit || '' }).trim()
+    : f.type === 'number-input' && f.unitSetting === 'glucose' ? t('A number, in mg/dL or mmol/L') // 1.6.29: the unit is a setting
+    : f.type === 'number-input' ? t('{min} to {max} {unit}', { min: f.min, max: f.max, unit: UNIT[f.unit] || f.unit || '' }).trim() : t('Your own words');
   const mine = [
     ...(hasTrigger ? [[`${L.trig} / ${L.trigRow}`, suggest.length ? t('Yes or no, then what set it off. Suggestions: {s}', { s: list(suggest.map(a)) }) : t('Yes or no, then what set it off, in your words. Triggers you name are offered again next time.')]] : []),
     ...fields.map(f => [a(f.label), kind(f)]),
@@ -157,7 +163,7 @@ function build(c) {
   };
   const reportMine = [
     ...(hasTrigger ? [[a(chartTitle('Triggers named')), t('The triggers you named most, and how many entries answered yes to "{trig}" without naming one ("{none}"). Shown from 5 entries with a trigger.', { trig: L.trig, none: a(chartTitle('Triggered, none named')) })]] : []),
-    ...fields.filter(f => f.type !== 'text').map(f => [a(f.label), card(f) + (f.dependsOn ? t(' Counts only entries that answered yes to "{q}".', { q: a(parentOf(f).label) }) : '')]),
+    ...fields.filter(f => f.type !== 'text').map(f => [a(f.label), card(f) + (f.dependsOn ? when(f, ' Counts only entries that answered yes to "{q}".', ' Counts only entries where "{q}" includes "{o}".', ' Counts only entries where "{q}" is above 0.', ' Counts only entries that answered "{q}".') : '')]),
   ];
   const reportAll = ['Entries over time', 'Average Intensity over time', 'Highest Intensity over time', 'Entries by day (calendar)', 'Entries by hour of the day',
     'Entries by weekday and time of day', 'Feelings named', 'Body sensations by region', 'Skills used', 'Did it help, average', 'Numbing behaviors', 'Locations named',

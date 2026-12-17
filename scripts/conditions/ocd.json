@@ -41,7 +41,7 @@
   },
   {
    "q": "Can I count how often I resisted a compulsion?",
-   "a": "The OCD (General) condition has no questions of its own beyond \"Were you alone or with others?\". What it adds is its own set of writing prompts. Everything else is the part every entry has. If you want more, add a custom condition with your own questions, such as \"Did you resist the compulsion?\" as a yes or no question."
+   "a": "Yes. \"Did you do it, wait, or hold off?\" records whether you did the compulsion right away, waited, or held off, and the report charts the answers over time. The OCD (General) condition also asks what kind of thought it was, what the urge pushed you to do, the minutes spent on it, and whether you practiced facing a fear, with your distress at the start and at the end from 0 to 10."
   }
  ],
  "slug": "ocd"

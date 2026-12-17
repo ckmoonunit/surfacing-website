@@ -42,7 +42,7 @@
   },
   {
    "q": "What does the condition ask?",
-   "a": "The Religious Scrupulosity condition has no questions of its own beyond \"Were you alone or with others?\". What it adds is its own set of writing prompts. Everything else is the part every entry has. If you want more, add a custom condition with your own questions, such as \"Did you seek reassurance?\" or \"Did you confess or repeat a prayer?\"."
+   "a": "The Religious Scrupulosity condition asks what the urge pushed you to do (praying, confessing, checking your intentions, going over it in your head, asking for reassurance), your shame or guilt level, and whether you avoided something because of it. It also adds its own writing prompts."
   }
  ],
  "slug": "scrupulosity"

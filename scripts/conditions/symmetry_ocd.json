@@ -42,7 +42,7 @@
   },
   {
    "q": "Can I track how long I spent arranging?",
-   "a": "The Symmetry / Orderliness OCD condition has no questions of its own beyond \"Were you alone or with others?\". What it adds is its own set of writing prompts. Everything else is the part every entry has. If you want more, add a custom condition with your own questions, such as \"Minutes spent arranging\" as a number."
+   "a": "Yes. \"Minutes spent on it\" records how long it took. The Symmetry / Orderliness OCD condition also asks what kind of thought it was, what the urge pushed you to do (arranging, evening out, redoing until it feels right, counting, asking for reassurance), whether you did it right away, waited or held off, and whether you practiced facing a fear, with your distress at the start and at the end from 0 to 10."
   }
  ],
  "slug": "symmetry-ocd"

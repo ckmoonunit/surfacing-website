@@ -44,7 +44,7 @@
   },
   {
    "q": "Can I log urges I did not act on?",
-   "a": "Yes. Answer no to \"Did you act on the emotion?\". \"What did you do?\" is asked only when the answer is yes."
+   "a": "Yes. Check \"Strong urge\" and leave \"Acted on the emotion\" unchecked. \"What did you do?\" is asked only when the answer is yes."
   }
  ],
  "slug": "bpd"

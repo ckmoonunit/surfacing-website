@@ -41,7 +41,7 @@
   },
   {
    "q": "Can I count how many times I washed?",
-   "a": "The Contamination OCD condition has no questions of its own beyond \"Were you alone or with others?\". What it adds is its own set of writing prompts. Everything else is the part every entry has. If you want more, add a custom condition with your own questions, such as \"Times washed\" as a number."
+   "a": "Not washes as such. \"Minutes spent on it\" records how long it took, and \"Times you asked for reassurance today\" is a number. The Contamination OCD condition also asks what kind of thought it was, what the urge pushed you to do (washing hands, showering, cleaning things, not touching things, asking for reassurance), whether you did it right away, waited or held off, and whether you practiced facing a fear, with your distress at the start and at the end from 0 to 10."
   }
  ],
  "slug": "contamination-ocd"

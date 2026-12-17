@@ -47,7 +47,7 @@
   },
   {
    "q": "Can I log an urge I did not act on?",
-   "a": "Yes. Answer no to \"Did you act on the urge?\". The report counts the yes and no answers over time."
+   "a": "Yes. Leave \"Pulled\" unchecked. The report counts the yes and no answers over time."
   }
  ],
  "slug": "trich"
