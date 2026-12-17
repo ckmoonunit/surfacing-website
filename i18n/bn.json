@@ -873,5 +873,9 @@
  "Migraine and cycle charts": "মাইগ্রেন ও চক্রের চার্ট",
  "Tracking migraine? See headache days per month, where it hurts, and air pressure from your phone's sensor, with no location and no internet. Turn on period tracking and your cycle phases show behind every chart.": "মাইগ্রেন ট্র্যাক করছেন? মাসে মাথাব্যথার দিন, কোথায় ব্যথা হচ্ছে, আর ফোনের সেন্সর থেকে বায়ুচাপ দেখুন, লোকেশন বা ইন্টারনেট ছাড়াই। পিরিয়ড ট্র্যাকিং চালু করলে প্রতিটি চার্টের পেছনে আপনার চক্রের পর্যায় দেখা যাবে।",
  "A private mood log and medication tracker for anxiety, PTSD, BPD, and 40+ conditions. Log in 30 seconds and share an encrypted report with your therapist.": "অ্যাংজাইটি, PTSD, BPD এবং 40+ সমস্যার জন্য ব্যক্তিগত মেজাজের লগ ও ওষুধ ট্র্যাকার। 30 সেকেন্ডে লিখে রাখুন এবং আপনার থেরাপিস্টের সঙ্গে এনক্রিপ্টেড রিপোর্ট শেয়ার করুন।",
-"Surfacing on AlternativeTo": "Surfacing on AlternativeTo"
+"Surfacing on AlternativeTo": "Surfacing on AlternativeTo",
+"<1>Compare apps</1>": "<1>অ্যাপ তুলনা</1>",
+"<1>How Surfacing compares with other apps</1>": "<1>অন্যান্য অ্যাপের সাথে Surfacing-এর তুলনা</1>",
+"Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP। কোনো অ্যাকাউন্ট, API key বা সাইন-ইন লাগে না। তালিকাভুক্ত আছে অফিসিয়াল MCP Registry-তে <1>com.surfacingapp/feelings</1> নামে, <2>Glama</2>-তে (টুলের স্কোর ও লাইভ টেস্ট সহ) এবং <3>ChatGPT plugin directory</3>-তে। সোর্স কোড সবার জন্য উন্মুক্ত আছে <4>GitHub</4>-এ।",
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> <2>plugin directory-তে Surfacing Feelings</2> খুলুন এবং Connect-এ ক্লিক করুন। অথবা, developer mode চালু করে উপরের URL দিয়ে, কোনো অথেনটিকেশন ছাড়া, একটি connector যোগ করুন।"
 }

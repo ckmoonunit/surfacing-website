@@ -126,7 +126,7 @@
   <p class="lead">Ingyenes MCP szerver, amely a Claude, a ChatGPT és más AI-asszisztensek számára elérhetővé teszi a <a href="/hu/feelings.html">Surfacing érzéslistáját</a>: 833 érzésszót 22 kategóriában és egy 537 testi érzetet tartalmazó testtérképet. Ha valaki nem találja a szót arra, amit érez, az asszisztens kikeresheti, ahelyett hogy találgatna.</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">URL másolása</button></div>
-  <p style="font-size:14px">Streamable HTTP. Nincs fiók, nincs API-kulcs, nincs bejelentkezés. A hivatalos MCP Registryben <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code> néven szerepel.</p>
+  <p style="font-size:14px">Streamable HTTP. Nincs fiók, nincs API-kulcs, nincs bejelentkezés. Megtalálható a hivatalos MCP Registryben <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code> néven, a <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> oldalán (eszközpontszámok és élő teszt) és a <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPT bővítménykönyvtárában</a>, a forráskódja pedig nyilvános a <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>on.</p>
 
   <h2>Hozzáadás a Claude-hoz</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>Hozzáadás más asszisztensekhez</h2>
   <ul>
-    <li><strong>ChatGPT:</strong> bekapcsolt fejlesztői módban adj hozzá egy csatlakozót a fenti URL-lel, hitelesítés nélkül.</li>
+    <li><strong>ChatGPT:</strong> nyisd meg a <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing Feelings oldalát a bővítménykönyvtárban</a>, és kattints a Connect gombra. Vagy bekapcsolt fejlesztői módban adj hozzá egy csatlakozót a fenti URL-lel, hitelesítés nélkül.</li>
     <li><strong>Claude Code, Cursor, VS Code és más MCP kliensek:</strong> adj hozzá egy távoli (HTTP) MCP szervert a fenti URL-lel. Claude Code esetén: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/hu/research.html">Kutatóknak</a></li>
           <li><a href="/hu/feelings.html">Érzések</a></li>
           <li><a href="/hu/mcp.html">AI-asszisztensekhez</a></li>
+          <li><a href="/compare.html">Összehasonlítás</a></li>
           <li><a href="/press.html">Sajtócsomag</a></li>
         </ul>
       </div>

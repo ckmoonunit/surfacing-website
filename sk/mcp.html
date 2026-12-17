@@ -126,7 +126,7 @@
   <p class="lead">Bezplatný MCP server, ktorý dáva Claude, ChatGPT a ďalším AI asistentom <a href="/sk/feelings.html">zoznam pocitov Surfacing</a>: 833 slov pre pocity v 22 kategóriách a mapu tela s 537 telesnými vnemami. Keď niekto nevie nájsť slovo pre to, čo cíti, asistent ho môže vyhľadať namiesto hádania.</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Kopírovať URL</button></div>
-  <p style="font-size:14px">Streamable HTTP. Bez účtu, bez API kľúča, bez prihlasovania. V oficiálnom registri MCP Registry je uvedený ako <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>.</p>
+  <p style="font-size:14px">Streamable HTTP. Bez účtu, bez API kľúča, bez prihlasovania. Je uvedený v oficiálnom registri MCP Registry ako <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, na <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (hodnotenia nástrojov a živý test), v <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">adresári pluginov ChatGPT</a> a jeho zdrojový kód je verejný na <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
 
   <h2>Pridaj ho do Claude</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>Pridaj ho do iných asistentov</h2>
   <ul>
-    <li><strong>ChatGPT:</strong> so zapnutým režimom pre vývojárov pridaj konektor s URL uvedenou vyššie a bez overenia totožnosti.</li>
+    <li><strong>ChatGPT:</strong> otvor <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing Feelings v adresári pluginov</a> a klikni na Connect. Alebo so zapnutým režimom pre vývojárov pridaj konektor s URL uvedenou vyššie a bez overenia totožnosti.</li>
     <li><strong>Claude Code, Cursor, VS Code a ďalšie MCP klienty:</strong> pridaj vzdialený (HTTP) MCP server s URL uvedenou vyššie. Pre Claude Code: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/sk/research.html">Pre výskum</a></li>
           <li><a href="/sk/feelings.html">Zoznam pocitov</a></li>
           <li><a href="/sk/mcp.html">Pre AI asistentov</a></li>
+          <li><a href="/compare.html">Porovnanie aplikácií</a></li>
           <li><a href="/press.html">Tlačové materiály</a></li>
         </ul>
       </div>

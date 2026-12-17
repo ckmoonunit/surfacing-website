@@ -873,5 +873,9 @@
  "Migraine and cycle charts": "رسوم الصداع النصفي والدورة الشهرية",
  "Tracking migraine? See headache days per month, where it hurts, and air pressure from your phone's sensor, with no location and no internet. Turn on period tracking and your cycle phases show behind every chart.": "تتابع الصداع النصفي؟ اطّلع على أيام الصداع في الشهر، ومكان الألم، وضغط الهواء من مستشعر هاتفك، دون تحديد الموقع ودون إنترنت. فعّل تتبّع الدورة الشهرية لتظهر مراحل الدورة خلف كل رسم بياني.",
  "A private mood log and medication tracker for anxiety, PTSD, BPD, and 40+ conditions. Log in 30 seconds and share an encrypted report with your therapist.": "سجل خاص للمزاج ومتتبّع للأدوية، للقلق واضطراب ما بعد الصدمة (PTSD) واضطراب الشخصية الحدية (BPD) وأكثر من 40 حالة. سجّل في 30 ثانية وشارك تقريرًا مشفّرًا مع معالجك النفسي.",
-"Surfacing on AlternativeTo": "Surfacing on AlternativeTo"
+"Surfacing on AlternativeTo": "Surfacing on AlternativeTo",
+"<1>Compare apps</1>": "<1>قارن التطبيقات</1>",
+"<1>How Surfacing compares with other apps</1>": "<1>مقارنة Surfacing بتطبيقات أخرى</1>",
+"Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP. بلا حساب، وبلا مفتاح API، وبلا تسجيل دخول. مدرج في سجل MCP Registry الرسمي باسم <1>com.surfacingapp/feelings</1>، وعلى <2>Glama</2> (تقييمات الأدوات وتجربة مباشرة)، وفي <3>دليل إضافات ChatGPT</3>، ومصدره البرمجي متاح للعموم على <4>GitHub</4>.",
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> افتح <2>Surfacing Feelings في دليل الإضافات</2> واضغط على Connect. أو بعد تفعيل وضع المطوّر، أضف موصلًا بالرابط أعلاه ودون مصادقة."
 }

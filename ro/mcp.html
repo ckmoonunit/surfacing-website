@@ -126,7 +126,7 @@
   <p class="lead">Un server MCP gratuit care oferă lui Claude, ChatGPT și altor asistenți AI <a href="/ro/feelings.html">lista de emoții Surfacing</a>: 833 de cuvinte pentru emoții în 22 de categorii și o hartă a corpului cu 537 de senzații fizice. Când cineva nu găsește cuvântul pentru ce simte, asistentul îl poate căuta în loc să ghicească.</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Copiază URL-ul</button></div>
-  <p style="font-size:14px">Streamable HTTP. Fără cont, fără cheie API, fără autentificare. Listat în registrul oficial MCP ca <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>.</p>
+  <p style="font-size:14px">Streamable HTTP. Fără cont, fără cheie API, fără autentificare. Listat în registrul oficial MCP ca <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, pe <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (scoruri ale instrumentelor și un test live), în <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">directorul de pluginuri ChatGPT</a> și cu cod sursă public pe <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
 
   <h2>Adaugă-l în Claude</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>Adaugă-l la alți asistenți</h2>
   <ul>
-    <li><strong>ChatGPT:</strong> cu modul dezvoltator activat, adaugă un conector cu URL-ul de mai sus, fără autentificare.</li>
+    <li><strong>ChatGPT:</strong> deschide <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing Feelings în directorul de pluginuri</a> și dă clic pe Connect. Sau, cu modul dezvoltator activat, adaugă un conector cu URL-ul de mai sus, fără autentificare.</li>
     <li><strong>Claude Code, Cursor, VS Code și alți clienți MCP:</strong> adaugă un server MCP la distanță (HTTP) cu URL-ul de mai sus. Pentru Claude Code: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/ro/research.html">Pentru cercetare</a></li>
           <li><a href="/ro/feelings.html">Emoții</a></li>
           <li><a href="/ro/mcp.html">Pentru asistenți AI</a></li>
+          <li><a href="/compare.html">Compară aplicații</a></li>
           <li><a href="/press.html">Kit de presă</a></li>
         </ul>
       </div>

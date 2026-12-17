@@ -871,5 +871,9 @@
  "Migraine and cycle charts": "ಮೈಗ್ರೇನ್ ಮತ್ತು ಚಕ್ರದ ಚಾರ್ಟ್‌ಗಳು",
  "Tracking migraine? See headache days per month, where it hurts, and air pressure from your phone's sensor, with no location and no internet. Turn on period tracking and your cycle phases show behind every chart.": "ಮೈಗ್ರೇನ್ ಟ್ರ್ಯಾಕ್ ಮಾಡುತ್ತಿದ್ದೀರಾ? ತಿಂಗಳಿಗೆ ತಲೆನೋವಿನ ದಿನಗಳು, ಎಲ್ಲಿ ನೋವಾಗುತ್ತದೆ, ಮತ್ತು ನಿಮ್ಮ ಫೋನ್‌ನ ಸೆನ್ಸರ್‌ನಿಂದ ವಾಯು ಒತ್ತಡವನ್ನು ನೋಡಿ, ಲೊಕೇಶನ್ ಇಲ್ಲದೆ, ಇಂಟರ್ನೆಟ್ ಇಲ್ಲದೆ. ಮುಟ್ಟಿನ ಟ್ರ್ಯಾಕಿಂಗ್ ಆನ್ ಮಾಡಿದರೆ, ಪ್ರತಿ ಚಾರ್ಟ್‌ನ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ನಿಮ್ಮ ಚಕ್ರದ ಹಂತಗಳು ಕಾಣಿಸುತ್ತವೆ.",
  "A private mood log and medication tracker for anxiety, PTSD, BPD, and 40+ conditions. Log in 30 seconds and share an encrypted report with your therapist.": "ಆತಂಕ, PTSD, BPD ಮತ್ತು 40+ ಆರೋಗ್ಯ ಸಮಸ್ಯೆಗಳಿಗೆ ಖಾಸಗಿ ಮನಸ್ಥಿತಿ ಲಾಗ್ ಮತ್ತು ಔಷಧಿ ಟ್ರ್ಯಾಕರ್. 30 ಸೆಕೆಂಡುಗಳಲ್ಲಿ ದಾಖಲಿಸಿ, ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ವರದಿಯನ್ನು ನಿಮ್ಮ ಥೆರಪಿಸ್ಟ್ ಜೊತೆ ಹಂಚಿಕೊಳ್ಳಿ.",
-"Surfacing on AlternativeTo": "Surfacing on AlternativeTo"
+"Surfacing on AlternativeTo": "Surfacing on AlternativeTo",
+"<1>Compare apps</1>": "<1>app ಹೋಲಿಕೆ</1>",
+"<1>How Surfacing compares with other apps</1>": "<1>ಇತರ app ಗಳೊಂದಿಗೆ Surfacing ಹೋಲಿಕೆ</1>",
+"Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP. ಖಾತೆ ಬೇಡ, API key ಬೇಡ, ಸೈನ್ ಇನ್ ಬೇಡ. ಅಧಿಕೃತ MCP Registry ಯಲ್ಲಿ <1>com.surfacingapp/feelings</1> ಎಂದು, <2>Glama</2> ದಲ್ಲಿ (ಟೂಲ್ ಸ್ಕೋರ್‌ಗಳು ಮತ್ತು ಲೈವ್ ಪರೀಕ್ಷೆ), ಮತ್ತು <3>ChatGPT plugin ಡೈರೆಕ್ಟರಿ</3> ಯಲ್ಲಿ ಪಟ್ಟಿ ಮಾಡಲಾಗಿದೆ. ಇದರ ಸೋರ್ಸ್ ಕೋಡ್ <4>GitHub</4> ನಲ್ಲಿ ಸಾರ್ವಜನಿಕವಾಗಿದೆ.",
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> <2>plugin ಡೈರೆಕ್ಟರಿಯಲ್ಲಿ Surfacing Feelings</2> ತೆರೆದು Connect ಕ್ಲಿಕ್ ಮಾಡಿ. ಅಥವಾ, developer mode ಆನ್ ಮಾಡಿ, ಮೇಲಿನ URL ಬಳಸಿ, ದೃಢೀಕರಣವಿಲ್ಲದೆ ಕನೆಕ್ಟರ್ ಸೇರಿಸಿ."
 }

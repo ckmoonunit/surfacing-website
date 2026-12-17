@@ -847,5 +847,9 @@
  "Migraine and cycle charts": "Grafik migrain dan siklus",
  "Tracking migraine? See headache days per month, where it hurts, and air pressure from your phone's sensor, with no location and no internet. Turn on period tracking and your cycle phases show behind every chart.": "Mencatat migrain? Lihat hari sakit kepala per bulan, bagian yang sakit, dan tekanan udara dari sensor ponselmu, tanpa lokasi dan tanpa internet. Aktifkan pelacakan menstruasi, dan fase siklusmu tampil di balik setiap grafik.",
  "A private mood log and medication tracker for anxiety, PTSD, BPD, and 40+ conditions. Log in 30 seconds and share an encrypted report with your therapist.": "Jurnal suasana hati dan pencatat obat yang privat untuk kecemasan, PTSD, BPD, dan 40+ kondisi. Catat dalam 30 detik dan bagikan laporan terenkripsi ke terapismu.",
-"Surfacing on AlternativeTo": "Surfacing on AlternativeTo"
+"Surfacing on AlternativeTo": "Surfacing on AlternativeTo",
+"<1>Compare apps</1>": "<1>Bandingkan aplikasi</1>",
+"<1>How Surfacing compares with other apps</1>": "<1>Perbandingan Surfacing dengan aplikasi lain</1>",
+"Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP. Tanpa akun, tanpa kunci API, tanpa masuk. Terdaftar di MCP Registry resmi sebagai <1>com.surfacingapp/feelings</1>, di <2>Glama</2> (skor alat dan uji langsung), di <3>direktori plugin ChatGPT</3>, dan dengan kode sumber terbuka untuk umum di <4>GitHub</4>.",
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> buka <2>Surfacing Feelings di direktori plugin</2> lalu klik Connect. Atau, dengan mode pengembang aktif, tambahkan konektor dengan URL di atas tanpa autentikasi."
 }

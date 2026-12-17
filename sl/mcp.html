@@ -126,7 +126,7 @@
   <p class="lead">Brezplačen MCP strežnik, ki pomočnikom Claude, ChatGPT in drugim UI pomočnikom ponuja <a href="/sl/feelings.html">seznam občutij Surfacing</a>: 833 besed za občutja v 22 kategorijah in zemljevid telesa s 537 telesnimi občutki. Ko nekdo ne najde besede za to, kar čuti, jo lahko pomočnik poišče, namesto da ugiba.</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Kopiraj URL</button></div>
-  <p style="font-size:14px">Streamable HTTP. Brez računa, brez ključa API, brez prijave. V uradnem registru MCP Registry je naveden kot <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>.</p>
+  <p style="font-size:14px">Streamable HTTP. Brez računa, brez ključa API, brez prijave. Naveden je v uradnem registru MCP Registry kot <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, na <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (ocene orodij in preizkus v živo), v <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">imeniku vtičnikov za ChatGPT</a>, izvorna koda pa je javno dostopna na <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
 
   <h2>Dodaj ga v Claude</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>Dodaj ga drugim pomočnikom</h2>
   <ul>
-    <li><strong>ChatGPT:</strong> z vklopljenim razvijalskim načinom dodaj povezovalnik z zgornjim URL-jem in brez preverjanja pristnosti.</li>
+    <li><strong>ChatGPT:</strong> odpri <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing Feelings v imeniku vtičnikov</a> in klikni Connect. Lahko pa z vklopljenim razvijalskim načinom dodaš povezovalnik z zgornjim URL-jem in brez preverjanja pristnosti.</li>
     <li><strong>Claude Code, Cursor, VS Code in drugi odjemalci MCP:</strong> dodaj oddaljeni (HTTP) MCP strežnik z zgornjim URL-jem. Za Claude Code: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/sl/research.html">Za raziskave</a></li>
           <li><a href="/sl/feelings.html">Seznam občutkov</a></li>
           <li><a href="/sl/mcp.html">Za pomočnike z umetno inteligenco</a></li>
+          <li><a href="/compare.html">Primerjava aplikacij</a></li>
           <li><a href="/press.html">Gradivo za medije</a></li>
         </ul>
       </div>

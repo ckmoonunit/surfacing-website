@@ -69,6 +69,9 @@ const hl = (s, tags, v) => h(s, v).replace(/&lt;(\/?)(\d+)&gt;/g, (m, end, i) =>
 const SEP = { ja: '、', 'zh-Hans': '、', 'zh-Hant': '、', ar: '، ', fa: '، ', ur: '، ' };
 const list = xs => xs.join(SEP[LG.lang] || ', '); // plain text: escaped where it is printed
 /** Fails the build when a label this page names is no longer in the app source. */
+// The date the condition content was last reviewed. Change it only when the condition text is actually reviewed, so a
+// rebuild does not restamp every condition page in every language.
+const LAST_REVIEWED = '2026-12-13';
 const mustHave = (src, s, where) => { if (!src.includes(s)) throw new Error(`the app changed: ${s} not found in ${where}`); return s; };
 const homeLabel = s => mustHave(HOME, `"${s}"`, 'HomeScreen.tsx').slice(1, -1);
 const chartTitle = s => mustHave(CHARTS, `T('${s}')`, 'reportCharts.ts').slice(3, -2);
@@ -183,7 +186,7 @@ function build(c) {
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'MedicalWebPage', '@id': url, url, name: p(c.title), description: p(c.description), inLanguage: LG.lang,
       about: { '@type': 'MedicalCondition', name: p(c.medicalName), alternateName: c.alternateNames }, audience: { '@type': 'Patient' },
-      mainEntity: { '@id': APP_ID }, breadcrumb: { '@id': `${url}#crumbs` }, lastReviewed: new Date().toISOString().slice(0, 10) },
+      mainEntity: { '@id': APP_ID }, breadcrumb: { '@id': `${url}#crumbs` }, lastReviewed: LAST_REVIEWED },
     { '@type': 'BreadcrumbList', '@id': `${url}#crumbs`, itemListElement: [['Surfacing', HOME_URL], [t('Conditions'), `${HOME_URL}${SUB}/`], [p(c.short), url]].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) },
     APP_LD, ORG,
     { '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: faq.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
@@ -471,6 +474,8 @@ function localize(html, l, have) {
 /** Writes English and every language in have; adds the hreflang block to every copy. */
 export function writeConditions(have = Object.fromEntries(conditionPages.map(x => [x, []]))) {
   const langs = [...new Set(Object.values(have).flat())];
+  // build-lang may have just rewritten /<lang>/download.html: read the nav and footer again, not the copy cached earlier
+  for (const k of Object.keys(shells)) delete shells[k];
   const block = x => { const ls = ['en', ...have[x]]; return ls.length < 2 ? '' : `<!-- lang -->\n${ls.map(l => `<link rel="alternate" hreflang="${l}" href="${hrefLang(l, x)}">`).join('\n')}\n<link rel="alternate" hreflang="x-default" href="${hrefLang('en', x)}">\n<!-- /lang -->\n`; };
   const put = (file, x, html) => { const out = html.replace(/(<link rel="canonical"[^>]*>\n)/, m => m + block(x)); mkdirSync(dirname(file), { recursive: true }); writeFileSync(file, out); };
   const en = render('en');

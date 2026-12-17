@@ -126,7 +126,7 @@
   <p class="lead">Claude, ChatGPT ve diğer yapay zeka asistanlarına <a href="/tr/feelings.html">Surfacing duygu listesini</a> veren ücretsiz bir MCP sunucusu: 22 kategoride 833 duygu sözcüğü ve 537 bedensel hissin yer aldığı bir beden haritası. Birisi hissettiği şeyin adını bulamadığında asistan tahmin etmek yerine listeye bakabilir.</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">URL'yi Kopyala</button></div>
-  <p style="font-size:14px">Streamable HTTP. Hesap yok, API anahtarı yok, giriş yok. Resmi MCP Registry'de <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code> olarak listelenir.</p>
+  <p style="font-size:14px">Streamable HTTP. Hesap yok, API anahtarı yok, giriş yok. Resmi MCP Registry'de <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code> olarak, <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a>'da (araç puanları ve canlı test) ve <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPT eklenti dizininde</a> listelenir. Kaynak kodu <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>'da herkese açıktır.</p>
 
   <h2>Claude'a ekle</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>Diğer asistanlara ekle</h2>
   <ul>
-    <li><strong>ChatGPT:</strong> geliştirici modu açıkken, yukarıdaki URL ile kimlik doğrulamasız bir bağlayıcı ekle.</li>
+    <li><strong>ChatGPT:</strong> <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">eklenti dizininde Surfacing Feelings'i</a> aç ve Connect'e tıkla. Ya da geliştirici modu açıkken, yukarıdaki URL ile kimlik doğrulamasız bir bağlayıcı ekle.</li>
     <li><strong>Claude Code, Cursor, VS Code ve diğer MCP istemcileri:</strong> yukarıdaki URL ile uzak (HTTP) bir MCP sunucusu ekle. Claude Code için: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/tr/research.html">Araştırma için</a></li>
           <li><a href="/tr/feelings.html">Duygular</a></li>
           <li><a href="/tr/mcp.html">YZ asistanları için</a></li>
+          <li><a href="/compare.html">Karşılaştır</a></li>
           <li><a href="/press.html">Basın Kiti</a></li>
         </ul>
       </div>

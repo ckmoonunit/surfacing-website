@@ -126,7 +126,7 @@
   <p class="lead">Libreng MCP server na nagbibigay sa Claude, ChatGPT, at iba pang AI assistant ng <a href="/fil/feelings.html">listahan ng damdamin ng Surfacing</a>: 833 na salita ng damdamin sa 22 kategorya at body map ng 537 pakiramdam ng katawan. Kapag hindi mahanap ng isang tao ang salita para sa nararamdaman niya, puwede itong hanapin ng assistant sa halip na manghula.</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Kopyahin ang URL</button></div>
-  <p style="font-size:14px">Streamable HTTP. Walang account, walang API key, walang sign-in. Nakalista sa opisyal na MCP Registry bilang <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>.</p>
+  <p style="font-size:14px">Streamable HTTP. Walang account, walang API key, walang sign-in. Nakalista sa opisyal na MCP Registry bilang <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, sa <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (mga marka ng kagamitan at aktuwal na pagsubok), sa <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">direktoryo ng mga plugin ng ChatGPT</a>, at may pampublikong source code sa <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
 
   <h2>Idagdag sa Claude</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>Idagdag sa ibang assistant</h2>
   <ul>
-    <li><strong>ChatGPT:</strong> kapag naka-on ang developer mode, magdagdag ng connector gamit ang URL sa itaas at walang authentication.</li>
+    <li><strong>ChatGPT:</strong> buksan ang <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing Feelings sa direktoryo ng mga plugin</a> at pindutin ang Connect. O kaya, habang nakabukas ang developer mode, magdagdag ng connector gamit ang URL sa itaas at walang authentication.</li>
     <li><strong>Claude Code, Cursor, VS Code, at iba pang MCP client:</strong> magdagdag ng remote (HTTP) MCP server gamit ang URL sa itaas. Para sa Claude Code: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/fil/research.html">Para sa Research</a></li>
           <li><a href="/fil/feelings.html">Damdamin</a></li>
           <li><a href="/fil/mcp.html">Para sa AI Assistants</a></li>
+          <li><a href="/compare.html">Ihambing ang mga app</a></li>
           <li><a href="/press.html">Press Kit</a></li>
         </ul>
       </div>

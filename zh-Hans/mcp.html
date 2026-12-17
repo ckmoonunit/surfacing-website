@@ -126,7 +126,7 @@
   <p class="lead">一个免费的 MCP 服务器，为 Claude、ChatGPT 和其他 AI 助手提供 <a href="/zh-Hans/feelings.html">Surfacing 感受词表</a>：22 个类别的 833 个感受词，以及包含 537 种身体感觉的身体图。当有人找不到词来形容自己的感受时，助手可以查词，而不是猜测。</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">复制 URL</button></div>
-  <p style="font-size:14px">Streamable HTTP。无需账号，无需 API 密钥，无需登录。在官方 MCP Registry 中收录为 <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>。</p>
+  <p style="font-size:14px">Streamable HTTP。无需账号，无需 API 密钥，无需登录。在官方 MCP Registry 中收录为 <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>，也收录于 <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a>（含工具评分和在线测试）和 <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPT 插件目录</a>，源代码在 <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a> 上公开。</p>
 
   <h2>添加到 Claude</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>添加到其他助手</h2>
   <ul>
-    <li><strong>ChatGPT：</strong>开启开发者模式，用上方的 URL 添加连接器，无需身份验证。</li>
+    <li><strong>ChatGPT：</strong>在<a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">插件目录中打开 Surfacing Feelings</a>，然后点击 Connect。或者开启开发者模式，用上方的 URL 添加连接器，无需身份验证。</li>
     <li><strong>Claude Code、Cursor、VS Code 和其他 MCP 客户端：</strong>用上方的 URL 添加远程（HTTP）MCP 服务器。Claude Code 的命令：<code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/zh-Hans/research.html">研究</a></li>
           <li><a href="/zh-Hans/feelings.html">感受词表</a></li>
           <li><a href="/zh-Hans/mcp.html">AI 助手</a></li>
+          <li><a href="/compare.html">应用对比</a></li>
           <li><a href="/press.html">媒体资料包</a></li>
         </ul>
       </div>

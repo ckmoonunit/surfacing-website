@@ -126,7 +126,7 @@
   <p class="lead">Claude, ChatGPT 등 AI 어시스턴트에 <a href="/ko/feelings.html">Surfacing 감정 목록</a>을 제공하는 무료 MCP 서버예요. 22개 범주의 감정 단어 833개와 신체 감각 537개를 담은 신체 지도가 들어 있어요. 느끼는 것을 표현할 단어를 찾지 못할 때, 어시스턴트가 짐작하는 대신 찾아볼 수 있어요.</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">URL 복사</button></div>
-  <p style="font-size:14px">Streamable HTTP. 계정도, API 키도, 로그인도 필요 없어요. 공식 MCP Registry에 <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>로 등록되어 있어요.</p>
+  <p style="font-size:14px">Streamable HTTP. 계정도, API 키도, 로그인도 필요 없어요. 공식 MCP Registry에 <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>로 등록되어 있고, <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a>(도구 점수와 라이브 테스트)와 <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPT 플러그인 디렉터리</a>에도 올라가 있어요. 소스 코드는 <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>에 공개되어 있어요.</p>
 
   <h2>Claude에 추가하기</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>다른 어시스턴트에 추가하기</h2>
   <ul>
-    <li><strong>ChatGPT:</strong> 개발자 모드를 켠 상태에서 위 URL로 인증 없는 커넥터를 추가하세요.</li>
+    <li><strong>ChatGPT:</strong> <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">플러그인 디렉터리에서 Surfacing Feelings</a>를 열고 ‘연결’을 클릭하세요. 또는 개발자 모드를 켠 상태에서 위 URL로 인증 없는 커넥터를 추가하세요.</li>
     <li><strong>Claude Code, Cursor, VS Code 및 기타 MCP 클라이언트:</strong> 위 URL로 원격(HTTP) MCP 서버를 추가하세요. Claude Code의 경우: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/ko/research.html">연구용</a></li>
           <li><a href="/ko/feelings.html">감정 목록</a></li>
           <li><a href="/ko/mcp.html">AI 어시스턴트용</a></li>
+          <li><a href="/compare.html">앱 비교</a></li>
           <li><a href="/press.html">프레스 키트</a></li>
         </ul>
       </div>

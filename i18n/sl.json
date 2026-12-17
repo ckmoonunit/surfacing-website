@@ -871,5 +871,9 @@
  "Migraine and cycle charts": "Grafi migrene in cikla",
  "Tracking migraine? See headache days per month, where it hurts, and air pressure from your phone's sensor, with no location and no internet. Turn on period tracking and your cycle phases show behind every chart.": "Spremljaš migreno? Oglej si dneve z glavobolom na mesec, kje te boli, in zračni tlak s senzorja telefona, brez lokacije in brez interneta. Vklopi spremljanje menstruacije in faze cikla se bodo prikazale za vsakim grafom.",
  "A private mood log and medication tracker for anxiety, PTSD, BPD, and 40+ conditions. Log in 30 seconds and share an encrypted report with your therapist.": "Zasebni dnevnik razpoloženja in sledenje zdravilom za anksioznost, PTSD, mejno osebnostno motnjo in 40+ stanj. Beleži v 30 sekundah in deli šifrirano poročilo s terapevtom.",
-"Surfacing on AlternativeTo": "Surfacing on AlternativeTo"
+"Surfacing on AlternativeTo": "Surfacing on AlternativeTo",
+"<1>Compare apps</1>": "<1>Primerjava aplikacij</1>",
+"<1>How Surfacing compares with other apps</1>": "<1>Surfacing v primerjavi z drugimi aplikacijami</1>",
+"Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP. Brez računa, brez ključa API, brez prijave. Naveden je v uradnem registru MCP Registry kot <1>com.surfacingapp/feelings</1>, na <2>Glama</2> (ocene orodij in preizkus v živo), v <3>imeniku vtičnikov za ChatGPT</3>, izvorna koda pa je javno dostopna na <4>GitHub</4>.",
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> odpri <2>Surfacing Feelings v imeniku vtičnikov</2> in klikni Connect. Lahko pa z vklopljenim razvijalskim načinom dodaš povezovalnik z zgornjim URL-jem in brez preverjanja pristnosti."
 }

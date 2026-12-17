@@ -871,5 +871,9 @@
  "Migraine and cycle charts": "മൈഗ്രേൻ, ആർത്തവചക്ര ചാർട്ടുകൾ",
  "Tracking migraine? See headache days per month, where it hurts, and air pressure from your phone's sensor, with no location and no internet. Turn on period tracking and your cycle phases show behind every chart.": "മൈഗ്രേൻ ട്രാക്ക് ചെയ്യുന്നുണ്ടോ? മാസത്തിൽ തലവേദനയുള്ള ദിവസങ്ങൾ, വേദന എവിടെയാണ്, ഫോണിന്റെ സെൻസറിൽ നിന്നുള്ള വായുമർദ്ദം എന്നിവ കാണാം, ലൊക്കേഷനും ഇന്റർനെറ്റും ഇല്ലാതെ. ആർത്തവ ട്രാക്കിംഗ് ഓണാക്കിയാൽ ഓരോ ചാർട്ടിന്റെയും പിന്നിൽ ചക്രത്തിന്റെ ഘട്ടങ്ങൾ കാണാം.",
  "A private mood log and medication tracker for anxiety, PTSD, BPD, and 40+ conditions. Log in 30 seconds and share an encrypted report with your therapist.": "ഉത്കണ്ഠ, PTSD, BPD ഉൾപ്പെടെ 40+ അവസ്ഥകൾക്കുള്ള സ്വകാര്യ മനോനില ലോഗും മരുന്ന് ട്രാക്കറും. 30 സെക്കൻഡിൽ രേഖപ്പെടുത്തി, എൻക്രിപ്റ്റ് ചെയ്ത റിപ്പോർട്ട് തെറാപ്പിസ്റ്റുമായി പങ്കിടാം.",
-"Surfacing on AlternativeTo": "Surfacing on AlternativeTo"
+"Surfacing on AlternativeTo": "Surfacing on AlternativeTo",
+"<1>Compare apps</1>": "<1>app താരതമ്യം</1>",
+"<1>How Surfacing compares with other apps</1>": "<1>Surfacing-ഉം മറ്റ് app-കളും തമ്മിലുള്ള താരതമ്യം</1>",
+"Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP. അക്കൗണ്ട് വേണ്ട, API കീ വേണ്ട, സൈൻ ഇൻ വേണ്ട. ഔദ്യോഗിക MCP Registry-യിൽ <1>com.surfacingapp/feelings</1> എന്ന പേരിലും, <2>Glama</2>-യിലും (ടൂൾ സ്കോറുകളും ലൈവ് ടെസ്റ്റും), <3>ChatGPT plugin ഡയറക്ടറിയിലും</3> ചേർത്തിട്ടുണ്ട്. സോഴ്സ് കോഡ് <4>GitHub</4>-ൽ പരസ്യമായി ലഭ്യമാണ്.",
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> <2>plugin ഡയറക്ടറിയിൽ Surfacing Feelings</2> തുറന്ന് Connect ക്ലിക്ക് ചെയ്യുക. അല്ലെങ്കിൽ, developer mode ഓൺ ആക്കി, മുകളിലെ URL ഉപയോഗിച്ച് ഓതന്റിക്കേഷൻ ഇല്ലാതെ ഒരു കണക്ടർ ചേർക്കുക."
 }

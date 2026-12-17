@@ -126,7 +126,7 @@
   <p class="lead">Claude, ChatGPT, മറ്റ് AI അസിസ്റ്റന്റുകൾ എന്നിവയ്ക്ക് <a href="/ml/feelings.html">Surfacing വികാരങ്ങളുടെ പട്ടിക</a> നൽകുന്ന ഒരു സൗജന്യ MCP സെർവർ: 22 വിഭാഗങ്ങളിലായി 833 വികാരവാക്കുകളും 537 ശാരീരിക അനുഭവങ്ങളുള്ള ഒരു ബോഡി മാപ്പും. തോന്നുന്നത് പറയാൻ ഒരാൾക്ക് വാക്ക് കിട്ടാതെ വരുമ്പോൾ, അസിസ്റ്റന്റിന് ഊഹിക്കുന്നതിന് പകരം ഇതിൽ നോക്കാം.</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">URL പകർത്തുക</button></div>
-  <p style="font-size:14px">Streamable HTTP. അക്കൗണ്ട് വേണ്ട, API കീ വേണ്ട, സൈൻ ഇൻ വേണ്ട. ഔദ്യോഗിക MCP Registry-യിൽ <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code> എന്ന പേരിൽ ചേർത്തിട്ടുണ്ട്.</p>
+  <p style="font-size:14px">Streamable HTTP. അക്കൗണ്ട് വേണ്ട, API കീ വേണ്ട, സൈൻ ഇൻ വേണ്ട. ഔദ്യോഗിക MCP Registry-യിൽ <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code> എന്ന പേരിലും, <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a>-യിലും (ടൂൾ സ്കോറുകളും ലൈവ് ടെസ്റ്റും), <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPT plugin ഡയറക്ടറിയിലും</a> ചേർത്തിട്ടുണ്ട്. സോഴ്സ് കോഡ് <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>-ൽ പരസ്യമായി ലഭ്യമാണ്.</p>
 
   <h2>Claude-ൽ ചേർക്കാം</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>മറ്റ് അസിസ്റ്റന്റുകളിൽ ചേർക്കാം</h2>
   <ul>
-    <li><strong>ChatGPT:</strong> developer mode ഓൺ ആക്കി, മുകളിലെ URL ഉപയോഗിച്ച് ഓതന്റിക്കേഷൻ ഇല്ലാതെ ഒരു കണക്ടർ ചേർക്കുക.</li>
+    <li><strong>ChatGPT:</strong> <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">plugin ഡയറക്ടറിയിൽ Surfacing Feelings</a> തുറന്ന് Connect ക്ലിക്ക് ചെയ്യുക. അല്ലെങ്കിൽ, developer mode ഓൺ ആക്കി, മുകളിലെ URL ഉപയോഗിച്ച് ഓതന്റിക്കേഷൻ ഇല്ലാതെ ഒരു കണക്ടർ ചേർക്കുക.</li>
     <li><strong>Claude Code, Cursor, VS Code, മറ്റ് MCP ക്ലയന്റുകൾ:</strong> മുകളിലെ URL ഉപയോഗിച്ച് ഒരു റിമോട്ട് (HTTP) MCP സെർവർ ചേർക്കുക. Claude Code-ന്: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/ml/research.html">ഗവേഷണത്തിന്</a></li>
           <li><a href="/ml/feelings.html">വികാരപ്പട്ടിക</a></li>
           <li><a href="/ml/mcp.html">AI അസിസ്റ്റന്റുകൾക്ക്</a></li>
+          <li><a href="/compare.html">app താരതമ്യം</a></li>
           <li><a href="/press.html">പ്രസ് കിറ്റ്</a></li>
         </ul>
       </div>

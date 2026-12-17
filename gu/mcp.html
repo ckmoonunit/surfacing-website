@@ -126,7 +126,7 @@
   <p class="lead">એક મફત MCP સર્વર, જે Claude, ChatGPT અને બીજા AI આસિસ્ટન્ટને <a href="/gu/feelings.html">Surfacing ની લાગણીઓની યાદી</a> આપે છે: 22 વિભાગમાં લાગણીના 833 શબ્દો અને 537 શારીરિક અનુભૂતિઓનો બોડી મેપ. કોઈને પોતાની લાગણી માટે શબ્દ ન મળે, ત્યારે આસિસ્ટન્ટ અંદાજ લગાવવાને બદલે યાદીમાં જોઈ શકે છે.</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">URL કૉપિ કરો</button></div>
-  <p style="font-size:14px">Streamable HTTP. એકાઉન્ટ, API key કે સાઇન-ઇનની જરૂર નથી. સત્તાવાર MCP Registry માં <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code> નામથી નોંધાયેલું છે.</p>
+  <p style="font-size:14px">Streamable HTTP. એકાઉન્ટ, API key કે સાઇન-ઇનની જરૂર નથી. સત્તાવાર MCP Registry માં <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code> નામથી, <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> પર (ટૂલના સ્કોર અને લાઇવ ટેસ્ટ) અને <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPT plugin ડિરેક્ટરી</a>માં નોંધાયેલું છે, અને તેનો સોર્સ કોડ <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a> પર જાહેર છે.</p>
 
   <h2>Claude માં ઉમેરો</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>બીજા આસિસ્ટન્ટમાં ઉમેરો</h2>
   <ul>
-    <li><strong>ChatGPT:</strong> developer mode ચાલુ રાખીને, ઉપરના URL થી ઑથેન્ટિકેશન વગર connector ઉમેરો.</li>
+    <li><strong>ChatGPT:</strong> <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">plugin ડિરેક્ટરીમાં Surfacing Feelings</a> ખોલો અને Connect પર ક્લિક કરો. અથવા, developer mode ચાલુ રાખીને, ઉપરના URL થી ઑથેન્ટિકેશન વગર connector ઉમેરો.</li>
     <li><strong>Claude Code, Cursor, VS Code અને બીજા MCP ક્લાયન્ટ:</strong> ઉપરના URL થી રિમોટ (HTTP) MCP સર્વર ઉમેરો. Claude Code માટે: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/gu/research.html">સંશોધન માટે</a></li>
           <li><a href="/gu/feelings.html">લાગણીઓની યાદી</a></li>
           <li><a href="/gu/mcp.html">AI આસિસ્ટન્ટ માટે</a></li>
+          <li><a href="/compare.html">ઍપ્સ સરખાવો</a></li>
           <li><a href="/press.html">પ્રેસ કિટ</a></li>
         </ul>
       </div>

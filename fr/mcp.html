@@ -126,7 +126,7 @@
   <p class="lead">Un serveur MCP gratuit qui donne à Claude, ChatGPT et d'autres assistants IA la <a href="/fr/feelings.html">liste des ressentis de Surfacing</a> : 833 mots de ressentis dans 22 catégories et une carte du corps avec 537 sensations physiques. Quand quelqu'un ne trouve pas le mot pour ce qu'il ressent, l'assistant peut le chercher au lieu de deviner.</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Copier l'URL</button></div>
-  <p style="font-size:14px">Streamable HTTP. Sans compte, sans clé API, sans connexion. Répertorié dans le MCP Registry officiel sous <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>.</p>
+  <p style="font-size:14px">Streamable HTTP. Sans compte, sans clé API, sans connexion. Répertorié dans le MCP Registry officiel sous <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, sur <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (scores des outils et test en direct), dans l'<a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">annuaire des plugins ChatGPT</a>, et avec le code source public sur <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
 
   <h2>L'ajouter à Claude</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>L'ajouter à d'autres assistants</h2>
   <ul>
-    <li><strong>ChatGPT :</strong> avec le mode développeur activé, ajoute un connecteur avec l'URL ci-dessus et sans authentification.</li>
+    <li><strong>ChatGPT :</strong> ouvre <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing Feelings dans l'annuaire des plugins</a> et clique sur Connect. Ou, avec le mode développeur activé, ajoute un connecteur avec l'URL ci-dessus et sans authentification.</li>
     <li><strong>Claude Code, Cursor, VS Code et autres clients MCP :</strong> ajoute un serveur MCP distant (HTTP) avec l'URL ci-dessus. Pour Claude Code : <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/fr/research.html">Pour la recherche</a></li>
           <li><a href="/fr/feelings.html">Ressentis</a></li>
           <li><a href="/fr/mcp.html">Pour les assistants IA</a></li>
+          <li><a href="/compare.html">Comparatif</a></li>
           <li><a href="/press.html">Kit presse</a></li>
         </ul>
       </div>

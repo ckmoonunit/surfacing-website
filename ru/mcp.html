@@ -126,7 +126,7 @@
   <p class="lead">Бесплатный MCP-сервер, который даёт Claude, ChatGPT и другим ИИ-ассистентам <a href="/ru/feelings.html">список чувств Surfacing</a>: 833 слов о чувствах в 22 категориях и карту тела с 537 физическими ощущениями. Когда человек не может найти слово для того, что чувствует, ассистент может посмотреть его, а не угадывать.</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Скопировать URL</button></div>
-  <p style="font-size:14px">Streamable HTTP. Без аккаунта, без ключа API, без входа. Есть в официальном MCP Registry как <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>.</p>
+  <p style="font-size:14px">Streamable HTTP. Без аккаунта, без ключа API, без входа. Есть в официальном MCP Registry как <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, на <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (оценки инструментов и живой тест), в <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">каталоге плагинов ChatGPT</a>, а открытый исходный код лежит на <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
 
   <h2>Добавить в Claude</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>Добавить в другие ассистенты</h2>
   <ul>
-    <li><strong>ChatGPT:</strong> в режиме разработчика добавь коннектор с URL выше, без аутентификации.</li>
+    <li><strong>ChatGPT:</strong> открой <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing Feelings в каталоге плагинов</a> и нажми Connect. Или в режиме разработчика добавь коннектор с URL выше, без аутентификации.</li>
     <li><strong>Claude Code, Cursor, VS Code и другие клиенты MCP:</strong> добавь удалённый (HTTP) MCP-сервер с URL выше. Для Claude Code: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/ru/research.html">Исследователям</a></li>
           <li><a href="/ru/feelings.html">Чувства</a></li>
           <li><a href="/ru/mcp.html">Для ИИ-ассистентов</a></li>
+          <li><a href="/compare.html">Сравнение приложений</a></li>
           <li><a href="/press.html">Пресс-кит</a></li>
         </ul>
       </div>

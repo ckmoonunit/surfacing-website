@@ -867,5 +867,9 @@
  "Migraine and cycle charts": "Grafici di emicrania e ciclo",
  "Tracking migraine? See headache days per month, where it hurts, and air pressure from your phone's sensor, with no location and no internet. Turn on period tracking and your cycle phases show behind every chart.": "Tieni traccia dell'emicrania? Vedi i giorni di mal di testa al mese, dove fa male e la pressione atmosferica dal sensore del telefono, senza posizione e senza internet. Attiva il monitoraggio del ciclo mestruale e le fasi del ciclo appaiono dietro ogni grafico.",
  "A private mood log and medication tracker for anxiety, PTSD, BPD, and 40+ conditions. Log in 30 seconds and share an encrypted report with your therapist.": "Diario dell'umore e monitoraggio dei farmaci privato per ansia, PTSD, disturbo borderline e 40+ condizioni. Registra in 30 secondi e condividi un resoconto cifrato con il tuo terapeuta.",
-"Surfacing on AlternativeTo": "Surfacing on AlternativeTo"
+"Surfacing on AlternativeTo": "Surfacing on AlternativeTo",
+"<1>Compare apps</1>": "<1>Confronta le app</1>",
+"<1>How Surfacing compares with other apps</1>": "<1>Surfacing a confronto con altre app</1>",
+"Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP. Nessun account, nessuna chiave API, nessun accesso. Elencato nel MCP Registry ufficiale come <1>com.surfacingapp/feelings</1>, su <2>Glama</2> (punteggi degli strumenti e un test dal vivo), nella <3>directory dei plugin di ChatGPT</3> e con il codice sorgente pubblico su <4>GitHub</4>.",
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> apri <2>Surfacing Feelings nella directory dei plugin</2> e fai clic su Connetti. Oppure, con la modalità sviluppatore attiva, aggiungi un connettore con l'URL qui sopra e senza autenticazione."
 }

@@ -847,5 +847,9 @@
  "Migraine and cycle charts": "Grafer for migrene og syklus",
  "Tracking migraine? See headache days per month, where it hurts, and air pressure from your phone's sensor, with no location and no internet. Turn on period tracking and your cycle phases show behind every chart.": "Følger du med på migrene? Se hodepinedager per måned, hvor det gjør vondt, og lufttrykk fra telefonens sensor, uten posisjon og uten internett. Slå på mensregistrering, så vises syklusfasene dine bak hver graf.",
  "A private mood log and medication tracker for anxiety, PTSD, BPD, and 40+ conditions. Log in 30 seconds and share an encrypted report with your therapist.": "En privat humør- og medisindagbok for angst, PTSD, EUPF og 40+ tilstander. Registrer på 30 sekunder og del en kryptert rapport med behandleren din.",
-"Surfacing on AlternativeTo": "Surfacing on AlternativeTo"
+"Surfacing on AlternativeTo": "Surfacing on AlternativeTo",
+"<1>Compare apps</1>": "<1>Sammenlign apper</1>",
+"<1>How Surfacing compares with other apps</1>": "<1>Surfacing sammenlignet med andre apper</1>",
+"Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP. Ingen konto, ingen API-nøkkel, ingen innlogging. Oppført i det offisielle MCP-registeret som <1>com.surfacingapp/feelings</1>, på <2>Glama</2> (poeng for verktøyene og en live test), i <3>ChatGPTs katalog over programtillegg</3>, og med offentlig kildekode på <4>GitHub</4>.",
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> åpne <2>Surfacing Feelings i katalogen over programtillegg</2> og klikk på Koble til. Eller, med utviklermodus på, legg til en connector med URL-en over og uten autentisering."
 }

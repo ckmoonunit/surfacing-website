@@ -126,7 +126,7 @@
   <p class="lead">Ένας δωρεάν διακομιστής MCP που δίνει στο Claude, το ChatGPT και άλλους βοηθούς AI τη <a href="/el/feelings.html">λίστα συναισθημάτων του Surfacing</a>: 833 λέξεις για συναισθήματα σε 22 κατηγορίες και έναν χάρτη σώματος με 537 σωματικές αισθήσεις. Όταν κάποιος δεν βρίσκει τη λέξη για αυτό που νιώθει, ο βοηθός μπορεί να την αναζητήσει αντί να μαντέψει.</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Αντιγραφή URL</button></div>
-  <p style="font-size:14px">Streamable HTTP. Χωρίς λογαριασμό, χωρίς κλειδί API, χωρίς σύνδεση. Καταχωρημένος στο επίσημο μητρώο MCP ως <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>.</p>
+  <p style="font-size:14px">Streamable HTTP. Χωρίς λογαριασμό, χωρίς κλειδί API, χωρίς σύνδεση. Καταχωρημένος στο επίσημο μητρώο MCP (MCP Registry) ως <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, στο <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (βαθμολογίες εργαλείων και ζωντανή δοκιμή), στον <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">κατάλογο προσθηκών του ChatGPT</a> και με δημόσιο πηγαίο κώδικα στο <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
 
   <h2>Πρόσθεσέ το στο Claude</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>Πρόσθεσέ το σε άλλους βοηθούς</h2>
   <ul>
-    <li><strong>ChatGPT:</strong> με ενεργή τη λειτουργία προγραμματιστή, πρόσθεσε έναν σύνδεσμο (connector) με το παραπάνω URL και χωρίς ταυτοποίηση.</li>
+    <li><strong>ChatGPT:</strong> άνοιξε το <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing Feelings στον κατάλογο προσθηκών</a> και κάνε κλικ στο Connect. Ή, με ενεργή τη λειτουργία προγραμματιστή, πρόσθεσε έναν σύνδεσμο (connector) με το παραπάνω URL και χωρίς ταυτοποίηση.</li>
     <li><strong>Claude Code, Cursor, VS Code και άλλοι πελάτες MCP:</strong> πρόσθεσε έναν απομακρυσμένο (HTTP) διακομιστή MCP με το παραπάνω URL. Για το Claude Code: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/el/research.html">Για έρευνα</a></li>
           <li><a href="/el/feelings.html">Συναισθήματα</a></li>
           <li><a href="/el/mcp.html">Για βοηθούς AI</a></li>
+          <li><a href="/compare.html">Σύγκριση εφαρμογών</a></li>
           <li><a href="/press.html">Υλικό Τύπου</a></li>
         </ul>
       </div>

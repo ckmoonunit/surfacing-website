@@ -867,5 +867,9 @@
  "Migraine and cycle charts": "偏頭痛與週期圖表",
  "Tracking migraine? See headache days per month, where it hurts, and air pressure from your phone's sensor, with no location and no internet. Turn on period tracking and your cycle phases show behind every chart.": "在追蹤偏頭痛嗎？查看每月頭痛天數、疼痛部位，以及手機感測器測得的氣壓，不需要位置資訊，也不需要網路。開啟經期追蹤後，你的週期階段會顯示在每張圖表的背景。",
  "A private mood log and medication tracker for anxiety, PTSD, BPD, and 40+ conditions. Log in 30 seconds and share an encrypted report with your therapist.": "私密的情緒日誌與藥物追蹤工具，適用於焦慮、PTSD、BPD 及 40+ 種健康狀況。30 秒完成記錄，並與治療師分享加密報告。",
-"Surfacing on AlternativeTo": "Surfacing on AlternativeTo"
+"Surfacing on AlternativeTo": "Surfacing on AlternativeTo",
+"<1>Compare apps</1>": "<1>App 比較</1>",
+"<1>How Surfacing compares with other apps</1>": "<1>Surfacing 與其他 App 的比較</1>",
+"Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP。不需帳號、不需 API 金鑰、不需登入。在官方 MCP Registry 中收錄為 <1>com.surfacingapp/feelings</1>，也收錄於 <2>Glama</2>（含工具評分與線上測試）和 <3>ChatGPT 外掛程式目錄</3>，原始碼公開於 <4>GitHub</4>。",
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT：</1>在<2>外掛程式目錄中開啟 Surfacing Feelings</2>，然後點選 Connect。或者開啟開發者模式，用上方的 URL 新增連接器，不需驗證。"
 }

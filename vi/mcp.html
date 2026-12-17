@@ -126,7 +126,7 @@
   <p class="lead">Một máy chủ MCP miễn phí mang đến cho Claude, ChatGPT và các trợ lý AI khác <a href="/vi/feelings.html">danh sách cảm xúc của Surfacing</a>: 833 từ cảm xúc trong 22 nhóm và bản đồ cơ thể gồm 537 cảm giác cơ thể. Khi ai đó không tìm được từ cho điều mình cảm thấy, trợ lý có thể tra cứu thay vì đoán.</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Sao chép URL</button></div>
-  <p style="font-size:14px">Streamable HTTP. Không tài khoản, không khóa API, không đăng nhập. Có trong MCP Registry chính thức với tên <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>.</p>
+  <p style="font-size:14px">Streamable HTTP. Không tài khoản, không khóa API, không đăng nhập. Có trong MCP Registry chính thức với tên <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, trên <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (điểm đánh giá công cụ và bản thử trực tiếp), trong <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">thư mục plugin của ChatGPT</a>, và có mã nguồn công khai trên <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
 
   <h2>Thêm vào Claude</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>Thêm vào trợ lý khác</h2>
   <ul>
-    <li><strong>ChatGPT:</strong> khi bật chế độ nhà phát triển, thêm một trình kết nối với URL ở trên và không xác thực.</li>
+    <li><strong>ChatGPT:</strong> mở <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing Feelings trong thư mục plugin</a> rồi nhấp vào Connect. Hoặc khi bật chế độ nhà phát triển, thêm một trình kết nối với URL ở trên và không xác thực.</li>
     <li><strong>Claude Code, Cursor, VS Code và các ứng dụng MCP khác:</strong> thêm một máy chủ MCP từ xa (HTTP) với URL ở trên. Với Claude Code: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/vi/research.html">Cho nghiên cứu</a></li>
           <li><a href="/vi/feelings.html">Cảm xúc</a></li>
           <li><a href="/vi/mcp.html">Cho trợ lý AI</a></li>
+          <li><a href="/compare.html">So sánh ứng dụng</a></li>
           <li><a href="/press.html">Bộ tài liệu báo chí</a></li>
         </ul>
       </div>

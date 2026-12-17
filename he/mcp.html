@@ -126,7 +126,7 @@
   <p class="lead">שרת MCP חינמי שנותן ל-Claude, ל-ChatGPT ולעוזרי AI אחרים את <a href="/he/feelings.html">רשימת הרגשות של Surfacing</a>: 833 מילים לרגשות ב-22 קטגוריות ומפת גוף עם 537 תחושות פיזיות. כשמישהו לא מוצא את המילה למה שהוא מרגיש, העוזר יכול לחפש אותה במקום לנחש.</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">להעתיק את ה-URL</button></div>
-  <p style="font-size:14px">Streamable HTTP. בלי חשבון, בלי מפתח API, בלי התחברות. רשום ב-MCP Registry הרשמי בשם <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>.</p>
+  <p style="font-size:14px">Streamable HTTP. בלי חשבון, בלי מפתח API, בלי התחברות. רשום ב-MCP Registry הרשמי בשם <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, ב-<a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (ציוני כלים ובדיקה חיה), ב<a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ספריית התוספים של ChatGPT</a>, וקוד המקור פתוח לעיון ב-<a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
 
   <h2>להוסיף ל-Claude</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>להוסיף לעוזרים אחרים</h2>
   <ul>
-    <li><strong>ChatGPT:</strong> כשמצב המפתחים (developer mode) מופעל, להוסיף connector עם ה-URL שלמעלה, בלי אימות.</li>
+    <li><strong>ChatGPT:</strong> לפתוח את <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing Feelings בספריית התוספים</a> וללחוץ על Connect. או, כשמצב המפתחים (developer mode) מופעל, להוסיף connector עם ה-URL שלמעלה, בלי אימות.</li>
     <li><strong>Claude Code, Cursor, VS Code ולקוחות MCP אחרים:</strong> להוסיף שרת MCP מרוחק (HTTP) עם ה-URL שלמעלה. עבור Claude Code: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/he/research.html">למחקר</a></li>
           <li><a href="/he/feelings.html">רשימת רגשות</a></li>
           <li><a href="/he/mcp.html">לעוזרי בינה מלאכותית</a></li>
+          <li><a href="/compare.html">השוואת אפליקציות</a></li>
           <li><a href="/press.html">ערכת עיתונות</a></li>
         </ul>
       </div>

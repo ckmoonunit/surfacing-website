@@ -126,7 +126,7 @@
   <p class="lead">Безкоштовний MCP-сервер, який дає Claude, ChatGPT та іншим ШІ-асистентам <a href="/uk/feelings.html">список почуттів Surfacing</a>: 833 слів про почуття у 22 категоріях і мапу тіла з 537 фізичними відчуттями. Коли людина не може знайти слово для того, що відчуває, асистент може подивитися його, а не вгадувати.</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Скопіювати URL</button></div>
-  <p style="font-size:14px">Streamable HTTP. Без акаунта, без ключа API, без входу. Є в офіційному MCP Registry як <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>.</p>
+  <p style="font-size:14px">Streamable HTTP. Без акаунта, без ключа API, без входу. Є в офіційному MCP Registry як <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, на <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (оцінки інструментів і тест наживо), у <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">каталозі плагінів ChatGPT</a>, а відкритий код доступний на <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
 
   <h2>Додати в Claude</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>Додати в інші асистенти</h2>
   <ul>
-    <li><strong>ChatGPT:</strong> у режимі розробника додай конектор з URL вище, без автентифікації.</li>
+    <li><strong>ChatGPT:</strong> відкрий <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing Feelings у каталозі плагінів</a> і натисни Connect. Або в режимі розробника додай конектор з URL вище, без автентифікації.</li>
     <li><strong>Claude Code, Cursor, VS Code та інші клієнти MCP:</strong> додай віддалений (HTTP) MCP-сервер з URL вище. Для Claude Code: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/uk/research.html">Дослідникам</a></li>
           <li><a href="/uk/feelings.html">Почуття</a></li>
           <li><a href="/uk/mcp.html">Для ШІ-асистентів</a></li>
+          <li><a href="/compare.html">Порівняння</a></li>
           <li><a href="/press.html">Прес-кит</a></li>
         </ul>
       </div>

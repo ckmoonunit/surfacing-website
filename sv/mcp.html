@@ -126,7 +126,7 @@
   <p class="lead">En gratis MCP-server som ger Claude, ChatGPT och andra AI-assistenter <a href="/sv/feelings.html">Surfacings känslolista</a>: 833 känsloord i 22 kategorier och en kroppskarta med 537 kroppsförnimmelser. När någon inte hittar ordet för det de känner kan assistenten slå upp det i stället för att gissa.</p>
 
   <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Kopiera URL</button></div>
-  <p style="font-size:14px">Streamable HTTP. Inget konto, ingen API-nyckel, ingen inloggning. Listad i det officiella MCP Registry som <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>.</p>
+  <p style="font-size:14px">Streamable HTTP. Inget konto, ingen API-nyckel, ingen inloggning. Listad i det officiella MCP Registry som <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, på <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (verktygsbetyg och ett livetest), i <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPT:s katalog över plugin-program</a> och med offentlig källkod på <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
 
   <h2>Lägg till i Claude</h2>
   <ol>
@@ -139,7 +139,7 @@
 
   <h2>Lägg till i andra assistenter</h2>
   <ul>
-    <li><strong>ChatGPT:</strong> med utvecklarläget på, lägg till en connector med URL:en ovan och ingen autentisering.</li>
+    <li><strong>ChatGPT:</strong> öppna <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing Feelings i katalogen över plugin-program</a> och klicka på Connect. Eller, med utvecklarläget på, lägg till en connector med URL:en ovan och ingen autentisering.</li>
     <li><strong>Claude Code, Cursor, VS Code och andra MCP-klienter:</strong> lägg till en fjärransluten (HTTP) MCP-server med URL:en ovan. För Claude Code: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
   </ul>
 
@@ -179,6 +179,7 @@
           <li><a href="/sv/research.html">För forskning</a></li>
           <li><a href="/sv/feelings.html">Känslor</a></li>
           <li><a href="/sv/mcp.html">För AI-assistenter</a></li>
+          <li><a href="/compare.html">Jämför appar</a></li>
           <li><a href="/press.html">Pressmaterial</a></li>
         </ul>
       </div>
