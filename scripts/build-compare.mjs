@@ -113,7 +113,7 @@ if (noPage.length) throw new Error(`no condition page for ${noPage.join(', ')}: 
 // COMPETITOR FACTS (overview). [text, [source keys]] per app, in APPS order. Surfacing's from its store listings and site.
 const OVERVIEW = [
   ['Price', [
-    ['Free. No in-app purchases, ads or subscriptions.', ['s-as']],
+    ['Free. No in-app purchases, ads or subscriptions. No data collection. Unlimited reports with detailed scientific charts.', ['s-as', 's-play', 's-report']],
     ['Free with in-app purchases. Premium is $6.99 a month or $34.99 a year on its pricing page, which says most features can be used for free.', ['b-price', 'b-as']],
     ['Free with in-app purchases. App Store lists Premium items from $4.99 to $47.99 and Lifetime Premium at $59.99 or $69.99. Monthly or yearly price: Not confirmed. The Play listing shows a "Contains ads" label and its description says "No ads".', ['d-as', 'd-play']],
     ['Free, with optional eMoods Pro: $1.99 a month or $9.99 a year on the App Store. Features from version 1 stay free.', ['e-as', 'e-play']],
@@ -162,7 +162,7 @@ const OVERVIEW = [
     ['Shared, for app functionality: approximate and precise location. Collected: fitness info, photos, voice recordings, device IDs (optional), crash logs.', ['h-safety']],
   ]],
   ['Platforms', [
-    ['iPhone and iPad (iOS 16 or later), Android.', ['s-as']],
+    ['iPhone and iPad (iOS 16 or later; on iPad it runs the iPhone app), Android phones and tablets.', ['s-as', 's-play']],
     ['iPhone and Android, mobile and tablet. No web or desktop app.', ['b-as', 'b-faq']],
     ['iPhone, iPad, Apple Watch, Android. Web: Not confirmed.', ['d-as']],
     ['iPhone, iPad, Android. Web only through the separate eMoods Insights service.', ['e-as', 'e-site']],
