@@ -33,9 +33,7 @@
     "Public transport",
     "Alone outside home"
    ],
-   "avoided_entirely": false,
-   "used_safety_behavior": false,
-   "medication_taken": true
+   "used_safety_behavior": false
   },
   "numbing": null,
   "trigger": null

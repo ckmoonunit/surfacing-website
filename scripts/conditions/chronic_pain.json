@@ -32,7 +32,6 @@
   "answers": {
    "duration": 6,
    "affected_function": true,
-   "medication_taken": true,
    "social_context": "Alone"
   },
   "numbing": null,

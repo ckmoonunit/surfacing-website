@@ -105,7 +105,7 @@ async function conditions() {
     return Object.fromEntries(words.filter(w => cat[w]).map(w => [w, cat[w]]));
   };
   // The app's words for the things every page talks about (skill, intensity, condition...), so page and app agree
-  const BASE = ['Skills Used', 'Skill Used?', 'Trigger', 'Triggered?', 'Intensity level', 'Numbing Behavior', 'General Location', 'Did it help?', 'Condition', 'Conditions', 'Entries', 'Report', 'Writing prompts', 'Feelings', 'Symptoms', 'Custom condition', 'Settings'];
+  const BASE = ['Skills Used', 'Skill Used?', 'Trigger', 'Triggered?', 'Triggered', 'Intensity level', 'Numbing Behavior', 'General Location', 'Did it help?', 'Condition', 'Conditions', 'Entries', 'Report', 'Writing prompts', 'Feelings', 'Symptoms', 'Custom condition', 'Settings'];
   const baseGloss = Object.fromEntries(BASE.filter(w => cat[w]).map(w => [w, cat[w]]));
   const commonPrompt = `Translate website text for Surfacing (surfacingapp.com), a free, private mental health symptom tracker and journal app, into ${style.name}. ${style.notes}
 Rules: Return ONLY a JSON object with the SAME keys, each value the translation. ${RULES} Translate meaning faithfully; do not add or drop facts, keep every number. Write a number range in words ("from 1 to 10" in the language), never with an en dash (Finnish too: "1:stä 10:een", not "1–10").

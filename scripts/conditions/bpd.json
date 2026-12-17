@@ -33,7 +33,6 @@
   "answers": {
    "acted_on_emotion": false,
    "regret_level": 2,
-   "medication_taken": true,
    "social_context": "Alone"
   },
   "numbing": null

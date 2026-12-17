@@ -36,7 +36,6 @@
    ],
    "duration": 10,
    "regret_level": 7,
-   "medication_taken": false,
    "social_context": "Alone"
   },
   "numbing": null

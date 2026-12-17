@@ -119,7 +119,7 @@ function build(c) {
   const ex = s => (appWords.has(s) ? a(s) : p(s));
 
   // The entry form, top to bottom, as the app lays it out for this condition
-  const L = { trig: homeLabel('Triggered?'), trigRow: homeLabel('Trigger'), int: homeLabel('Intensity level'), loc: homeLabel('General Location'),
+  const L = { trig: homeLabel('Triggered'), trigRow: homeLabel('Trigger'), int: homeLabel('Intensity level'), loc: homeLabel('General Location'),
     numQ: homeLabel('Numbing Behavior Used?'), num: homeLabel('Numbing Behavior'), sklQ: homeLabel('Skill Used?'), skl: homeLabel('Skills Used'), help: homeLabel('Did it help?') };
   for (const k in L) L[k] = a(L[k]);
   const own = s => t('{list}, or your own', { list: s });

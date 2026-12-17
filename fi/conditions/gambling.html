@@ -129,10 +129,11 @@
       <div>
         <h3>Rahapelihäiriö: kysymykset</h3>
         <table class="cp-table"><tbody>
-<tr><th scope="row">Laukaisiko jokin? / Laukaisija</th><td>Kyllä tai ei, ja sen jälkeen omin sanoin, mikä sen laukaisi. Nimeämäsi laukaisijat ehdotetaan uudelleen seuraavalla kerralla.</td></tr>
-<tr><th scope="row">Rahapelejä tänään?</th><td>Kyllä tai ei</td></tr>
-<tr><th scope="row">Pelaamiseen käytetty aika</th><td>0 ja 480 minuuttia välillä. Kysytään vain, kun &quot;Rahapelejä tänään?&quot; on kyllä.</td></tr>
-<tr><th scope="row">Yrititkö lopettaa, mutta et pystynyt?</th><td>Kyllä tai ei</td></tr>
+<tr><th scope="row">Jokin laukaisi / Laukaisija</th><td>Kyllä tai ei, ja sen jälkeen omin sanoin, mikä sen laukaisi. Nimeämäsi laukaisijat ehdotetaan uudelleen seuraavalla kerralla.</td></tr>
+<tr><th scope="row">Pelasin rahapelejä tänään</th><td>Kyllä tai ei</td></tr>
+<tr><th scope="row">Pelaamiseen käytetty aika</th><td>0 ja 480 minuuttia välillä. Kysytään vain, kun &quot;Pelasin rahapelejä tänään&quot; on kyllä.</td></tr>
+<tr><th scope="row">Yritin lopettaa, mutta en pystynyt</th><td>Kyllä tai ei. Kysytään vain, kun &quot;Pelasin rahapelejä tänään&quot; on kyllä.</td></tr>
+<tr><th scope="row">Kuinka voimakas oli halu pelata?</th><td>1 - 10</td></tr>
 <tr><th scope="row">Olitko yksin vai muiden kanssa?</th><td>Valitse yksi: Yksin, Muiden kanssa</td></tr>
         </tbody></table>
       </div>
@@ -169,14 +170,13 @@
         <div><dt>Tunteet</dt><dd><span class="cp-chips"><span>Ristiriitainen</span><span>Malttamaton</span><span>Helpottunut</span></span></dd></div>
         <div><dt>Oireet</dt><dd><span class="cp-chips"><span>Sydän laukkaa</span><span>Adrenaliinipiikki</span></span></dd></div>
         <div><dt>Yleinen sijainti</dt><dd><span class="cp-chips"><span>Koti</span></span></dd></div>
-        <div><dt>Laukaisiko jokin?</dt><dd>Kyllä</dd></div>
+        <div><dt>Jokin laukaisi</dt><dd>Kyllä</dd></div>
         <div><dt>Laukaisija</dt><dd><span class="cp-chips"><span>Palkkapäivä</span></span></dd></div>
         <div><dt>Käytitkö turruttavaa tapaa?</dt><dd>Ei</dd></div>
         <div><dt>Käytitkö taitoa?</dt><dd>Kyllä</dd></div>
         <div><dt>Käytetyt taidot</dt><dd><span class="cp-chips"><span>Poistin sovelluksen</span></span></dd></div>
         <div><dt>Auttoiko se?</dt><dd><span class="cp-num">8</span> / 10</dd></div>
-        <div><dt>Rahapelejä tänään?</dt><dd>Ei</dd></div>
-        <div><dt>Yrititkö lopettaa, mutta et pystynyt?</dt><dd>Ei</dd></div>
+        <div><dt>Pelasin rahapelejä tänään</dt><dd>Ei</dd></div>
         <div><dt>Olitko yksin vai muiden kanssa?</dt><dd>Yksin</dd></div>
       </dl>
     </figure>
@@ -202,10 +202,11 @@
     <p>Raportti on yksi salasanasuojattu tiedosto, joka aukeaa missä tahansa verkkoselaimessa. Siinä on kaaviot, suodattimet, koko merkintähistoria sekä CSV- ja JSON-lataukset. Jokaisella raportilla on oma salasanansa. Ilmainen ja rajaton.</p>
     <h3>Kortit kysymyksille: Rahapelaaminen</h3>
     <table class="cp-table cp-wide"><tbody>
-<tr><th scope="row">Nimetyt laukaisijat</th><td>Useimmin nimeämäsi laukaisijat ja se, kuinka monessa merkinnässä vastasit kyllä kysymykseen &quot;Laukaisiko jokin?&quot; nimeämättä laukaisijaa (&quot;Jokin laukaisi, ei nimetty&quot;). Näytetään, kun laukaisijallisia merkintöjä on vähintään 5.</td></tr>
-<tr><th scope="row">Rahapelejä tänään?</th><td>Kyllä-, ei- ja vastaamatta jätetyt vastaukset ajan mittaan. Näkyy 5 vastauksesta alkaen. Päivältä lasketaan yksi vastaus: viimeisin.</td></tr>
-<tr><th scope="row">Pelaamiseen käytetty aika</th><td>Jokainen vastaus pisteenä sinä päivänä, jolloin se kirjattiin, tai kunkin jakson keskiarvo. Näkyy 3 päivän vastauksista alkaen. Lasketaan vain merkinnät, joissa kysymykseen &quot;Rahapelejä tänään?&quot; vastattiin kyllä.</td></tr>
-<tr><th scope="row">Yrititkö lopettaa, mutta et pystynyt?</th><td>Kyllä-, ei- ja vastaamatta jätetyt vastaukset ajan mittaan. Näkyy 5 vastauksesta alkaen.</td></tr>
+<tr><th scope="row">Nimetyt laukaisijat</th><td>Useimmin nimeämäsi laukaisijat ja se, kuinka monessa merkinnässä vastasit kyllä kysymykseen &quot;Jokin laukaisi&quot; nimeämättä laukaisijaa (&quot;Jokin laukaisi, ei nimetty&quot;). Näytetään, kun laukaisijallisia merkintöjä on vähintään 5.</td></tr>
+<tr><th scope="row">Pelasin rahapelejä tänään</th><td>Kyllä-, ei- ja vastaamatta jätetyt vastaukset ajan mittaan. Näkyy 5 vastauksesta alkaen. Päivältä lasketaan yksi vastaus: viimeisin.</td></tr>
+<tr><th scope="row">Pelaamiseen käytetty aika</th><td>Jokainen vastaus pisteenä sinä päivänä, jolloin se kirjattiin, tai kunkin jakson keskiarvo. Näkyy 3 päivän vastauksista alkaen. Lasketaan vain merkinnät, joissa kysymykseen &quot;Pelasin rahapelejä tänään&quot; vastattiin kyllä.</td></tr>
+<tr><th scope="row">Yritin lopettaa, mutta en pystynyt</th><td>Kyllä-, ei- ja vastaamatta jätetyt vastaukset ajan mittaan. Näkyy 5 vastauksesta alkaen. Lasketaan vain merkinnät, joissa kysymykseen &quot;Pelasin rahapelejä tänään&quot; vastattiin kyllä.</td></tr>
+<tr><th scope="row">Kuinka voimakas oli halu pelata?</th><td>Jokainen vastaus pisteenä sinä päivänä, jolloin se kirjattiin, tai kunkin jakson keskiarvo. Näkyy 3 päivän vastauksista alkaen.</td></tr>
 <tr><th scope="row">Olitko yksin vai muiden kanssa?</th><td>Jokaisesta vastauksesta oma palkki, jossa näkyy, kuinka moni merkintä valitsi sen ja sen osuus vastauksista. Näytetään, kun vastauksia on vähintään 5.</td></tr>
     </tbody></table>
     <h3>Raportin muu sisältö</h3>

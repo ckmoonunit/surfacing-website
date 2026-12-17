@@ -33,12 +33,10 @@
    "anticipatory_reactive": [
     "Anticipatory"
    ],
-   "avoided_entirely": false,
    "situation_type": [
     "Group",
     "Strangers"
    ],
-   "medication_taken": false,
    "social_context": "With others"
   },
   "numbing": null,

@@ -129,10 +129,11 @@
       <div>
         <h3>Spørgsmål for Ludomani</h3>
         <table class="cp-table"><tbody>
-<tr><th scope="row">Trigget? / Trigger</th><td>Ja eller nej, og derefter hvad der satte det i gang, med dine egne ord. Triggere, du har navngivet, bliver foreslået igen næste gang.</td></tr>
-<tr><th scope="row">Spillet i dag?</th><td>Ja eller nej</td></tr>
-<tr><th scope="row">Tid brugt på at spille</th><td>0 til 480 minutter. Spørges kun, når &quot;Spillet i dag?&quot; er ja.</td></tr>
-<tr><th scope="row">Prøvede at stoppe, men kunne ikke?</th><td>Ja eller nej</td></tr>
+<tr><th scope="row">Trigget / Trigger</th><td>Ja eller nej, og derefter hvad der satte det i gang, med dine egne ord. Triggere, du har navngivet, bliver foreslået igen næste gang.</td></tr>
+<tr><th scope="row">Spillede om penge i dag</th><td>Ja eller nej</td></tr>
+<tr><th scope="row">Tid brugt på at spille</th><td>0 til 480 minutter. Spørges kun, når &quot;Spillede om penge i dag&quot; er ja.</td></tr>
+<tr><th scope="row">Prøvede at stoppe, men kunne ikke</th><td>Ja eller nej. Spørges kun, når &quot;Spillede om penge i dag&quot; er ja.</td></tr>
+<tr><th scope="row">Hvor stærk var trangen til at spille?</th><td>1 til 10</td></tr>
 <tr><th scope="row">Var du alene eller sammen med andre?</th><td>Vælg én: Alene, Sammen med andre</td></tr>
         </tbody></table>
       </div>
@@ -169,14 +170,13 @@
         <div><dt>Følelser</dt><dd><span class="cp-chips"><span>Splittet</span><span>Utålmodig</span><span>Lettet</span></span></dd></div>
         <div><dt>Symptomer</dt><dd><span class="cp-chips"><span>Hjertet løber løbsk</span><span>Adrenalinsus</span></span></dd></div>
         <div><dt>Generel placering</dt><dd><span class="cp-chips"><span>Hjemme</span></span></dd></div>
-        <div><dt>Trigget?</dt><dd>Ja</dd></div>
+        <div><dt>Trigget</dt><dd>Ja</dd></div>
         <div><dt>Trigger</dt><dd><span class="cp-chips"><span>Lønningsdag</span></span></dd></div>
         <div><dt>Bedøvende adfærd brugt?</dt><dd>Nej</dd></div>
         <div><dt>Brugt færdighed?</dt><dd>Ja</dd></div>
         <div><dt>Brugte færdigheder</dt><dd><span class="cp-chips"><span>Slettede appen</span></span></dd></div>
         <div><dt>Hjalp det?</dt><dd><span class="cp-num">8</span> / 10</dd></div>
-        <div><dt>Spillet i dag?</dt><dd>Nej</dd></div>
-        <div><dt>Prøvede at stoppe, men kunne ikke?</dt><dd>Nej</dd></div>
+        <div><dt>Spillede om penge i dag</dt><dd>Nej</dd></div>
         <div><dt>Var du alene eller sammen med andre?</dt><dd>Alene</dd></div>
       </dl>
     </figure>
@@ -202,10 +202,11 @@
     <p>En rapport er én adgangskodebeskyttet fil, der kan åbnes i enhver webbrowser, med diagrammer, filtre, hele historikken over registreringer og download af CSV og JSON. Hver rapport har sin egen adgangskode. Gratis og ubegrænset.</p>
     <h3>Kort til spørgsmålene om Pengespil</h3>
     <table class="cp-table cp-wide"><tbody>
-<tr><th scope="row">Nævnte triggere</th><td>De triggere, du har navngivet oftest, og hvor mange registreringer der svarede ja til &quot;Trigget?&quot; uden at navngive en (&quot;Trigget, ingen nævnt&quot;). Vises fra 5 registreringer med en trigger.</td></tr>
-<tr><th scope="row">Spillet i dag?</th><td>Ja, nej og ikke besvaret over tid. Vises fra 5 svar. Ét svar pr. dag tæller: det seneste.</td></tr>
-<tr><th scope="row">Tid brugt på at spille</th><td>Hvert svar som en prik på den dag, det blev registreret, eller gennemsnittet for hver periode. Vises fra 3 dages svar. Tæller kun registreringer, hvor svaret på &quot;Spillet i dag?&quot; var ja.</td></tr>
-<tr><th scope="row">Prøvede at stoppe, men kunne ikke?</th><td>Ja, nej og ikke besvaret over tid. Vises fra 5 svar.</td></tr>
+<tr><th scope="row">Nævnte triggere</th><td>De triggere, du har navngivet oftest, og hvor mange registreringer der svarede ja til &quot;Trigget&quot; uden at navngive en (&quot;Trigget, ingen nævnt&quot;). Vises fra 5 registreringer med en trigger.</td></tr>
+<tr><th scope="row">Spillede om penge i dag</th><td>Ja, nej og ikke besvaret over tid. Vises fra 5 svar. Ét svar pr. dag tæller: det seneste.</td></tr>
+<tr><th scope="row">Tid brugt på at spille</th><td>Hvert svar som en prik på den dag, det blev registreret, eller gennemsnittet for hver periode. Vises fra 3 dages svar. Tæller kun registreringer, hvor svaret på &quot;Spillede om penge i dag&quot; var ja.</td></tr>
+<tr><th scope="row">Prøvede at stoppe, men kunne ikke</th><td>Ja, nej og ikke besvaret over tid. Vises fra 5 svar. Tæller kun registreringer, hvor svaret på &quot;Spillede om penge i dag&quot; var ja.</td></tr>
+<tr><th scope="row">Hvor stærk var trangen til at spille?</th><td>Hvert svar som en prik på den dag, det blev registreret, eller gennemsnittet for hver periode. Vises fra 3 dages svar.</td></tr>
 <tr><th scope="row">Var du alene eller sammen med andre?</th><td>En søjle for hvert svar, med hvor mange registreringer der valgte det, og svarets andel. Vises fra 5 svar.</td></tr>
     </tbody></table>
     <h3>Resten af rapporten</h3>

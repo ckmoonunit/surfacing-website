@@ -35,7 +35,6 @@
    ],
    "avoidance_behavior": false,
    "appearance_time": 90,
-   "medication_taken": true,
    "social_context": "Alone"
   },
   "numbing": null,

@@ -36,7 +36,6 @@
    "sleep_hours": 10,
    "self_care": true,
    "isolated": true,
-   "medication_taken": true,
    "social_context": "Alone"
   },
   "numbing": null,

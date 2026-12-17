@@ -32,7 +32,6 @@
   "answers": {
    "episode_duration": 15,
    "left_situation": true,
-   "medication_taken": true,
    "social_context": "Alone"
   },
   "numbing": null

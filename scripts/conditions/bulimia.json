@@ -31,7 +31,6 @@
   "answers": {
    "episode_occurred": false,
    "shame_level": 4,
-   "medication_taken": true,
    "social_context": "Alone"
   },
   "numbing": null

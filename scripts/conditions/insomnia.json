@@ -33,7 +33,6 @@
    "sleep_onset": 90,
    "woke_during_night": true,
    "felt_rested": false,
-   "medication_taken": false,
    "social_context": "Alone"
   },
   "numbing": null,

@@ -28,7 +28,6 @@
   ],
   "location": "Home",
   "answers": {
-   "medication_taken": true,
    "social_context": "Alone"
   },
   "numbing": null,

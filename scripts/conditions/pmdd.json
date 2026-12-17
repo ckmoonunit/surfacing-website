@@ -32,12 +32,9 @@
   "answers": {
    "cycle_phase": "Luteal (premenstrual)",
    "symptom_type": [
-    "Irritability",
-    "Mood swings",
     "Bloating"
    ],
-   "functioning_impact": "Moderate",
-   "medication_taken": false
+   "functioning_impact": "Moderate"
   },
   "numbing": null,
   "trigger": null

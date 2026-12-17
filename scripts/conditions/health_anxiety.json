@@ -34,7 +34,6 @@
    "body_checking": true,
    "time_on_health": 120,
    "avoided_medical": false,
-   "medication_taken": false,
    "social_context": "Alone"
   },
   "numbing": null,

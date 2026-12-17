@@ -36,7 +36,6 @@
    "frequency": "Frequent",
    "severity": 6,
    "suppressed": true,
-   "medication_taken": false,
    "social_context": "With others"
   },
   "numbing": null,

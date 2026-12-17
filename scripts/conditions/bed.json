@@ -33,7 +33,6 @@
    "episode_occurred": true,
    "awareness_level": "Semi-aware",
    "duration": 30,
-   "medication_taken": false,
    "social_context": "Alone"
   },
   "numbing": null

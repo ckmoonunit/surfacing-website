@@ -33,7 +33,6 @@
    "symptom_type": [
     "Hallucination"
    ],
-   "medication_taken": true,
    "reality_check": true,
    "social_context": "With others"
   },
