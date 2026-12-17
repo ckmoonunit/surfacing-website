@@ -234,6 +234,7 @@ const T = {
   playNone: pick('play', v => /^No Google Play listing/.test(v)),
   playNothing: pick('play', v => /^No data collected\. No data shared\./.test(v)),
   playShares: pick('play', v => /^Shared\b/.test(v) || /^Shared and collected\b/.test(v)),
+  playCollectsOnly: pick('play', v => /^No data shared\. (Collected|Optional analytics collected)\b/.test(v)),
   dataServer: pick('data', v => SERVER_FIRST.test(v)),
   dataDevice: pick('data', v => DEVICE_FIRST.test(v)),
   dataNc: pick('data', NCx),
@@ -251,6 +252,10 @@ for (const [name, keys] of Object.entries(splits)) {
   const seen = keys.flatMap(k => T[k].map(a => a.key));
   if (seen.length !== LIVE.length || new Set(seen).size !== LIVE.length) throw new Error(`summary: ${name} buckets do not cover each app once: ${LIVE.filter(a => seen.filter(k => k === a.key).length !== 1).map(a => a.key).join(', ')}`);
 }
+{ // every app with a Play listing is in exactly one Play group
+  const listed = LIVE.filter(a => !T.playNone.includes(a)), seen = [...T.playNothing, ...T.playShares, ...T.playCollectsOnly];
+  if (seen.length !== listed.length || new Set(seen).size !== listed.length) throw new Error(`summary: Play groups miss or repeat: ${listed.filter(a => seen.filter(x => x === a).length !== 1).map(a => a.key).join(', ')}`);
+}
 if (T.priceFree.some(a => T.priceCharges.includes(a))) throw new Error('summary: an app is both free and charging');
 const priceOther = LIVE.filter(a => !T.priceFree.includes(a) && !T.priceCharges.includes(a));
 const appleListed = LIVE.length - T.appleNone.length, playListed = LIVE.length - T.playNone.length;
@@ -259,7 +264,7 @@ const names = list => list.map(a => a.name).join(', ');
 const SUMMARY = [
   ['account', `${T.accountYes.length} of the ${N} apps require an account, ${T.accountNo.length} do not, and for ${T.accountNc.length} it was not confirmed.`, [['Account required: "Yes"', T.accountYes], ['No account: "No"', T.accountNo], ['Not confirmed', T.accountNc]]],
   ['apple', `On the App Store (${appleListed} of the ${N} apps are listed there), ${T.appleNotCollected.length} have the label "Data Not Collected", ${T.appleLinked.length} list data linked to you, and ${T.appleTrack.length} list data used to track you.`, [['"Data Not Collected"', T.appleNotCollected], ['Lists "Data Linked to You"', T.appleLinked], ['Lists "Data Used to Track You"', T.appleTrack], ['No App Store listing', T.appleNone]]],
-  ['play', `On Google Play (${playListed} of the ${N} apps are listed there), ${T.playNothing.length} say no data is collected and none is shared; ${T.playShares.length} say they share data with others.`, [['"No data collected. No data shared."', T.playNothing], ['Says data is shared', T.playShares], ['No Google Play listing', T.playNone]]],
+  ['play', `On Google Play (${playListed} of the ${N} apps are listed there), ${T.playNothing.length} say no data is collected and none is shared, ${T.playCollectsOnly.length} collect data but share none, and ${T.playShares.length} say they share data with others.`, [['"No data collected. No data shared."', T.playNothing], ['"No data shared", but collects data', T.playCollectsOnly], ['Says data is shared', T.playShares], ['No Google Play listing', T.playNone]]],
   ['data', `${T.dataServer.length} keep your entries on the company's servers or cloud, ${T.dataDevice.length} keep them on the device first (some with optional cloud backup or sync), and for ${T.dataNc.length} it was not confirmed.`, [['Company servers or cloud', T.dataServer], ['On the device first', T.dataDevice], ['Not confirmed', T.dataNc]]],
   ['price', `${T.priceFree.length} are free with no purchases or subscriptions at all; ${T.priceCharges.length} charge somewhere (a subscription, in-app purchases, a one-time unlock, a paid download or per therapy session)${priceOther.length ? `; ${priceOther.length} needs a prescription, with its cost not confirmed` : ''}.`, [['Free, nothing to buy', T.priceFree], ['Charges somewhere (a price is listed)', T.priceCharges], ...(priceOther.length ? [['Other', priceOther]] : [])]],
   ['scope', `${T.scopeOne.length} are built for one condition or one group of related conditions; ${T.scopeGeneral.length} are general trackers or journals with no form made for a condition.`, [['One condition or one group', T.scopeOne], ['General', T.scopeGeneral]]],
@@ -500,6 +505,8 @@ writeFileSync(join(ROOT, 'compare.html'), html);
     `- ${SURF_LINE}`,
   ].join('\n'), (x, full) => x.replace(/^## What it does$/m, m => `${full}\n\n${m}`));
   const line = `- [Comparison](${URL_}): Surfacing next to Bearable, Daylio, eMoods and How We Feel (price, account, data storage, store privacy labels, clinician export, languages), then a table for each of its ${conds.length} conditions with up to three other apps checked for it, and totals across all ${N} apps. Every competitor fact has a source; facts checked ${CHECKED}.`;
+  const RTL = LANGS.filter(l => l.shipped && l.rtl).map(l => l.english);
+  block('languages', `- ${NLANG} languages${RTL.length ? `, including right-to-left (${RTL.sort().join(', ')})` : ''}.`, (x, full) => x.replace(/^- \d+ languages[^\n]*$/m, () => full));
   const LINE_RE = /^- \[Comparison\]\(https:\/\/surfacingapp\.com\/compare\.html\):.*$/m;
   if (!LINE_RE.test(t)) throw new Error('llms.txt: Comparison line not found');
   t = t.replace(LINE_RE, () => line);
