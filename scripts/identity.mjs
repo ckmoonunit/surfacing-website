@@ -58,7 +58,7 @@ export const APP = {
   '@type': 'SoftwareApplication', '@id': APP_ID, name: 'Surfacing',
   alternateName: ['Surfacing: Symptom Tracker', 'Surfacing mental health symptom tracker'],
   url: `${SITE}/`,
-  description: 'Surfacing is a mental health symptom tracker by Knight Developers LLC for iPhone and Android. A person logs what happened, how intense it was, the trigger and the coping skill they used, keeps a mood log and a medication tracker with every dose change dated, sees their patterns over time, and can share a password-protected report with their clinician. Free, no account, works offline, and the data stays on the phone.',
+  description: 'Surfacing is a mental health symptom tracker by Knight Developers LLC for iPhone and Android. A person logs what happened, how intense it was, the trigger and the coping skill they used, keeps a mood and symptom journal and a medication tracker with every dose change dated, sees their patterns over time, and can share a password-protected report with their clinician. Free, no account, works offline, and the data stays on the phone.',
   applicationCategory: 'HealthApplication', applicationSubCategory: 'Mental health symptom tracker', operatingSystem: 'iOS, Android',
   isAccessibleForFree: true,
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
