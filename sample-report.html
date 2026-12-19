@@ -2987,7 +2987,8 @@ function rHcAny(l) { return !!(l && l.length); }
 var R_HC_KEYS = ['intensity', 'maxIntensity', 'sleep', 'naps', 'steps', 'exercise', 'rhr', 'entries'];
 var R_HC_DEFAULT = ['intensity', 'sleep', 'exercise'];
 var R_HC_PICK = null;   // the reader's pills (null: R_HC_DEFAULT)
-var R_HC_CHIP = { intensity: 'Intensity', maxIntensity: 'Highest Intensity', sleep: 'Sleep', naps: 'Naps', steps: 'Steps', exercise: 'Exercise', rhr: 'Resting HR (bpm)', entries: 'Entries' };
+// Literal T() calls so scripts/report/strings.mjs extracts every name (a map of English names left 6 untranslated)
+function rHcChip(k) { return k === 'intensity' ? T('Intensity') : k === 'maxIntensity' ? T('Highest Intensity') : k === 'sleep' ? T('Sleep') : k === 'naps' ? T('Naps') : k === 'steps' ? T('Steps') : k === 'exercise' ? T('Exercise') : k === 'rhr' ? T('Resting HR (bpm)') : k === 'entries' ? T('Entries') : k; }
 function rHcSeriesColor(k) {
   if (k === 'intensity' || k === 'entries') return rLine();
   if (k === 'maxIntensity') return dark ? '#e0a3ff' : '#8e44ad';
@@ -3022,7 +3023,7 @@ function rHcChart(id, ctx, vals, on, iPts) {
   var fmt = function(k, v){ return k === 'intensity' || k === 'sleep' || k === 'naps' ? rAvg(v) : rN(Math.round(v)); };
   var ds = on.map(function(k){
     var col = rHcSeriesColor(k), bar = k === 'steps' || k === 'exercise' || k === 'entries';
-    var d = { type: bar ? 'bar' : 'line', label: T(R_HC_CHIP[k]), yAxisID: axisId(groupOf(k)), data: vals[k].map(function(v){ return v == null ? null : Math.round(v * 10) / 10; }), borderColor: col, order: bar ? 2 : 1 };
+    var d = { type: bar ? 'bar' : 'line', label: rHcChip(k), yAxisID: axisId(groupOf(k)), data: vals[k].map(function(v){ return v == null ? null : Math.round(v * 10) / 10; }), borderColor: col, order: bar ? 2 : 1 };
     if (bar) { d.backgroundColor = col + 'b3'; d.borderWidth = 0; d.borderRadius = 2; d.barPercentage = 0.7; }
     else {
       d.borderWidth = 2; d.tension = 0; d.fill = false; d.spanGaps = false; d.borderDash = k === 'maxIntensity' ? [5, 3] : [];
@@ -3031,7 +3032,7 @@ function rHcChart(id, ctx, vals, on, iPts) {
     }
     return d;
   });
-  o.plugins.tooltip = { mode: 'index', intersect: false, callbacks: { label: function(t){ var k = on[t.datasetIndex], v = vals[k][t.dataIndex]; return v == null ? null : T(R_HC_CHIP[k]) + ': ' + fmt(k, v); } } };
+  o.plugins.tooltip = { mode: 'index', intersect: false, callbacks: { label: function(t){ var k = on[t.datasetIndex], v = vals[k][t.dataIndex]; return v == null ? null : rHcChip(k) + ': ' + fmt(k, v); } } };
   rRailGrow(id, rRailPad(ctx, n));
   mkChart(id, { type: 'bar', plugins: [rPhasePlugin(ctx, n), rRailPlugin(ctx, n)], data: { labels: ctx.labels, datasets: ds }, options: o });
   rPhaseKeyAfter(id, ctx, n);
@@ -3073,7 +3074,7 @@ function rHealth(data, ctx) {
     var col = rHcSeriesColor(k), isOn = on.indexOf(k) >= 0;
     return '<button type="button" class="' + (isOn ? 'on' : '') + '" aria-pressed="' + isOn + '" data-k="' + k + '"' +
       (isOn ? ' style="background:' + col + ';border-color:' + col + ';color:' + rTextOn(col) + '"' : ' style="border-color:' + col + '"') +
-      ' onclick="rHcToggle(this)">' + (isOn ? '' : '<i class="r-pdot" style="background:' + col + '"></i>') + esc(T(R_HC_CHIP[k])) + '</button>';
+      ' onclick="rHcToggle(this)">' + (isOn ? '' : '<i class="r-pdot" style="background:' + col + '"></i>') + esc(rHcChip(k)) + '</button>';
   }).join('') + '</div></div>';
   var rows = [];
   ctx.buckets.forEach(function(b, i){
