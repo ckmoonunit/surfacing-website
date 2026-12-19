@@ -6,6 +6,8 @@
 // The report's own words come from the app catalog (src/i18n/<lang>.json). The demo person's free text, the banner and the
 // file name come from i18n/sample/<lang>.json. Built-in words stay English inside the stored data, as in the app.
 // A language is built only when every string is there: no half-English samples. Output is the same on every run.
+// 1.6.29: the demo's Health Connect data (sleep, naps, steps, exercise, resting heart rate) comes from scripts/sample-health.mjs,
+// seeded, and goes through the app's own shaping (src/health) as the app's scripts/report/make-reports.mjs does.
 import { register, createRequire } from 'node:module';
 import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
@@ -64,6 +66,17 @@ const { reportUi } = await app('src/report/reportText.ts');
 const { REPORT_STRINGS } = await app('src/report/reportStrings.ts');
 const I = await app('src/i18n/i18n.ts');
 const { conditionName } = await app('src/utils/segments.ts');
+const HD = await app('src/health/healthData.ts');
+const HX = await app('src/health/healthExercise.ts');
+const { sampleHealth } = await import('./sample-health.mjs');
+// The health block as the app builds it from its tables: the main sleep and naps by wake day, the days, the sessions
+const HEALTH = (() => {
+  const bk = sampleHealth(DATA);
+  const sp = HD.sleepSplitByWakeDay(bk.health_sleep.map(r => ({ start: r.start_at, end: r.end_at, deleted: false })));
+  const days = t => bk.health_days.filter(d => d.type === t).map(d => ({ day: d.day, value: d.value })).sort((a, b) => a.day.localeCompare(b.day));
+  const ex = HX.exerciseSessionsForReport(bk.health_exercise.map(r => ({ id: 0, hcId: r.hc_id, type: r.type, title: r.title, start: r.start_at, end: r.end_at, source: r.source, deleted: false })));
+  return { sleep: sp.main, naps: sp.naps, nights: sp.nights, napTimes: sp.napTimes, steps: days('steps'), exercise: days('exercise'), restingHeartRate: days('restingHeartRate'), exerciseSessions: ex };
+})();
 const { setHarnessLang } = await import('data:text/javascript,' + encodeURIComponent(STUBS['i18n/lang']));
 
 const LANGS = Object.keys(read(join(ROOT, 'i18n/languages.json')));
@@ -107,6 +120,7 @@ for (const L of LANGS) {
     // 1.6.24: the medication list and its dose history, period days, and the substances (on, as if switched on at export)
     medications: DATA.medications || [], medEvents: DATA.med_events || [], cycleDays: DATA.cycle_days || [], cycleHbc: DATA.cycle_hbc || [],
     includeRecreational: DATA.include_recreational === true, railKeys: DATA.rail_keys || [],
+    health: HEALTH, // 1.6.29: what was read from Health Connect (always in the report, as in the app)
   }, DATA.exported_at, DATA.time_zone, DATA.utc_offset_minutes);
   // What the demo person typed is already in their language: the app must not translate it a second time
   if (L !== 'en') for (const k of typed) delete payload.data_i18n[own[k]];
@@ -146,6 +160,7 @@ for (const L of LANGS) {
     CYCLE_HBC = parsed.hormonal_birth_control || [];
     PRESSURE = parsed.pressure_readings || [];
     PRESSURE_ELEV = parsed.pressure_elevation || null;
+    HEALTH = parsed.health || null;
     COND_NAMES_X = parsed.condition_names || {};
     R190 = parsed.r190 || {};
     DATA_I18N = parsed.data_i18n || {};
