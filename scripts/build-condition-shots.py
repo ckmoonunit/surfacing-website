@@ -12,7 +12,7 @@ Source: the custom product page set, SHOTS_SRC (default ~/Pictures/surfacing-sto
 A language gets a strip for a condition only when its set is complete (the same shots as English) and captioned;
 otherwise that page shows no strip, never English pictures under translated text. Rerun as languages finish.
 The last shot of every set (NN-free.png) is the same "free" card for every condition, so the strip leaves it out.
-Out: assets/shots/<lang>/<slug>/0N.webp (390 wide) and 0N@2x.webp (780 wide). Needs Pillow with WebP.
+Out: assets/shots/<lang>/<slug>/0N.webp (390 wide) only. Needs Pillow with WebP.
 """
 import glob
 import json
@@ -134,11 +134,12 @@ def main():
             os.makedirs(d, exist_ok=True)
             items = []
             for i, (png, alt) in enumerate(shots, 1):
-                one, two = os.path.join(d, f'{i:02d}.webp'), os.path.join(d, f'{i:02d}@2x.webp')
+                # One size only (12/22): the strip shows about 160px wide, and a 2x copy per language would push the
+                # site toward GitHub Pages' 1 GB cap once every language has its own shots
+                one = os.path.join(d, f'{i:02d}.webp')
                 sizes.append(webp(png, one, WIDTHS[0]))
-                webp(png, two, WIDTHS[1])
                 w, h = Image.open(one).size
-                items.append({'src': f'/assets/shots/{lang}/{slug}/{i:02d}.webp', 'src2x': f'/assets/shots/{lang}/{slug}/{i:02d}@2x.webp', 'w': w, 'h': h, 'alt': alt})
+                items.append({'src': f'/assets/shots/{lang}/{slug}/{i:02d}.webp', 'w': w, 'h': h, 'alt': alt})
             manifest.setdefault(lang, {})[slug] = items
     # a set that is no longer complete (or skipped) loses its files, so a page never points at a stale strip
     for d in glob.glob(os.path.join(OUT, '*', '*')):

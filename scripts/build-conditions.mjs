@@ -89,12 +89,12 @@ const chromeOf = l => (shells[l] ||= (() => {
 })());
 const up = s => s.replace(/(href|src)="(?!https?:|\/|#|mailto:|tel:)([^"]+)"/g, '$1="../$2"');
 // The screenshot strip under the store badges (12/22): scripts/build-condition-shots.py writes the WebPs and this list,
-// { lang: { slug: [{ src, src2x, w, h, alt }] } }. A page whose language has no complete set shows no strip.
+// { lang: { slug: [{ src, w, h, alt }] } }. A page whose language has no complete set shows no strip.
 const SHOTS = readJson(join(ROOT, 'scripts/condition-shots.json'));
 const shotStrip = slug => {
   const xs = SHOTS[LG.lang]?.[slug];
   if (!xs?.length) return '';
-  return `\n    <div class="cp-shots">\n${xs.map(x => `      <img src="${x.src}" srcset="${x.src} ${x.w}w, ${x.src2x} ${x.w * 2}w" sizes="(max-width: 720px) 44vw, 160px" width="${x.w}" height="${x.h}" loading="lazy" decoding="async" alt="${x.alt}">`).join('\n')}\n    </div>`;
+  return `\n    <div class="cp-shots">\n${xs.map(x => `      <img src="${x.src}" width="${x.w}" height="${x.h}" loading="lazy" decoding="async" alt="${x.alt}">`).join('\n')}\n    </div>`;
 };
 const css = readFileSync(join(ROOT, 'css/conditions.css'), 'utf8');
 const cssV = [...css].reduce((x, c) => (x * 31 + c.charCodeAt(0)) >>> 0, 7).toString(16); // cache-buster that changes with the file
