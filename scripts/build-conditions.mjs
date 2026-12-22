@@ -88,6 +88,14 @@ const chromeOf = l => (shells[l] ||= (() => {
   return { navHtml, footer, badges };
 })());
 const up = s => s.replace(/(href|src)="(?!https?:|\/|#|mailto:|tel:)([^"]+)"/g, '$1="../$2"');
+// The screenshot strip under the store badges (12/22): scripts/build-condition-shots.py writes the WebPs and this list,
+// { lang: { slug: [{ src, src2x, w, h, alt }] } }. A page whose language has no complete set shows no strip.
+const SHOTS = readJson(join(ROOT, 'scripts/condition-shots.json'));
+const shotStrip = slug => {
+  const xs = SHOTS[LG.lang]?.[slug];
+  if (!xs?.length) return '';
+  return `\n    <div class="cp-shots">\n${xs.map(x => `      <img src="${x.src}" srcset="${x.src} ${x.w}w, ${x.src2x} ${x.w * 2}w" sizes="(max-width: 720px) 44vw, 160px" width="${x.w}" height="${x.h}" loading="lazy" decoding="async" alt="${x.alt}">`).join('\n')}\n    </div>`;
+};
 const css = readFileSync(join(ROOT, 'css/conditions.css'), 'utf8');
 const cssV = [...css].reduce((x, c) => (x * 31 + c.charCodeAt(0)) >>> 0, 7).toString(16); // cache-buster that changes with the file
 
@@ -227,7 +235,7 @@ function build(c) {
 <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="../assets/icon-180.png?v=4">
-<link rel="stylesheet" href="../css/style.css?v=20">
+<link rel="stylesheet" href="../css/style.css?v=21">
 <link rel="stylesheet" href="../css/conditions.css?v=${cssV}">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head>
@@ -246,9 +254,9 @@ ${LG.en ? up(navHtml) : navHtml}
       <li>${h('Free')}</li><li>${h('No ads')}</li><li>${h('No account')}</li><li>${h('No data collected')}</li><li>${h('HIPAA-aligned')}</li><li>${h('Works offline')}</li><li>${h('{n} languages', { n: APP_LANGS })}</li>
     </ul>
     <div class="cp-get">
-      ${badges}
+      ${LG.en ? up(badges) : badges}
       <a class="btn btn-ghost" href="../sample-report.html">${h('See a sample report')}</a>
-    </div>
+    </div>${shotStrip(c.slug)}
   </header>
 
   <section class="cp-sec" id="track">
@@ -343,7 +351,7 @@ ${others}
 ${LG.en ? up(footer) : footer}
 
 <script src="../js/languages.js?v=5" defer></script>
-<script src="../js/main.js?v=13" defer></script>
+<script src="../js/main.js?v=14" defer></script>
 </body>
 </html>
 `;

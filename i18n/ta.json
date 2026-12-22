@@ -877,5 +877,7 @@
 "<1>Compare apps</1>": "<1>Apps ஒப்பீடு</1>",
 "<1>How Surfacing compares with other apps</1>": "<1>மற்ற apps உடன் Surfacing ஓர் ஒப்பீடு</1>",
 "Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP. கணக்கு, API key, உள்நுழைவு எதுவும் தேவையில்லை. அதிகாரப்பூர்வ MCP Registry-யில் <1>com.surfacingapp/feelings</1> என்றும், <2>Glama</2>-வில் (tool மதிப்பெண்கள் மற்றும் நேரடிச் சோதனை), <3>ChatGPT plugin பட்டியலிலும்</3> உள்ளது. இதன் மூலக் குறியீடு <4>GitHub</4>-இல் பொதுவில் உள்ளது.",
-"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> <2>plugin பட்டியலில் Surfacing Feelings</2>-ஐத் திறந்து Connect என்பதை அழுத்தவும். அல்லது, developer mode-ஐ இயக்கி, மேலே உள்ள URL-உடன், அங்கீகாரம் இல்லாமல் ஒரு connector சேர்க்கவும்."
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> <2>plugin பட்டியலில் Surfacing Feelings</2>-ஐத் திறந்து Connect என்பதை அழுத்தவும். அல்லது, developer mode-ஐ இயக்கி, மேலே உள்ள URL-உடன், அங்கீகாரம் இல்லாமல் ஒரு connector சேர்க்கவும்.",
+"Download on the App Store": "பதிவிறக்குங்கள் App Store",
+"Get it on Google Play": "இங்கே பெறுங்கள் Google Play"
 }

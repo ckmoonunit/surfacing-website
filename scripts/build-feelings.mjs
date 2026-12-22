@@ -331,7 +331,7 @@ ${hreflang(url)}<meta property="og:type" content="website">
 <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="${root(depth)}assets/icon-180.png?v=4">
-<link rel="stylesheet" href="${root(depth)}css/style.css?v=20">
+<link rel="stylesheet" href="${root(depth)}css/style.css?v=21">
 <link rel="stylesheet" href="${root(depth)}css/feelings.css?v=__CSSVER__">
 ${langHead}<script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>`;
@@ -663,7 +663,7 @@ ${footer}
 </div>
 ${toast}
 <script src="${root('')}js/languages.js?v=5" defer></script>
-<script src="${root('')}js/main.js?v=13" defer></script>
+<script src="${root('')}js/main.js?v=14" defer></script>
 <script>
 (function () {
   var root = document.documentElement;
@@ -908,7 +908,7 @@ ${up(footer)}
 
 ${toast}
 <script src="${root('../')}js/languages.js?v=5" defer></script>
-<script src="${root('../')}js/main.js?v=13" defer></script>
+<script src="${root('../')}js/main.js?v=14" defer></script>
 <script>
 (function () {
   var toastEl = document.getElementById('toast'), toastT;
@@ -962,7 +962,7 @@ ${markActive(navHtml)}
 
 ${footer}
 <script src="${root('')}js/languages.js?v=5" defer></script>
-<script src="${root('')}js/main.js?v=13" defer></script>
+<script src="${root('')}js/main.js?v=14" defer></script>
 <script>document.getElementById('wp-print').addEventListener('click', function () { window.print(); });</script>
 </body>
 </html>

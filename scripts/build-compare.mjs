@@ -378,7 +378,7 @@ const html = `<!DOCTYPE html>
 <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="assets/icon-180.png?v=4">
-<link rel="stylesheet" href="css/style.css?v=20">
+<link rel="stylesheet" href="css/style.css?v=21">
 <noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
 <style>
 .cmp-stamp { margin-top: 18px; font-size: 14px; color: var(--text3); }
@@ -520,7 +520,7 @@ ${sourcesHtml}
 ${footer}
 
 <script src="js/languages.js?v=5" defer></script>
-<script src="js/main.js?v=13" defer></script>
+<script src="js/main.js?v=14" defer></script>
 </body>
 </html>
 `;

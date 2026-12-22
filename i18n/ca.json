@@ -877,5 +877,7 @@
 "<1>Compare apps</1>": "<1>Compara apps</1>",
 "<1>How Surfacing compares with other apps</1>": "<1>Com es compara Surfacing amb altres apps</1>",
 "Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP. Sense compte, sense clau d'API, sense iniciar sessió. Figura al registre oficial d'MCP (MCP Registry) com a <1>com.surfacingapp/feelings</1>, a <2>Glama</2> (puntuacions de les eines i una prova en directe), al <3>directori de connectors de ChatGPT</3> i amb el codi font públic a <4>GitHub</4>.",
-"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> obre <2>Surfacing Feelings al directori de connectors</2> i fes clic a Connect. O bé, amb el mode de desenvolupador activat, afegeix un connector amb l'URL de més amunt i sense autenticació."
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> obre <2>Surfacing Feelings al directori de connectors</2> i fes clic a Connect. O bé, amb el mode de desenvolupador activat, afegeix un connector amb l'URL de més amunt i sense autenticació.",
+"Download on the App Store": "Descarrega-la a l'App Store",
+"Get it on Google Play": "Disponible a Google Play"
 }

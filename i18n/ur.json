@@ -879,5 +879,7 @@
 "<1>Compare apps</1>": "<1>ایپس کا موازنہ</1>",
 "<1>How Surfacing compares with other apps</1>": "<1>دوسری ایپس کے ساتھ Surfacing کا موازنہ</1>",
 "Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP۔ نہ اکاؤنٹ، نہ API key، نہ سائن ان۔ آفیشل MCP Registry میں <1>com.surfacingapp/feelings</1> کے نام سے، <2>Glama</2> پر (ٹول اسکورز اور لائیو ٹیسٹ) اور <3>ChatGPT پلگ اِن ڈائریکٹری</3> میں درج ہے، اور اس کا سورس کوڈ <4>GitHub</4> پر سب کے لیے دستیاب ہے۔",
-"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> <2>پلگ اِن ڈائریکٹری میں Surfacing Feelings</2> کھولیں اور Connect پر کلک کریں۔ یا developer mode آن کر کے اوپر دیے گئے URL کے ساتھ، بغیر کسی authentication کے، ایک کنیکٹر شامل کریں۔"
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> <2>پلگ اِن ڈائریکٹری میں Surfacing Feelings</2> کھولیں اور Connect پر کلک کریں۔ یا developer mode آن کر کے اوپر دیے گئے URL کے ساتھ، بغیر کسی authentication کے، ایک کنیکٹر شامل کریں۔",
+"Download on the App Store": "ڈاؤن لوڈ کریں App Store",
+"Get it on Google Play": "حاصل کریں Google Play"
 }

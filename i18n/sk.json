@@ -877,5 +877,7 @@
 "<1>Compare apps</1>": "<1>Porovnanie aplikácií</1>",
 "<1>How Surfacing compares with other apps</1>": "<1>Surfacing v porovnaní s inými aplikáciami</1>",
 "Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP. Bez účtu, bez API kľúča, bez prihlasovania. Je uvedený v oficiálnom registri MCP Registry ako <1>com.surfacingapp/feelings</1>, na <2>Glama</2> (hodnotenia nástrojov a živý test), v <3>adresári pluginov ChatGPT</3> a jeho zdrojový kód je verejný na <4>GitHub</4>.",
-"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> otvor <2>Surfacing Feelings v adresári pluginov</2> a klikni na Connect. Alebo so zapnutým režimom pre vývojárov pridaj konektor s URL uvedenou vyššie a bez overenia totožnosti."
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> otvor <2>Surfacing Feelings v adresári pluginov</2> a klikni na Connect. Alebo so zapnutým režimom pre vývojárov pridaj konektor s URL uvedenou vyššie a bez overenia totožnosti.",
+"Download on the App Store": "Stiahnuť v App Store",
+"Get it on Google Play": "Teraz na Google Play"
 }

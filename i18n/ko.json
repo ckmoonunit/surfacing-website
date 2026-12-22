@@ -873,5 +873,7 @@
 "<1>Compare apps</1>": "<1>앱 비교</1>",
 "<1>How Surfacing compares with other apps</1>": "<1>Surfacing과 다른 앱 비교</1>",
 "Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP. 계정도, API 키도, 로그인도 필요 없어요. 공식 MCP Registry에 <1>com.surfacingapp/feelings</1>로 등록되어 있고, <2>Glama</2>(도구 점수와 라이브 테스트)와 <3>ChatGPT 플러그인 디렉터리</3>에도 올라가 있어요. 소스 코드는 <4>GitHub</4>에 공개되어 있어요.",
-"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> <2>플러그인 디렉터리에서 Surfacing Feelings</2>를 열고 ‘연결’을 클릭하세요. 또는 개발자 모드를 켠 상태에서 위 URL로 인증 없는 커넥터를 추가하세요."
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> <2>플러그인 디렉터리에서 Surfacing Feelings</2>를 열고 ‘연결’을 클릭하세요. 또는 개발자 모드를 켠 상태에서 위 URL로 인증 없는 커넥터를 추가하세요.",
+"Download on the App Store": "다운로드하기 App Store",
+"Get it on Google Play": "다운로드하기 Google Play"
 }

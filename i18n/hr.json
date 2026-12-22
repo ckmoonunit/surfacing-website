@@ -877,5 +877,7 @@
 "<1>Compare apps</1>": "<1>Usporedi aplikacije</1>",
 "<1>How Surfacing compares with other apps</1>": "<1>Surfacing u usporedbi s drugim aplikacijama</1>",
 "Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP. Bez računa, bez API ključa, bez prijave. Naveden u službenom registru MCP Registry kao <1>com.surfacingapp/feelings</1>, na servisu <2>Glama</2> (ocjene alata i test uživo) i u <3>direktoriju dodataka za ChatGPT</3>, a izvorni kod javno je dostupan na <4>GitHub</4>u.",
-"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> otvori <2>Surfacing Feelings u direktoriju dodataka</2> i klikni Connect. Ili, uz uključen razvojni način rada, dodaj konektor s gornjim URL-om, bez provjere autentičnosti."
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> otvori <2>Surfacing Feelings u direktoriju dodataka</2> i klikni Connect. Ili, uz uključen razvojni način rada, dodaj konektor s gornjim URL-om, bez provjere autentičnosti.",
+"Download on the App Store": "Preuzmi na App Store",
+"Get it on Google Play": "Dostupno na Google Play"
 }

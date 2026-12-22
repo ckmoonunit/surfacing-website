@@ -15,6 +15,13 @@
 .cp-get { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 26px; }
 .cp-get .footer-badges-row { margin: 0; }
 .cp-get .btn { padding: 12px 20px; }
+/* Screenshot strip under the badges (scripts/build-condition-shots.py): a row of five on wide screens, a swipe row on phones */
+.cp-shots { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
+.cp-shots img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--border); background: var(--surface); }
+@media (max-width: 720px) {
+  .cp-shots { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; margin: 24px -24px 0; padding: 0 24px 10px; scroll-padding: 0 24px; scrollbar-width: thin; }
+  .cp-shots img { flex: 0 0 44vw; width: 44vw; max-width: 200px; scroll-snap-align: start; }
+}
 
 .cp-sec h2 { font-size: clamp(1.5rem, 2.8vw, 2.1rem); font-weight: 800; letter-spacing: -0.8px; line-height: 1.2; }
 .cp-sec h3 { font-size: 15px; font-weight: 700; letter-spacing: .3px; color: var(--text); margin: 28px 0 12px; }
@@ -80,6 +87,7 @@
 }
 @media (max-width: 560px) {
   .cp-wrap { padding-inline: 16px; }
+  .cp-shots { margin-inline: -16px; padding-inline: 16px; scroll-padding: 0 16px; }
   .cp-page section.cp-sec { margin-top: 56px; }
   .cp-table th, .cp-table td { display: block; width: auto; padding: 10px 14px 0; }
   .cp-table td { padding: 2px 14px 12px; border-top: 0; }

@@ -557,6 +557,17 @@ footer {
 .store-badge .badge-sub  { display: block; font-size: 0.6rem; font-weight: 500; color: var(--text3); text-transform: uppercase; letter-spacing: .05em; }
 .store-badge .badge-name { display: block; font-size: 0.92rem; font-weight: 700; color: var(--text); }
 
+/* Official store badges (scripts/badges.mjs): the stores' own artwork, as-is, both at one visible height (--sb-h).
+   Each image's --s scale and --t/--r/--b/--l margins strip Google's built-in clear space from the layout box. */
+.store-badge-official { --sb-h: 48px; display: inline-flex; flex: none; line-height: 0; border-radius: 8px; transition: transform var(--transition); }
+.store-badge-official:hover { transform: translateY(-2px); opacity: 1; }
+.store-badge-official:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+.sb-img { display: block; width: auto; max-width: none; height: calc(var(--sb-h) * var(--s, 1));
+  margin: calc(var(--sb-h) * var(--t, 0) * -1) calc(var(--sb-h) * var(--r, 0) * -1) calc(var(--sb-h) * var(--b, 0) * -1) calc(var(--sb-h) * var(--l, 0) * -1); }
+.footer-badges-row .store-badge-official, .platform-card .store-badge-official { --sb-h: 44px; }
+.sm-reviews .store-badge-official { --sb-h: 40px; }
+@media (max-width: 400px) { .store-badge-official { --sb-h: 40px; } }
+
 .footer-badges { text-align: center; padding: 28px 0; margin-bottom: 28px; border-top: 1px solid var(--border2); border-bottom: 1px solid var(--border2); }
 .footer-badges-label { font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--text3); margin-bottom: 16px; }
 .footer-badges-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }

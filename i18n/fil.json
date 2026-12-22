@@ -877,5 +877,7 @@
 "<1>Compare apps</1>": "<1>Ihambing ang mga app</1>",
 "<1>How Surfacing compares with other apps</1>": "<1>Paano naiiba ang Surfacing sa ibang mga app</1>",
 "Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP. Walang account, walang API key, walang sign-in. Nakalista sa opisyal na MCP Registry bilang <1>com.surfacingapp/feelings</1>, sa <2>Glama</2> (mga marka ng kagamitan at aktuwal na pagsubok), sa <3>direktoryo ng mga plugin ng ChatGPT</3>, at may pampublikong source code sa <4>GitHub</4>.",
-"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> buksan ang <2>Surfacing Feelings sa direktoryo ng mga plugin</2> at pindutin ang Connect. O kaya, habang nakabukas ang developer mode, magdagdag ng connector gamit ang URL sa itaas at walang authentication."
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> buksan ang <2>Surfacing Feelings sa direktoryo ng mga plugin</2> at pindutin ang Connect. O kaya, habang nakabukas ang developer mode, magdagdag ng connector gamit ang URL sa itaas at walang authentication.",
+"Download on the App Store": "I-download sa App Store",
+"Get it on Google Play": "Kunin sa Google Play"
 }

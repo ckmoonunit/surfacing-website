@@ -877,5 +877,7 @@
 "<1>Compare apps</1>": "<1>యాప్‌ల పోలిక</1>",
 "<1>How Surfacing compares with other apps</1>": "<1>ఇతర యాప్‌లతో Surfacing పోలిక</1>",
 "Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP. అకౌంట్, API key, సైన్-ఇన్ అవసరం లేదు. అధికారిక MCP Registryలో <1>com.surfacingapp/feelings</1> పేరుతో, <2>Glama</2>లో (tool స్కోర్‌లు, లైవ్ టెస్ట్), <3>ChatGPT plugin డైరెక్టరీలో</3> ఉంది. దీని సోర్స్ కోడ్ <4>GitHub</4>లో అందరికీ అందుబాటులో ఉంది.",
-"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> <2>plugin డైరెక్టరీలో Surfacing Feelings</2> తెరిచి, Connect క్లిక్ చేయండి. లేదా, developer mode ఆన్ చేసి, పైన ఉన్న URLతో, authentication లేకుండా ఒక connector జోడించండి."
+"<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> <2>plugin డైరెక్టరీలో Surfacing Feelings</2> తెరిచి, Connect క్లిక్ చేయండి. లేదా, developer mode ఆన్ చేసి, పైన ఉన్న URLతో, authentication లేకుండా ఒక connector జోడించండి.",
+"Download on the App Store": "డౌన్‌లోడ్ చేయండి App Store",
+"Get it on Google Play": "ఇక్కడ పొందండి Google Play"
 }
