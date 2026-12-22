@@ -314,7 +314,9 @@ document.querySelectorAll('.filter-pill').forEach(pill => {
       const ref = share ? `utm_source=share&utm_medium=website&utm_campaign=${page}`
         : src ? `utm_source=${src}&utm_medium=social&utm_campaign=${page}`
         : `utm_source=surfacingapp&utm_medium=website&utm_campaign=${page}`;
-      a.href = `${PLAY}&referrer=${encodeURIComponent(ref)}`;
+      // Play custom store listings (12/22): same 45 English condition pages, listing = the page slug
+      const ls = !share && /^conditions-/.test(page) && CPP[page.replace(/^conditions-/, '')] ? `&listing=${page.replace(/^conditions-/, '')}` : '';
+      a.href = `${PLAY}${ls}&referrer=${encodeURIComponent(ref)}`;
     }
   };
   const run = root => root.querySelectorAll('a[href*="6764362634"], a[href*="com.surfacing.app"]')
