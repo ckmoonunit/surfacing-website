@@ -209,6 +209,57 @@ document.querySelectorAll('.filter-pill').forEach(pill => {
 // alone. Runs on click-ready links only; crawlers and no-JS visitors keep the plain store URLs.
 (function () {
   const APPLE = 'https://apps.apple.com/app/apple-store/id6764362634';
+  // Apple custom product pages (12/22): an English condition page sends App Store taps to that condition's own store
+  // page (ppid), with its own screenshots and text. English only: the custom pages have English text, and a reader of
+  // a translated page is better served by the default page in their language. A page Apple has not approved yet
+  // shows the default page, so nothing breaks while the rest are in review.
+  const CPP = {
+    'acute-stress': '303bfec4-314d-4fd6-865d-f582b2dcb25a',
+    'adhd': '5f24ba85-8972-470a-ae67-78b49cef6401',
+    'adjustment': '179d3643-8ea1-4c3e-a274-d379eab20e08',
+    'agoraphobia': '949e8cf9-27d2-45b2-8022-6001d22b6b22',
+    'anorexia': '1e2b62a4-d190-457a-b343-951340f04506',
+    'arfid': '8d71a418-71d6-4613-98e6-862d59fb4732',
+    'autism': '307aa438-97ae-4e08-bb46-9e924fd4883f',
+    'bdd': '1a24b005-ac1b-4142-9641-a31bb4fbb614',
+    'bed': '2142ee08-2906-4282-9722-eea9be8603f1',
+    'bipolar': 'd3715c6e-5da7-41f6-85fe-8aaac71504ee',
+    'bulimia': '9ddf6ac3-76df-4045-99f3-32bd68ef8b3a',
+    'chronic-pain': '3458711a-db90-4484-a58d-a33163656b1f',
+    'contamination-ocd': '10826044-092f-43d0-b729-f5a411273ea2',
+    'cyclothymia': '34a870df-c05c-49ea-b192-6033c4447796',
+    'dissociative': '4f5a58af-898e-4189-bd00-7b945a500555',
+    'dysthymia': 'a82b9b10-dd74-4a8a-a64f-e8a19645a272',
+    'excoriation': 'f58e107e-7808-4026-8f27-962670e1c0c1',
+    'gad': '142108dc-9d55-4b74-801e-f2fc98502bdd',
+    'gambling': 'afe4fc06-7fb7-424c-9d9f-27d05db6585b',
+    'grief': 'c8804e45-47ba-4f07-b410-5bba2dec80fb',
+    'harm-ocd': '1fbc71b4-cb84-4f7a-814f-69c83ae751ca',
+    'health-anxiety': '333506ad-6802-4e63-9f69-baf1f2cb0039',
+    'ied': 'a68a51ac-4a7b-4a8c-b96b-f407f6049d38',
+    'insomnia': '0ddea1aa-bbe7-4385-8fdf-ca62c43a8a8e',
+    'mdd': '3238c0ad-496f-4e1e-9f32-a221cc62d383',
+    'migraine': 'e820ea41-f6e8-474e-a146-3a14e984f998',
+    'nail-biting': '1a735942-3e78-4481-a5c5-e4c0c6585e20',
+    'ocd': '6e0ba72d-257f-44e3-b29e-d01a47dfaea0',
+    'odd': '235d493a-4b15-4d80-84fc-d66b8d579a0f',
+    'panic': 'bd31bc1f-c784-4dde-a663-7b22a1f1f266',
+    'panic-attack': 'd0ec62e8-eca4-4f93-9723-46c0255e459c',
+    'pmdd': 'c1ed5253-2f56-40e6-9d61-36a55bb850d1',
+    'ptsd': '3e504c11-0a6d-4fef-be24-12e4c66c1523',
+    'relationship-ocd': '2f8a20e7-59b6-4985-a3d2-244b2d047100',
+    'rsd': 'e1dd593a-865d-4a41-8070-6920f45ca6aa',
+    'sad': '51a1bfb5-78ef-4d79-a060-9dd2b6e2b31a',
+    'scrupulosity': 'df6bcc54-27bb-48ec-b181-04a9fa991c74',
+    'social-anxiety': '0a9ccb29-ca4d-479e-a678-bbabd9ac0911',
+    'specific-phobia': '4e4f7a5f-cf94-4d97-9db2-d762abe10705',
+    'substance-use': '75c643ec-867d-41cc-95aa-ea87344c1b86',
+    'symmetry-ocd': '2248de09-1919-44d9-bce6-a17894651f5f',
+    'tourette': 'a0a0f9f4-69de-4dea-a711-07f3c0ed2585',
+    'trich': '068f69e9-58f6-4209-95b7-7136dfcd92b6',
+    'type-1-diabetes': '7b5efee1-0fad-46b8-b5c2-4804b2e9c44d',
+    'type-2-diabetes': 'd8cfaaf9-35f3-4a31-b139-9543108c4d00'
+  };
   const PLAY = 'https://play.google.com/store/apps/details?id=com.surfacing.app';
   const path = location.pathname.replace(/\.html$/, '').replace(/^\/+|\/+$/g, '');
   const page = (path || 'home').replace(/\//g, '-');
@@ -256,7 +307,8 @@ document.querySelectorAll('.filter-pill').forEach(pill => {
     if (/action=write-review|showAllReviews/.test(h)) return;
     if (/apps\.apple\.com\/(us\/)?app\/(surfacing\/)?id6764362634/.test(h)) {
       const ct = share ? 'share' : src || (feelings ? 'site-feelings' : 'site');
-      a.href = `${APPLE}?pt=128839716&ct=${ct}&mt=8`;
+      const pp = !share && CPP[page.replace(/^conditions-/, '')] && /^conditions-/.test(page) ? `&ppid=${CPP[page.replace(/^conditions-/, '')]}` : '';
+      a.href = `${APPLE}?pt=128839716&ct=${ct}&mt=8${pp}`;
     } else if (/play\.google\.com\/store\/apps\/details\?id=com\.surfacing\.app/.test(h)) {
       const ref = share ? `utm_source=share&utm_medium=website&utm_campaign=${page}`
         : src ? `utm_source=${src}&utm_medium=social&utm_campaign=${page}`

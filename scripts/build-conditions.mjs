@@ -343,7 +343,7 @@ ${others}
 ${LG.en ? up(footer) : footer}
 
 <script src="../js/languages.js?v=5" defer></script>
-<script src="../js/main.js?v=12" defer></script>
+<script src="../js/main.js?v=13" defer></script>
 </body>
 </html>
 `;
