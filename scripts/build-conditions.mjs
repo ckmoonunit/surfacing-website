@@ -91,8 +91,8 @@ const up = s => s.replace(/(href|src)="(?!https?:|\/|#|mailto:|tel:)([^"]+)"/g, 
 // The screenshot strip under the store badges (12/22): scripts/build-condition-shots.py writes the WebPs and this list,
 // { lang: { slug: [{ src, w, h, alt }] } }. A page whose language has no complete set shows no strip.
 const SHOTS = readJson(join(ROOT, 'scripts/condition-shots.json'));
-// OFF 12/22: the current shots are Android captures in Apple frames. Turn back on once the real iPhone set replaces them.
-const SHOTS_ON = false;
+// ON 12/22 with real iPhone simulator captures (build-condition-shots.py reads <id>/ios/ only).
+const SHOTS_ON = true;
 const shotStrip = slug => {
   if (!SHOTS_ON) return '';
   const xs = SHOTS[LG.lang]?.[slug];

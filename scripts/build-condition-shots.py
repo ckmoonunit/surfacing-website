@@ -70,7 +70,9 @@ def alt_of(shot, lang):
 
 
 def pngs(cid, lang):
-    d = os.path.join(SRC, cid, 'apple-6.9') if lang == 'en' else os.path.join(SRC, cid, 'i18n', lang, 'apple-6.9')
+    # Real iPhone simulator captures only (12/22): <id>/ios/apple-6.9. The older <id>/apple-6.9 sets were Android
+    # captures in Apple frames and must never reach the site.
+    d = os.path.join(SRC, cid, 'ios', 'apple-6.9') if lang == 'en' else os.path.join(SRC, cid, 'i18n', lang, 'ios', 'apple-6.9')
     return [f for f in sorted(glob.glob(os.path.join(d, '[0-9][0-9]-*.png'))) if not f.endswith('-free.png')]
 
 
@@ -80,7 +82,8 @@ def key_of(f):
 
 def langs():
     found = set()
-    for d in glob.glob(os.path.join(SRC, '*', 'i18n', '*')):
+    for d in glob.glob(os.path.join(SRC, '*', 'i18n', '*', 'ios')):
+        d = os.path.dirname(d)
         found.add(os.path.basename(d))
     known = json.load(open(os.path.join(ROOT, 'i18n', 'languages.json'), encoding='utf-8'))
     return ['en'] + sorted(l for l in found if l in known and l != 'en')
