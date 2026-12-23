@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI ဖြင့် စိတ်ကျန်းမာရေး ပုံစံများ လေ့လာခြင်း - Surfacing</title>
+<meta name="description" content="Surfacing ဒေတာကို JSON အဖြစ် export လုပ်ပြီး ChatGPT၊ Claude သို့မဟုတ် Gemini ကို ပုံစံတွေ ရှာခိုင်းနိုင်ပါတယ်။ သင့်ဒေတာ၊ သင့်မေးခွန်း၊ သင့်စက်။ ဘာမှ အလိုအလျောက် မပို့ပါဘူး။">
+<link rel="canonical" href="https://surfacingapp.com/my/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/ai-analytics.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/ai-analytics.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/ai-analytics.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/ai-analytics.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/ai-analytics.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/ai-analytics.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/ai-analytics.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/ai-analytics.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/ai-analytics.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/ai-analytics.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/ai-analytics.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/ai-analytics.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/ai-analytics.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/ai-analytics.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/ai-analytics.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/ai-analytics.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="bn" href="https://surfacingapp.com/bn/ai-analytics.html">
+<link rel="alternate" hreflang="ar" href="https://surfacingapp.com/ar/ai-analytics.html">
+<link rel="alternate" hreflang="ur" href="https://surfacingapp.com/ur/ai-analytics.html">
+<link rel="alternate" hreflang="fa" href="https://surfacingapp.com/fa/ai-analytics.html">
+<link rel="alternate" hreflang="he" href="https://surfacingapp.com/he/ai-analytics.html">
+<link rel="alternate" hreflang="ta" href="https://surfacingapp.com/ta/ai-analytics.html">
+<link rel="alternate" hreflang="te" href="https://surfacingapp.com/te/ai-analytics.html">
+<link rel="alternate" hreflang="kn" href="https://surfacingapp.com/kn/ai-analytics.html">
+<link rel="alternate" hreflang="ml" href="https://surfacingapp.com/ml/ai-analytics.html">
+<link rel="alternate" hreflang="mr" href="https://surfacingapp.com/mr/ai-analytics.html">
+<link rel="alternate" hreflang="gu" href="https://surfacingapp.com/gu/ai-analytics.html">
+<link rel="alternate" hreflang="pa" href="https://surfacingapp.com/pa/ai-analytics.html">
+<link rel="alternate" hreflang="or" href="https://surfacingapp.com/or/ai-analytics.html">
+<link rel="alternate" hreflang="ca" href="https://surfacingapp.com/ca/ai-analytics.html">
+<link rel="alternate" hreflang="hr" href="https://surfacingapp.com/hr/ai-analytics.html">
+<link rel="alternate" hreflang="sk" href="https://surfacingapp.com/sk/ai-analytics.html">
+<link rel="alternate" hreflang="sl" href="https://surfacingapp.com/sl/ai-analytics.html">
+<link rel="alternate" hreflang="fa-AF" href="https://surfacingapp.com/prs/ai-analytics.html">
+<link rel="alternate" hreflang="ps" href="https://surfacingapp.com/ps/ai-analytics.html">
+<link rel="alternate" hreflang="so" href="https://surfacingapp.com/so/ai-analytics.html">
+<link rel="alternate" hreflang="am" href="https://surfacingapp.com/am/ai-analytics.html">
+<link rel="alternate" hreflang="ht" href="https://surfacingapp.com/ht/ai-analytics.html">
+<link rel="alternate" hreflang="hmn" href="https://surfacingapp.com/hmn/ai-analytics.html">
+<link rel="alternate" hreflang="my" href="https://surfacingapp.com/my/ai-analytics.html">
+<link rel="alternate" hreflang="ne" href="https://surfacingapp.com/ne/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/my/ai-analytics.html">
+<meta property="og:title" content="AI စိတ်ကျန်းမာရေး ပုံစံ ခွဲခြမ်းစိတ်ဖြာခြင်း၊ Surfacing AI Analytics">
+<meta property="og:description" content="JSON export ကို ChatGPT၊ Claude သို့မဟုတ် Gemini ကို တင်ပြီး သင့်ဇယားတွေ ပြမပေးနိုင်တဲ့ ရိုးရှင်းတဲ့စကားလုံးနဲ့ ထိုးထွင်းသိမြင်မှုတွေ ရယူပါ။ ရွေးချယ်စရာသာ ဖြစ်ပြီး ကိုယ်တိုင်ထိန်းချုပ်နိုင်ပါတယ်။">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI စိတ်ကျန်းမာရေး ထိုးထွင်းသိမြင်မှု၊ Surfacing">
+<meta name="twitter:description" content="သင့်စိတ်ကျန်းမာရေး ဒေတာကို ရိုးရှင်းတဲ့စကားလုံးနဲ့ ရှင်းပြဖို့ ChatGPT သို့မဟုတ် Claude ကို မေးကြည့်ပါ။ သင့်ဇယားတွေ ဘယ်တော့မှ မပြနိုင်တဲ့ ပုံစံတွေပါ။">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta name="twitter:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<link rel="icon" href="/assets/icon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=22">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/my/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/my/patients.html">လူနာများ</a></li>
+      <li><a href="/my/clinicians.html">ကျန်းမာရေးပညာရှင်များ</a></li>
+      <li><a href="/my/research.html">သုတေသန</a></li>
+      <li><a href="/my/reporting.html">အစီရင်ခံစာများ</a></li>
+      <li><a href="/my/ai-analytics.html" class="active">AI ခွဲခြမ်းစိတ်ဖြာမှု</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/my/feelings.html">ခံစားချက်စာရင်း</a></li>
+      <li><a href="/my/download.html">ဒေါင်းလုဒ်လုပ်ရန်</a></li>
+      <li><a href="#contact" class="nav-cta">ဆက်သွယ်ရန်</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">ဖန်တီးသူကို ပံ့ပိုးရန်</span><span class="ns-short">ပံ့ပိုးရန်</span></button>
+    <button class="hamburger" aria-label="မီနူး"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/my/">ပင်မစာမျက်နှာ</a><a href="/my/patients.html">လူနာများ</a><a href="/my/clinicians.html">ကျန်းမာရေးပညာရှင်များ</a> <a href="/my/research.html">သုတေသန</a><a href="/my/reporting.html">အစီရင်ခံစာများ</a><a href="/my/ai-analytics.html">AI ခွဲခြမ်းစိတ်ဖြာမှု</a><a href="/hipaa.html">HIPAA</a><a href="/my/feelings.html">ခံစားချက်စာရင်း</a><a href="/my/download.html">ဒေါင်းလုဒ်</a><a href="#contact">ဆက်သွယ်ရန်</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 AI ဆန်းစစ်ချက်</span>
+    <h1 class="h1">သင့်ဒေတာက ကိန်းဂဏန်းတွေပါ။ <br>AI က အဲဒါကို ပုံပြင်တစ်ခုလို ပြောပြပေးနိုင်ပါတယ်။</h1>
+    <p class="lead" style="margin-top:16px;">ထိုးထွင်းသိမြင်မှု ရရှိဖို့ သင့်စိတ်ကျန်းမာရေးဒေတာကို AI အကူအညီပေးသူနဲ့ မျှဝေရတာ သက်သောင့်သက်သာရှိရင် သင့် JSON ကို ထုတ်ယူပြီး AI တစ်ခုခုကို သင့်ဖြစ်စဉ်တွေ၊ အဆင့်သတ်မှတ်ချက်တွေ၊ ကျွမ်းကျင်မှုရမှတ်တွေကို ရိုးရိုးစကားလုံးနဲ့ ဖော်ပြခိုင်းနိုင်ပါတယ်။ ဇယားနဲ့ ကိန်းဂဏန်းတွေချည်းနဲ့ မမြင်ရတဲ့ ပုံစံတွေ၊ ဆက်စပ်မှုတွေ၊ သတိပြုမိချက်တွေ ဖြစ်ပါတယ်။</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>ဒါက HIPAA နဲ့ ကိုက်ညီအောင် ရည်ရွယ်ထားတဲ့ ဒေတာလွှဲပြောင်းမှု မဟုတ်ပါ။</strong> ကျန်းမာရေးဒေတာကို ပြင်ပ AI ဝန်ဆောင်မှုတစ်ခုခုဆီ တင်တာက HIPAA မူဘောင်၏ အပြင်ဘက်မှာ ရှိပါတယ်။ ဒီလုပ်ဆောင်ချက်က လုံးဝ ရွေးချယ်စရာဖြစ်ပြီး လူနာကိုယ်တိုင် ထိန်းချုပ်ပါတယ်။ Surfacing က သင့်ဒေတာကို ဘယ်ကိုမှ မပို့ပါဘူး။ သုံးမလား၊ ဘယ်အချိန်သုံးမလားဆိုတာ သင်ဆုံးဖြတ်ပါ။</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>သင့် JSON ကို ထုတ်ယူပါ</h4>
+          <p>Surfacing app ထဲမှာ ထုတ်ယူရန် (Export) ကို နှိပ်ပြီး JSON ကို ရွေးပါ။ သင့်မှတ်တမ်းအားလုံးပါတဲ့ စာသားဖိုင်တစ်ခုကို သင့်စက်ထဲ ဒေါင်းလုဒ်လုပ်ပေးပါမယ်။</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>AI တစ်ခုခုဆီ တင်ပါ</h4>
+          <p>ChatGPT၊ Claude ဒါမှမဟုတ် Gemini ကို ဖွင့်ပါ။ JSON ဖိုင်ကို ပူးတွဲပါ၊ ဒါမှမဟုတ် အကြောင်းအရာကို ကူးထည့်ပြီး သင့်မေးခွန်းကို ရိုးရိုးစကားနဲ့ မေးပါ။</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>ရှင်းပြချက်ကို ဖတ်ပါ</h4>
+          <p>AI က သင့်ကိန်းဂဏန်းတွေကို ပုံစံတွေ၊ ရိုးရိုးစကားနဲ့ အနှစ်ချုပ်တွေ၊ ဇယားတစ်ခုက မပြနိုင်တဲ့ သတိပြုမိချက်တွေအဖြစ် ပြောင်းပေးပါတယ်။</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">တွဲသုံးနိုင်သော ကိရိယာများ</div>
+      <h2 class="h2">နာမည်ကြီး AI အကူအညီပေးသူတိုင်းနဲ့ သုံးနိုင်ပါတယ်</h2>
+      <p class="lead">JSON ကို ဖိုင်အဖြစ် ပူးတွဲတင်ပါ၊ ဒါမှမဟုတ် အကြောင်းအရာကို တိုက်ရိုက်ကူးထည့်ပါ။ အထူးတပ်ဆင်စရာ မလိုပါဘူး။</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>JSON ကို ဖိုင်အဖြစ် ပူးတွဲပါ။ ဒေတာခွဲခြမ်းစိတ်ဖြာမှုနဲ့ ရှင်းပြချက်ရေးသားမှုမှာ တော်ပါတယ်။ ဇယားကွက်တွေအတွက် ဒေတာခွဲခြမ်းစိတ်ဖြာမှု မုဒ်ကို သုံးပါ။</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>JSON ကို တိုက်ရိုက်ကူးထည့်ပါ၊ ဒါမှမဟုတ် ဖိုင်အဖြစ် တင်ပါ။ အသေးစိတ် ပုံစံတွေကို သတိပြုမိတာနဲ့ နားလည်စာနာမှုရှိပြီး ရှင်းလင်းတဲ့ အနှစ်ချုပ်တွေမှာ ထူးချွန်ပါတယ်။</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>JSON ကို ဖိုင်ပူးတွဲပြီး တင်ပါ။ မှတ်တမ်းအများကြီးထဲက အချိန်ကာလအလိုက် ပုံစံတွေကို ခွဲခြမ်းစိတ်ဖြာရာမှာ ကောင်းပါတယ်။</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>ကူးထည့်ပါ၊ ဒါမှမဟုတ် ပူးတွဲပါ။ စာရွက်စာတမ်းတစ်ခု ဒါမှမဟုတ် တွေ့ဆုံမှုမှတ်စုထဲ တိုက်ရိုက်ထည့်သုံးနိုင်တဲ့ စနစ်တကျ အနှစ်ချုပ်တွေအတွက် ကောင်းပါတယ်။</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">နမူနာ စကားပြောဆိုမှုများ</div>
+      <h2 class="h2">သင့်ဇယားတွေက မပြနိုင်ဘဲ AI က မြင်နိုင်တာတွေ</h2>
+      <p class="lead">ဤအဖြေများသည် Surfacing JSON ဒေတာမှ AI က ပေးနိုင်သော ထိုးထွင်းသိမြင်မှု အမျိုးအစားကို ပြရန် နမူနာများသာ ဖြစ်ပါတယ်။ ဤကဲ့သို့ ပုံစံများကို ဂဏန်းဇယားတစ်ခုထဲတွင် မြင်ရခက်ပါတယ်။</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">GAD - 6 ပတ်စာ ဒေတာ</div>
+        <div style="font-size:13px;color:var(--text3);">မှတ်တမ်း 42 ခု · worry_topic၊ intensity၊ skill မှတ်တမ်းများ</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">သင်</div>
+          ဒါက လွန်ခဲ့တဲ့ 6 ပတ်က ကျွန်တော့်/ကျွန်မရဲ့ Surfacing app ဒေတာပါ။ ကျွန်တော့်/ကျွန်မရဲ့ စိုးရိမ်ပူပန်မှု ဖြစ်စဉ်တွေမှာ ဘယ်လိုပုံစံတွေ တွေ့ရလဲ။ ကုထုံးပညာရှင်ကို ဘာတွေ ပြောသင့်လဲ။
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI ၏ အဖြေ</div>
+          <p>သင့်ဒေတာကို ကြည့်ရင် သင့်စိုးရိမ်ပူပန်မှုက ကျပန်း မဟုတ်ပါဘူး။ <span class="highlight-warn">တနင်္ဂနွေညနေခင်းတွေနဲ့ အလုပ်ရက်သတ္တပတ်ထဲ ကူးပြောင်းချိန်နဲ့ နက်နက်ရှိုင်းရှိုင်း ဆက်စပ်နေပါတယ်။</span> မှတ်တမ်းတင်ထားတဲ့ ဖြစ်စဉ် 42 ခုထဲက 28 ခုက ရုံးရက်တွေမှာ ဖြစ်ပြီး၊ <span class="highlight-warn">အပြင်းထန်ဆုံး မှတ်တမ်း 12 ခု (အဆင့် 8 နဲ့ အထက်) ထဲက 9 ခုက တနင်္ဂနွေနေ့ ညနေ 4 နာရီကနေ 8 နာရီကြားမှာ ဖြစ်ပါတယ်။</span> စနေနေ့ မနက်ခင်းတွေမှာတော့ ပျမ်းမျှ ပြင်းထန်မှု အနိမ့်ဆုံး (3.1) ဖြစ်ပြီး၊ ညက အိပ်ရေးမဝခဲ့ရင်တောင် ဒီလိုပါပဲ။</p>
+          <br>
+          <p>သင့်စိုးရိမ်စရာ ခေါင်းစဉ်တွေက တသမတ်တည်း ပုံစံတစ်ခုကို ပြပါတယ်။ <span class="highlight-phrase">"အလုပ်ထဲက စွမ်းဆောင်ရည်"</span> က ပြင်းထန်မှုမြင့်တဲ့ မှတ်တမ်းတွေရဲ့ 67% မှာ ပါပြီး၊ <span class="highlight-phrase">"ငွေကြေးကိစ္စ"</span> က လတိုင်း နောက်ဆုံးအပတ်မှာ စုပြုံနေပါတယ်။ ဒီနှစ်ခု အတူပါလာတာက သတိထားစရာပါ။ သင့်အခက်ခဲဆုံး မှတ်တမ်းတွေမှာ ခေါင်းစဉ်နှစ်ခုလုံး တစ်ကြိမ်တည်းမှာ ပေါင်းပါလေ့ရှိပါတယ်။</p>
+          <br>
+          <p>ကျွမ်းကျင်မှုဘက်မှာတော့ <span class="highlight-insight">အသက်ကို နှေးနှေးရှူတဲ့ လေ့ကျင့်မှုက သင့်အားအကောင်းဆုံး ကိရိယာဖြစ်ပါတယ် (ပျမ်းမျှ ထိရောက်မှု 8.1၊ 11 ကြိမ် သုံးထားပါတယ်)။</span> ဒါပေမဲ့ အချိန်နဲ့ ဆိုင်တဲ့ ပုံစံတစ်ခု ရှိပါတယ်။ ဖြစ်စဉ်စပြီး 10 မိနစ်အတွင်း မှတ်တမ်းတင်ရင် ပိုအကျိုးရှိပါတယ်။ ထိရောက်မှု အနိမ့်ဆုံး မှတ်တမ်း လေးခုထဲက သုံးခုမှာ ဖြစ်စဉ်က 30 မိနစ်ကျော် ကြာနေပြီဖြစ်ကြောင်း သင်မှတ်ထားပါတယ်။ <span class="highlight-insight">ပိုစောစောကတည်းက သတိပြုမိရင် သင့်အတွက် တော်တော်အရေးကြီးပုံ ရပါတယ်။</span></p>
+          <br>
+          <p>ဇယားတစ်ခုမှ ဘယ်တော့မှ မပြနိုင်သော ပုံစံတစ်ခု: <span class="highlight-insight">မိတ်ဆွေနီးစပ်သူများ သို့မဟုတ် မိသားစုနှင့် အဓိပ္ပာယ်ရှိသော အချိန်ကို သင်မှတ်တမ်းတင်ခဲ့သော 6 ရက်အနက် 5 ရက်တွင် ထိုနေ့၏ ပျမ်းမျှ ပြင်းအားမှာ 3.6 ဖြစ်ပြီး တစ်ယောက်တည်း သို့မဟုတ် လုပ်ဖော်ကိုင်ဖက်များနှင့် နေသော အလားတူရက်များတွင် 7.1 ဖြစ်ပါတယ်။</span> သင်၏ ပြင်းအားအနိမ့်ဆုံး စနေနေ့ မှတ်တမ်းသုံးခုစလုံးတွင် ငြိမ်သက်စေသည် သို့မဟုတ် ခိုင်မြဲစေသည်ဟု သင်ဖော်ပြခဲ့သူများနှင့် အချိန်ကုန်ဆုံးခဲ့ကြောင်း မှတ်ထားပါတယ်။ သီးခြားဆက်ဆံရေးများသည် ပျော်စရာသာမက သင်ပိုတည်ငြိမ်လာရန် အထောက်အကူဖြစ်နိုင်ကြောင်း သင့်ဒေတာက တိတ်တဆိတ် ပြောနေတာ ဖြစ်နိုင်ပါတယ်။</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>ဒါက ဘားဇယားတစ်ခုမှာ မမြင်ရတဲ့ ထိုးထွင်းသိမြင်မှုမျိုးပါ။ မှတ်တမ်းဆယ်စုနဲ့ချီထဲက လူမှုအခြေအနေ၊ နေ့အချိန်၊ ပြင်းထန်မှုတို့ရဲ့ ဆက်စပ်မှုထဲမှာ ရှိနေတာပါ။ ဒီအချက်သုံးခုကို AI က ယှဉ်စစ်ကြည့်မှ ပေါ်လာတာပါ။</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">BPD - DBT ကျွမ်းကျင်မှု မှတ်တမ်းတင်ခြင်း</div>
+        <div style="font-size:13px;color:var(--text3);">မှတ်တမ်း 31 ခု · skill မှတ်တမ်းများ၊ လှုံ့ဆော်မှုအမျိုးအစားများ၊ နောင်တရမှုအဆင့်များ</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">သင်</div>
+          Surfacing နဲ့ DBT skill တွေကို နှစ်လကြာ မှတ်တမ်းတင်ခဲ့ပါတယ်။ တကယ်အသုံးဝင်တာနဲ့ မဝင်တာက ဘာတွေလဲ။ ဘာမှ အလုပ်မဖြစ်သလို ခံစားရပေမယ့် ဒေတာက တခြားပုံပြင်ကို ပြောနေနိုင်ပါတယ်။
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI ၏ အဖြေ</div>
+          <p>သင့် skill ဒေတာက "ဘာမှ အလုပ်မဖြစ်ဘူး" ဆိုတာထက် ပိုရှုပ်ထွေးတဲ့ အကြောင်းကို ပြောနေပါတယ်။ ပျမ်းမျှတန်ဖိုးတွေသာမက အခြေအနေကိုပါ သေချာကြည့်ဖို့ တန်ပါတယ်။</p>
+          <br>
+          <p><span class="highlight-insight">TIPP ကို 3 ကြိမ်လုံး သုံးတဲ့အခါ "အနည်းငယ် သက်သာခဲ့တယ်" ဆိုတဲ့ နှုန်းက 100% ဖြစ်ပါတယ်</span>။ သုံးကြိမ်လုံးက ညနေပိုင်းမှာ မှတ်တမ်းတင်ထားတဲ့ ပြင်းထန်မှုမြင့်တဲ့ အချိန်တွေ (8 နဲ့အထက်) ဖြစ်ပါတယ်။ သင်အနည်းဆုံးသုံးတဲ့ skill ဖြစ်ပေမယ့် စိတ်ခံစားမှု ထိန်းရခက်ဆုံးအချိန်တွေအတွက် သီးသန့်ကိုက်ညီနိုင်ပါတယ်။</p>
+          <br>
+          <p>သင်အသုံးအများဆုံး စွမ်းရည်ဖြစ်သော ထိန်းညှိထားသည့် အသက်ရှူခြင်း (11 ကြိမ်) သည် <span class="highlight-warn">သင့်ဒေတာထဲရှိ စွမ်းရည်အားလုံးတွင် ကွာဟချက် အကြီးဆုံး ဖြစ်ပါတယ်။</span> နံနက် သို့မဟုတ် နေ့လယ်တွင် သုံးလျှင် ထိရောက်မှု 9 ရှိပြီး ညနေ 7 နာရီနောက်ပိုင်းတွင် ပျမ်းမျှ 5 သို့ ကျသွားပါတယ်။ ထိရောက်မှုနည်းသွားသော ညနောင်းပိုင်း မှတ်တမ်းများတွင် တူညီသော အချက်တစ်ခုရှိပါတယ်: <span class="highlight-warn">ထိုမှတ်တမ်းအများစုတွင် အစပျိုးစေသည့်အမျိုးအစားကို "စွန့်ပစ်ခံရမည်ကို သတိပေးသော လက္ခဏာ" ဟု မှတ်ထားပါတယ်။</span> ၎င်းသည် ယေဘုယျ စိတ်ဖိစီးမှုနှင့် ခန္ဓာကိုယ်ရော စိတ်ခံစားမှုပါ ကွဲပြားသော အခြေအနေဖြစ်ပြီး ထိုထိန်းမနိုင်ဖြစ်မှု စတင်ပြီးသည့်နောက် အသက်ရှူနည်းများ ထိရောက်မှု နည်းနိုင်ပါတယ်။</p>
+          <br>
+          <p>ခံစားချက်အတိုင်း လုပ်ဆောင်ခဲ့တဲ့ မှတ်တမ်းတွေ (31 ခုထဲက 7 ခု) ကိုလည်း ကြည့်သင့်ပါတယ်။ အဲဒီ 7 ခုထဲက 6 ခုမှာ မိနစ် 20 မှ 40 အကြာ မှတ်တမ်းတင်ထားတဲ့ နောင်တ မြင့်မားမှု ပါပါတယ်။ ဒါပေမယ့် မပါတဲ့ တစ်ခုက အင်္ဂါနေ့ ညနေပိုင်း မှတ်တမ်းဖြစ်ပြီး Radical Acceptance ကို သုံးကာ အကျိုးသက်ရောက်မှု 7/10 ပေးထားပါတယ်။ <span class="highlight-insight">နမူနာ နည်းပေမယ့် ခံစားချက်အတိုင်း လုပ်ဆောင်ပြီး နောက်ပိုင်း နောင်တ မြင့်မားမှု မရှိတဲ့ မှတ်တမ်းက ဒီတစ်ခုပဲ ရှိပါတယ်။</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>သင့် DBT ကုထုံးပေးသူနဲ့ ဆွေးနွေးကြည့်စရာ: ညနက်ပိုင်း စိတ်ခံစားမှု ထိန်းရခက်တဲ့ အခြေအနေတွေအတွက် TIPP၊ ပြီးတော့ စွန့်ပစ်ခံရမယ့် အရိပ်အမြွက်ကြောင့် ဖြစ်တဲ့ အချိန်တွေက တခြား trigger တွေနဲ့ ဘာကွာလဲဆိုတာကို ပိုနီးကပ်စွာ ကြည့်ခြင်း။</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">PTSD နဲ့ နာတာရှည်ဝေဒနာ: အခြေအနေနှစ်ခု အတူ မှတ်တမ်းတင်ခြင်း</div>
+        <div style="font-size:13px;color:var(--text3);">အခြေအနေ 2 ခုအတွက် မှတ်တမ်း 58 ခု · 9 ပတ်</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">သင်</div>
+          Surfacing မှာ PTSD ဖြစ်တဲ့အချိန်တွေရော နာတာရှည်ဝေဒနာ ပြင်းလာတဲ့အချိန်တွေကိုပါ မှတ်တမ်းတင်ထားပါတယ်။ ဒေတာထဲမှာ ဒီနှစ်ခုကြား ဆက်စပ်မှု ရှိပါသလား။
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI ၏ အဖြေ</div>
+          <p>ရှိပါတယ်၊ ပြီးတော့ ထင်ရှားပါတယ်။ <span class="highlight-warn">ဒေတာမှတ်တမ်းတင်ခဲ့တဲ့ 9 ပတ်ထဲက 7 ပတ်မှာ သင့် PTSD ပြင်းထန်မှု အမြင့်ဆုံးအချိန်တွေက 7 နဲ့အထက် ပြင်းတဲ့ နာတာရှည်ဝေဒနာ ပြင်းလာချိန်ရဲ့ နာရီ 48 အတွင်းမှာ ဖြစ်ပါတယ်။</span> ဆက်စပ်မှုက နှစ်ဖက်စလုံး ဖြစ်ပုံရပါတယ်။ ဝေဒနာပြင်းလာတာက PTSD ပြင်းလာတာရဲ့ ရှေ့မှာ ဖြစ်တတ်ပုံရပေမယ့် ဝေဒနာ အပြင်းဆုံး မှတ်တမ်း သုံးခုက PTSD ပြင်းထန်ချိန်ရဲ့ နာရီ 24 အတွင်းမှာလည်း ဖြစ်ခဲ့ပါတယ်။</p>
+          <br>
+          <p>အတိအကျပြောရရင် သင့်ဝေဒနာ အပြင်းဆုံးအချိန်တွေ (8 မှ 10 အထိ) ရဲ့ ပျမ်းမျှပြင်းထန်မှုက PTSD မှတ်တမ်း မရှိတဲ့ နေ့တွေမှာ 4.1 ဖြစ်ပါတယ်။ PTSD ဖြစ်ချိန်ရဲ့ နာရီ 24 အတွင်း နေ့တွေမှာတော့ အဲဒီပျမ်းမျှက <span class="highlight-warn">7.8</span> အထိ တက်သွားပါတယ်။ ဒါက ကျပန်း ကွာခြားမှု မဟုတ်ပါဘူး။ ဒေတာတစ်ခုလုံးမှာ တသမတ်တည်း တွေ့ရတဲ့ နှစ်ဖက်ဆက်စပ်မှု ပုံစံ ဖြစ်ပါတယ်။</p>
+          <br>
+          <p>အိပ်စက်မှုနဲ့ ဆိုင်တဲ့ အချက်လည်း ရှိပါတယ်။ <span class="highlight-phrase">အိပ်ချိန် 4 နာရီအောက်လို့ မှတ်တမ်းတင်ခဲ့တဲ့ အကြိမ်တိုင်းရဲ့ နာရီ 36 အတွင်းမှာ အခြေအနေနှစ်ခုစလုံးမှာ မှတ်တမ်းအနည်းဆုံး တစ်ခု ပါပါတယ်။</span> အိပ်ရေးပျက်တာက အခြေအနေနှစ်ခုစလုံး ပြင်းထန်တဲ့ နေ့တွေရဲ့ ရှေ့မှာ ယုံကြည်စိတ်ချရလောက်အောင် ဖြစ်တတ်တဲ့ ဘုံအကြောင်းရင်းတစ်ခု ဖြစ်ပုံရပါတယ်။</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>ခွဲခြားထားတဲ့ ရောဂါလက္ခဏာ မှတ်တမ်းအက်ပ်တွေမှာ မမြင်ရတတ်တဲ့ အခြေအနေအကြား ပုံစံမျိုးပါ။ ဒါကို သင့်ကုထုံးပေးသူနဲ့ ဝေဒနာကု အထူးကုဆရာဝန် နှစ်ဦးစလုံးကို မျှဝေကြည့်ဖို့ စဉ်းစားပါ။ သူတို့ သင့်စောင့်ရှောက်မှုကို ညှိနှိုင်းပုံ ပြောင်းလဲသွားစေနိုင်ပါတယ်။</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>ဒီအဖြေတွေက ဥပမာသာ ဖြစ်ပါတယ်။</strong> ဒီဥပမာတွေကို နမူနာဒေတာနဲ့ ဖန်တီးထားတာပါ။ သင့် AI အဖြေတွေက သင်တကယ်မှတ်တမ်းတင်ထားတဲ့ ဒေတာကို ထင်ဟပ်ပါလိမ့်မယ်။ AI ရလဒ်တွေက ဆေးပညာဆိုင်ရာ အကဲဖြတ်ချက် မဟုတ်သလို ဆေးကုသမှု ဆုံးဖြတ်ချက်တွေအတွက် မသုံးသင့်ပါဘူး။ ပုံစံတွေကို လိုင်စင်ရ ကျွမ်းကျင်သူနဲ့ အမြဲ ဆွေးနွေးပါ။</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">မေးခွန်း ဥပမာများ</div>
+      <h2 class="h2">ဘာတွေ မေးကြည့်ရမလဲ</h2>
+      <p class="lead">JSON ဖိုင်ကို တင်ပြီးနောက် ဒီမေးခွန်းတွေကို AI အကူအညီပေးသူ တစ်ခုခုထဲ တိုက်ရိုက် ကူးထည့်နိုင်ပါတယ်။</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">တွေ့ဆုံမှုအတွက် ပြင်ဆင်ခြင်း</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"လွန်ခဲ့တဲ့ 4 ပတ်က ကျွန်ုပ်ရဲ့ စိတ်ကျန်းမာရေး ဒေတာကို ပုံမှန်စကားလုံးတွေနဲ့ ပိုဒ် 3 ပိုဒ် အနှစ်ချုပ်ပေးပါ။ ဘာပုံစံတွေ ပေါ်လာနေလဲ၊ ဘယ် skill တွေ အလုပ်ဖြစ်လဲ၊ အဆိုးဆုံးအချိန်တွေကို ဘာက တွန်းပို့နေပုံရလဲ ဆိုတာတွေ ပါပါစေ။"</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">ပုံစံ ရှာဖွေခြင်း</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"ကျွန်ုပ်ရဲ့ အဆိုးဆုံးအချိန်တွေမှာ ကျွန်ုပ် မမြင်မိနိုင်တဲ့ ပုံစံတွေ ရှိပါသလား။ နေ့ရဲ့အချိန်၊ အပါတ်ရဲ့နေ့၊ trigger အမျိုးအစား၊ အဲဒီမတိုင်ခင် ကျွန်ုပ်လုပ်နေတာတွေကို ကြည့်ပေးပါ။"</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">Skill ခွဲခြမ်းစိတ်ဖြာခြင်း</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"ကျွန်ုပ်ရဲ့ ဒေတာအရ ဘယ် ရင်ဆိုင်ကိုင်တွယ်တဲ့ skill တွေက အကောင်းဆုံး အလုပ်ဖြစ်လဲ။ ဘယ်အချိန်မှာ အလုပ်ဖြစ်ပြီး ဘယ်အချိန်မှာ မဖြစ်လဲ။ ဘာတွေကို ပိုသုံးသင့်လဲ။"</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">အချိန်နဲ့အမျှ တိုးတက်မှု</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"ကျွန်ုပ်ရဲ့ ပထမ 3 ပတ်ဒေတာကို နောက်ဆုံး 3 ပတ်နဲ့ ယှဉ်ပေးပါ။ ပိုကောင်းလာသလား၊ ပိုဆိုးလာသလား၊ ဒီအတိုင်းပဲလား။ ဘာတွေ ပြောင်းလဲနေလဲ။"</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">Trigger များကို ပုံဖော်ခြင်း</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"ဖြစ်ပွားမှုအကြိမ်ရေနဲ့ ပြင်းထန်မှုအရ ကျွန်ုပ်ရဲ့ trigger ထိပ်တန်း 5 ခုက ဘာတွေလဲ။ သူတို့ထဲက ရှောင်လို့ ဒါမှမဟုတ် ပြောင်းလဲလို့ရတာ ရှိသလား။"</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">အောင်မြင်မှုနဲ့ အားသာချက်များ</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"ကျွန်ုပ်၏ ဒေတာကို ကြည့်ရင် ဘာတွေ ကောင်းနေလဲ။ ကောင်းတဲ့ရက်တွေမှာ ဘာတွေတူလဲ။ ဘာကို ပိုလုပ်သင့်လဲ။"</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">အရေးကြီးသော ထုတ်ဖော်ချက်များ</div>
+      <h2 class="h2">ဒါကို မသုံးခင် သိထားသင့်တာတွေ</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>HIPAA နဲ့ ကိုက်ညီအောင် ဖော်ဆောင်ထားခြင်း မဟုတ်ပါ။</strong> စိတ်ကျန်းမာရေး ဒေတာကို ChatGPT၊ Claude၊ Gemini ဒါမှမဟုတ် တခြား ပြင်ပ AI ဝန်ဆောင်မှုတစ်ခုခုကို တင်ခြင်းက HIPAA နဲ့ ကိုက်ညီတဲ့ ဒေတာလွှဲပြောင်းမှု မဟုတ်ပါဘူး။ ဒီဝန်ဆောင်မှုတွေက သူတို့ကိုယ်ပိုင် ကိုယ်ရေးကိုယ်တာ မူဝါဒနဲ့ စည်းကမ်းချက်တွေအောက်မှာ လည်ပတ်တာဖြစ်ပြီး Business Associate Agreement အောက်မှာ မဟုတ်ပါဘူး။ သင့်ဒေတာထဲမှာ တခြားလူတွေအကြောင်း အချက်အလက် ပါနေရင် ဒါမှမဟုတ် သင်က လူနာဒေတာ မျှဝေတဲ့ covered entity ဖြစ်ရင် ဒီ feature ကို မသုံးပါနဲ့။</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>ဆေးပညာဆိုင်ရာ အကဲဖြတ်ချက် မဟုတ်ပါ။</strong> သင့် Surfacing ဒေတာကို AI က ခွဲခြမ်းစိတ်ဖြာထားတာက ရောဂါအမည်တပ်ခြင်း၊ အန္တရာယ် အကဲဖြတ်ခြင်း၊ ဆေးပညာဆိုင်ရာ အကြံပြုချက် မဟုတ်ပါဘူး။ AI မော်ဒယ်တွေက ဒေတာထဲက ပုံစံတွေကို တွေ့နိုင်ပေမယ့် ဆေးပညာဆိုင်ရာ အခြေအနေ၊ ကိုယ့်ကိုယ်ကို အသက်ဆုံးရှုံးစေလိုတဲ့ အတွေး၊ စိတ်အခြေအနေ ပြိုလဲမှု၊ သင့်စိတ်ကျန်းမာရေး ပုံစုံကို မအကဲဖြတ်နိုင်ပါဘူး။ AI အနှစ်ချုပ်တွေကို သင့်ကျန်းမာရေးပညာရှင်နဲ့ မျှဝေပါ။ တစ်ဦးတည်း အားကိုးပြီး မလုပ်ဆောင်ပါနဲ့။</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>Surfacing က သင့် AI ဒေတာကို မထိတွေ့ပါ။</strong> JSON export က သင့်စက်ထဲက ဖိုင်တစ်ခု ဖြစ်ပါတယ်။ ပြင်ပ AI တစ်ခုခုကို သင်တင်တဲ့ ဒေတာကို Surfacing က မပါဝင်၊ မမြင်ရ၊ မရယူနိုင်ပါဘူး။ AI ဝန်ဆောင်မှုတစ်ခုကို သင်မျှဝေတာက အဲဒီဝန်ဆောင်မှုရဲ့ စည်းကမ်းချက်တွေနဲ့သာ အပြည့်အဝ အုပ်ချုပ်ခံရပါတယ်။ ကျန်းမာရေးအချက်အလက် မတင်ခင် ဖတ်ကြည့်ပါ။</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>ရွေးချယ်ခွင့်က သင့်ဆီမှာပါ။</strong> ဒီ feature က မဖြစ်မနေ မဟုတ်ပါဘူး။ အသုံးပြုသူ အများအပြားက ကိုယ်တိုင်နားလည်ဖို့နဲ့ တွေ့ဆုံမှုအတွက် ပြင်ဆင်ဖို့ AI အနှစ်ချုပ်တွေက အလွန်အသုံးဝင်တယ်လို့ တွေ့ရပါတယ်။ တခြားလူတွေကတော့ ဒေတာကို လုံးဝ ကိုယ်ပိုင်ထားချင်ကြပါတယ်။ နှစ်မျိုးလုံး မှန်ကန်ပါတယ်။ ကျန်းမာရေးပညာရှင်နဲ့ မျှဝေဖို့ ကိုယ်ရေးကိုယ်တာ လုံခြုံပြီး HIPAA နဲ့ ကိုက်ညီအောင် ဖော်ဆောင်ထားတဲ့ လမ်းကြောင်းက ဆေးပညာဆိုင်ရာ HTML အစီရင်ခံစာ ဖြစ်ဆဲပါ။ <a href="/my/reporting.html">အစီရင်ခံစာ အလုပ်လုပ်ပုံ</a> ကို ကြည့်ပါ။</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">ဆက်သွယ်ပါ</div>
+      <h2 class="h2" style="margin-bottom:16px;">Surfacing အကြောင်း မေးစရာရှိပါသလား</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing ကို App Store နဲ့ Google Play မှာ ရယူနိုင်ပါပြီ။ မေးစရာရှိရင် စာတစ်စောင်ပို့ပါ။</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">အီးမေးလ်ကို ပိုနှစ်သက်ပါသလား။ <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ ကျေးဇူးတင်ပါတယ်။ ပြန်လည်ဆက်သွယ်ပါမယ်။</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">နာမည်ရှေ့ပိုင်း</label>
+              <input type="text" id="fname" name="first_name" placeholder="Jane" required>
+            </div>
+            <div class="form-group">
+              <label for="email">အီးမေးလ်</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">AI export feature အကြောင်း မေးစရာရှိပါသလား။</label>
+            <textarea id="message" name="message" placeholder="မဖြည့်လည်း ရပါတယ်…" style="min-height:80px;"></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">ဘာကို အသုံးပြုနေပါသလဲ။</label>
+              <select id="device" name="device">
+                <option value="Not said">တစ်ခု ရွေးပါ (မဖြစ်မနေ မဟုတ်ပါ)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Android ဖုန်း</option>
+                <option value="Computer or tablet">ကွန်ပျူတာ သို့မဟုတ် တက်ဘလက်</option>
+                <option value="Opening a report someone sent me">တစ်ယောက်ယောက်က ပို့ပေးသော အစီရင်ခံစာကို ဖွင့်ခြင်း</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">App ဗားရှင်း (မဖြစ်မနေ မဟုတ်ပါ)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">မက်ဆေ့ချ် ပို့ပါ</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/my/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>ကိုယ်ပိုင်လျှို့ဝှက်ပြီး အင်တာနက်မလိုဘဲ အရင်ဆုံး အသုံးပြုနိုင်သော စိတ်ကျန်းမာရေး ခံစားရမှုနှင့် အဖြစ်အပျက် မှတ်တမ်း app ဖြစ်ပါတယ်။ ဒေတာအားလုံး စက်ထဲမှာပဲ ရှိနေပါတယ်။</p><div class="footer-social" aria-label="လူမှုကွန်ရက်ပေါ်က Surfacing"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Instagram ပေါ်က Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="X ပေါ်က Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Reddit ပေါ်က Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div><a class="footer-alt-badge" href="https://alternativeto.net/software/surfacing/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="/assets/alternativeto-badge.svg" alt="AlternativeTo ပေါ်ရှိ Surfacing" width="171" height="55" loading="lazy"></a>
+      </div>
+      <div class="footer-col"><h5>App</h5><ul><li><a href="/my/patients.html">လူနာများအတွက်</a></li><li><a href="/my/clinicians.html">ဆရာဝန်များအတွက်</a></li><li><a href="/my/research.html">သုတေသနအတွက်</a></li>
+          <li><a href="/my/feelings.html">ခံစားချက်စာရင်း</a></li>
+          <li><a href="/my/mcp.html">AI အကူအညီပေးစနစ်များအတွက်</a></li>
+          <li><a href="/compare.html">App များကို နှိုင်းယှဉ်ကြည့်ပါ</a></li>
+          <li><a href="/press.html">သတင်းထုတ်ပြန်ရေး ပစ္စည်းများ</a></li></ul></div>
+      <div class="footer-col"><h5>ခွဲခြမ်းစိတ်ဖြာချက်</h5><ul><li><a href="/my/reporting.html">ဆေးပညာဆိုင်ရာ အစီရင်ခံစာများ</a></li><li><a href="/my/ai-analytics.html">AI ခွဲခြမ်းစိတ်ဖြာမှု</a></li><li><a href="/hipaa.html">HIPAA အကျဉ်းချုပ်</a></li></ul></div>
+      <div class="footer-col"><h5>ဆက်သွယ်ရန်</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/my/#contact">အထွေထွေ စုံစမ်းမေးမြန်းမှု</a></li><li><a href="/my/clinicians.html#contact">ဆေးဘက်ဆိုင်ရာ မိတ်ဖက်များ</a></li><li><a href="/my/research.html#contact">သုတေသန ပူးပေါင်းမှု</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">ယခု ရရှိနိုင်သည့်နေရာ</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge-official" target="_blank" rel="noopener"><img class="sb-img sb-apple" src="/assets/badges/apple-en.svg" alt="App Store တွင် ဒေါင်းလုဒ်လုပ်ပါ" width="120" height="40"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge-official" target="_blank" rel="noopener"><img class="sb-img sb-google" src="/assets/badges/google-play-en.png" alt="Google Play တွင် ရယူပါ" width="154" height="60" style="--s:1.4881;--t:0.244;--r:0.244;--b:0.244;--l:0.244"></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Knight Developers LLC. မူပိုင်ခွင့်အားလုံး ရယူထားပါသည်။</span> <span>Surfacing သည် ဆေးဘက်ဆိုင်ရာ ကိရိယာ မဟုတ်ပါ · ပညာရှင်ပေးသော စောင့်ရှောက်မှုကို အစားထိုးခြင်း မဟုတ်ပါ</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=16" defer></script>
+</body>
+</html>

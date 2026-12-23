@@ -304,7 +304,7 @@ const bodyFigure = bodyFigureSvg();
 
 // ── Shared pieces ─────────────────────────────────────────────────────────────
 const head = ({ title, desc, url, depth = '', ld }) => `<!DOCTYPE html>
-<html lang="${lang}"${['ar', 'ur', 'fa', 'he'].includes(lang) ? ' dir="rtl"' : ''}>
+<html lang="${lang}"${['ar', 'ur', 'fa', 'he', 'prs', 'ps'].includes(lang) ? ' dir="rtl"' : ''}>
 <head>
 <meta charset="UTF-8">
 <script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));document.documentElement.classList.add('js');</script>
@@ -331,7 +331,7 @@ ${hreflang(url)}<meta property="og:type" content="website">
 <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="${root(depth)}assets/icon-180.png?v=4">
-<link rel="stylesheet" href="${root(depth)}css/style.css?v=21">
+<link rel="stylesheet" href="${root(depth)}css/style.css?v=22">
 <link rel="stylesheet" href="${root(depth)}css/feelings.css?v=__CSSVER__">
 ${langHead}<script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>`;

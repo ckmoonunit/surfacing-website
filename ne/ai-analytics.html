@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI द्वारा मानसिक स्वास्थ्यको ढाँचा विश्लेषण: Surfacing</title>
+<meta name="description" content="आफ्नो Surfacing डेटा JSON मा एक्सपोर्ट गरी ChatGPT, Claude वा Gemini लाई ढाँचा खोज्न भन्नुहोस्। तपाईंको डेटा, तपाईंको प्रम्प्ट, तपाईंको यन्त्र। आफैं केही पठाइँदैन।">
+<link rel="canonical" href="https://surfacingapp.com/ne/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/ai-analytics.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/ai-analytics.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/ai-analytics.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/ai-analytics.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/ai-analytics.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/ai-analytics.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/ai-analytics.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/ai-analytics.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/ai-analytics.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/ai-analytics.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/ai-analytics.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/ai-analytics.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/ai-analytics.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/ai-analytics.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/ai-analytics.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/ai-analytics.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="bn" href="https://surfacingapp.com/bn/ai-analytics.html">
+<link rel="alternate" hreflang="ar" href="https://surfacingapp.com/ar/ai-analytics.html">
+<link rel="alternate" hreflang="ur" href="https://surfacingapp.com/ur/ai-analytics.html">
+<link rel="alternate" hreflang="fa" href="https://surfacingapp.com/fa/ai-analytics.html">
+<link rel="alternate" hreflang="he" href="https://surfacingapp.com/he/ai-analytics.html">
+<link rel="alternate" hreflang="ta" href="https://surfacingapp.com/ta/ai-analytics.html">
+<link rel="alternate" hreflang="te" href="https://surfacingapp.com/te/ai-analytics.html">
+<link rel="alternate" hreflang="kn" href="https://surfacingapp.com/kn/ai-analytics.html">
+<link rel="alternate" hreflang="ml" href="https://surfacingapp.com/ml/ai-analytics.html">
+<link rel="alternate" hreflang="mr" href="https://surfacingapp.com/mr/ai-analytics.html">
+<link rel="alternate" hreflang="gu" href="https://surfacingapp.com/gu/ai-analytics.html">
+<link rel="alternate" hreflang="pa" href="https://surfacingapp.com/pa/ai-analytics.html">
+<link rel="alternate" hreflang="or" href="https://surfacingapp.com/or/ai-analytics.html">
+<link rel="alternate" hreflang="ca" href="https://surfacingapp.com/ca/ai-analytics.html">
+<link rel="alternate" hreflang="hr" href="https://surfacingapp.com/hr/ai-analytics.html">
+<link rel="alternate" hreflang="sk" href="https://surfacingapp.com/sk/ai-analytics.html">
+<link rel="alternate" hreflang="sl" href="https://surfacingapp.com/sl/ai-analytics.html">
+<link rel="alternate" hreflang="fa-AF" href="https://surfacingapp.com/prs/ai-analytics.html">
+<link rel="alternate" hreflang="ps" href="https://surfacingapp.com/ps/ai-analytics.html">
+<link rel="alternate" hreflang="so" href="https://surfacingapp.com/so/ai-analytics.html">
+<link rel="alternate" hreflang="am" href="https://surfacingapp.com/am/ai-analytics.html">
+<link rel="alternate" hreflang="ht" href="https://surfacingapp.com/ht/ai-analytics.html">
+<link rel="alternate" hreflang="hmn" href="https://surfacingapp.com/hmn/ai-analytics.html">
+<link rel="alternate" hreflang="my" href="https://surfacingapp.com/my/ai-analytics.html">
+<link rel="alternate" hreflang="ne" href="https://surfacingapp.com/ne/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/ne/ai-analytics.html">
+<meta property="og:title" content="AI बाट मानसिक स्वास्थ्यका ढाँचाको विश्लेषण | Surfacing AI विश्लेषण">
+<meta property="og:description" content="आफ्नो JSON एक्सपोर्ट ChatGPT, Claude वा Gemini मा अपलोड गर्नुहोस् र चार्टले नदेखाउने कुरा सरल भाषामा पाउनुहोस्। ऐच्छिक, आफ्नै नियन्त्रणमा।">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI बाट मानसिक स्वास्थ्यको जानकारी | Surfacing">
+<meta name="twitter:description" content="ChatGPT वा Claude लाई तपाईंको मानसिक स्वास्थ्य डेटा सरल भाषामा बुझाउन भन्नुहोस्। चार्टले कहिल्यै नदेखाउने ढाँचा।">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta name="twitter:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<link rel="icon" href="/assets/icon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=22">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/ne/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/ne/patients.html">बिरामीहरू</a></li>
+      <li><a href="/ne/clinicians.html">चिकित्सकहरू</a></li>
+      <li><a href="/ne/research.html">अनुसन्धान</a></li>
+      <li><a href="/ne/reporting.html">रिपोर्ट</a></li>
+      <li><a href="/ne/ai-analytics.html" class="active">AI विश्लेषण</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/ne/feelings.html">भावनाको सूची</a></li>
+      <li><a href="/ne/download.html">डाउनलोड</a></li>
+      <li><a href="#contact" class="nav-cta">सम्पर्क गर्नुहोस्</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">विकासकर्तालाई सहयोग गर्नुहोस्</span><span class="ns-short">सहयोग</span></button>
+    <button class="hamburger" aria-label="मेनु"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/ne/">गृहपृष्ठ</a><a href="/ne/patients.html">बिरामी</a><a href="/ne/clinicians.html">चिकित्सक</a> <a href="/ne/research.html">अनुसन्धान</a><a href="/ne/reporting.html">रिपोर्ट</a><a href="/ne/ai-analytics.html">AI विश्लेषण</a><a href="/hipaa.html">HIPAA</a><a href="/ne/feelings.html">भावनाको सूची</a><a href="/ne/download.html">डाउनलोड</a><a href="#contact">सम्पर्क</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 AI विश्लेषण</span>
+    <h1 class="h1">तपाईंको डेटा अङ्कहरू मात्र हो। <br>AI ले यसलाई कथा बनाउँछ।</h1>
+    <p class="lead" style="margin-top:16px;">आफ्नो मानसिक स्वास्थ्यको व्यक्तिगत डेटा बुझ्नका लागि AI सहायकसँग साझा गर्न तपाईं सहज हुनुहुन्छ भने, आफ्नो JSON एक्सपोर्ट गरेर कुनै पनि AI सहायकलाई तपाईंका घटना, मूल्याङ्कन र सीपका अङ्कहरू सरल भाषामा बुझाइदिन भन्न सक्नुहुन्छ। चार्ट र अङ्कले मात्र कहिल्यै नदेखाउने ढाँचा, सम्बन्ध र अवलोकनहरू यसरी देखिन्छन्।</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>यो HIPAA सँग मिल्दो डेटा स्थानान्तरण होइन।</strong> स्वास्थ्य डेटा कुनै तेस्रो पक्षको AI सेवामा अपलोड गर्नु HIPAA को दायराबाहिर पर्छ। यो सुविधा पूर्ण रूपमा ऐच्छिक हो र बिरामीको नियन्त्रणमा हुन्छ। Surfacing ले तपाईंको डेटा कतै पठाउँदैन। प्रयोग गर्ने कि नगर्ने र कहिले गर्ने भन्ने तपाईंले नै तय गर्नुहुन्छ।</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>आफ्नो JSON एक्सपोर्ट गर्नुहोस्</h4>
+          <p>Surfacing app मा Export थिच्नुहोस् → JSON छान्नुहोस्। तपाईंका सबै प्रविष्टिको सादा टेक्स्ट फाइल तपाईंको डिभाइसमा डाउनलोड हुन्छ।</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>कुनै पनि AI मा अपलोड गर्नुहोस्</h4>
+          <p>ChatGPT, Claude वा Gemini खोल्नुहोस्। JSON फाइल संलग्न गर्नुहोस् वा सामग्री पेस्ट गर्नुहोस्, अनि आफ्नो प्रश्न सरल भाषामा सोध्नुहोस्।</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>विवरण पढ्नुहोस्</h4>
+          <p>AI ले तपाईंका अङ्कहरूलाई ढाँचा, सरल भाषाका सारांश र अवलोकनमा बदल्छ, जुन तालिकाले देखाउन सक्दैन।</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">मिल्ने उपकरणहरू</div>
+      <h2 class="h2">प्रमुख सबै AI सहायकसँग चल्छ</h2>
+      <p class="lead">JSON फाइल संलग्न गरेर अपलोड गर्नुहोस्, वा सामग्री सिधै पेस्ट गर्नुहोस्। कुनै विशेष सेटअप चाहिँदैन।</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>JSON फाइलको रूपमा संलग्न गर्नुहोस्। डेटा विश्लेषण र विवरण लेख्नमा राम्रो छ। चार्टका लागि डेटा विश्लेषक मोड प्रयोग गर्नुहोस्।</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>JSON सिधै पेस्ट गर्नुहोस् वा फाइलको रूपमा अपलोड गर्नुहोस्। सूक्ष्म ढाँचा चिन्न र संवेदनशील, स्पष्ट सारांश दिनमा राम्रो छ।</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>JSON फाइल संलग्न गरेर अपलोड गर्नुहोस्। धेरै प्रविष्टिमा समयअनुसारको ढाँचा हेर्न राम्रो छ।</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>पेस्ट गर्नुहोस् वा संलग्न गर्नुहोस्। व्यवस्थित सारांशका लागि राम्रो छ, जसलाई तपाईं सिधै कागजात वा भेटको नोटमा लैजान सक्नुहुन्छ।</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">नमुना कुराकानी</div>
+      <h2 class="h2">तपाईंका चार्टले नदेखाउने कुरा AI ले के देख्न सक्छ</h2>
+      <p class="lead">यी नमुना उत्तर हुन्, Surfacing को JSON डेटाबाट AI ले कस्तो बुझाइ दिन सक्छ भनेर देखाउन। यस्ता ढाँचा अंकका तालिकामा देख्न गाह्रो हुन्छ।</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">GAD: 6 हप्ताको डेटा</div>
+        <div style="font-size:13px;color:var(--text3);">42 प्रविष्टि · worry_topic, intensity, skill logs</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">तपाईं</div>
+          यो मेरो Surfacing app को पछिल्लो 6 हप्ताको डेटा हो। मेरा चिन्ताका घटनाहरूमा तपाईंले के ढाँचा देख्नुहुन्छ? मैले थेरापिस्टलाई के भन्नुपर्छ?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI को जवाफ</div>
+          <p>तपाईंको डेटा हेर्दा, तपाईंको चिन्ता अनियमित छैन। यो <span class="highlight-warn">आइतबारको साँझ र कामको हप्ता सुरु हुने समयसँग गहिरो रूपमा जोडिएको छ।</span> दर्ता गरिएका 42 घटनामध्ये 28 कार्यदिनमा भए, र <span class="highlight-warn">सबैभन्दा तीव्र 12 प्रविष्टि (8 वा सोभन्दा माथि) मध्ये 9 वटा आइतबार साँझ 4 देखि 8 बजेको बीचमा भए।</span> अघिल्लो रात राम्रो निद्रा नपरेको बेलामा पनि शनिबार बिहान तपाईंको औसत तीव्रता सबैभन्दा कम (3.1) देखिन्छ।</p>
+          <br>
+          <p>तपाईंका चिन्ताका विषयले एउटै कुरा भन्छन्: <span class="highlight-phrase">“कामको प्रदर्शन”</span> तपाईंका तीव्र प्रविष्टिमध्ये 67% मा देखियो, र <span class="highlight-phrase">“आर्थिक अवस्था”</span> हरेक महिनाको अन्तिम हप्तामा जम्मा भएको छ। दुवै सँगै आउनु उल्लेखनीय छ। तपाईंका सबैभन्दा कठिन प्रविष्टिमा प्रायः दुवै विषय एकै पटक आउँछन्।</p>
+          <br>
+          <p>सीपको कुरा गर्दा, <span class="highlight-insight">लयबद्ध श्वासप्रश्वास तपाईंको सबैभन्दा बलियो उपाय हो (औसत प्रभावकारिता 8.1, 11 पटक प्रयोग)।</span> तर समयको एउटा ढाँचा छ: घटना सुरु भएको 10 मिनेटभित्र दर्ता गर्दा यो निकै राम्रो काम गर्छ। सबैभन्दा कम प्रभावकारिताका चारमध्ये तीन अङ्क त्यस्ता प्रविष्टिबाट आए जहाँ तपाईंले घटना 30 मिनेट वा बढी चलिसकेको लेख्नुभएको थियो। <span class="highlight-insight">तपाईंका लागि चाँडै थाहा पाउनु निकै महत्त्वपूर्ण देखिन्छ।</span></p>
+          <br>
+          <p>कुनै चार्टले नदेखाउने एउटा ढाँचा: <span class="highlight-insight">नजिकका साथी वा परिवारसँग अर्थपूर्ण समय बिताएको भनेर लेखेका 6 दिनमध्ये 5 दिन, त्यस दिनको औसत तीव्रता 3.6 थियो। एक्लै वा सहकर्मीहरूसँग बिताएका त्यस्तै दिनमा यो 7.1 थियो।</span> शनिबारका सबैभन्दा कम तीव्रताका तीनवटा प्रविष्टिमा तपाईंले शान्त वा स्थिर बनाउने भनेर वर्णन गर्नुभएका मानिसहरूसँगको समय उल्लेख थियो। तपाईंको डेटाले चुपचाप के भन्दै हुन सक्छ भने कुनै सम्बन्धहरू रमाइलो मात्र होइनन्, तपाईंलाई शान्त महसुस गर्न मद्दत गर्ने कुराको हिस्सा पनि हुन सक्छन्।</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>यस्तो जानकारी बार चार्टमा देखिँदैन। यो दर्जनौँ प्रविष्टिमा सामाजिक सन्दर्भ, दिनको समय र तीव्रताबीचको सम्बन्धमा लुकेको हुन्छ। तीनै वटा क्षेत्र एकअर्कासँग तुलना गरेपछि मात्र AI ले यो देखाउन सक्यो।</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">BPD: DBT सीपको ट्र्याकिङ</div>
+        <div style="font-size:13px;color:var(--text3);">31 प्रविष्टि · skill logs, trigger types, regret levels</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">तपाईं</div>
+          म दुई महिनादेखि Surfacing मा आफ्ना DBT सीपहरू लेख्दै आएको छु। साँच्चै के काम गरिरहेको छ र के गरिरहेको छैन? मलाई त केही काम गर्दैन जस्तो लाग्छ, तर डेटाले फरक कुरा देखाउन सक्छ।
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI को जवाफ</div>
+          <p>तपाईंको सीपको डेटाले "केही काम गर्दैन" भन्ने भन्दा बढी सूक्ष्म कुरा देखाउँछ। औसत मात्र होइन, सन्दर्भलाई पनि नजिकबाट हेर्न लायक छ।</p>
+          <br>
+          <p><span class="highlight-insight">TIPP ले प्रयोग गरेका सबै 3 पटक 100% "केही राहत" दिएको छ।</span> ती तीनै पटक साँझमा लेखिएका तीव्र एपिसोड (8 वा सोभन्दा माथि) थिए। यो तपाईंले सबैभन्दा कम प्रयोग गर्ने सीप हो, तर भावना सबैभन्दा बढी अस्तव्यस्त हुने क्षणहरूका लागि यो विशेष उपयुक्त हुन सक्छ।</p>
+          <br>
+          <p>तपाईंले सबैभन्दा धेरै (11 पटक) प्रयोग गर्ने सीप, लयबद्ध सास फेर्ने तरिकामा <span class="highlight-warn">तपाईंको डेटाका सबै सीपमध्ये सबैभन्दा ठूलो फरक देखिन्छ:</span> बिहान वा दिउँसो प्रयोग गर्दा प्रभावकारिता 9, तर साँझ 7 बजेपछि औसत 5 मा झर्छ। कम प्रभावकारी भएका राति ढिलाका प्रविष्टिहरूमा एउटा साझा कुरा छ: <span class="highlight-warn">ती धेरैजसो प्रविष्टिमा ट्रिगरको प्रकार "त्यागिने संकेत" लेखिएको छ।</span> यो सामान्य तनावभन्दा शरीर र भावना दुवै हिसाबले फरक अवस्था हो, र त्यो असन्तुलन एकपटक सक्रिय भइसकेपछि सास फेर्ने तरिकाहरू त्यति प्रभावकारी नहुन सक्छन्।</p>
+          <br>
+          <p>तपाईंले भावना अनुसार काम गरेका प्रविष्टिहरू (31 मध्ये 7) पनि हेर्न लायक छन्। ती सातमध्ये छवटामा 20 देखि 40 मिनेटपछि धेरै पछुतो लेखिएको छ। तर एउटामा त्यस्तो थिएन, मंगलबार साँझको प्रविष्टि, जहाँ तपाईंले Radical Acceptance प्रयोग गर्नुभयो र प्रभावकारिता 7/10 लेख्नुभयो। <span class="highlight-insight">नमुना सानो छ, तर भावना अनुसार काम गरेपछि धेरै पछुतो नभएको यही एउटै प्रविष्टि हो।</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>तपाईंको DBT थेरापिस्टसँग छलफल गर्न सकिने कुरा: राति ढिलो भावना धेरै अस्तव्यस्त हुँदा TIPP, र अरू ट्रिगरको तुलनामा त्यागिने संकेतका एपिसोडमा के फरक छ भन्ने कुरा।</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">PTSD र दीर्घकालीन दुखाइ: दुवै एकसाथ लेख्ने</div>
+        <div style="font-size:13px;color:var(--text3);">2 अवस्थाका 58 प्रविष्टि · 9 हप्ता</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">तपाईं</div>
+          म Surfacing मा आफ्ना PTSD एपिसोड र दीर्घकालीन दुखाइ बढेका दिन दुवै लेख्छु। मेरो डेटामा यी दुईबीच कुनै सम्बन्ध छ?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">AI को जवाफ</div>
+          <p>छ, र स्पष्ट सम्बन्ध देखिन्छ। <span class="highlight-warn">तपाईंले डेटा लेखेका 9 हप्तामध्ये 7 हप्तामा, सबैभन्दा तीव्र PTSD एपिसोडहरू 7 वा सोभन्दा माथिको दीर्घकालीन दुखाइ बढेको 48 घण्टाभित्र भएका थिए।</span> सम्बन्ध दुवै दिशामा जान्छ जस्तो देखिन्छ: दुखाइ बढेपछि PTSD बढ्ने गरेको देखिन्छ, तर तपाईंका सबैभन्दा तीव्र दुखाइका तीन प्रविष्टि पनि तीव्र PTSD एपिसोडको 24 घण्टाभित्र आएका थिए।</p>
+          <br>
+          <p>विशेष गरी: तपाईंको सबैभन्दा कडा दुखाइ (8 देखि 10 बीच) को औसत तीव्रता PTSD नलेखिएका दिनमा 4.1 छ। PTSD एपिसोडको 24 घण्टाभित्रका दिनमा त्यो औसत <span class="highlight-warn">7.8</span> सम्म पुग्छ। यो संयोग मात्र होइन। तपाईंको सबै डेटामा दुवै दिशामा लगातार देखिने ढाँचा हो।</p>
+          <br>
+          <p>निद्रासँग पनि सम्बन्ध देखिन्छ: <span class="highlight-phrase">तपाईंले 4 घण्टाभन्दा कम निद्रा लेखेको हरेक पटक, 36 घण्टाभित्र दुवै अवस्थामा कम्तीमा एक प्रविष्टि आएको छ।</span> कमजोर निद्रा नै साझा सुरुवाती कारण जस्तो देखिन्छ, जसपछि दुवै अवस्था तीव्र हुने दिनहरू बारम्बार आउँछन्।</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>अलग अलग लक्षण ट्र्याकरमा नदेखिने यस्तै दुई अवस्था जोड्ने ढाँचा हो। यो तपाईंको थेरापिस्ट र दुखाइका विशेषज्ञ दुवैसँग बाँड्ने विचार गर्नुहोस्। यसले उहाँहरूले तपाईंको उपचार कसरी मिलाउनुहुन्छ भन्ने कुरा बदल्न सक्छ।</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>यी जवाफहरू उदाहरणका लागि मात्र हुन्।</strong> यी उदाहरण नमुना डेटाबाट बनाइएका हुन्। तपाईंको AI जवाफ तपाईंले साँच्चै लेखेको डेटामा आधारित हुनेछ। AI का नतिजा चिकित्सकीय मूल्याङ्कन होइनन्, र स्वास्थ्य वा उपचारसम्बन्धी निर्णय गर्न प्रयोग गर्नु हुँदैन। ढाँचाहरू सधैं इजाजतप्राप्त पेशेवरसँग छलफल गर्नुहोस्।</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">प्रम्प्टका विचार</div>
+      <h2 class="h2">के सोध्ने</h2>
+      <p class="lead">JSON फाइल अपलोड गरेपछि यी प्रम्प्ट जुनसुकै AI सहायकमा सिधै कपी गर्नुहोस्।</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">सत्रको तयारी</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"मेरो पछिल्ला 4 हप्ताको मानसिक स्वास्थ्य डेटाको 3 अनुच्छेदको सरल भाषामा सारांश लेख्नुहोस्: कस्ता ढाँचा देखिँदैछन्, कुन सीपले काम गर्दैछ, र मेरा सबैभन्दा कठिन एपिसोडको कारण के जस्तो देखिन्छ।"</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">ढाँचा खोज्ने</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"मेरा सबैभन्दा कठिन एपिसोडमा मैले नदेखेका कुनै ढाँचा छन्? दिनको समय, हप्ताको वार, ट्रिगरको प्रकार, र त्यसअघि म के गर्दै थिएँ भन्ने हेर्नुहोस्।"</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">सीपको विश्लेषण</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"मेरो डेटाअनुसार कुन सामना गर्ने सीप मलाई सबैभन्दा राम्रोसँग काम गर्छ? ती कहिले काम गर्छन् र कहिले गर्दैनन्? मैले कुन बढी प्रयोग गर्नुपर्छ?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">समयसँगै प्रगति</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"मेरो पहिलो 3 हप्ताको डेटा र पछिल्लो 3 हप्ताको डेटा तुलना गर्नुहोस्। म सुध्रिँदै छु, बिग्रिँदै छु कि उस्तै छु? के बदलिँदैछ?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">ट्रिगरको नक्सा</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"कति पटक आउँछन् र एपिसोड कति तीव्र हुन्छ भन्ने आधारमा मेरा शीर्ष 5 ट्रिगर कुन हुन्? ती मध्ये कुनै जोगिन वा बदल्न सकिन्छ?"</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">राम्रा कुरा र बल</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">"मेरो डेटा हेर्दा, के कुरा राम्रो भइरहेको छ? मेरा राम्रा दिनहरूमा के कुरा मिल्दोजुल्दो छ? मैले के बढी गर्नुपर्छ?"</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">महत्त्वपूर्ण जानकारी</div>
+      <h2 class="h2">प्रयोग गर्नु अघि जान्नुपर्ने कुरा</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>HIPAA सँग मेल खाँदैन।</strong> मानसिक स्वास्थ्य डेटा ChatGPT, Claude, Gemini वा अरू कुनै तेस्रो पक्षको AI सेवामा अपलोड गर्नु HIPAA सँग मेल खाने डेटा स्थानान्तरण होइन। यी सेवाहरू आफ्नै गोपनीयता नीति र सेवाका सर्तमा चल्छन्, Business Associate Agreement अन्तर्गत होइन। तपाईंको डेटामा अरू मानिसका जानकारी छन् भने, वा तपाईं बिरामीको डेटा बाँड्ने covered entity हुनुहुन्छ भने, यो सुविधा प्रयोग नगर्नुहोस्।</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>चिकित्सकीय मूल्याङ्कन होइन।</strong> तपाईंको Surfacing डेटाको AI ले बनाएको विश्लेषण निदान, जोखिमको मूल्याङ्कन वा चिकित्सकीय सिफारिस होइन। AI ले डेटामा ढाँचा चिन्न सक्छ, तर चिकित्सकीय सन्दर्भ, आत्महत्याको जोखिम, अवस्था बिग्रिँदै गएको, वा तपाईंको मानसिक स्वास्थ्यको पूरा तस्बिर बुझ्न सक्दैन। AI का सारांश आफ्नो उपचारकर्तासँग बाँड्नुहोस्। एक्लै त्यसमा भर परेर निर्णय नगर्नुहोस्।</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>Surfacing ले तपाईंको AI डेटा छुँदैन।</strong> JSON एक्सपोर्ट तपाईंको यन्त्रमा रहने फाइल हो। तपाईंले तेस्रो पक्षको AI मा अपलोड गरेको कुनै पनि डेटामा Surfacing को कुनै संलग्नता, पहुँच वा हेर्न पाउने अधिकार हुँदैन। AI सेवामा तपाईंले बाँडेको कुरा पूर्ण रूपमा त्यस सेवाका सर्तले नियन्त्रण गर्छ। स्वास्थ्य जानकारी अपलोड गर्नु अघि ती सर्त पढ्नुहोस्।</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>निर्णय पूर्ण रूपमा तपाईंको।</strong> यो सुविधा ऐच्छिक हो। धेरै प्रयोगकर्ताले आफूलाई बुझ्न र सत्रको तयारीका लागि AI का सारांश निकै उपयोगी पाउँछन्। अरू धेरैले आफ्नो डेटा पूर्ण रूपमा निजी राख्न रुचाउँछन्। दुवै ठीक हुन्। उपचारकर्तासँग बाँड्नका लागि क्लिनिकल HTML रिपोर्ट नै गोपनीयताका हिसाबले सुरक्षित र HIPAA सँग मेल खाने बाटो हो। <a href="/ne/reporting.html">रिपोर्ट कसरी काम गर्छ</a> हेर्नुहोस्।</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">हामीसँग सम्पर्क गर्नुहोस्</div>
+      <h2 class="h2" style="margin-bottom:16px;">Surfacing बारे प्रश्न छ?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing App Store र Google Play मा उपलब्ध छ। प्रश्न छ भने हामीलाई लेख्नुहोस्।</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">इमेल नै मन पर्छ? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ धन्यवाद। हामी तपाईंलाई सम्पर्क गर्नेछौं।</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">पहिलो नाम</label>
+              <input type="text" id="fname" name="first_name" placeholder="जेन" required>
+            </div>
+            <div class="form-group">
+              <label for="email">इमेल</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">AI एक्सपोर्ट सुविधाबारे प्रश्न छ?</label>
+            <textarea id="message" name="message" placeholder="ऐच्छिक…" style="min-height:80px;"></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">तपाईं के प्रयोग गर्दै हुनुहुन्छ?</label>
+              <select id="device" name="device">
+                <option value="Not said">एउटा छान्नुहोस् (ऐच्छिक)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Android फोन</option>
+                <option value="Computer or tablet">कम्प्युटर वा ट्याब्लेट</option>
+                <option value="Opening a report someone sent me">कसैले पठाएको रिपोर्ट खोल्दै</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">App को संस्करण (ऐच्छिक)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">सन्देश पठाउनुहोस्</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/ne/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>निजी र अफलाइन चल्ने मानसिक स्वास्थ्यका लक्षण र एपिसोड ट्र्याकर। सबै डेटा तपाईंको फोनमै रहन्छ।</p><div class="footer-social" aria-label="सोसियल मिडियामा Surfacing"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Instagram मा Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="X मा Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Reddit मा Surfacing"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div><a class="footer-alt-badge" href="https://alternativeto.net/software/surfacing/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="/assets/alternativeto-badge.svg" alt="AlternativeTo मा Surfacing" width="171" height="55" loading="lazy"></a>
+      </div>
+      <div class="footer-col"><h5>App</h5><ul><li><a href="/ne/patients.html">बिरामीका लागि</a></li><li><a href="/ne/clinicians.html">चिकित्सकका लागि</a></li><li><a href="/ne/research.html">अनुसन्धानका लागि</a></li>
+          <li><a href="/ne/feelings.html">भावनाको सूची</a></li>
+          <li><a href="/ne/mcp.html">AI सहायकका लागि</a></li>
+          <li><a href="/compare.html">app हरू तुलना गर्नुहोस्</a></li>
+          <li><a href="/press.html">प्रेस किट</a></li></ul></div>
+      <div class="footer-col"><h5>विश्लेषण</h5><ul><li><a href="/ne/reporting.html">क्लिनिकल रिपोर्ट</a></li><li><a href="/ne/ai-analytics.html">AI विश्लेषण</a></li><li><a href="/hipaa.html">HIPAA को परिचय</a></li></ul></div>
+      <div class="footer-col"><h5>सम्पर्क</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/ne/#contact">सामान्य जिज्ञासा</a></li><li><a href="/ne/clinicians.html#contact">क्लिनिकल साझेदार</a></li><li><a href="/ne/research.html#contact">अनुसन्धान सहकार्य</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">यहाँ उपलब्ध छ</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge-official" target="_blank" rel="noopener"><img class="sb-img sb-apple" src="/assets/badges/apple-en.svg" alt="App Store बाट डाउनलोड गर्नुहोस्" width="120" height="40"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge-official" target="_blank" rel="noopener"><img class="sb-img sb-google" src="/assets/badges/google-play-en.png" alt="Google Play बाट लिनुहोस्" width="154" height="60" style="--s:1.4881;--t:0.244;--r:0.244;--b:0.244;--l:0.244"></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Knight Developers LLC. सर्वाधिकार सुरक्षित।</span> <span>Surfacing चिकित्सकीय उपकरण होइन · व्यावसायिक स्वास्थ्य सेवाको विकल्प होइन</span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=16" defer></script>
+</body>
+</html>
