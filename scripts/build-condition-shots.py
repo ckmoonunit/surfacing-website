@@ -28,6 +28,7 @@ SRC = os.path.expanduser(os.environ.get('SHOTS_SRC', '~/Pictures/surfacing-store
 OUT = os.path.join(ROOT, 'assets', 'shots')
 MANIFEST = os.path.join(ROOT, 'scripts', 'condition-shots.json')
 WIDTHS = (390, 780)
+FULL_W = 900  # the tap-to-read copy
 MAX_1X = 60_000  # bytes: a 390-wide shot over this gets a lower quality
 # No strip on these pages for now (operator's brief, 12/22). Their PNGs exist; take an id out to show them.
 SKIP = {'bpd', 'schizophrenia'}
@@ -142,7 +143,9 @@ def main():
                 one = os.path.join(d, f'{i:02d}.webp')
                 sizes.append(webp(png, one, WIDTHS[0]))
                 w, h = Image.open(one).size
-                items.append({'src': f'/assets/shots/{lang}/{slug}/{i:02d}.webp', 'w': w, 'h': h, 'alt': alt})
+                # a sharper copy that only loads when someone taps a shot to read it full screen (12/22)
+                webp(png, os.path.join(d, f'{i:02d}-full.webp'), FULL_W)
+                items.append({'src': f'/assets/shots/{lang}/{slug}/{i:02d}.webp', 'full': f'/assets/shots/{lang}/{slug}/{i:02d}-full.webp', 'w': w, 'h': h, 'alt': alt})
             manifest.setdefault(lang, {})[slug] = items
     # a set that is no longer complete (or skipped) loses its files, so a page never points at a stale strip
     for d in glob.glob(os.path.join(OUT, '*', '*')):

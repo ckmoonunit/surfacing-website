@@ -3,30 +3,35 @@
   "acute-stress": [
    {
     "src": "/assets/shots/en/acute-stress/01.webp",
+    "full": "/assets/shots/en/acute-stress/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Acute stress journal, for the days after. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/acute-stress/02.webp",
+    "full": "/assets/shots/en/acute-stress/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every broken night, one bar at a time. Nights with sleep disrupted, from your own entries."
    },
    {
     "src": "/assets/shots/en/acute-stress/03.webp",
+    "full": "/assets/shots/en/acute-stress/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "What the night did to the day. Intensity by what happened at night, from your entries."
    },
    {
     "src": "/assets/shots/en/acute-stress/04.webp",
+    "full": "/assets/shots/en/acute-stress/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Each day since, in your own words. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/acute-stress/05.webp",
+    "full": "/assets/shots/en/acute-stress/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Bring the weeks since to your appointment. Opens offline in any browser. Password protected."
@@ -35,30 +40,35 @@
   "adhd": [
    {
     "src": "/assets/shots/en/adhd/01.webp",
+    "full": "/assets/shots/en/adhd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A quick, private ADHD log. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/adhd/02.webp",
+    "full": "/assets/shots/en/adhd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Short night, scattered day? Focus by hours slept, from your own entries."
    },
    {
     "src": "/assets/shots/en/adhd/03.webp",
+    "full": "/assets/shots/en/adhd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Spirals, shutdowns, side by side. Intensity by episode type, from your entries."
    },
    {
     "src": "/assets/shots/en/adhd/04.webp",
+    "full": "/assets/shots/en/adhd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "What happened, even when you forget. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/adhd/05.webp",
+    "full": "/assets/shots/en/adhd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Less to remember at your appointment. A report for your prescriber. Opens offline, password protected."
@@ -67,30 +77,35 @@
   "adjustment": [
    {
     "src": "/assets/shots/en/adjustment/01.webp",
+    "full": "/assets/shots/en/adjustment/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private adjustment disorder journal. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/adjustment/02.webp",
+    "full": "/assets/shots/en/adjustment/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Putting it off, or taking a step. How you dealt with it, week by week."
    },
    {
     "src": "/assets/shots/en/adjustment/03.webp",
+    "full": "/assets/shots/en/adjustment/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Which stressor weighs the most. Intensity by stressor type, from your entries."
    },
    {
     "src": "/assets/shots/en/adjustment/04.webp",
+    "full": "/assets/shots/en/adjustment/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "The whole change, day by day. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/adjustment/05.webp",
+    "full": "/assets/shots/en/adjustment/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Your therapist sees how it has gone. Opens offline in any browser. Password protected."
@@ -99,30 +114,35 @@
   "agoraphobia": [
    {
     "src": "/assets/shots/en/agoraphobia/01.webp",
+    "full": "/assets/shots/en/agoraphobia/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private agoraphobia journal. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/agoraphobia/02.webp",
+    "full": "/assets/shots/en/agoraphobia/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "How far you got, week after week. Distance from home, from your own entries."
    },
    {
     "src": "/assets/shots/en/agoraphobia/03.webp",
+    "full": "/assets/shots/en/agoraphobia/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Farther from home, and how it felt. Intensity by how far from home, from your entries."
    },
    {
     "src": "/assets/shots/en/agoraphobia/04.webp",
+    "full": "/assets/shots/en/agoraphobia/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every trip out, in your own words. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/agoraphobia/05.webp",
+    "full": "/assets/shots/en/agoraphobia/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Months of trips out, in one report. Opens offline in any browser. Password protected."
@@ -131,30 +151,35 @@
   "anorexia": [
    {
     "src": "/assets/shots/en/anorexia/01.webp",
+    "full": "/assets/shots/en/anorexia/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private anorexia recovery journal. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/anorexia/02.webp",
+    "full": "/assets/shots/en/anorexia/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Bring it to your treatment team. A report that opens offline. Password protected."
    },
    {
     "src": "/assets/shots/en/anorexia/03.webp",
+    "full": "/assets/shots/en/anorexia/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Restricted eating, week by week. Yes and no days, from your own entries."
    },
    {
     "src": "/assets/shots/en/anorexia/04.webp",
+    "full": "/assets/shots/en/anorexia/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "When the fear around eating runs high. Intensity by fear around eating, from your entries."
    },
    {
     "src": "/assets/shots/en/anorexia/05.webp",
+    "full": "/assets/shots/en/anorexia/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every hard meal, in your own words. Opens on the entry you tap, with every answer."
@@ -163,30 +188,35 @@
   "arfid": [
    {
     "src": "/assets/shots/en/arfid/01.webp",
+    "full": "/assets/shots/en/arfid/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private ARFID food journal. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/arfid/02.webp",
+    "full": "/assets/shots/en/arfid/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "How far each food try got. Every hard food try, from your own entries."
    },
    {
     "src": "/assets/shots/en/arfid/03.webp",
+    "full": "/assets/shots/en/arfid/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Which food situations are hardest. Intensity by situation type, from your entries."
    },
    {
     "src": "/assets/shots/en/arfid/04.webp",
+    "full": "/assets/shots/en/arfid/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every new food, written down. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/arfid/05.webp",
+    "full": "/assets/shots/en/arfid/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every try, ready for your clinician. Opens offline in any browser. Password protected."
@@ -195,30 +225,35 @@
   "autism": [
    {
     "src": "/assets/shots/en/autism/01.webp",
+    "full": "/assets/shots/en/autism/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private autism and overload journal. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/autism/02.webp",
+    "full": "/assets/shots/en/autism/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "See the build-up before overload. Signs it was building up, by episode type."
    },
    {
     "src": "/assets/shots/en/autism/03.webp",
+    "full": "/assets/shots/en/autism/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Recovery time, by what happened. Average minutes by episode type, from your entries."
    },
    {
     "src": "/assets/shots/en/autism/04.webp",
+    "full": "/assets/shots/en/autism/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every overload, written your way. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/autism/05.webp",
+    "full": "/assets/shots/en/autism/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Show them, without having to explain. Opens offline in any browser. Password protected."
@@ -227,30 +262,35 @@
   "bdd": [
    {
     "src": "/assets/shots/en/bdd/01.webp",
+    "full": "/assets/shots/en/bdd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private body dysmorphia journal. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/bdd/02.webp",
+    "full": "/assets/shots/en/bdd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Checking and avoiding, week by week. Mirror, photo and comparison days, from your entries."
    },
    {
     "src": "/assets/shots/en/bdd/03.webp",
+    "full": "/assets/shots/en/bdd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Time on appearance worries, over time. Minutes per day, from your own entries."
    },
    {
     "src": "/assets/shots/en/bdd/04.webp",
+    "full": "/assets/shots/en/bdd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every hard day, without judgment. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/bdd/05.webp",
+    "full": "/assets/shots/en/bdd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Show your therapist what the days are like. Opens offline in any browser. Password protected."
@@ -259,30 +299,35 @@
   "bed": [
    {
     "src": "/assets/shots/en/bed/01.webp",
+    "full": "/assets/shots/en/bed/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private binge eating journal. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/bed/02.webp",
+    "full": "/assets/shots/en/bed/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "The urges you didn't act on count too. Acted on and not acted on, from your own entries."
    },
    {
     "src": "/assets/shots/en/bed/03.webp",
+    "full": "/assets/shots/en/bed/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "How aware you were, and how hard it hit. Intensity by awareness level, from your entries."
    },
    {
     "src": "/assets/shots/en/bed/04.webp",
+    "full": "/assets/shots/en/bed/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Each binge or urge, in your words. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/bed/05.webp",
+    "full": "/assets/shots/en/bed/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A report your therapist can read. Opens offline in any browser. Password protected."
@@ -291,30 +336,35 @@
   "bipolar": [
    {
     "src": "/assets/shots/en/bipolar/01.webp",
+    "full": "/assets/shots/en/bipolar/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private bipolar mood tracker. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/bipolar/02.webp",
+    "full": "/assets/shots/en/bipolar/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every mood state, day by day. Mood state by day, from your own entries."
    },
    {
     "src": "/assets/shots/en/bipolar/03.webp",
+    "full": "/assets/shots/en/bipolar/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "How you sleep in each mood. Hours slept by mood state, from your entries."
    },
    {
     "src": "/assets/shots/en/bipolar/04.webp",
+    "full": "/assets/shots/en/bipolar/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every high and low, in your own words. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/bipolar/05.webp",
+    "full": "/assets/shots/en/bipolar/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Months of mood, ready for your doctor. A report for your psychiatrist. Opens offline, password protected."
@@ -323,30 +373,35 @@
   "bulimia": [
    {
     "src": "/assets/shots/en/bulimia/01.webp",
+    "full": "/assets/shots/en/bulimia/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Your bulimia journal, kept private. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/bulimia/02.webp",
+    "full": "/assets/shots/en/bulimia/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Walk in with the whole picture. A report for your treatment team. Password protected."
    },
    {
     "src": "/assets/shots/en/bulimia/03.webp",
+    "full": "/assets/shots/en/bulimia/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Urges, with the hard days shaded. Urge strength over time, from your own entries."
    },
    {
     "src": "/assets/shots/en/bulimia/04.webp",
+    "full": "/assets/shots/en/bulimia/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Where the urge runs strongest. Urge strength, alone or with others, from your entries."
    },
    {
     "src": "/assets/shots/en/bulimia/05.webp",
+    "full": "/assets/shots/en/bulimia/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every urge, in your own words. Opens on the entry you tap, with every answer."
@@ -355,30 +410,35 @@
   "chronic-pain": [
    {
     "src": "/assets/shots/en/chronic-pain/01.webp",
+    "full": "/assets/shots/en/chronic-pain/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private chronic pain journal. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/chronic-pain/02.webp",
+    "full": "/assets/shots/en/chronic-pain/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Months of pain, in one report. For your doctor or PT. Opens offline, password protected."
    },
    {
     "src": "/assets/shots/en/chronic-pain/03.webp",
+    "full": "/assets/shots/en/chronic-pain/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Where it hurts, counted by day. Days per pain location, from your own entries."
    },
    {
     "src": "/assets/shots/en/chronic-pain/04.webp",
+    "full": "/assets/shots/en/chronic-pain/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Back, hips, knees: which hurt worst. Worst pain by location, from your entries."
    },
    {
     "src": "/assets/shots/en/chronic-pain/05.webp",
+    "full": "/assets/shots/en/chronic-pain/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every flare, written down. Opens on the entry you tap, with every answer."
@@ -387,30 +447,35 @@
   "contamination-ocd": [
    {
     "src": "/assets/shots/en/contamination-ocd/01.webp",
+    "full": "/assets/shots/en/contamination-ocd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private contamination OCD log. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/contamination-ocd/02.webp",
+    "full": "/assets/shots/en/contamination-ocd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Each washing urge, and what you did. Did it, waited, or held off, over time."
    },
    {
     "src": "/assets/shots/en/contamination-ocd/03.webp",
+    "full": "/assets/shots/en/contamination-ocd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Which rituals take the most time. Minutes by what the urge pushed you to do."
    },
    {
     "src": "/assets/shots/en/contamination-ocd/04.webp",
+    "full": "/assets/shots/en/contamination-ocd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every wash and wait, in your words. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/contamination-ocd/05.webp",
+    "full": "/assets/shots/en/contamination-ocd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Show your ERP therapist the weeks. Opens offline in any browser. Password protected."
@@ -419,30 +484,35 @@
   "cyclothymia": [
    {
     "src": "/assets/shots/en/cyclothymia/01.webp",
+    "full": "/assets/shots/en/cyclothymia/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private cyclothymia mood log. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/cyclothymia/02.webp",
+    "full": "/assets/shots/en/cyclothymia/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Up, down, and everything between. Mood states over months, from your own entries."
    },
    {
     "src": "/assets/shots/en/cyclothymia/03.webp",
+    "full": "/assets/shots/en/cyclothymia/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Which moods cost you the most. Intensity by mood state, from your entries."
    },
    {
     "src": "/assets/shots/en/cyclothymia/04.webp",
+    "full": "/assets/shots/en/cyclothymia/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every swing, in your own words. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/cyclothymia/05.webp",
+    "full": "/assets/shots/en/cyclothymia/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Months of pattern, not one bad day. Opens offline in any browser. Password protected."
@@ -451,30 +521,35 @@
   "dissociative": [
    {
     "src": "/assets/shots/en/dissociative/01.webp",
+    "full": "/assets/shots/en/dissociative/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private dissociation tracker. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/dissociative/02.webp",
+    "full": "/assets/shots/en/dissociative/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Missing time, added up. Hours of missing time by week, from your own entries."
    },
    {
     "src": "/assets/shots/en/dissociative/03.webp",
+    "full": "/assets/shots/en/dissociative/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "How long each kind of episode lasts. Duration by episode type, from your entries."
    },
    {
     "src": "/assets/shots/en/dissociative/04.webp",
+    "full": "/assets/shots/en/dissociative/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Write it down while it's still there. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/dissociative/05.webp",
+    "full": "/assets/shots/en/dissociative/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "The gaps, written down for your therapist. Opens offline in any browser. Password protected."
@@ -483,30 +558,35 @@
   "dysthymia": [
    {
     "src": "/assets/shots/en/dysthymia/01.webp",
+    "full": "/assets/shots/en/dysthymia/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private journal for dysthymia. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/dysthymia/02.webp",
+    "full": "/assets/shots/en/dysthymia/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Energy and enjoyment, month after month. Every answer, from your own entries."
    },
    {
     "src": "/assets/shots/en/dysthymia/03.webp",
+    "full": "/assets/shots/en/dysthymia/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Alone or with others, side by side. Enjoyment alone or with others, from your entries."
    },
    {
     "src": "/assets/shots/en/dysthymia/04.webp",
+    "full": "/assets/shots/en/dysthymia/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A few words a day, kept for months. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/dysthymia/05.webp",
+    "full": "/assets/shots/en/dysthymia/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Show how long it's really been. Opens offline in any browser. Password protected."
@@ -515,30 +595,35 @@
   "excoriation": [
    {
     "src": "/assets/shots/en/excoriation/01.webp",
+    "full": "/assets/shots/en/excoriation/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private skin picking tracker. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/excoriation/02.webp",
+    "full": "/assets/shots/en/excoriation/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Urges, picked and not picked. Week by week, from your own entries."
    },
    {
     "src": "/assets/shots/en/excoriation/03.webp",
+    "full": "/assets/shots/en/excoriation/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Where it happens, and for how long. Average minutes by body location, from your entries."
    },
    {
     "src": "/assets/shots/en/excoriation/04.webp",
+    "full": "/assets/shots/en/excoriation/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Where, how long, and how it felt after. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/excoriation/05.webp",
+    "full": "/assets/shots/en/excoriation/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Hand your therapist the details. Opens offline in any browser. Password protected."
@@ -547,30 +632,35 @@
   "gad": [
    {
     "src": "/assets/shots/en/gad/01.webp",
+    "full": "/assets/shots/en/gad/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private anxiety and worry journal. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/gad/02.webp",
+    "full": "/assets/shots/en/gad/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "How much of the day the worry took. Time worrying, and setting it aside, from your entries."
    },
    {
     "src": "/assets/shots/en/gad/03.webp",
+    "full": "/assets/shots/en/gad/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Which worries weigh the most. Intensity by worry topic, from your entries."
    },
    {
     "src": "/assets/shots/en/gad/04.webp",
+    "full": "/assets/shots/en/gad/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Out of your head, into the log. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/gad/05.webp",
+    "full": "/assets/shots/en/gad/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Show your therapist every worried week. Opens offline in any browser. Password protected."
@@ -579,30 +669,35 @@
   "gambling": [
    {
     "src": "/assets/shots/en/gambling/01.webp",
+    "full": "/assets/shots/en/gambling/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private gambling urge tracker. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/gambling/02.webp",
+    "full": "/assets/shots/en/gambling/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Urge days and betting days, together. Urge to gamble, with gambling days shaded."
    },
    {
     "src": "/assets/shots/en/gambling/03.webp",
+    "full": "/assets/shots/en/gambling/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "When stopping was the hard part. Minutes gambling, tried to stop or not."
    },
    {
     "src": "/assets/shots/en/gambling/04.webp",
+    "full": "/assets/shots/en/gambling/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every urge, bet or no bet. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/gambling/05.webp",
+    "full": "/assets/shots/en/gambling/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Something real to show your counselor. Opens offline in any browser. Password protected."
@@ -611,30 +706,35 @@
   "grief": [
    {
     "src": "/assets/shots/en/grief/01.webp",
+    "full": "/assets/shots/en/grief/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private grief journal. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/grief/02.webp",
+    "full": "/assets/shots/en/grief/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "What brings the waves on. What brought each wave on, from your own entries."
    },
    {
     "src": "/assets/shots/en/grief/03.webp",
+    "full": "/assets/shots/en/grief/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Which reminders land the hardest. Longing by what brought it on, from your entries."
    },
    {
     "src": "/assets/shots/en/grief/04.webp",
+    "full": "/assets/shots/en/grief/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every wave, and every warm memory. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/grief/05.webp",
+    "full": "/assets/shots/en/grief/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Bring it to your counselor, if you want. Opens offline in any browser. Password protected."
@@ -643,30 +743,35 @@
   "harm-ocd": [
    {
     "src": "/assets/shots/en/harm-ocd/01.webp",
+    "full": "/assets/shots/en/harm-ocd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private harm OCD journal. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/harm-ocd/02.webp",
+    "full": "/assets/shots/en/harm-ocd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Log what you did, not the thought. You never have to write the thought itself."
    },
    {
     "src": "/assets/shots/en/harm-ocd/03.webp",
+    "full": "/assets/shots/en/harm-ocd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Month by month, what you did next. Did it, waited, or held off, from your own entries."
    },
    {
     "src": "/assets/shots/en/harm-ocd/04.webp",
+    "full": "/assets/shots/en/harm-ocd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "The checking, the avoiding, compared. Intensity by what the urge pushed you to do."
    },
    {
     "src": "/assets/shots/en/harm-ocd/05.webp",
+    "full": "/assets/shots/en/harm-ocd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A record for your therapist. Opens offline in any browser. Password protected."
@@ -675,30 +780,35 @@
   "health-anxiety": [
    {
     "src": "/assets/shots/en/health-anxiety/01.webp",
+    "full": "/assets/shots/en/health-anxiety/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private health anxiety journal. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/health-anxiety/02.webp",
+    "full": "/assets/shots/en/health-anxiety/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "How long the relief lasted. By what you did, from your own entries."
    },
    {
     "src": "/assets/shots/en/health-anxiety/03.webp",
+    "full": "/assets/shots/en/health-anxiety/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Where the hours of worry go. Minutes on health worry by what you did."
    },
    {
     "src": "/assets/shots/en/health-anxiety/04.webp",
+    "full": "/assets/shots/en/health-anxiety/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every search and check, written down. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/health-anxiety/05.webp",
+    "full": "/assets/shots/en/health-anxiety/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Show your therapist the pattern. Opens offline in any browser. Password protected."
@@ -707,30 +817,35 @@
   "ied": [
    {
     "src": "/assets/shots/en/ied/01.webp",
+    "full": "/assets/shots/en/ied/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Private anger tracker for IED. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/ied/02.webp",
+    "full": "/assets/shots/en/ied/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "What kind of blowup, counted. Episode types, from your own entries."
    },
    {
     "src": "/assets/shots/en/ied/03.webp",
+    "full": "/assets/shots/en/ied/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Which outbursts you regret most. Regret by episode type, from your entries."
    },
    {
     "src": "/assets/shots/en/ied/04.webp",
+    "full": "/assets/shots/en/ied/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every outburst, start to finish. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/ied/05.webp",
+    "full": "/assets/shots/en/ied/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "The whole stretch, ready for therapy. Opens offline in any browser. Password protected."
@@ -739,30 +854,35 @@
   "insomnia": [
    {
     "src": "/assets/shots/en/insomnia/01.webp",
+    "full": "/assets/shots/en/insomnia/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private insomnia sleep diary. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/insomnia/02.webp",
+    "full": "/assets/shots/en/insomnia/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Time in bed vs. time asleep. Sleep efficiency per night, from your own entries."
    },
    {
     "src": "/assets/shots/en/insomnia/03.webp",
+    "full": "/assets/shots/en/insomnia/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "How long to fall asleep, rested or not. Minutes to fall asleep by felt rested, from your entries."
    },
    {
     "src": "/assets/shots/en/insomnia/04.webp",
+    "full": "/assets/shots/en/insomnia/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every long night, in your own words. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/insomnia/05.webp",
+    "full": "/assets/shots/en/insomnia/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Weeks of nights, ready for your doctor. Opens offline in any browser. Password protected."
@@ -771,30 +891,35 @@
   "mdd": [
    {
     "src": "/assets/shots/en/mdd/01.webp",
+    "full": "/assets/shots/en/mdd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private depression journal. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/mdd/02.webp",
+    "full": "/assets/shots/en/mdd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Show your doctor more than today. Opens offline in any browser. Password protected."
    },
    {
     "src": "/assets/shots/en/mdd/03.webp",
+    "full": "/assets/shots/en/mdd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Appetite and energy, over the months. From your own entries, week by week."
    },
    {
     "src": "/assets/shots/en/mdd/04.webp",
+    "full": "/assets/shots/en/mdd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Canceled plans, and how the day felt. Enjoyment when you isolated or not, from your entries."
    },
    {
     "src": "/assets/shots/en/mdd/05.webp",
+    "full": "/assets/shots/en/mdd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every day, even the one-line ones. Opens on the entry you tap, with every answer."
@@ -803,30 +928,35 @@
   "migraine": [
    {
     "src": "/assets/shots/en/migraine/01.webp",
+    "full": "/assets/shots/en/migraine/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Your migraine diary, private. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/migraine/02.webp",
+    "full": "/assets/shots/en/migraine/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Count your migraine days. Days per month, from your own entries."
    },
    {
     "src": "/assets/shots/en/migraine/03.webp",
+    "full": "/assets/shots/en/migraine/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Which ones hurt the most. Severity by where it hurts, from your entries."
    },
    {
     "src": "/assets/shots/en/migraine/04.webp",
+    "full": "/assets/shots/en/migraine/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every migraine, written down. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/migraine/05.webp",
+    "full": "/assets/shots/en/migraine/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Have the number when they ask. A report for your neurologist. Opens offline, password protected."
@@ -835,30 +965,35 @@
   "nail-biting": [
    {
     "src": "/assets/shots/en/nail-biting/01.webp",
+    "full": "/assets/shots/en/nail-biting/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private nail biting tracker. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/nail-biting/02.webp",
+    "full": "/assets/shots/en/nail-biting/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Each urge logged, bitten or not. Week by week, from your own entries."
    },
    {
     "src": "/assets/shots/en/nail-biting/03.webp",
+    "full": "/assets/shots/en/nail-biting/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Caught early, or on autopilot. Intensity by awareness level, from your entries."
    },
    {
     "src": "/assets/shots/en/nail-biting/04.webp",
+    "full": "/assets/shots/en/nail-biting/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every urge, how long and how aware. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/nail-biting/05.webp",
+    "full": "/assets/shots/en/nail-biting/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Bring the numbers, skip the guesswork. Opens offline in any browser. Password protected."
@@ -867,30 +1002,35 @@
   "ocd": [
    {
     "src": "/assets/shots/en/ocd/01.webp",
+    "full": "/assets/shots/en/ocd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private OCD tracker and journal. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/ocd/02.webp",
+    "full": "/assets/shots/en/ocd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Did it, waited, or held off. Your answer to each urge, over time."
    },
    {
     "src": "/assets/shots/en/ocd/03.webp",
+    "full": "/assets/shots/en/ocd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Held off, did it: minutes for each. Minutes spent by what you did with the urge."
    },
    {
     "src": "/assets/shots/en/ocd/04.webp",
+    "full": "/assets/shots/en/ocd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every urge and what you did. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/ocd/05.webp",
+    "full": "/assets/shots/en/ocd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Bring your ERP work to session. Opens offline in any browser. Password protected."
@@ -899,30 +1039,35 @@
   "odd": [
    {
     "src": "/assets/shots/en/odd/01.webp",
+    "full": "/assets/shots/en/odd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private ODD conflict log. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/odd/02.webp",
+    "full": "/assets/shots/en/odd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Held back or acted on it. Impulses acted on and not, from your own entries."
    },
    {
     "src": "/assets/shots/en/odd/03.webp",
+    "full": "/assets/shots/en/odd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "How long until things cool down. Calm-down time by who it was aimed at."
    },
    {
     "src": "/assets/shots/en/odd/04.webp",
+    "full": "/assets/shots/en/odd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every blowup, and who it was aimed at. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/odd/05.webp",
+    "full": "/assets/shots/en/odd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Something solid to bring to therapy. Opens offline in any browser. Password protected."
@@ -931,30 +1076,35 @@
   "panic": [
    {
     "src": "/assets/shots/en/panic/01.webp",
+    "full": "/assets/shots/en/panic/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private panic disorder tracker. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/panic/02.webp",
+    "full": "/assets/shots/en/panic/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "The worry between the attacks. Attack worry, with attack days shaded, from your entries."
    },
    {
     "src": "/assets/shots/en/panic/03.webp",
+    "full": "/assets/shots/en/panic/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Everything you do just in case. Precautions because of attack worry, counted from your entries."
    },
    {
     "src": "/assets/shots/en/panic/04.webp",
+    "full": "/assets/shots/en/panic/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every attack, timed and written down. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/panic/05.webp",
+    "full": "/assets/shots/en/panic/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Your doctor sees the whole pattern. Opens offline in any browser. Password protected."
@@ -963,30 +1113,35 @@
   "panic-attack": [
    {
     "src": "/assets/shots/en/panic-attack/01.webp",
+    "full": "/assets/shots/en/panic-attack/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private panic attack tracker. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/panic-attack/02.webp",
+    "full": "/assets/shots/en/panic-attack/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "What kind of attack, and how long. Attack context and duration, from your own entries."
    },
    {
     "src": "/assets/shots/en/panic-attack/03.webp",
+    "full": "/assets/shots/en/panic-attack/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Unexpected or not, how long it lasted. Duration by attack context, from your entries."
    },
    {
     "src": "/assets/shots/en/panic-attack/04.webp",
+    "full": "/assets/shots/en/panic-attack/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every attack, in the order it came. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/panic-attack/05.webp",
+    "full": "/assets/shots/en/panic-attack/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "The details, ready for your appointment. Opens offline in any browser. Password protected."
@@ -995,30 +1150,35 @@
   "pmdd": [
    {
     "src": "/assets/shots/en/pmdd/01.webp",
+    "full": "/assets/shots/en/pmdd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private PMDD symptom log. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/pmdd/02.webp",
+    "full": "/assets/shots/en/pmdd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "The week before, by the numbers. Irritability and mood swings by cycle phase."
    },
    {
     "src": "/assets/shots/en/pmdd/03.webp",
+    "full": "/assets/shots/en/pmdd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "What shows up, and how often. Symptoms counted from your own entries."
    },
    {
     "src": "/assets/shots/en/pmdd/04.webp",
+    "full": "/assets/shots/en/pmdd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every hard week, on the record. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/pmdd/05.webp",
+    "full": "/assets/shots/en/pmdd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Show the pattern, cycle after cycle. A report for your doctor. Opens offline, password protected."
@@ -1027,30 +1187,35 @@
   "ptsd": [
    {
     "src": "/assets/shots/en/ptsd/01.webp",
+    "full": "/assets/shots/en/ptsd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private PTSD journal. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/ptsd/02.webp",
+    "full": "/assets/shots/en/ptsd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Your therapist sees it. You don't retell it. Opens offline in any browser. Password protected."
    },
    {
     "src": "/assets/shots/en/ptsd/03.webp",
+    "full": "/assets/shots/en/ptsd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Nightmares and broken sleep, counted. Week by week, from your own entries."
    },
    {
     "src": "/assets/shots/en/ptsd/04.webp",
+    "full": "/assets/shots/en/ptsd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Which flashbacks hit hardest. Intensity by flashback type, from your entries."
    },
    {
     "src": "/assets/shots/en/ptsd/05.webp",
+    "full": "/assets/shots/en/ptsd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every flashback, in your own words. Opens on the entry you tap, with every answer."
@@ -1059,30 +1224,35 @@
   "relationship-ocd": [
    {
     "src": "/assets/shots/en/relationship-ocd/01.webp",
+    "full": "/assets/shots/en/relationship-ocd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private relationship OCD journal. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/relationship-ocd/02.webp",
+    "full": "/assets/shots/en/relationship-ocd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Checked right away, or waited it out. Did it, waited, or held off, over time."
    },
    {
     "src": "/assets/shots/en/relationship-ocd/03.webp",
+    "full": "/assets/shots/en/relationship-ocd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "How much time the checking takes. Minutes by what the urge pushed you to do."
    },
    {
     "src": "/assets/shots/en/relationship-ocd/04.webp",
+    "full": "/assets/shots/en/relationship-ocd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every doubt, and what you did next. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/relationship-ocd/05.webp",
+    "full": "/assets/shots/en/relationship-ocd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Bring months of it to your therapist. Opens offline in any browser. Password protected."
@@ -1091,30 +1261,35 @@
   "rsd": [
    {
     "src": "/assets/shots/en/rsd/01.webp",
+    "full": "/assets/shots/en/rsd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Private rejection sensitivity journal. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/rsd/02.webp",
+    "full": "/assets/shots/en/rsd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "How you react when it hits. Reactions over time, from your own entries."
    },
    {
     "src": "/assets/shots/en/rsd/03.webp",
+    "full": "/assets/shots/en/rsd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "What keeps it going, what lets it pass. Minutes it lasted, by how you reacted."
    },
    {
     "src": "/assets/shots/en/rsd/04.webp",
+    "full": "/assets/shots/en/rsd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every spiral, and what you told yourself. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/rsd/05.webp",
+    "full": "/assets/shots/en/rsd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Bring the pattern to therapy. Opens offline in any browser. Password protected."
@@ -1123,30 +1298,35 @@
   "sad": [
    {
     "src": "/assets/shots/en/sad/01.webp",
+    "full": "/assets/shots/en/sad/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Seasonal depression, logged privately. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/sad/02.webp",
+    "full": "/assets/shots/en/sad/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Less daylight, less energy. Sunlight and energy over months, from your entries."
    },
    {
     "src": "/assets/shots/en/sad/03.webp",
+    "full": "/assets/shots/en/sad/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Watch the season settle in. Average Intensity week by week, from your entries."
    },
    {
     "src": "/assets/shots/en/sad/04.webp",
+    "full": "/assets/shots/en/sad/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every dark morning, written down. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/sad/05.webp",
+    "full": "/assets/shots/en/sad/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Bring the whole winter to your visit. A report for your clinician. Opens offline, password protected."
@@ -1155,30 +1335,35 @@
   "scrupulosity": [
    {
     "src": "/assets/shots/en/scrupulosity/01.webp",
+    "full": "/assets/shots/en/scrupulosity/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private scrupulosity journal. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/scrupulosity/02.webp",
+    "full": "/assets/shots/en/scrupulosity/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "What you did, not what you thought. Opens on the entry you tap. The thought stays yours."
    },
    {
     "src": "/assets/shots/en/scrupulosity/03.webp",
+    "full": "/assets/shots/en/scrupulosity/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "What the urge pushes you to do. Counted from your own entries."
    },
    {
     "src": "/assets/shots/en/scrupulosity/04.webp",
+    "full": "/assets/shots/en/scrupulosity/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Which urges carry the most guilt. Shame or guilt by what the urge pushed you to do."
    },
    {
     "src": "/assets/shots/en/scrupulosity/05.webp",
+    "full": "/assets/shots/en/scrupulosity/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Bring the record to your therapist. Opens offline in any browser. Password protected."
@@ -1187,30 +1372,35 @@
   "social-anxiety": [
    {
     "src": "/assets/shots/en/social-anxiety/01.webp",
+    "full": "/assets/shots/en/social-anxiety/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private social anxiety journal. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/social-anxiety/02.webp",
+    "full": "/assets/shots/en/social-anxiety/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "What you feared, and how it went. Compared with what you feared, from your own entries."
    },
    {
     "src": "/assets/shots/en/social-anxiety/03.webp",
+    "full": "/assets/shots/en/social-anxiety/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Groups, strangers, one on one. Intensity by situation type, from your entries."
    },
    {
     "src": "/assets/shots/en/social-anxiety/04.webp",
+    "full": "/assets/shots/en/social-anxiety/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every hard moment, in your own words. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/social-anxiety/05.webp",
+    "full": "/assets/shots/en/social-anxiety/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Show your therapist what really happened. Opens offline in any browser. Password protected."
@@ -1219,30 +1409,35 @@
   "specific-phobia": [
    {
     "src": "/assets/shots/en/specific-phobia/01.webp",
+    "full": "/assets/shots/en/specific-phobia/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private phobia and exposure log. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/specific-phobia/02.webp",
+    "full": "/assets/shots/en/specific-phobia/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Faced on purpose, week by week. On purpose or it just happened, from your own entries."
    },
    {
     "src": "/assets/shots/en/specific-phobia/03.webp",
+    "full": "/assets/shots/en/specific-phobia/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "How long the fear lasted, each way. Fear duration, on purpose or not, from your entries."
    },
    {
     "src": "/assets/shots/en/specific-phobia/04.webp",
+    "full": "/assets/shots/en/specific-phobia/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every encounter, written down. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/specific-phobia/05.webp",
+    "full": "/assets/shots/en/specific-phobia/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Bring your practice log to the session. Opens offline in any browser. Password protected."
@@ -1251,30 +1446,35 @@
   "substance-use": [
    {
     "src": "/assets/shots/en/substance-use/01.webp",
+    "full": "/assets/shots/en/substance-use/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private sobriety and craving tracker. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/substance-use/02.webp",
+    "full": "/assets/shots/en/substance-use/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Sober days, one square at a time. Used or sober by day, from your own entries."
    },
    {
     "src": "/assets/shots/en/substance-use/03.webp",
+    "full": "/assets/shots/en/substance-use/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Where cravings hit hardest. Craving level, alone or with others."
    },
    {
     "src": "/assets/shots/en/substance-use/04.webp",
+    "full": "/assets/shots/en/substance-use/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every craving, in your own words. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/substance-use/05.webp",
+    "full": "/assets/shots/en/substance-use/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "The real picture, for your counselor. Opens offline in any browser. Password protected."
@@ -1283,30 +1483,35 @@
   "symmetry-ocd": [
    {
     "src": "/assets/shots/en/symmetry-ocd/01.webp",
+    "full": "/assets/shots/en/symmetry-ocd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private symmetry OCD tracker. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/symmetry-ocd/02.webp",
+    "full": "/assets/shots/en/symmetry-ocd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Fix it now, or let it sit. Did it, waited, or held off, over time."
    },
    {
     "src": "/assets/shots/en/symmetry-ocd/03.webp",
+    "full": "/assets/shots/en/symmetry-ocd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Where the redoing eats your time. Minutes by what the urge pushed you to do."
    },
    {
     "src": "/assets/shots/en/symmetry-ocd/04.webp",
+    "full": "/assets/shots/en/symmetry-ocd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Each time it had to feel just right. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/symmetry-ocd/05.webp",
+    "full": "/assets/shots/en/symmetry-ocd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Hand your therapist the full record. Opens offline in any browser. Password protected."
@@ -1315,30 +1520,35 @@
   "tourette": [
    {
     "src": "/assets/shots/en/tourette/01.webp",
+    "full": "/assets/shots/en/tourette/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private tic tracker for Tourette. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/tourette/02.webp",
+    "full": "/assets/shots/en/tourette/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Held them in? See the next day. Severity and urge, that day and the next."
    },
    {
     "src": "/assets/shots/en/tourette/03.webp",
+    "full": "/assets/shots/en/tourette/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Which tics run strongest. Severity by tic type, from your entries."
    },
    {
     "src": "/assets/shots/en/tourette/04.webp",
+    "full": "/assets/shots/en/tourette/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every tic day, with the details. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/tourette/05.webp",
+    "full": "/assets/shots/en/tourette/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Show your neurologist the whole month. Opens offline in any browser. Password protected."
@@ -1347,30 +1557,35 @@
   "trich": [
    {
     "src": "/assets/shots/en/trich/01.webp",
+    "full": "/assets/shots/en/trich/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private hair pulling tracker. No account. No ads. No data collected."
    },
    {
     "src": "/assets/shots/en/trich/02.webp",
+    "full": "/assets/shots/en/trich/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Pulled or not, week by week. Urges acted on and not, from your own entries."
    },
    {
     "src": "/assets/shots/en/trich/03.webp",
+    "full": "/assets/shots/en/trich/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Autopilot sessions run the longest. Average minutes by awareness level, from your entries."
    },
    {
     "src": "/assets/shots/en/trich/04.webp",
+    "full": "/assets/shots/en/trich/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every urge, even the ones you rode out. Opens on the entry you tap, with every answer."
    },
    {
     "src": "/assets/shots/en/trich/05.webp",
+    "full": "/assets/shots/en/trich/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Patterns your therapist can use. Opens offline in any browser. Password protected."
@@ -1379,30 +1594,35 @@
   "type-1-diabetes": [
    {
     "src": "/assets/shots/en/type-1-diabetes/01.webp",
+    "full": "/assets/shots/en/type-1-diabetes/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private type 1 diabetes journal. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/type-1-diabetes/02.webp",
+    "full": "/assets/shots/en/type-1-diabetes/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "The part your numbers don't show. For your care team. Opens offline, password protected."
    },
    {
     "src": "/assets/shots/en/type-1-diabetes/03.webp",
+    "full": "/assets/shots/en/type-1-diabetes/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Heavy days and lows, side by side. How heavy diabetes felt, with low days shaded."
    },
    {
     "src": "/assets/shots/en/type-1-diabetes/04.webp",
+    "full": "/assets/shots/en/type-1-diabetes/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "What makes diabetes heavy. How heavy it felt, by what made it heavy."
    },
    {
     "src": "/assets/shots/en/type-1-diabetes/05.webp",
+    "full": "/assets/shots/en/type-1-diabetes/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every low, and how it felt after. Opens on the entry you tap, with every answer."
@@ -1411,30 +1631,35 @@
   "type-2-diabetes": [
    {
     "src": "/assets/shots/en/type-2-diabetes/01.webp",
+    "full": "/assets/shots/en/type-2-diabetes/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "A private type 2 diabetes journal. No account. No data collected."
    },
    {
     "src": "/assets/shots/en/type-2-diabetes/02.webp",
+    "full": "/assets/shots/en/type-2-diabetes/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "The side of type 2 labs never show. For your care team. Opens offline, password protected."
    },
    {
     "src": "/assets/shots/en/type-2-diabetes/03.webp",
+    "full": "/assets/shots/en/type-2-diabetes/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "How heavy it felt, week by week. How heavy diabetes felt, from your own entries."
    },
    {
     "src": "/assets/shots/en/type-2-diabetes/04.webp",
+    "full": "/assets/shots/en/type-2-diabetes/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Which part weighs the most. How heavy it felt, by what made it heavy."
    },
    {
     "src": "/assets/shots/en/type-2-diabetes/05.webp",
+    "full": "/assets/shots/en/type-2-diabetes/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Every heavy day, in your own words. Opens on the entry you tap, with every answer."
@@ -1445,30 +1670,35 @@
   "acute-stress": [
    {
     "src": "/assets/shots/fr/acute-stress/01.webp",
+    "full": "/assets/shots/fr/acute-stress/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal du stress aigu, pour les jours d'après. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/acute-stress/02.webp",
+    "full": "/assets/shots/fr/acute-stress/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque nuit hachée, une barre à la fois. Nuits au sommeil perturbé, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/acute-stress/03.webp",
+    "full": "/assets/shots/fr/acute-stress/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Ce que la nuit fait à la journée. Intensité selon ce qui s'est passé la nuit."
    },
    {
     "src": "/assets/shots/fr/acute-stress/04.webp",
+    "full": "/assets/shots/fr/acute-stress/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque jour depuis, avec tes mots. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/acute-stress/05.webp",
+    "full": "/assets/shots/fr/acute-stress/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Apporte ces semaines à ton rendez-vous. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -1477,30 +1707,35 @@
   "adhd": [
    {
     "src": "/assets/shots/fr/adhd/01.webp",
+    "full": "/assets/shots/fr/adhd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal TDAH rapide et privé. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/adhd/02.webp",
+    "full": "/assets/shots/fr/adhd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Nuit courte, journée dispersée ? Concentration selon les heures dormies."
    },
    {
     "src": "/assets/shots/fr/adhd/03.webp",
+    "full": "/assets/shots/fr/adhd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Spirales et blocages, côte à côte. Intensité selon le type d'épisode, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/adhd/04.webp",
+    "full": "/assets/shots/fr/adhd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Ce qui s'est passé, même si tu oublies. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/adhd/05.webp",
+    "full": "/assets/shots/fr/adhd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Moins à retenir au rendez-vous. Un rapport pour ton prescripteur. Hors ligne, protégé par mot de passe."
@@ -1509,30 +1744,35 @@
   "adjustment": [
    {
     "src": "/assets/shots/fr/adjustment/01.webp",
+    "full": "/assets/shots/fr/adjustment/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé du trouble de l'adaptation. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/adjustment/02.webp",
+    "full": "/assets/shots/fr/adjustment/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Repousser, ou faire un pas. Comment tu y as fait face, semaine après semaine."
    },
    {
     "src": "/assets/shots/fr/adjustment/03.webp",
+    "full": "/assets/shots/fr/adjustment/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Quel stress pèse le plus. Intensité selon le type de stress, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/adjustment/04.webp",
+    "full": "/assets/shots/fr/adjustment/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Tout le changement, jour après jour. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/adjustment/05.webp",
+    "full": "/assets/shots/fr/adjustment/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Ton thérapeute voit comment ça s'est passé. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -1541,30 +1781,35 @@
   "agoraphobia": [
    {
     "src": "/assets/shots/fr/agoraphobia/01.webp",
+    "full": "/assets/shots/fr/agoraphobia/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé de l'agoraphobie. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/agoraphobia/02.webp",
+    "full": "/assets/shots/fr/agoraphobia/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Jusqu'où tu es allé·e, semaine après semaine. Distance de chez toi, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/agoraphobia/03.webp",
+    "full": "/assets/shots/fr/agoraphobia/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Plus loin de chez toi, et ce que tu as ressenti. Intensité selon la distance de chez toi."
    },
    {
     "src": "/assets/shots/fr/agoraphobia/04.webp",
+    "full": "/assets/shots/fr/agoraphobia/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque sortie, avec tes mots. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/agoraphobia/05.webp",
+    "full": "/assets/shots/fr/agoraphobia/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Des mois de sorties, dans un seul rapport. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -1573,30 +1818,35 @@
   "anorexia": [
    {
     "src": "/assets/shots/fr/anorexia/01.webp",
+    "full": "/assets/shots/fr/anorexia/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé de rétablissement de l'anorexie. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/anorexia/02.webp",
+    "full": "/assets/shots/fr/anorexia/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Apporte-le à ton équipe de soins. Un rapport qui s'ouvre hors ligne. Protégé par mot de passe."
    },
    {
     "src": "/assets/shots/fr/anorexia/03.webp",
+    "full": "/assets/shots/fr/anorexia/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Restriction alimentaire, semaine après semaine. Jours oui et jours non, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/anorexia/04.webp",
+    "full": "/assets/shots/fr/anorexia/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Quand la peur autour de manger monte. Intensité selon la peur autour de la nourriture."
    },
    {
     "src": "/assets/shots/fr/anorexia/05.webp",
+    "full": "/assets/shots/fr/anorexia/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque repas difficile, avec tes mots. S'ouvre sur l'entrée touchée, avec chaque réponse."
@@ -1605,30 +1855,35 @@
   "arfid": [
    {
     "src": "/assets/shots/fr/arfid/01.webp",
+    "full": "/assets/shots/fr/arfid/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal alimentaire ARFID privé. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/arfid/02.webp",
+    "full": "/assets/shots/fr/arfid/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Jusqu'où chaque essai alimentaire est allé. Chaque essai difficile, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/arfid/03.webp",
+    "full": "/assets/shots/fr/arfid/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Les situations de repas les plus dures. Intensité selon le type de situation."
    },
    {
     "src": "/assets/shots/fr/arfid/04.webp",
+    "full": "/assets/shots/fr/arfid/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque nouvel aliment, noté. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/arfid/05.webp",
+    "full": "/assets/shots/fr/arfid/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque essai, prêt pour ton clinicien. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -1637,30 +1892,35 @@
   "autism": [
    {
     "src": "/assets/shots/fr/autism/01.webp",
+    "full": "/assets/shots/fr/autism/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé de l'autisme et des surcharges. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/autism/02.webp",
+    "full": "/assets/shots/fr/autism/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Vois la tension monter avant la surcharge. Signes de montée, par type d'épisode."
    },
    {
     "src": "/assets/shots/fr/autism/03.webp",
+    "full": "/assets/shots/fr/autism/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Le temps de récupération, selon ce qui s'est passé. Minutes en moyenne par type d'épisode."
    },
    {
     "src": "/assets/shots/fr/autism/04.webp",
+    "full": "/assets/shots/fr/autism/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque surcharge, écrite à ta façon. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/autism/05.webp",
+    "full": "/assets/shots/fr/autism/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Montre-leur, sans avoir à expliquer. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -1669,30 +1929,35 @@
   "bdd": [
    {
     "src": "/assets/shots/fr/bdd/01.webp",
+    "full": "/assets/shots/fr/bdd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé de la dysmorphie corporelle. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/bdd/02.webp",
+    "full": "/assets/shots/fr/bdd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Vérifier et éviter, semaine après semaine. Jours de miroir, de photos et de comparaison."
    },
    {
     "src": "/assets/shots/fr/bdd/03.webp",
+    "full": "/assets/shots/fr/bdd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Le temps passé à t'inquiéter de ton apparence. Minutes par jour, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/bdd/04.webp",
+    "full": "/assets/shots/fr/bdd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque jour difficile, sans jugement. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/bdd/05.webp",
+    "full": "/assets/shots/fr/bdd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Montre à ton thérapeute à quoi ressemblent tes jours. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -1701,30 +1966,35 @@
   "bed": [
    {
     "src": "/assets/shots/fr/bed/01.webp",
+    "full": "/assets/shots/fr/bed/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé de l'hyperphagie boulimique. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/bed/02.webp",
+    "full": "/assets/shots/fr/bed/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Les envies auxquelles tu n'as pas cédé comptent aussi. Envies suivies ou non, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/bed/03.webp",
+    "full": "/assets/shots/fr/bed/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "À quel point tu en étais conscient·e, et l'intensité. Intensité selon le niveau de conscience."
    },
    {
     "src": "/assets/shots/fr/bed/04.webp",
+    "full": "/assets/shots/fr/bed/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque crise ou envie, avec tes mots. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/bed/05.webp",
+    "full": "/assets/shots/fr/bed/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un rapport que ton thérapeute peut lire. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -1733,30 +2003,35 @@
   "bipolar": [
    {
     "src": "/assets/shots/fr/bipolar/01.webp",
+    "full": "/assets/shots/fr/bipolar/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un suivi privé de l'humeur bipolaire. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/bipolar/02.webp",
+    "full": "/assets/shots/fr/bipolar/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque état d'humeur, jour après jour. État d'humeur par jour, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/bipolar/03.webp",
+    "full": "/assets/shots/fr/bipolar/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Comment tu dors selon ton humeur. Heures de sommeil par état d'humeur."
    },
    {
     "src": "/assets/shots/fr/bipolar/04.webp",
+    "full": "/assets/shots/fr/bipolar/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque haut et chaque bas, avec tes mots. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/bipolar/05.webp",
+    "full": "/assets/shots/fr/bipolar/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Des mois d'humeur, prêts pour ton médecin. Un rapport pour ton psychiatre. Hors ligne, protégé par mot de passe."
@@ -1765,30 +2040,35 @@
   "bulimia": [
    {
     "src": "/assets/shots/fr/bulimia/01.webp",
+    "full": "/assets/shots/fr/bulimia/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Ton journal de la boulimie, en privé. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/bulimia/02.webp",
+    "full": "/assets/shots/fr/bulimia/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Arrive avec la vue d'ensemble. Un rapport pour ton équipe de soins. Protégé par mot de passe."
    },
    {
     "src": "/assets/shots/fr/bulimia/03.webp",
+    "full": "/assets/shots/fr/bulimia/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Les envies, avec les jours difficiles ombrés. Force de l'envie au fil du temps."
    },
    {
     "src": "/assets/shots/fr/bulimia/04.webp",
+    "full": "/assets/shots/fr/bulimia/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Où l'envie est la plus forte. Force de l'envie, seul·e ou avec d'autres."
    },
    {
     "src": "/assets/shots/fr/bulimia/05.webp",
+    "full": "/assets/shots/fr/bulimia/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque envie, avec tes mots. S'ouvre sur l'entrée touchée, avec chaque réponse."
@@ -1797,30 +2077,35 @@
   "chronic-pain": [
    {
     "src": "/assets/shots/fr/chronic-pain/01.webp",
+    "full": "/assets/shots/fr/chronic-pain/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé de la douleur chronique. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/chronic-pain/02.webp",
+    "full": "/assets/shots/fr/chronic-pain/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Des mois de douleur, dans un seul rapport. Pour ton médecin ou ton kiné. Hors ligne, protégé par mot de passe."
    },
    {
     "src": "/assets/shots/fr/chronic-pain/03.webp",
+    "full": "/assets/shots/fr/chronic-pain/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Où ça fait mal, compté par jour. Jours par zone de douleur, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/chronic-pain/04.webp",
+    "full": "/assets/shots/fr/chronic-pain/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Dos, hanches, genoux : ce qui fait le plus mal. Pire douleur selon la zone, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/chronic-pain/05.webp",
+    "full": "/assets/shots/fr/chronic-pain/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque poussée, notée. S'ouvre sur l'entrée touchée, avec chaque réponse."
@@ -1829,30 +2114,35 @@
   "contamination-ocd": [
    {
     "src": "/assets/shots/fr/contamination-ocd/01.webp",
+    "full": "/assets/shots/fr/contamination-ocd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé du TOC de la souillure. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/contamination-ocd/02.webp",
+    "full": "/assets/shots/fr/contamination-ocd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque envie de laver, et ce que tu as fait. Fait, attendu ou résisté, au fil du temps."
    },
    {
     "src": "/assets/shots/fr/contamination-ocd/03.webp",
+    "full": "/assets/shots/fr/contamination-ocd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Les rituels qui prennent le plus de temps. Minutes selon ce que l'envie te poussait à faire."
    },
    {
     "src": "/assets/shots/fr/contamination-ocd/04.webp",
+    "full": "/assets/shots/fr/contamination-ocd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque lavage et chaque attente, avec tes mots. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/contamination-ocd/05.webp",
+    "full": "/assets/shots/fr/contamination-ocd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Montre tes semaines à ton thérapeute ERP. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -1861,30 +2151,35 @@
   "cyclothymia": [
    {
     "src": "/assets/shots/fr/cyclothymia/01.webp",
+    "full": "/assets/shots/fr/cyclothymia/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé de l'humeur en cyclothymie. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/cyclothymia/02.webp",
+    "full": "/assets/shots/fr/cyclothymia/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "En haut, en bas, et tout l'entre-deux. États d'humeur sur des mois, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/cyclothymia/03.webp",
+    "full": "/assets/shots/fr/cyclothymia/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Les humeurs qui te coûtent le plus. Intensité selon l'état d'humeur, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/cyclothymia/04.webp",
+    "full": "/assets/shots/fr/cyclothymia/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque bascule, avec tes mots. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/cyclothymia/05.webp",
+    "full": "/assets/shots/fr/cyclothymia/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Des mois de tendances, pas un seul mauvais jour. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -1893,30 +2188,35 @@
   "dissociative": [
    {
     "src": "/assets/shots/fr/dissociative/01.webp",
+    "full": "/assets/shots/fr/dissociative/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un suivi privé de la dissociation. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/dissociative/02.webp",
+    "full": "/assets/shots/fr/dissociative/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Le temps perdu, additionné. Heures de temps perdu par semaine."
    },
    {
     "src": "/assets/shots/fr/dissociative/03.webp",
+    "full": "/assets/shots/fr/dissociative/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Combien de temps dure chaque type d'épisode. Durée selon le type d'épisode, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/dissociative/04.webp",
+    "full": "/assets/shots/fr/dissociative/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Écris-le tant que c'est encore là. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/dissociative/05.webp",
+    "full": "/assets/shots/fr/dissociative/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Les trous, notés pour ton thérapeute. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -1925,30 +2225,35 @@
   "dysthymia": [
    {
     "src": "/assets/shots/fr/dysthymia/01.webp",
+    "full": "/assets/shots/fr/dysthymia/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé pour la dysthymie. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/dysthymia/02.webp",
+    "full": "/assets/shots/fr/dysthymia/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Énergie et plaisir, mois après mois. Chaque réponse, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/dysthymia/03.webp",
+    "full": "/assets/shots/fr/dysthymia/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Seul·e ou avec d'autres, côte à côte. Plaisir seul·e ou avec d'autres, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/dysthymia/04.webp",
+    "full": "/assets/shots/fr/dysthymia/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Quelques mots par jour, gardés des mois. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/dysthymia/05.webp",
+    "full": "/assets/shots/fr/dysthymia/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Montre depuis combien de temps ça dure. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -1957,30 +2262,35 @@
   "excoriation": [
    {
     "src": "/assets/shots/fr/excoriation/01.webp",
+    "full": "/assets/shots/fr/excoriation/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un suivi privé de la dermatillomanie. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/excoriation/02.webp",
+    "full": "/assets/shots/fr/excoriation/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Les envies, cédées ou non. Semaine après semaine, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/excoriation/03.webp",
+    "full": "/assets/shots/fr/excoriation/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Où ça arrive, et pendant combien de temps. Minutes en moyenne selon la zone du corps."
    },
    {
     "src": "/assets/shots/fr/excoriation/04.webp",
+    "full": "/assets/shots/fr/excoriation/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Où, combien de temps, et l'effet après. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/excoriation/05.webp",
+    "full": "/assets/shots/fr/excoriation/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Donne les détails à ton thérapeute. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -1989,30 +2299,35 @@
   "gad": [
    {
     "src": "/assets/shots/fr/gad/01.webp",
+    "full": "/assets/shots/fr/gad/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé de l'anxiété et des inquiétudes. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/gad/02.webp",
+    "full": "/assets/shots/fr/gad/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "La part de la journée prise par l'inquiétude. Temps d'inquiétude, et la mettre de côté."
    },
    {
     "src": "/assets/shots/fr/gad/03.webp",
+    "full": "/assets/shots/fr/gad/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Les inquiétudes qui pèsent le plus. Intensité selon le sujet d'inquiétude."
    },
    {
     "src": "/assets/shots/fr/gad/04.webp",
+    "full": "/assets/shots/fr/gad/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Hors de ta tête, dans le journal. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/gad/05.webp",
+    "full": "/assets/shots/fr/gad/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Montre à ton thérapeute chaque semaine inquiète. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2021,30 +2336,35 @@
   "gambling": [
    {
     "src": "/assets/shots/fr/gambling/01.webp",
+    "full": "/assets/shots/fr/gambling/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un suivi privé des envies de jouer. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/gambling/02.webp",
+    "full": "/assets/shots/fr/gambling/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Jours d'envie et jours de jeu, ensemble. Envie de jouer, jours de jeu ombrés."
    },
    {
     "src": "/assets/shots/fr/gambling/03.webp",
+    "full": "/assets/shots/fr/gambling/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Quand t'arrêter était le plus dur. Minutes de jeu, selon que tu as essayé d'arrêter."
    },
    {
     "src": "/assets/shots/fr/gambling/04.webp",
+    "full": "/assets/shots/fr/gambling/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque envie, avec ou sans mise. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/gambling/05.webp",
+    "full": "/assets/shots/fr/gambling/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Du concret à montrer à ton conseiller. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2053,30 +2373,35 @@
   "grief": [
    {
     "src": "/assets/shots/fr/grief/01.webp",
+    "full": "/assets/shots/fr/grief/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal de deuil privé. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/grief/02.webp",
+    "full": "/assets/shots/fr/grief/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Ce qui fait venir les vagues. Ce qui a amené chaque vague, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/grief/03.webp",
+    "full": "/assets/shots/fr/grief/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Les rappels qui touchent le plus fort. Manque selon ce qui l'a amené, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/grief/04.webp",
+    "full": "/assets/shots/fr/grief/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque vague, et chaque souvenir tendre. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/grief/05.webp",
+    "full": "/assets/shots/fr/grief/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "À apporter à ton accompagnant, si tu veux. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2085,30 +2410,35 @@
   "harm-ocd": [
    {
     "src": "/assets/shots/fr/harm-ocd/01.webp",
+    "full": "/assets/shots/fr/harm-ocd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé du TOC agressif. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/harm-ocd/02.webp",
+    "full": "/assets/shots/fr/harm-ocd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Note ce que tu as fait, pas la pensée. Tu n'as jamais à écrire la pensée elle-même."
    },
    {
     "src": "/assets/shots/fr/harm-ocd/03.webp",
+    "full": "/assets/shots/fr/harm-ocd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Mois après mois, ce que tu as fait ensuite. Fait, attendu ou résisté, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/harm-ocd/04.webp",
+    "full": "/assets/shots/fr/harm-ocd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Vérifier, éviter, comparés. Intensité selon ce que l'envie te poussait à faire."
    },
    {
     "src": "/assets/shots/fr/harm-ocd/05.webp",
+    "full": "/assets/shots/fr/harm-ocd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un suivi pour ton thérapeute. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2117,30 +2447,35 @@
   "health-anxiety": [
    {
     "src": "/assets/shots/fr/health-anxiety/01.webp",
+    "full": "/assets/shots/fr/health-anxiety/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé de l'anxiété liée à la santé. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/health-anxiety/02.webp",
+    "full": "/assets/shots/fr/health-anxiety/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Combien de temps le soulagement a duré. Selon ce que tu as fait, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/health-anxiety/03.webp",
+    "full": "/assets/shots/fr/health-anxiety/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Où partent les heures d'inquiétude. Minutes d'inquiétude selon ce que tu as fait."
    },
    {
     "src": "/assets/shots/fr/health-anxiety/04.webp",
+    "full": "/assets/shots/fr/health-anxiety/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque recherche et vérification, notée. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/health-anxiety/05.webp",
+    "full": "/assets/shots/fr/health-anxiety/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Montre la tendance à ton thérapeute. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2149,30 +2484,35 @@
   "ied": [
    {
     "src": "/assets/shots/fr/ied/01.webp",
+    "full": "/assets/shots/fr/ied/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un suivi privé de la colère pour le TEI. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/ied/02.webp",
+    "full": "/assets/shots/fr/ied/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Quel genre d'explosion, compté. Types d'épisodes, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/ied/03.webp",
+    "full": "/assets/shots/fr/ied/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Les accès que tu regrettes le plus. Regret selon le type d'épisode, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/ied/04.webp",
+    "full": "/assets/shots/fr/ied/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque accès de colère, du début à la fin. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/ied/05.webp",
+    "full": "/assets/shots/fr/ied/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Toute la période, prête pour la thérapie. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2181,30 +2521,35 @@
   "insomnia": [
    {
     "src": "/assets/shots/fr/insomnia/01.webp",
+    "full": "/assets/shots/fr/insomnia/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal de sommeil privé pour l'insomnie. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/insomnia/02.webp",
+    "full": "/assets/shots/fr/insomnia/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Temps au lit et temps endormi. Efficacité du sommeil par nuit, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/insomnia/03.webp",
+    "full": "/assets/shots/fr/insomnia/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Le temps d'endormissement, reposé·e ou non. Minutes pour t'endormir, selon que tu étais reposé·e."
    },
    {
     "src": "/assets/shots/fr/insomnia/04.webp",
+    "full": "/assets/shots/fr/insomnia/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque longue nuit, avec tes mots. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/insomnia/05.webp",
+    "full": "/assets/shots/fr/insomnia/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Des semaines de nuits, prêtes pour ton médecin. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2213,30 +2558,35 @@
   "mdd": [
    {
     "src": "/assets/shots/fr/mdd/01.webp",
+    "full": "/assets/shots/fr/mdd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé de la dépression. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/mdd/02.webp",
+    "full": "/assets/shots/fr/mdd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Montre à ton médecin plus qu'aujourd'hui. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
    },
    {
     "src": "/assets/shots/fr/mdd/03.webp",
+    "full": "/assets/shots/fr/mdd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Appétit et énergie, au fil des mois. D'après tes entrées, semaine après semaine."
    },
    {
     "src": "/assets/shots/fr/mdd/04.webp",
+    "full": "/assets/shots/fr/mdd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Projets annulés, et comment était la journée. Plaisir selon que tu t'es isolé·e ou non."
    },
    {
     "src": "/assets/shots/fr/mdd/05.webp",
+    "full": "/assets/shots/fr/mdd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque jour, même ceux d'une seule ligne. S'ouvre sur l'entrée touchée, avec chaque réponse."
@@ -2245,30 +2595,35 @@
   "migraine": [
    {
     "src": "/assets/shots/fr/migraine/01.webp",
+    "full": "/assets/shots/fr/migraine/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Ton journal de migraine, en privé. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/migraine/02.webp",
+    "full": "/assets/shots/fr/migraine/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Compte tes jours de migraine. Jours par mois, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/migraine/03.webp",
+    "full": "/assets/shots/fr/migraine/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Celles qui font le plus mal. Sévérité selon l'endroit de la douleur."
    },
    {
     "src": "/assets/shots/fr/migraine/04.webp",
+    "full": "/assets/shots/fr/migraine/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque migraine, notée. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/migraine/05.webp",
+    "full": "/assets/shots/fr/migraine/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Aie le chiffre quand on te le demande. Un rapport pour ton neurologue. Hors ligne, protégé par mot de passe."
@@ -2277,30 +2632,35 @@
   "nail-biting": [
    {
     "src": "/assets/shots/fr/nail-biting/01.webp",
+    "full": "/assets/shots/fr/nail-biting/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un suivi privé de l'onychophagie. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/nail-biting/02.webp",
+    "full": "/assets/shots/fr/nail-biting/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque envie notée, rongé ou non. Semaine après semaine, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/nail-biting/03.webp",
+    "full": "/assets/shots/fr/nail-biting/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Repéré tôt, ou en pilote automatique. Intensité selon le niveau de conscience."
    },
    {
     "src": "/assets/shots/fr/nail-biting/04.webp",
+    "full": "/assets/shots/fr/nail-biting/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque envie, sa durée et ta conscience. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/nail-biting/05.webp",
+    "full": "/assets/shots/fr/nail-biting/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Apporte les chiffres, pas des suppositions. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2309,30 +2669,35 @@
   "ocd": [
    {
     "src": "/assets/shots/fr/ocd/01.webp",
+    "full": "/assets/shots/fr/ocd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un suivi et journal privé des TOC. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/ocd/02.webp",
+    "full": "/assets/shots/fr/ocd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Fait, attendu, ou résisté. Ta réponse à chaque envie, au fil du temps."
    },
    {
     "src": "/assets/shots/fr/ocd/03.webp",
+    "full": "/assets/shots/fr/ocd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Résisté, fait : les minutes de chacun. Minutes selon ce que tu as fait de l'envie."
    },
    {
     "src": "/assets/shots/fr/ocd/04.webp",
+    "full": "/assets/shots/fr/ocd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque envie et ce que tu as fait. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/ocd/05.webp",
+    "full": "/assets/shots/fr/ocd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Apporte ton travail ERP en séance. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2341,30 +2706,35 @@
   "odd": [
    {
     "src": "/assets/shots/fr/odd/01.webp",
+    "full": "/assets/shots/fr/odd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé des conflits (TOP). Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/odd/02.webp",
+    "full": "/assets/shots/fr/odd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Retenu, ou passé à l'acte. Impulsions suivies ou non, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/odd/03.webp",
+    "full": "/assets/shots/fr/odd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Combien de temps avant que ça retombe. Temps pour te calmer selon qui était visé."
    },
    {
     "src": "/assets/shots/fr/odd/04.webp",
+    "full": "/assets/shots/fr/odd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque explosion, et qui était visé. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/odd/05.webp",
+    "full": "/assets/shots/fr/odd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Du solide à apporter en thérapie. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2373,30 +2743,35 @@
   "panic": [
    {
     "src": "/assets/shots/fr/panic/01.webp",
+    "full": "/assets/shots/fr/panic/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un suivi privé du trouble panique. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/panic/02.webp",
+    "full": "/assets/shots/fr/panic/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "L'inquiétude entre les crises. Peur d'une crise, jours de crise ombrés."
    },
    {
     "src": "/assets/shots/fr/panic/03.webp",
+    "full": "/assets/shots/fr/panic/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Tout ce que tu fais au cas où. Précautions par peur d'une crise, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/panic/04.webp",
+    "full": "/assets/shots/fr/panic/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque crise, chronométrée et notée. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/panic/05.webp",
+    "full": "/assets/shots/fr/panic/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Ton médecin voit toute la tendance. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2405,30 +2780,35 @@
   "panic-attack": [
    {
     "src": "/assets/shots/fr/panic-attack/01.webp",
+    "full": "/assets/shots/fr/panic-attack/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un suivi privé des crises de panique. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/panic-attack/02.webp",
+    "full": "/assets/shots/fr/panic-attack/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Quel genre de crise, et combien de temps. Contexte et durée des crises, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/panic-attack/03.webp",
+    "full": "/assets/shots/fr/panic-attack/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Inattendue ou non, combien de temps. Durée selon le contexte de la crise."
    },
    {
     "src": "/assets/shots/fr/panic-attack/04.webp",
+    "full": "/assets/shots/fr/panic-attack/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque crise, dans l'ordre. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/panic-attack/05.webp",
+    "full": "/assets/shots/fr/panic-attack/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Les détails, prêts pour ton rendez-vous. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2437,30 +2817,35 @@
   "pmdd": [
    {
     "src": "/assets/shots/fr/pmdd/01.webp",
+    "full": "/assets/shots/fr/pmdd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé des symptômes du TDPM. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/pmdd/02.webp",
+    "full": "/assets/shots/fr/pmdd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "La semaine d'avant, en chiffres. Irritabilité et sautes d'humeur selon la phase."
    },
    {
     "src": "/assets/shots/fr/pmdd/03.webp",
+    "full": "/assets/shots/fr/pmdd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Ce qui apparaît, et à quelle fréquence. Symptômes comptés d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/pmdd/04.webp",
+    "full": "/assets/shots/fr/pmdd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque semaine difficile, notée. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/pmdd/05.webp",
+    "full": "/assets/shots/fr/pmdd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Montre la tendance, cycle après cycle. Un rapport pour ton médecin. Hors ligne, protégé par mot de passe."
@@ -2469,30 +2854,35 @@
   "ptsd": [
    {
     "src": "/assets/shots/fr/ptsd/01.webp",
+    "full": "/assets/shots/fr/ptsd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé du TSPT. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/ptsd/02.webp",
+    "full": "/assets/shots/fr/ptsd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Ton thérapeute le voit. Tu n'as pas à le raconter. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
    },
    {
     "src": "/assets/shots/fr/ptsd/03.webp",
+    "full": "/assets/shots/fr/ptsd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Cauchemars et sommeil haché, comptés. Semaine après semaine, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/ptsd/04.webp",
+    "full": "/assets/shots/fr/ptsd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Les flashbacks qui frappent le plus. Intensité selon le type de flashback."
    },
    {
     "src": "/assets/shots/fr/ptsd/05.webp",
+    "full": "/assets/shots/fr/ptsd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque flashback, avec tes mots. S'ouvre sur l'entrée touchée, avec chaque réponse."
@@ -2501,30 +2891,35 @@
   "relationship-ocd": [
    {
     "src": "/assets/shots/fr/relationship-ocd/01.webp",
+    "full": "/assets/shots/fr/relationship-ocd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé du TOC relationnel. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/relationship-ocd/02.webp",
+    "full": "/assets/shots/fr/relationship-ocd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Vérifié tout de suite, ou attendu. Fait, attendu ou résisté, au fil du temps."
    },
    {
     "src": "/assets/shots/fr/relationship-ocd/03.webp",
+    "full": "/assets/shots/fr/relationship-ocd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Le temps que prennent les vérifications. Minutes selon ce que l'envie te poussait à faire."
    },
    {
     "src": "/assets/shots/fr/relationship-ocd/04.webp",
+    "full": "/assets/shots/fr/relationship-ocd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque doute, et ce que tu as fait ensuite. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/relationship-ocd/05.webp",
+    "full": "/assets/shots/fr/relationship-ocd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Des mois de suivi pour ton thérapeute. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2533,30 +2928,35 @@
   "sad": [
    {
     "src": "/assets/shots/fr/sad/01.webp",
+    "full": "/assets/shots/fr/sad/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "La dépression saisonnière, notée en privé. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/sad/02.webp",
+    "full": "/assets/shots/fr/sad/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Moins de jour, moins d'énergie. Soleil et énergie sur des mois, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/sad/03.webp",
+    "full": "/assets/shots/fr/sad/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Regarde la saison s'installer. Intensité moyenne semaine après semaine."
    },
    {
     "src": "/assets/shots/fr/sad/04.webp",
+    "full": "/assets/shots/fr/sad/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque matin sombre, noté. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/sad/05.webp",
+    "full": "/assets/shots/fr/sad/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Apporte tout l'hiver à ta consultation. Un rapport pour ton clinicien. Hors ligne, protégé par mot de passe."
@@ -2565,30 +2965,35 @@
   "scrupulosity": [
    {
     "src": "/assets/shots/fr/scrupulosity/01.webp",
+    "full": "/assets/shots/fr/scrupulosity/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé de la scrupulosité. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/scrupulosity/02.webp",
+    "full": "/assets/shots/fr/scrupulosity/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Ce que tu as fait, pas ce que tu as pensé. S'ouvre sur l'entrée touchée. La pensée reste à toi."
    },
    {
     "src": "/assets/shots/fr/scrupulosity/03.webp",
+    "full": "/assets/shots/fr/scrupulosity/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Ce que l'envie te pousse à faire. Compté d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/scrupulosity/04.webp",
+    "full": "/assets/shots/fr/scrupulosity/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Les envies qui portent le plus de culpabilité. Honte ou culpabilité selon ce que l'envie poussait à faire."
    },
    {
     "src": "/assets/shots/fr/scrupulosity/05.webp",
+    "full": "/assets/shots/fr/scrupulosity/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Apporte le suivi à ton thérapeute. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2597,30 +3002,35 @@
   "social-anxiety": [
    {
     "src": "/assets/shots/fr/social-anxiety/01.webp",
+    "full": "/assets/shots/fr/social-anxiety/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé de l'anxiété sociale. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/social-anxiety/02.webp",
+    "full": "/assets/shots/fr/social-anxiety/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Ce que tu craignais, et comment ça s'est passé. Comparé à ce que tu craignais, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/social-anxiety/03.webp",
+    "full": "/assets/shots/fr/social-anxiety/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Groupes, inconnus, en tête-à-tête. Intensité selon le type de situation."
    },
    {
     "src": "/assets/shots/fr/social-anxiety/04.webp",
+    "full": "/assets/shots/fr/social-anxiety/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque moment difficile, avec tes mots. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/social-anxiety/05.webp",
+    "full": "/assets/shots/fr/social-anxiety/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Montre à ton thérapeute ce qui s'est vraiment passé. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2629,30 +3039,35 @@
   "specific-phobia": [
    {
     "src": "/assets/shots/fr/specific-phobia/01.webp",
+    "full": "/assets/shots/fr/specific-phobia/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé des phobies et expositions. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/specific-phobia/02.webp",
+    "full": "/assets/shots/fr/specific-phobia/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Affronté exprès, semaine après semaine. Exprès ou par hasard, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/specific-phobia/03.webp",
+    "full": "/assets/shots/fr/specific-phobia/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Combien de temps la peur a duré, dans chaque cas. Durée de la peur, exprès ou non."
    },
    {
     "src": "/assets/shots/fr/specific-phobia/04.webp",
+    "full": "/assets/shots/fr/specific-phobia/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque rencontre, notée. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/specific-phobia/05.webp",
+    "full": "/assets/shots/fr/specific-phobia/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Apporte ton journal d'exposition en séance. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2661,30 +3076,35 @@
   "substance-use": [
    {
     "src": "/assets/shots/fr/substance-use/01.webp",
+    "full": "/assets/shots/fr/substance-use/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un suivi privé de la sobriété et des envies. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/substance-use/02.webp",
+    "full": "/assets/shots/fr/substance-use/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Jours sobres, un carré à la fois. Consommé ou sobre par jour, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/substance-use/03.webp",
+    "full": "/assets/shots/fr/substance-use/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Où les envies frappent le plus fort. Niveau d'envie, seul·e ou avec d'autres."
    },
    {
     "src": "/assets/shots/fr/substance-use/04.webp",
+    "full": "/assets/shots/fr/substance-use/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque envie, avec tes mots. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/substance-use/05.webp",
+    "full": "/assets/shots/fr/substance-use/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "La vraie image, pour ton conseiller. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2693,30 +3113,35 @@
   "symmetry-ocd": [
    {
     "src": "/assets/shots/fr/symmetry-ocd/01.webp",
+    "full": "/assets/shots/fr/symmetry-ocd/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un suivi privé du TOC de symétrie. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/symmetry-ocd/02.webp",
+    "full": "/assets/shots/fr/symmetry-ocd/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Corriger tout de suite, ou laisser tel quel. Fait, attendu ou résisté, au fil du temps."
    },
    {
     "src": "/assets/shots/fr/symmetry-ocd/03.webp",
+    "full": "/assets/shots/fr/symmetry-ocd/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Où refaire te prend du temps. Minutes selon ce que l'envie te poussait à faire."
    },
    {
     "src": "/assets/shots/fr/symmetry-ocd/04.webp",
+    "full": "/assets/shots/fr/symmetry-ocd/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque fois que ça devait être juste comme il faut. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/symmetry-ocd/05.webp",
+    "full": "/assets/shots/fr/symmetry-ocd/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Donne tout le suivi à ton thérapeute. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2725,30 +3150,35 @@
   "tourette": [
    {
     "src": "/assets/shots/fr/tourette/01.webp",
+    "full": "/assets/shots/fr/tourette/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un suivi privé des tics pour Tourette. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/tourette/02.webp",
+    "full": "/assets/shots/fr/tourette/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Retenus ? Vois le lendemain. Sévérité et envie, le jour même et le lendemain."
    },
    {
     "src": "/assets/shots/fr/tourette/03.webp",
+    "full": "/assets/shots/fr/tourette/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Les tics les plus forts. Sévérité selon le type de tic, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/tourette/04.webp",
+    "full": "/assets/shots/fr/tourette/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque jour de tics, avec les détails. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/tourette/05.webp",
+    "full": "/assets/shots/fr/tourette/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Montre tout le mois à ton neurologue. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2757,30 +3187,35 @@
   "trich": [
    {
     "src": "/assets/shots/fr/trich/01.webp",
+    "full": "/assets/shots/fr/trich/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un suivi privé de la trichotillomanie. Sans compte. Sans pub. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/trich/02.webp",
+    "full": "/assets/shots/fr/trich/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Arraché ou non, semaine après semaine. Envies suivies ou non, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/trich/03.webp",
+    "full": "/assets/shots/fr/trich/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Le pilote automatique dure le plus longtemps. Minutes en moyenne selon le niveau de conscience."
    },
    {
     "src": "/assets/shots/fr/trich/04.webp",
+    "full": "/assets/shots/fr/trich/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque envie, même celles que tu as laissé passer. S'ouvre sur l'entrée touchée, avec chaque réponse."
    },
    {
     "src": "/assets/shots/fr/trich/05.webp",
+    "full": "/assets/shots/fr/trich/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Des tendances utiles à ton thérapeute. S'ouvre hors ligne dans tout navigateur. Protégé par mot de passe."
@@ -2789,30 +3224,35 @@
   "type-1-diabetes": [
    {
     "src": "/assets/shots/fr/type-1-diabetes/01.webp",
+    "full": "/assets/shots/fr/type-1-diabetes/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé du diabète de type 1. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/type-1-diabetes/02.webp",
+    "full": "/assets/shots/fr/type-1-diabetes/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Ce que tes chiffres ne montrent pas. Pour ton équipe de soins. Hors ligne, protégé par mot de passe."
    },
    {
     "src": "/assets/shots/fr/type-1-diabetes/03.webp",
+    "full": "/assets/shots/fr/type-1-diabetes/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Jours lourds et hypos, côte à côte. Le poids du diabète, jours d'hypo ombrés."
    },
    {
     "src": "/assets/shots/fr/type-1-diabetes/04.webp",
+    "full": "/assets/shots/fr/type-1-diabetes/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Ce qui rend le diabète lourd. Le poids ressenti, selon ce qui le rendait lourd."
    },
    {
     "src": "/assets/shots/fr/type-1-diabetes/05.webp",
+    "full": "/assets/shots/fr/type-1-diabetes/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque hypo, et comment tu t'es senti·e après. S'ouvre sur l'entrée touchée, avec chaque réponse."
@@ -2821,30 +3261,35 @@
   "type-2-diabetes": [
    {
     "src": "/assets/shots/fr/type-2-diabetes/01.webp",
+    "full": "/assets/shots/fr/type-2-diabetes/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Un journal privé du diabète de type 2. Sans compte. Aucune donnée collectée."
    },
    {
     "src": "/assets/shots/fr/type-2-diabetes/02.webp",
+    "full": "/assets/shots/fr/type-2-diabetes/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Le côté du type 2 que les analyses ne montrent pas. Pour ton équipe de soins. Hors ligne, protégé par mot de passe."
    },
    {
     "src": "/assets/shots/fr/type-2-diabetes/03.webp",
+    "full": "/assets/shots/fr/type-2-diabetes/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Le poids ressenti, semaine après semaine. Le poids du diabète, d'après tes entrées."
    },
    {
     "src": "/assets/shots/fr/type-2-diabetes/04.webp",
+    "full": "/assets/shots/fr/type-2-diabetes/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Ce qui pèse le plus. Le poids ressenti, selon ce qui le rendait lourd."
    },
    {
     "src": "/assets/shots/fr/type-2-diabetes/05.webp",
+    "full": "/assets/shots/fr/type-2-diabetes/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "Chaque jour lourd, avec tes mots. S'ouvre sur l'entrée touchée, avec chaque réponse."
@@ -2855,30 +3300,35 @@
   "acute-stress": [
    {
     "src": "/assets/shots/ja/acute-stress/01.webp",
+    "full": "/assets/shots/ja/acute-stress/01-full.webp",
     "w": 390,
     "h": 847,
     "alt": "急性ストレスの記録、 出来事のあとの日々に。 アカウント不要。データ収集なし。"
    },
    {
     "src": "/assets/shots/ja/acute-stress/02.webp",
+    "full": "/assets/shots/ja/acute-stress/02-full.webp",
     "w": 390,
     "h": 847,
     "alt": "途切れた眠りの夜を、 1本ずつ。 睡眠が乱れた夜、あなたの記録より。"
    },
    {
     "src": "/assets/shots/ja/acute-stress/03.webp",
+    "full": "/assets/shots/ja/acute-stress/03-full.webp",
     "w": 390,
     "h": 847,
     "alt": "夜の出来事が 昼に残すもの。 夜に起きたこと別の強さ、あなたの記録より。"
    },
    {
     "src": "/assets/shots/ja/acute-stress/04.webp",
+    "full": "/assets/shots/ja/acute-stress/04-full.webp",
     "w": 390,
     "h": 847,
     "alt": "あの日からの毎日を、 自分の言葉で。 タップした記録が、すべての回答つきで開く。"
    },
    {
     "src": "/assets/shots/ja/acute-stress/05.webp",
+    "full": "/assets/shots/ja/acute-stress/05-full.webp",
     "w": 390,
     "h": 847,
     "alt": "あれからの数週間を 診察に持っていく。 オフラインで開ける。パスワード保護。"

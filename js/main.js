@@ -378,3 +378,58 @@ document.querySelectorAll('.filter-pill').forEach(pill => {
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !menu.hidden) { set(false); btn.focus(); } });
   wrap.append(btn, menu); bar.insertBefore(wrap, bar.querySelector('.hamburger')); // before the hamburger, so phones show it too
 })();
+
+// Screenshot viewer (12/22): tap any app screenshot to see it full screen and read it. Arrows, swipe or the
+// keyboard step through the screenshots in the same strip; Escape, the X or a tap outside closes it.
+// A strip image can carry data-full with a sharper copy; otherwise the shown image is reused.
+(() => {
+  const sel = '.cp-shots img, .shots .shot img';
+  if (!document.querySelector(sel)) return;
+  const css = document.createElement('style');
+  css.textContent = `${sel}{cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:1000;background:rgba(2,6,16,.94);display:flex;align-items:center;justify-content:center;touch-action:pan-y}
+.lb[hidden]{display:none}
+.lb img{max-width:min(96vw,720px);max-height:92vh;width:auto;height:auto;border-radius:14px;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+.lb button{position:absolute;background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.2);border-radius:999px;width:44px;height:44px;font-size:22px;line-height:1;cursor:pointer}
+.lb button:hover{background:rgba(255,255,255,.2)}
+.lb .lb-x{top:14px;right:14px}.lb .lb-p{left:14px;top:50%;transform:translateY(-50%)}.lb .lb-n{right:14px;top:50%;transform:translateY(-50%)}
+.lb .lb-c{position:absolute;bottom:10px;left:0;right:0;text-align:center;color:#c9d6e8;font-size:14px;padding:0 60px}
+@media (max-width:640px){.lb .lb-p,.lb .lb-n{top:auto;bottom:40px;transform:none}}`;
+  document.head.append(css);
+  const box = document.createElement('div');
+  box.className = 'lb'; box.hidden = true; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true');
+  box.innerHTML = '<img alt=""><button class="lb-x" aria-label="Close">&times;</button><button class="lb-p" aria-label="Previous">&#8249;</button><button class="lb-n" aria-label="Next">&#8250;</button><div class="lb-c"></div>';
+  document.body.append(box);
+  const big = box.querySelector('img'), cap = box.querySelector('.lb-c');
+  let set = [], i = 0, back = null;
+  const show = n => {
+    i = (n + set.length) % set.length;
+    const im = set[i];
+    big.src = im.dataset.full || im.currentSrc || im.src; big.alt = im.alt; cap.textContent = set.length > 1 ? `${i + 1} / ${set.length}` : '';
+    box.querySelector('.lb-p').hidden = box.querySelector('.lb-n').hidden = set.length < 2;
+  };
+  const open = im => {
+    const group = im.closest('.cp-shots, .shots');
+    set = [...group.querySelectorAll('img')]; back = im;
+    show(set.indexOf(im)); box.hidden = false; document.documentElement.style.overflow = 'hidden'; box.querySelector('.lb-x').focus();
+  };
+  const close = () => { box.hidden = true; big.removeAttribute('src'); document.documentElement.style.overflow = ''; back?.focus?.(); };
+  document.querySelectorAll(sel).forEach(im => {
+    im.tabIndex = 0; im.setAttribute('role', 'button');
+    im.addEventListener('click', () => open(im));
+    im.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(im); } });
+  });
+  box.addEventListener('click', e => { if (e.target === box || e.target.classList.contains('lb-x')) close(); });
+  box.querySelector('.lb-p').addEventListener('click', () => show(i - 1));
+  box.querySelector('.lb-n').addEventListener('click', () => show(i + 1));
+  document.addEventListener('keydown', e => {
+    if (box.hidden) return;
+    if (e.key === 'Escape') close(); else if (e.key === 'ArrowLeft') show(i - 1); else if (e.key === 'ArrowRight') show(i + 1);
+  });
+  let x0 = null;
+  box.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener('touchend', e => {
+    if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40 && set.length > 1) show(dx < 0 ? i + 1 : i - 1);
+  });
+})();
