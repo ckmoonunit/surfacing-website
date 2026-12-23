@@ -472,8 +472,16 @@ function TN(n, one, other) {
 }
 function D(v) { var s = String(v == null ? '' : v); var x = DATA_I18N[s.trim()]; return x == null ? s : x; }
 function lf(d, o, time) {
-  try { return time ? dp(d.toLocaleString(LOCALE, o)) : d.toLocaleDateString(LOCALE, o); }
+  var s;
+  try { s = time ? dp(d.toLocaleString(LOCALE, o)) : d.toLocaleDateString(LOCALE, o); }
   catch (_) { return time ? d.toLocaleString('en-US', o) : d.toLocaleDateString('en-US', o); }
+  // 12/23: a browser without month names for the language (Chrome running in or, pa, ne, my, ps, so, ht, hmn) writes
+  // "M07 27". A month number reads better.
+  if ((o.month === 'short' || o.month === 'long') && /(^|[^A-Za-z])M\d\d?(?!\d)/.test(s)) {
+    var n = {}; for (var k in o) n[k] = o[k]; n.month = 'numeric';
+    try { s = time ? dp(d.toLocaleString(LOCALE, n)) : d.toLocaleDateString(LOCALE, n); } catch (_) {}
+  }
+  return s;
 }
 function lnum(v, digits) { try { return Number(v).toLocaleString(LOCALE, { minimumFractionDigits: digits, maximumFractionDigits: digits }); } catch (_) { return Number(v).toFixed(digits); } }
 var CUSTOM_CHARTS = [];
