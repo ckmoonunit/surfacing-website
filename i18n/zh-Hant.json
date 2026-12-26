@@ -875,5 +875,8 @@
 "Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP。不需帳號、不需 API 金鑰、不需登入。在官方 MCP Registry 中收錄為 <1>com.surfacingapp/feelings</1>，也收錄於 <2>Glama</2>（含工具評分與線上測試）和 <3>ChatGPT 外掛程式目錄</3>，原始碼公開於 <4>GitHub</4>。",
 "<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT：</1>在<2>外掛程式目錄中開啟 Surfacing Feelings</2>，然後點選 Connect。或者開啟開發者模式，用上方的 URL 新增連接器，不需驗證。",
 "Download on the App Store": "立即下載 App Store",
-"Get it on Google Play": "立即下載 Google Play"
+"Get it on Google Play": "立即下載 Google Play",
+ "First name (optional)": "名字（選填）",
+ "Last name (optional)": "姓氏（選填）",
+ "Email (optional)": "電子郵件（選填）"
 }

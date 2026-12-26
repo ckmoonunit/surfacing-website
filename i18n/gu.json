@@ -879,5 +879,8 @@
 "Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <1>com.surfacingapp/feelings</1>, on <2>Glama</2> (tool scores and a live test), in the <3>ChatGPT plugin directory</3>, and with public source on <4>GitHub</4>.": "Streamable HTTP. એકાઉન્ટ, API key કે સાઇન-ઇનની જરૂર નથી. સત્તાવાર MCP Registry માં <1>com.surfacingapp/feelings</1> નામથી, <2>Glama</2> પર (ટૂલના સ્કોર અને લાઇવ ટેસ્ટ) અને <3>ChatGPT plugin ડિરેક્ટરી</3>માં નોંધાયેલું છે, અને તેનો સોર્સ કોડ <4>GitHub</4> પર જાહેર છે.",
 "<1>ChatGPT:</1> open <2>Surfacing Feelings in the plugin directory</2> and click Connect. Or, with developer mode on, add a connector with the URL above and no authentication.": "<1>ChatGPT:</1> <2>plugin ડિરેક્ટરીમાં Surfacing Feelings</2> ખોલો અને Connect પર ક્લિક કરો. અથવા, developer mode ચાલુ રાખીને, ઉપરના URL થી ઑથેન્ટિકેશન વગર connector ઉમેરો.",
 "Download on the App Store": "ડાઉનલોડ કરો App Store",
-"Get it on Google Play": "અહીંથી મેળવો Google Play"
+"Get it on Google Play": "અહીંથી મેળવો Google Play",
+ "First name (optional)": "નામ (મરજિયાત)",
+ "Last name (optional)": "અટક (મરજિયાત)",
+ "Email (optional)": "ઇમેઇલ (મરજિયાત)"
 }
