@@ -61,6 +61,9 @@ const contactForm = document.getElementById('contact-form');
 })();
 contactForm?.addEventListener('submit', async (e) => {
   e.preventDefault();
+  // A message of only spaces passes "required"; it was how a blank one reached us 12/26.
+  const msg = contactForm.querySelector('[name=message]');
+  if (msg && !msg.value.trim()) { msg.value = ''; msg.reportValidity(); return; }
   const btn = contactForm.querySelector('button[type=submit]');
   const successEl = document.getElementById('form-success');
   const original = btn.textContent;
