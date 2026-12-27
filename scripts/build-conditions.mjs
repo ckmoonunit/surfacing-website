@@ -44,7 +44,7 @@ const DASH = new RegExp('[' + String.fromCharCode(0x2013, 0x2014) + ']'); // bar
 // feeling sense first, FEEL_CTX). p(): the condition's own copy (i18n/conditions/<lang>/<id>.json). In English all
 // four return the English. A string a language lacks is noted in LG.miss and the page is not published in it.
 const LANG_NAMES = JSON.parse(readFileSync(join(ROOT, 'i18n/languages.json'), 'utf8'));
-const RTL = new Set(['ar', 'ur', 'fa', 'he']);
+const RTL = new Set(['ar', 'ur', 'fa', 'he', 'prs', 'ps']);
 const FEEL_CTX = 'feel\u0004'; // the app's feeling-sense key (src/i18n/i18n.ts)
 const norm = s => String(s).replace(/\s+/g, ' ').trim();
 const readJson = f => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : {});
@@ -238,7 +238,7 @@ function build(c) {
 <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="../assets/icon-180.png?v=4">
-<link rel="stylesheet" href="../css/style.css?v=21">
+<link rel="stylesheet" href="../css/style.css?v=22">
 <link rel="stylesheet" href="../css/conditions.css?v=${cssV}">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head>

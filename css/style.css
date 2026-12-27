@@ -1,6 +1,6 @@
 /* ── Surfacing Website: Global Stylesheet ─────────────────────────────────── */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Tamil:wght@400;500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Noto+Sans+Kannada:wght@400;500;600;700;800&family=Noto+Sans+Malayalam:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Gujarati:wght@400;500;600;700;800&family=Noto+Sans+Gurmukhi:wght@400;500;600;700;800&family=Noto+Sans+Oriya:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Tamil:wght@400;500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;600;700;800&family=Noto+Sans+Kannada:wght@400;500;600;700;800&family=Noto+Sans+Malayalam:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Gujarati:wght@400;500;600;700;800&family=Noto+Sans+Gurmukhi:wght@400;500;600;700;800&family=Noto+Sans+Oriya:wght@400;500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700;800&display=swap');
 
 /* ── Reset & Tokens ─────────────────────────────────────────────────────────── */
 :root {
@@ -1025,3 +1025,18 @@ html[lang="ta"] .fcat h3, html[lang="te"] .fcat h3, html[lang="kn"] .fcat h3, ht
 }
 .footer-alt-badge { display: inline-block; margin-top: 16px; line-height: 0; }
 .footer-alt-badge img { width: 171px; height: 55px; }
+
+/* 12/23 batch 4 (am my ne, plus prs ps right to left): Inter has no Ethiopic, Myanmar or Devanagari letters. Amharic and
+   Nepali get the Indic treatment; Burmese stacks tall, so it gets more line height again and no negative letter-spacing. */
+html[lang="am"] { --font: 'Inter', 'Noto Sans Ethiopic', system-ui, -apple-system, sans-serif; }
+html[lang="my"] { --font: 'Inter', 'Noto Sans Myanmar', system-ui, -apple-system, sans-serif; }
+html[lang="ne"] { --font: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif; }
+html[lang="am"] body *:not(.nav-logo):not(.nav-logo *), html[lang="my"] body *:not(.nav-logo):not(.nav-logo *), html[lang="ne"] body *:not(.nav-logo):not(.nav-logo *) { letter-spacing: 0 !important; }
+html[lang="am"] .display, html[lang="am"] .h1, html[lang="am"] .h2, html[lang="am"] .h3, html[lang="am"] .hero-title, html[lang="ne"] .display, html[lang="ne"] .h1, html[lang="ne"] .h2, html[lang="ne"] .h3, html[lang="ne"] .hero-title { line-height: 1.35; }
+html[lang="my"] .display, html[lang="my"] .h1, html[lang="my"] .h2, html[lang="my"] .h3, html[lang="my"] .hero-title { line-height: 1.6; }
+html[lang="my"] p, html[lang="my"] li { line-height: 1.9; }
+html[lang="am"] .display, html[lang="my"] .display, html[lang="ne"] .display { font-size: clamp(1.9rem, 4.4vw, 3.4rem); }
+html[lang="am"] .hero-title, html[lang="my"] .hero-title, html[lang="ne"] .hero-title { font-size: clamp(1.7rem, 3.4vw, 2.3rem); }
+html[lang="am"] .h1, html[lang="my"] .h1, html[lang="ne"] .h1 { font-size: clamp(1.6rem, 3vw, 2.5rem); }
+html[lang="am"] .h2, html[lang="my"] .h2, html[lang="ne"] .h2 { font-size: clamp(1.3rem, 2.4vw, 2rem); }
+html[lang="am"] .f-hero h1, html[lang="my"] .f-hero h1, html[lang="ne"] .f-hero h1 { font-size: clamp(1.8rem, 4.2vw, 3rem); }

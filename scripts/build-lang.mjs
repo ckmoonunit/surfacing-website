@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 import { feelingPages, feelingLangs, writeFeelings } from './build-feelings.mjs';
 import { localizeBadges } from './badges.mjs'; // each language's official App Store and Google Play badge files
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), SITE = 'https://surfacingapp.com';
-const RTL = new Set(['ar', 'ur', 'fa', 'he']); // right-to-left pages get dir="rtl" (12/05)
+const RTL = new Set(['ar', 'ur', 'fa', 'he', 'prs', 'ps']); // right-to-left pages get dir="rtl" (12/05)
 const LANGS = JSON.parse(readFileSync(join(ROOT, 'i18n/languages.json'), 'utf8')); // code -> own name
 // Legal text stays English (house rule); the sample report has its own generator; the feelings pages
 // come from build-feelings.mjs, which this script runs: their words from i18n/feelings/, their text from i18n/feelings-chrome/.
@@ -88,7 +88,9 @@ for (const p of feelingPages) have[p] = ['en', ...feelLangs];
 const condHave = conditionLangs(Object.keys(cats).filter(l => have['download.html'].includes(l)));
 for (const p of conditionPages) have[p] = ['en', ...condHave[p]];
 const ALL = [...PAGES, ...feelingPages, ...conditionPages];
-const block = p => `<!-- lang -->\n${have[p].map(l => `<link rel="alternate" hreflang="${l}" href="${url(l, p)}">`).join('\n')}\n<link rel="alternate" hreflang="x-default" href="${url('en', p)}">\n<!-- /lang -->\n`;
+// hreflang wants ISO 639-1 where one exists: Dari is Persian as written in Afghanistan (12/23)
+const HREFLANG = { prs: 'fa-AF' };
+const block = p => `<!-- lang -->\n${have[p].map(l => `<link rel="alternate" hreflang="${HREFLANG[l] || l}" href="${url(l, p)}">`).join('\n')}\n<link rel="alternate" hreflang="x-default" href="${url('en', p)}">\n<!-- /lang -->\n`;
 const withBlock = (h, p) => (have[p].length > 1 ? h.replace(/(<link rel="canonical"[^>]*>\n)/, (m) => m + block(p)) : h);
 for (const l of Object.keys(cats)) for (const f of existsSync(join(ROOT, l)) ? readdirSync(join(ROOT, l)) : []) if (f !== SAMPLE) rmSync(join(ROOT, l, f), { recursive: true, force: true });
 for (const p of PAGES) {
