@@ -78,7 +78,11 @@ contactForm?.addEventListener('submit', async (e) => {
     });
     if (res.ok) {
       contactForm.style.display = 'none';
-      if (successEl) successEl.style.display = 'block';
+      if (successEl) {
+        successEl.style.display = 'block';
+        // Hiding the tall form shrinks the page; without this the reader is left in the footer (operator 12/28).
+        successEl.scrollIntoView({ block: 'center' });
+      }
     } else {
       btn.textContent = 'Error, try again';
       btn.disabled = false;
