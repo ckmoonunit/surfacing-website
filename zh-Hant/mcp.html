@@ -160,6 +160,15 @@
   </div>
   <p style="margin-top:12px">所有工具都是唯讀的。詞表與 Surfacing 應用程式內建的、以及<a href="/zh-Hant/feelings.html">感受清單</a>頁面上顯示的相同。</p>
 
+  <h2>適用於 AI JSON 檔案的報告工具</h2>
+  <p>不建議，但可以使用。如果你把 Surfacing 應用程式的 AI JSON 檔案上傳給你的 AI，同一個伺服器可以告訴你的 AI，如何為你追蹤的每種健康狀況編排報告。上傳與否由你決定，而消費型 AI 服務不受 HIPAA 規範。</p>
+  <div class="tools">
+    <div><code>get_report_guide</code><p>檔案包含哪些內容、報告的排列順序，以及你的 AI 會先進行的同意確認。</p></div>
+    <div><code>get_condition_layout</code><p>單一健康狀況的版面，例如 OCD、悲傷或 ADHD：要畫哪些圖表、要比較什麼、要在你的筆記中留意什麼。</p></div>
+    <div><code>list_report_conditions</code><p>所有提供版面的健康狀況。</p></div>
+  </div>
+  <p style="margin-top:12px">你的 AI 只會傳送健康狀況的名稱。你的紀錄從不離開你的對話，分析由你的 AI 自己完成。在對話中可以試試：「對這個檔案使用 Surfacing 的報告工具。」更多資訊請見 <a href="/zh-Hant/ai-analytics.html#analysis-tool">AI 分析</a>頁面。</p>
+
   <h2>隱私</h2>
   <p>伺服器不儲存任何內容。它沒有資料庫，請求記錄已關閉，也絕不會看到你的 Surfacing 紀錄。你的對話留在你的 AI 服務商那裡。完整說明見<a href="/privacy.html#mcp">隱私政策第 8 節</a>。</p>
 

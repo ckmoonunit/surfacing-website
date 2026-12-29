@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>Eksportér din JSON</h4>
-          <p>Tryk på Eksportér i Surfacing-appen → vælg JSON. En ren tekstfil med alle dine registreringer gemmes på din enhed.</p>
+          <p>Tryk på Eksportér i Surfacing-appen, og vælg AI JSON. En ren tekstfil med alle dine registreringer bliver hentet til din enhed.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -222,6 +222,35 @@
           <h4>Læs fortællingen</h4>
           <p>AI'en oversætter dine tal til mønstre, opsummeringer i almindeligt sprog og iagttagelser, som en tabel slet ikke kan vise.</p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Valgfrit</div>
+      <h2 class="h2">Surfacings rapportværktøj til din AI-assistent</h2>
+      <p class="lead">Vi anbefaler ikke, at du uploader dine helbredsdata til en AI. Hvis du vælger at gøre det, findes der et gratis værktøj, som din AI-assistent kan bruge til at opbygge rapporten rigtigt for hver tilstand, du registrerer.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="card">
+        <h4>Værktøjet får aldrig dine data</h4>
+        <p>Din AI-assistent beder værktøjet om layoutet for en tilstand, fx OCD eller sorg. Værktøjet sender instruktioner tilbage: hvilke diagrammer der skal tegnes, hvad der skal sammenlignes, og hvad der skal kigges efter i dine noter. Din AI-assistent gør arbejdet i din egen chat. Det eneste, der når vores server, er navnet på tilstanden.</p>
+      </div>
+      <div class="card">
+        <h4>Det får du</h4>
+        <p>Et resumé på to afsnit øverst. Under det følger diagrammer og mønstre, der er valgt til hver tilstand, du registrerer, plus det, der dukker op i dine dagbogsnoter: personer, datoer og begivenheder. Nogle tilstande tilføjer en kort sikkerhedsnote, når dine noter giver anledning til det, og spørgsmål, du kan tage med til din næste aftale.</p>
+      </div>
+      <div class="card">
+        <h4>Sådan bruger du det</h4>
+        <p>Tilføj Surfacing-connectoren til din AI-assistent (trin på <a href="/da/mcp.html">MCP-siden</a>), upload din AI JSON-fil, og sig ja, når din AI-assistent tilbyder at bruge den. Eller skriv: "Brug Surfacings rapportværktøj på denne fil."</p>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:18px;flex-shrink:0;">🔒</span>
+        <p><strong>Sådan forbliver det HIPAA-tilpasset.</strong> Surfacing gemmer dine data på din telefon, og rapportværktøjet modtager dem aldrig. Det er dit eget valg at uploade din fil til en AI-tjeneste, og det falder uden for HIPAA, fordi AI-tjenester til forbrugere ikke er omfattet af den. Værktøjet ændrer ikke på det, hverken den ene eller den anden vej.</p>
       </div>
     </div>
   </div>
@@ -278,7 +307,7 @@
         </div>
         <div class="chat-bubble ai">
           <div class="speaker">AI-svar</div>
-          <p>Når jeg ser på dine data, er din angst ikke tilfældig - den er <span class="highlight-warn">tæt knyttet til søndag aften og overgangen til arbejdsugen.</span> Af dine 42 registrerede episoder skete 28 på hverdage, og <span class="highlight-warn">9 af dine 12 registreringer med højest intensitet (vurderet til 8 eller derover) skete om søndagen mellem kl. 16 og 20.</span> Dine lørdag formiddage har din laveste gennemsnitlige intensitet (3,1), selv når du sov dårligt natten før.</p>
+          <p>Når man ser på dine data, er din angst ikke tilfældig: den er <span class="highlight-warn">tæt knyttet til søndag aften og overgangen til arbejdsugen.</span> Af dine 42 registrerede episoder fandt 28 sted på hverdage, og <span class="highlight-warn">9 af dine 12 registreringer med højest intensitet (vurderet til 8 eller derover) skete om søndagen mellem kl. 16 og 20.</span> Dine lørdag formiddage har den laveste gennemsnitlige intensitet (3,1), selv når du har sovet dårligt natten før.</p>
           <br>
           <p>Dine bekymringsemner fortæller en sammenhængende historie: <span class="highlight-phrase">"arbejdspræstation"</span> optrådte i 67% af dine registreringer med høj intensitet, og <span class="highlight-phrase">"økonomi"</span> samlede sig specifikt om den sidste uge i hver måned. Sammenfaldet er værd at bemærke - dine værste registreringer kombinerer ofte begge emner i samme omgang.</p>
           <br>
@@ -310,7 +339,7 @@
           <br>
           <p>Vejrtrækning i takt, din mest brugte færdighed (11 gange), viser <span class="highlight-warn">den største variation af alle færdigheder i dine data:</span> en effekt på 9, når den bruges om morgenen eller midt på dagen, faldende til et gennemsnit på 5 efter kl. 19. De sene aftenregistreringer, hvor den virkede dårligere, har en fælles tråd - <span class="highlight-warn">de fleste af dem noterede "tegn på at blive forladt" som triggertype.</span> Det er en fysiologisk og følelsesmæssigt anden tilstand end almindelig stress, og vejrtrækningsteknikker virker måske ikke lige så godt, når den dysregulering først er i gang.</p>
           <br>
-          <p>De registreringer, hvor du handlede på en følelse (7 af 31), er også værd at se på. Seks af de syv viste høj fortrydelse, noteret 20-40 minutter senere. Men den ene, der ikke gjorde - en registrering en tirsdag aften - brugte radikal accept og vurderede effekten til 7/10. <span class="highlight-insight">Lille stikprøve, men det er den eneste registrering, hvor du handlede på følelsen uden høj fortrydelse bagefter.</span></p>
+          <p>Registreringerne, hvor du handlede på en følelse (7 af 31), er også værd at se på. Seks af de syv viste stor fortrydelse registreret 20 til 40 minutter senere. Men den ene, der ikke gjorde, en registrering en tirsdag aften, brugte Radikal accept og blev vurderet til 7/10 i effekt. <span class="highlight-insight">Et lille udsnit, men det er den eneste registrering med handling uden stor fortrydelse bagefter.</span></p>
           <br>
           <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Noget at udforske med din DBT-terapeut: TIPP til stærkt dysregulerede tilstande sent om aftenen og et nærmere blik på, hvad der er anderledes ved episoder med tegn på at blive forladt i forhold til andre triggere.</em></p>
         </div>
@@ -332,7 +361,7 @@
           <div class="speaker">AI-svar</div>
           <p>Ja - og den er tydelig. <span class="highlight-warn">I 7 af de 9 uger, du registrerede data, opstod dine PTSD-episoder med højest intensitet inden for 48 timer efter en opblussen af kroniske smerter vurderet til 7 eller derover.</span> Retningen ser ud til at gå begge veje: smerteopblussen synes at komme før stigninger i PTSD, men tre af dine smerteregistreringer med højest intensitet fulgte også inden for 24 timer efter en PTSD-episode med høj intensitet.</p>
           <br>
-          <p>Helt konkret: de værste forværringer af dine smerter (8-10) har en gennemsnitlig intensitet på 4,1 på dage uden registreret PTSD-aktivitet. På dage inden for 24 timer efter en PTSD-episode stiger gennemsnittet til <span class="highlight-warn">7,8.</span> Det er ikke tilfældig variation - det er et konsekvent mønster i begge retninger i hele dit datasæt.</p>
+          <p>Konkret: dine værste smerteanfald (niveau 8 til 10) har en gennemsnitlig intensitet på 4,1 på dage uden registreret PTSD-aktivitet. På dage inden for 24 timer efter en PTSD-episode stiger gennemsnittet til <span class="highlight-warn">7,8.</span> Det er ikke tilfældig variation, men et gennemgående mønster, der går begge veje, i hele dit datasæt.</p>
           <br>
           <p>Der er også en tråd om søvn: <span class="highlight-phrase">hver gang du noterede under 4 timers søvn, fulgte der inden for 36 timer mindst én registrering i begge tilstande.</span> Dårlig søvn ser ud til at være den fælles faktor, der pålideligt går forud for dage med høj intensitet i flere tilstande.</p>
           <br>

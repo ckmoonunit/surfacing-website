@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>Exporte seu JSON</h4>
-          <p>No app Surfacing, toque em Exportar → escolha JSON. Um arquivo de texto simples com todos os seus registros é baixado no seu aparelho.</p>
+          <p>No app Surfacing, toque em Exportar e escolha AI JSON. Um arquivo de texto simples com todos os seus registros é baixado no seu aparelho.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -222,6 +222,35 @@
           <h4>Leia a narrativa</h4>
           <p>A IA traduz seus números em padrões, resumos em linguagem simples e observações que uma tabela simplesmente não consegue mostrar.</p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Opcional</div>
+      <h2 class="h2">A ferramenta de relatório do Surfacing para a sua IA</h2>
+      <p class="lead">Não recomendamos enviar seus dados de saúde a uma IA. Se você decidir fazer isso, existe uma ferramenta gratuita que a sua IA pode usar para montar o relatório do jeito certo para cada condição que você acompanha.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="card">
+        <h4>Ela nunca recebe seus dados</h4>
+        <p>A sua IA pede à ferramenta o layout de uma condição, como TOC ou luto. A ferramenta devolve instruções: quais gráficos desenhar, o que comparar e o que procurar nas suas anotações. A sua IA faz o trabalho dentro da sua própria conversa. A única coisa que chega ao nosso servidor é o nome da condição.</p>
+      </div>
+      <div class="card">
+        <h4>O que você recebe</h4>
+        <p>Um resumo de dois parágrafos no topo. Abaixo dele, gráficos e padrões escolhidos para cada condição que você acompanha, além do que aparece nas anotações do seu diário: pessoas, datas e acontecimentos. Algumas condições acrescentam um breve aviso de segurança quando suas anotações pedem, e perguntas que você pode levar à sua próxima consulta.</p>
+      </div>
+      <div class="card">
+        <h4>Como usar</h4>
+        <p>Adicione o conector do Surfacing à sua IA (o passo a passo está na <a href="/pt/mcp.html">página do MCP</a>), envie seu arquivo AI JSON e diga sim quando a sua IA oferecer usá-lo. Ou peça: “Use a ferramenta de relatório do Surfacing neste arquivo.”</p>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:18px;flex-shrink:0;">🔒</span>
+        <p><strong>Como isso continua alinhado à HIPAA.</strong> O Surfacing mantém seus dados no seu celular, e a ferramenta de relatório nunca os recebe. Enviar seu arquivo a um serviço de IA é escolha sua e fica fora da HIPAA, porque os serviços de IA para consumidores não são cobertos por ela. A ferramenta não muda isso de nenhuma forma.</p>
       </div>
     </div>
   </div>
@@ -278,7 +307,7 @@
         </div>
         <div class="chat-bubble ai">
           <div class="speaker">Resposta da IA</div>
-          <p>Olhando seus dados, sua ansiedade não é aleatória - ela está <span class="highlight-warn">profundamente ligada às noites de domingo e à transição para a semana de trabalho.</span> Dos seus 42 episódios registrados, 28 ocorreram em dias úteis, e <span class="highlight-warn">9 dos seus 12 registros de maior intensidade (nota 8 ou mais) aconteceram no domingo, entre 16h e 20h.</span> Suas manhãs de sábado mostram a menor intensidade média (3,1), mesmo quando você dormiu mal na noite anterior.</p>
+          <p>Olhando seus dados, sua ansiedade não é aleatória: ela está <span class="highlight-warn">profundamente ligada às noites de domingo e à transição para a semana de trabalho.</span> Dos seus 42 episódios registrados, 28 ocorreram em dias úteis, e <span class="highlight-warn">9 dos seus 12 registros de maior intensidade (nota 8 ou mais) aconteceram no domingo, entre 16h e 20h.</span> Suas manhãs de sábado mostram a menor intensidade média (3,1), mesmo quando você dormiu mal na noite anterior.</p>
           <br>
           <p>Seus temas de preocupação contam uma história coerente: <span class="highlight-phrase">“desempenho no trabalho”</span> apareceu em 67% dos seus registros de alta intensidade, e <span class="highlight-phrase">“finanças”</span> se concentrou especificamente na última semana de cada mês. A coocorrência chama a atenção - seus piores registros tendem a combinar os dois temas na mesma ocasião.</p>
           <br>
@@ -310,7 +339,7 @@
           <br>
           <p>A respiração ritmada, sua habilidade mais usada (11 vezes), mostra <span class="highlight-warn">a maior variação entre todas as habilidades dos seus dados:</span> eficácia de 9 quando usada de manhã ou no meio do dia, caindo para uma média de 5 depois das 19h. Os registros do fim da noite em que ela rendeu menos têm algo em comum - <span class="highlight-warn">a maioria desses registros indicou “sinal de abandono” como tipo de gatilho.</span> Esse é um estado fisiológica e emocionalmente diferente do estresse geral, e as técnicas de respiração podem não ser tão eficazes quando essa desregulação já foi ativada.</p>
           <br>
-          <p>Os registros em que você agiu com base em uma emoção (7 de 31) também merecem atenção. Seis desses sete mostraram arrependimento alto registrado de 20 a 40 minutos depois. Mas o que não mostrou - um registro de terça-feira à noite - usou a aceitação radical e teve nota 7/10 de eficácia. <span class="highlight-insight">A amostra é pequena, mas esse é o único registro com ação sem arrependimento alto depois.</span></p>
+          <p>Os registros em que você agiu com base em uma emoção (7 de 31) também merecem atenção. Seis desses sete mostraram arrependimento alto registrado de 20 a 40 minutos depois. Mas o que não mostrou, um registro de terça-feira à noite, usou a aceitação radical e teve nota 7/10 de eficácia. <span class="highlight-insight">A amostra é pequena, mas esse é o único registro em que você agiu e não teve arrependimento alto depois.</span></p>
           <br>
           <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Algo para explorar com seu terapeuta de DBT: a TIPP para estados de alta desregulação no fim da noite, e um olhar mais atento ao que muda entre os episódios com sinal de abandono e os de outros gatilhos.</em></p>
         </div>
@@ -332,7 +361,7 @@
           <div class="speaker">Resposta da IA</div>
           <p>Sim - e é uma ligação clara. <span class="highlight-warn">Em 7 das 9 semanas em que você registrou dados, seus episódios de TEPT de maior intensidade ocorreram em um intervalo de até 48 horas de uma crise de dor crônica com nota 7 ou mais.</span> A direção parece ir nos dois sentidos: as crises de dor parecem anteceder os picos de TEPT, mas três dos seus registros de dor de maior intensidade também vieram em até 24 horas após um episódio de TEPT de alta intensidade.</p>
           <br>
-          <p>Especificamente: suas piores crises de dor (faixa de 8 a 10) têm intensidade média de 4,1 nos dias sem atividade de TEPT registrada. Nos dias em um intervalo de até 24 horas de um episódio de TEPT, essa média salta para <span class="highlight-warn">7,8.</span> Isso não é variação aleatória - é um padrão bidirecional consistente em todo o seu conjunto de dados.</p>
+          <p>Especificamente: suas piores crises de dor (faixa de 8 a 10) têm intensidade média de 4,1 nos dias sem atividade de TEPT registrada. Nos dias a menos de 24 horas de um episódio de TEPT, essa média salta para <span class="highlight-warn">7,8.</span> Isso não é variação aleatória: é um padrão bidirecional consistente em todo o seu conjunto de dados.</p>
           <br>
           <p>Há também um fio ligado ao sono: <span class="highlight-phrase">toda vez que você registrou menos de 4 horas de sono, houve, em até 36 horas, pelo menos um registro nas duas condições.</span> O sono ruim parece ser o fator comum anterior que precede de forma consistente os dias de alta intensidade em várias condições.</p>
           <br>

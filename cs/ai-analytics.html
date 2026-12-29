@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>Vyexportuj svůj JSON</h4>
-          <p>V aplikaci Surfacing klepni na Export → zvol JSON. Do zařízení se stáhne textový soubor se všemi tvými záznamy.</p>
+          <p>V aplikaci Surfacing klepni na Export a zvol AI JSON. Do zařízení se stáhne textový soubor se všemi tvými záznamy.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -222,6 +222,35 @@
           <h4>Přečti si příběh</h4>
           <p>AI převede tvá čísla na vzorce, shrnutí běžnou řečí a postřehy, které tabulka jednoduše ukázat nemůže.</p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Volitelné</div>
+      <h2 class="h2">Nástroj Surfacing na tvorbu zpráv pro tvou AI</h2>
+      <p class="lead">Nahrávat zdravotní data do AI nedoporučujeme. Pokud se pro to rozhodneš, existuje bezplatný nástroj, který tvé AI pomůže sestavit zprávu správně pro každou zdravotní potíž, kterou sleduješ.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="card">
+        <h4>Tvá data nikdy nedostane</h4>
+        <p>Tvá AI si od nástroje vyžádá rozvržení pro danou zdravotní potíž, třeba OCD nebo zármutek. Nástroj pošle zpět pokyny: jaké grafy vykreslit, co porovnat a co hledat v tvých poznámkách. Celou práci udělá tvá AI přímo ve tvém chatu. Na náš server se dostane jen název zdravotní potíže.</p>
+      </div>
+      <div class="card">
+        <h4>Co dostaneš</h4>
+        <p>Nahoře shrnutí o dvou odstavcích. Pod ním grafy a vzorce vybrané pro každou zdravotní potíž, kterou sleduješ, a také to, co se objevuje v poznámkách ve tvém deníku: lidé, data a události. U některých zdravotních potíží přibude krátké bezpečnostní upozornění, když to tvé poznámky vyžadují, a otázky, se kterými můžeš přijít na příští schůzku.</p>
+      </div>
+      <div class="card">
+        <h4>Jak ho použít</h4>
+        <p>Přidej do své AI konektor Surfacing (postup najdeš na <a href="/cs/mcp.html">stránce MCP</a>), nahraj svůj soubor AI JSON a až ti AI nabídne, že ho použije, souhlas. Nebo napiš: „Použij na tento soubor nástroj Surfacing pro zprávy.“</p>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:18px;flex-shrink:0;">🔒</span>
+        <p><strong>Jak to zůstává orientované na HIPAA.</strong> Surfacing uchovává tvá data v telefonu a nástroj pro zprávy je nikdy nedostane. Nahrání souboru do služby AI je tvá volba a pod HIPAA nespadá, protože spotřebitelské služby AI se na HIPAA nevztahují. Nástroj na tom nic nemění.</p>
       </div>
     </div>
   </div>
@@ -278,7 +307,7 @@
         </div>
         <div class="chat-bubble ai">
           <div class="speaker">Odpověď AI</div>
-          <p>Z tvých dat je vidět, že tvá úzkost není náhodná - je <span class="highlight-warn">silně spojená s nedělními večery a přechodem do pracovního týdne.</span> Z tvých 42 zaznamenaných epizod jich 28 nastalo ve všední dny a <span class="highlight-warn">9 z 12 záznamů s nejvyšší intenzitou (hodnocení 8 nebo vyšší) připadlo na neděli mezi 16:00 a 20:00.</span> Sobotní rána mají tvou nejnižší průměrnou intenzitu (3,1), i když byl spánek předchozí noc špatný.</p>
+          <p>Z tvých dat je vidět, že tvá úzkost není náhodná: je <span class="highlight-warn">silně spojená s nedělními večery a přechodem do pracovního týdne.</span> Z tvých 42 zaznamenaných epizod jich 28 nastalo ve všední dny a <span class="highlight-warn">9 z 12 záznamů s nejvyšší intenzitou (hodnocení 8 nebo vyšší) připadlo na neděli mezi 16:00 a 20:00.</span> Sobotní rána mají tvou nejnižší průměrnou intenzitu (3,1), i když byl spánek předchozí noc špatný.</p>
           <br>
           <p>Tvá témata obav mluví jasně: <span class="highlight-phrase">„pracovní výkon“</span> se objevil v 67 % tvých záznamů s vysokou intenzitou a <span class="highlight-phrase">„finance“</span> se hromadily zejména v posledním týdnu každého měsíce. Pozoruhodný je jejich souběh - tvé nejhorší záznamy mívají obě témata spojená v jednom záznamu.</p>
           <br>
@@ -310,7 +339,7 @@
           <br>
           <p>Řízené dýchání, tvá nejpoužívanější dovednost (11krát), má <span class="highlight-warn">největší rozptyl ze všech dovedností ve tvých datech:</span> účinnost 9 při použití ráno nebo v poledne klesá po 19:00 v průměru na 5. Pozdně večerní záznamy, kde zaostalo, mají jedno společné - <span class="highlight-warn">většina z nich uvádí jako typ spouštěče „signál opuštění“.</span> To je fyziologicky i emočně jiný stav než obecný stres a dechové techniky nemusí být tak účinné, když už se dysregulace rozběhla.</p>
           <br>
-          <p>Za pozornost stojí i záznamy, kdy došlo na jednání podle emoce (7 z 31). Šest z těch sedmi ukazuje vysokou míru lítosti zaznamenanou o 20 až 40 minut později. Ale ten jeden, který ne - záznam z úterního večera - použil radikální přijetí a má hodnocení účinnosti 7/10. <span class="highlight-insight">Malý vzorek, ale je to jediný záznam s jednáním podle emoce bez následné vysoké lítosti.</span></p>
+          <p>Za pozornost stojí i záznamy, kdy došlo na jednání podle emoce (7 z 31). Šest z těch sedmi ukazuje vysokou míru lítosti zaznamenanou o 20 až 40 minut později. Ale ten jeden, který ne (záznam z úterního večera), použil radikální přijetí a má hodnocení účinnosti 7/10. <span class="highlight-insight">Malý vzorek, ale je to jediný záznam s jednáním podle emoce bez následné vysoké lítosti.</span></p>
           <br>
           <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Něco k probrání s tvým terapeutem DBT: TIPP pro pozdně večerní stavy silné dysregulace a bližší pohled na to, čím se epizody se signálem opuštění liší od jiných spouštěčů.</em></p>
         </div>
@@ -332,7 +361,7 @@
           <div class="speaker">Odpověď AI</div>
           <p>Ano - a je zřetelná. <span class="highlight-warn">V 7 z 9 týdnů, kdy máš zaznamenaná data, nastaly tvé epizody PTSD s nejvyšší intenzitou do 48 hodin od vzplanutí chronické bolesti s hodnocením 7 nebo vyšším.</span> Zdá se, že to jde oběma směry: vzplanutí bolesti zřejmě předcházejí výkyvům PTSD, ale tři z tvých záznamů bolesti s nejvyšší intenzitou také následovaly do 24 hodin po epizodě PTSD s vysokou intenzitou.</p>
           <br>
-          <p>Konkrétně: tvá nejhorší vzplanutí bolesti (rozmezí 8 až 10) mají ve dnech bez zaznamenané aktivity PTSD průměrnou intenzitu 4,1. Ve dnech do 24 hodin od epizody PTSD tento průměr vyskočí na <span class="highlight-warn">7,8.</span> To není náhodný výkyv - je to stálý obousměrný vzorec v celé tvé sadě dat.</p>
+          <p>Konkrétně: tvá nejhorší vzplanutí bolesti (rozmezí 8 až 10) mají ve dnech bez zaznamenané aktivity PTSD průměrnou intenzitu 4,1. Ve dnech do 24 hodin od epizody PTSD tento průměr vyskočí na <span class="highlight-warn">7,8.</span> To není náhodný výkyv, je to stálý obousměrný vzorec v celé tvé sadě dat.</p>
           <br>
           <p>Je tu i souvislost se spánkem: <span class="highlight-phrase">po každém zaznamenaném spánku kratším než 4 hodiny následoval do 36 hodin alespoň jeden záznam u obou potíží.</span> Špatný spánek se jeví jako společný výchozí faktor, který spolehlivě předchází dnům s vysokou intenzitou u více potíží.</p>
           <br>

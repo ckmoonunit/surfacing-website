@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>Exportera din JSON</h4>
-          <p>Tryck på Exportera i Surfacing-appen → välj JSON. En ren textfil med alla dina inlägg laddas ner till din enhet.</p>
+          <p>Tryck på Exportera i Surfacing-appen och välj AI JSON. En textfil med alla dina inlägg laddas ner till din enhet.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -222,6 +222,35 @@
           <h4>Läs berättelsen</h4>
           <p>AI:n översätter dina siffror till mönster, sammanfattningar på vanligt språk och iakttagelser som en tabell helt enkelt inte kan lyfta fram.</p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Valfritt</div>
+      <h2 class="h2">Surfacings rapportverktyg för din AI</h2>
+      <p class="lead">Vi rekommenderar inte att du laddar upp dina hälsodata till en AI. Om du ändå väljer att göra det finns ett gratis verktyg som din AI kan använda för att lägga upp rapporten på rätt sätt för varje tillstånd du följer.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="card">
+        <h4>Verktyget får aldrig dina data</h4>
+        <p>Din AI ber verktyget om upplägget för ett tillstånd, till exempel OCD eller sorg. Verktyget skickar tillbaka instruktioner: vilka diagram som ska ritas, vad som ska jämföras och vad din AI ska leta efter i dina anteckningar. Din AI gör arbetet i din egen chatt. Det enda som når vår server är namnet på tillståndet.</p>
+      </div>
+      <div class="card">
+        <h4>Det här får du</h4>
+        <p>En sammanfattning på två stycken överst. Under den kommer diagram och mönster utvalda för varje tillstånd du följer, plus det som syns i dina dagboksanteckningar: personer, datum och händelser. Vissa tillstånd lägger till en kort säkerhetsnotis när dina anteckningar ger anledning till det, och frågor som du kan ta med till ditt nästa besök.</p>
+      </div>
+      <div class="card">
+        <h4>Så använder du det</h4>
+        <p>Lägg till Surfacings connector i din AI (stegen finns på <a href="/sv/mcp.html">MCP-sidan</a>), ladda upp din AI JSON-fil och svara ja när din AI erbjuder sig att använda den. Eller be: "Använd Surfacings rapportverktyg på den här filen."</p>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:18px;flex-shrink:0;">🔒</span>
+        <p><strong>Så förblir det här i linje med HIPAA.</strong> Surfacing behåller dina data på din telefon, och rapportverktyget tar aldrig emot dem. Att ladda upp din fil till en AI-tjänst är ditt eget val och faller utanför HIPAA, eftersom AI-tjänster för konsumenter inte omfattas av lagen. Verktyget ändrar inte på det åt något håll.</p>
       </div>
     </div>
   </div>
@@ -278,7 +307,7 @@
         </div>
         <div class="chat-bubble ai">
           <div class="speaker">AI-svar</div>
-          <p>Enligt dina data är din ångest inte slumpmässig - den är <span class="highlight-warn">starkt knuten till söndagskvällar och övergången till arbetsveckan.</span> Av dina 42 loggade episoder inträffade 28 på vardagar, och <span class="highlight-warn">9 av dina 12 inlägg med högst intensitet (skattade till 8 eller mer) kom på söndagar mellan kl. 16 och 20.</span> Dina lördagsmorgnar har lägst genomsnittlig intensitet (3,1), även när du sovit dåligt natten innan.</p>
+          <p>Om man ser på dina data är din ångest inte slumpmässig. Den är <span class="highlight-warn">starkt kopplad till söndagskvällar och övergången till arbetsveckan.</span> Av dina 42 loggade episoder inträffade 28 på vardagar, och <span class="highlight-warn">9 av dina 12 inlägg med högst intensitet (skattade 8 eller högre) inträffade på söndagar mellan 16 och 20.</span> Dina lördagsmorgnar har din lägsta genomsnittliga intensitet (3,1), även när du sovit dåligt natten innan.</p>
           <br>
           <p>Dina orosämnen berättar en samstämmig historia: <span class="highlight-phrase">”prestation på jobbet”</span> fanns i 67% av dina inlägg med hög intensitet, och <span class="highlight-phrase">”ekonomi”</span> samlades just till sista veckan i varje månad. Att de förekommer ihop är värt att notera - dina värsta inlägg tenderar att kombinera båda ämnena i samma session.</p>
           <br>
@@ -310,7 +339,7 @@
           <br>
           <p>Långsam andning, din mest använda färdighet (11 gånger), visar <span class="highlight-warn">den största spridningen av alla färdigheter i dina data:</span> betyg 9 när den används på morgonen eller mitt på dagen, och ett genomsnitt på 5 efter kl. 19. De sena kvällsinläggen där den fungerade sämre har en gemensam nämnare - <span class="highlight-warn">de flesta av dem hade ”tecken på övergivenhet” loggat som typ av trigger.</span> Det är ett fysiologiskt och känslomässigt annat läge än allmän stress, och andningstekniker kanske inte fungerar lika bra när den dysregleringen redan är igång.</p>
           <br>
-          <p>Inläggen där du agerade på en känsla (7 av 31) är också värda en titt. Sex av de sju visade stark ånger som loggades 20 till 40 minuter senare. Men det som inte gjorde det - ett inlägg en tisdagskväll - använde radikal acceptans och fick betyget 7/10. <span class="highlight-insight">Litet underlag, men det är det enda inlägget där du agerade utan stark ånger efteråt.</span></p>
+          <p>Inläggen där du agerade på en känsla (7 av 31) är också värda att titta på. Sex av de sju visade hög ånger som loggades 20 till 40 minuter senare. Men det enda som inte gjorde det, ett inlägg en tisdagskväll, använde Radikal acceptans och skattade effekten till 7/10. <span class="highlight-insight">Litet underlag, men det är det enda inlägget där du agerade utan hög ånger efteråt.</span></p>
           <br>
           <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Något att utforska med din DBT-terapeut: TIPP vid stark dysreglering sent på kvällen, och en närmare titt på vad som skiljer episoder med tecken på övergivenhet från andra triggers.</em></p>
         </div>
@@ -332,7 +361,7 @@
           <div class="speaker">AI-svar</div>
           <p>Ja - och det är tydligt. <span class="highlight-warn">Under 7 av de 9 veckor du loggade inträffade dina PTSD-episoder med högst intensitet inom 48 timmar från ett skov av kronisk smärta skattat till 7 eller mer.</span> Riktningen verkar gå åt båda håll: smärtskov tycks föregå toppar i PTSD, men tre av dina smärtinlägg med högst intensitet kom också inom 24 timmar efter en PTSD-episod med hög intensitet.</p>
           <br>
-          <p>Mer exakt: dina värsta smärtskov (8 till 10) har en genomsnittlig intensitet på 4,1 på dagar utan loggad PTSD-aktivitet. På dagar inom 24 timmar från en PTSD-episod stiger genomsnittet till <span class="highlight-warn">7,8.</span> Det är inte slumpmässig variation - det är ett konsekvent dubbelriktat mönster i hela ditt dataunderlag.</p>
+          <p>Mer exakt: dina värsta smärtskov (intervallet 8 till 10) har en genomsnittlig intensitet på 4,1 under dagar utan loggad PTSD-aktivitet. Under dagar inom 24 timmar från en PTSD-episod stiger genomsnittet till <span class="highlight-warn">7,8.</span> Det är ingen slumpmässig variation, utan ett konsekvent mönster i båda riktningarna över hela ditt dataset.</p>
           <br>
           <p>Det finns också en röd tråd kring sömn: <span class="highlight-phrase">varje gång du loggade under 4 timmars sömn följdes det inom 36 timmar av minst ett inlägg i båda tillstånden.</span> Dålig sömn verkar vara den gemensamma faktor som pålitligt föregår dagar med hög intensitet i flera tillstånd.</p>
           <br>

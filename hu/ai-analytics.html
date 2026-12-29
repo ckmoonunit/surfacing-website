@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>Exportáld a JSON fájlodat</h4>
-          <p>A Surfacing alkalmazásban koppints az Exportálás gombra → válaszd a JSON-t. Az összes bejegyzésed egyszerű szöveges fájlként letöltődik az eszközödre.</p>
+          <p>A Surfacing alkalmazásban koppints az Exportálás gombra, és válaszd az AI JSON lehetőséget. Az összes bejegyzésedet tartalmazó egyszerű szöveges fájl letöltődik az eszközödre.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -222,6 +222,35 @@
           <h4>Olvasd el a történetet</h4>
           <p>Az AI a számaidat mintázatokká, közérthető összefoglalókká és olyan megfigyelésekké fordítja, amelyeket egy táblázat egyszerűen nem tud felszínre hozni.</p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Választható</div>
+      <h2 class="h2">A Surfacing jelentéseszköze az AI-od számára</h2>
+      <p class="lead">Nem javasoljuk, hogy feltöltsd az egészségügyi adataidat egy AI-ba. Ha mégis így döntesz, van egy ingyenes eszköz, amellyel az AI-od minden követett állapotodhoz a megfelelő módon tudja felépíteni a jelentést.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="card">
+        <h4>Soha nem kapja meg az adataidat</h4>
+        <p>Az AI-od elkéri az eszköztől egy állapot elrendezését, például az OCD-hez vagy a gyászhoz. Az eszköz utasításokat küld vissza: milyen diagramokat rajzoljon, mit hasonlítson össze, és mit keressen a jegyzeteidben. A munkát az AI-od végzi el, a saját csevegésedben. A szerverünkre csak az állapot neve jut el.</p>
+      </div>
+      <div class="card">
+        <h4>Mit kapsz</h4>
+        <p>Legfelül egy kétbekezdéses összefoglalót. Alatta minden követett állapotodhoz kiválasztott diagramokat és mintázatokat, valamint azt, ami a naplójegyzeteidben megjelenik: embereket, dátumokat és eseményeket. Egyes állapotoknál rövid biztonsági megjegyzés is szerepel, ha a jegyzeteid indokolják, valamint kérdések, amelyeket elvihetsz a következő találkozódra.</p>
+      </div>
+      <div class="card">
+        <h4>Hogyan használd</h4>
+        <p>Add hozzá a Surfacing csatlakozót az AI-odhoz (a lépések az <a href="/hu/mcp.html">MCP oldalon</a> találhatók), töltsd fel az AI JSON fájlodat, és mondj igent, amikor az AI-od felajánlja a használatát. Vagy kérd így: „Használd a Surfacing jelentéseszközét erre a fájlra.”</p>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:18px;flex-shrink:0;">🔒</span>
+        <p><strong>Így marad HIPAA-irányelvekhez igazított.</strong> A Surfacing a telefonodon tartja az adataidat, és a jelentéseszköz soha nem kapja meg őket. Ha feltöltöd a fájlodat egy AI-szolgáltatásba, az a te döntésed, és kívül esik a HIPAA hatályán, mert a fogyasztói AI-szolgáltatásokra a HIPAA nem vonatkozik. Az eszköz ezen semmilyen irányban nem változtat.</p>
       </div>
     </div>
   </div>
@@ -278,7 +307,7 @@
         </div>
         <div class="chat-bubble ai">
           <div class="speaker">Az AI válasza</div>
-          <p>Az adataid alapján a szorongásod nem véletlenszerű - <span class="highlight-warn">szorosan kötődik a vasárnap estékhez és a munkahétre való átálláshoz.</span> A 42 rögzített epizódodból 28 hétköznap történt, és <span class="highlight-warn">a 12 legerősebb bejegyzésedből 9 (8-as vagy magasabb értékelés) vasárnap 16 és 20 óra között.</span> A szombat délelőttök mutatják a legalacsonyabb átlagos erősséget (3,1), még akkor is, ha előző éjjel rosszul aludtál.</p>
+          <p>Az adataid alapján a szorongásod nem véletlenszerű: <span class="highlight-warn">szorosan összefügg a vasárnap estékkel és a munkahétre való átállással.</span> A 42 rögzített epizódodból 28 hétköznap történt, és <span class="highlight-warn">a 12 legerősebb bejegyzésedből (8-as vagy magasabb értékelés) 9 vasárnap délután 4 és este 8 óra között volt.</span> A szombat délelőttjeidnél a legalacsonyabb az átlagos erősség (3,1), még akkor is, ha előző éjjel rosszul aludtál.</p>
           <br>
           <p>Az aggodalmaid témái következetes képet adnak: a <span class="highlight-phrase">„munkateljesítmény”</span> a nagy erősségű bejegyzéseid 67%-ában szerepelt, a <span class="highlight-phrase">„pénzügyek”</span> pedig kifejezetten minden hónap utolsó hetében sűrűsödött. Az együttes előfordulás figyelemre méltó - a legrosszabb bejegyzéseid általában mindkét témát tartalmazzák ugyanabban az alkalomban.</p>
           <br>
@@ -310,7 +339,7 @@
           <br>
           <p>A lassított légzés, a leggyakrabban használt készséged (11 alkalom), <span class="highlight-warn">az adataidban az összes készség közül a legnagyobb szórást mutatja:</span> reggel vagy napközben használva 9-es hatékonyság, 19 óra után átlagosan 5-re esik. Azokban a késő esti bejegyzésekben, ahol gyengébben teljesített, van egy közös szál - <span class="highlight-warn">a legtöbbjüknél „elhagyásra utaló jel” szerepel a kiváltó ok típusaként.</span> Ez fiziológiailag és érzelmileg más állapot, mint az általános stressz, és lehet, hogy a légzőtechnikák kevésbé hatékonyak, ha ez a diszreguláció már beindult.</p>
           <br>
-          <p>Azokat a bejegyzéseket is érdemes megnézni, ahol engedtél az érzelemnek (31-ből 7). A hétből hatnál 20-40 perccel később nagy megbánást rögzítettél. De az az egy, amelyiknél nem - egy kedd esti bejegyzés - radikális elfogadást használt, 7/10-es hatékonysággal. <span class="highlight-insight">Kis minta, de ez az egyetlen olyan bejegyzés, ahol engedtél az érzelemnek, és utána nem volt nagy megbánás.</span></p>
+          <p>Érdemes megnézni azokat a bejegyzéseket is, amelyekben egy érzelem hatására cselekedtél (31-ből 7). A hétből hatnál erős megbánást rögzítettél 20-40 perccel később. Az egyetlen kivétel, egy keddi esti bejegyzés, a radikális elfogadást alkalmazta, és 7/10-es hatékonyságot kapott. <span class="highlight-insight">Kicsi a minta, de ez az egyetlen olyan cselekvéses bejegyzés, amelyet nem követett erős megbánás.</span></p>
           <br>
           <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Amit érdemes lehet a DBT terapeutáddal átbeszélni: TIPP a késő esti, nagy diszregulációval járó állapotokra, és közelebbről megnézni, miben mások az elhagyásra utaló jel által kiváltott epizódok a többihez képest.</em></p>
         </div>
@@ -332,7 +361,7 @@
           <div class="speaker">Az AI válasza</div>
           <p>Igen - és egyértelmű. <span class="highlight-warn">A 9 hétből, amikor adatot rögzítettél, 7-ben a legerősebb PTSD-epizódjaid 48 órán belül követtek egy 7-esre vagy magasabbra értékelt krónikus fájdalomfellángolást.</span> Az irány kétoldalúnak tűnik: úgy látszik, a fájdalom fellángolásai megelőzik a PTSD kiugrásait, de a legerősebb fájdalombejegyzéseid közül három szintén 24 órán belül követett egy nagy erősségű PTSD-epizódot.</p>
           <br>
-          <p>Konkrétan: a legrosszabb fájdalomfellángolásaid (8-10 tartomány) átlagos erőssége 4,1 azokon a napokon, amikor nem rögzítettél PTSD-aktivitást. A PTSD-epizódtól számított 24 órán belüli napokon ez az átlag <span class="highlight-warn">7,8-ra</span> ugrik. Ez nem véletlen ingadozás - következetes, kétirányú mintázat a teljes adathalmazodban.</p>
+          <p>Konkrétan: a legsúlyosabb fájdalom-fellángolásaid (8-10 közötti tartomány) átlagos erőssége 4,1 azokon a napokon, amikor nem rögzítettél PTSD-aktivitást. A PTSD-epizódot követő 24 órán belüli napokon ez az átlag <span class="highlight-warn">7,8-ra</span> ugrik. Ez nem véletlenszerű ingadozás, hanem következetes, kétirányú mintázat a teljes adatkészletedben.</p>
           <br>
           <p>Van egy alvással kapcsolatos szál is: <span class="highlight-phrase">minden alkalmat, amikor 4 óránál kevesebb alvást rögzítettél, 36 órán belül legalább egy bejegyzés követett mindkét állapotban.</span> Úgy tűnik, a rossz alvás az a közös előzmény, amely megbízhatóan megelőzi a több állapotot érintő, nagy erősségű napokat.</p>
           <br>

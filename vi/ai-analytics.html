@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>Xuất JSON của bạn</h4>
-          <p>Trong ứng dụng Surfacing, chạm Báo cáo → chọn JSON. Một tệp văn bản thuần chứa mọi ghi chép của bạn được tải về thiết bị.</p>
+          <p>Trong ứng dụng Surfacing, chạm Báo cáo rồi chọn AI JSON. Một tệp văn bản thuần chứa mọi ghi chép của bạn được tải về thiết bị.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -222,6 +222,35 @@
           <h4>Đọc câu chuyện</h4>
           <p>AI chuyển các con số của bạn thành quy luật, bản tóm tắt dễ hiểu và những nhận xét mà một bảng số đơn giản không thể làm lộ ra.</p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Tùy chọn</div>
+      <h2 class="h2">Công cụ báo cáo của Surfacing dành cho AI của bạn</h2>
+      <p class="lead">Chúng tôi không khuyến khích tải dữ liệu sức khỏe của bạn lên AI. Nếu bạn vẫn chọn làm vậy, có một công cụ miễn phí mà AI của bạn có thể dùng để trình bày báo cáo đúng cách cho từng tình trạng bạn theo dõi.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="card">
+        <h4>Công cụ không bao giờ nhận dữ liệu của bạn</h4>
+        <p>AI của bạn hỏi công cụ cách trình bày cho một tình trạng, chẳng hạn OCD hay mất mát đau buồn. Công cụ gửi lại hướng dẫn: vẽ biểu đồ nào, so sánh gì, và cần tìm gì trong ghi chú của bạn. AI của bạn tự làm mọi việc ngay trong cuộc trò chuyện của bạn. Thứ duy nhất đến máy chủ của chúng tôi là tên của tình trạng.</p>
+      </div>
+      <div class="card">
+        <h4>Bạn nhận được gì</h4>
+        <p>Một bản tóm tắt hai đoạn ở trên cùng. Bên dưới là các biểu đồ và quy luật được chọn cho từng tình trạng bạn theo dõi, cùng những gì xuất hiện trong ghi chú nhật ký của bạn: con người, ngày tháng và sự kiện. Một số tình trạng có thêm một lưu ý an toàn ngắn khi ghi chú của bạn cho thấy cần thiết, và những câu hỏi bạn có thể mang đến buổi hẹn tiếp theo.</p>
+      </div>
+      <div class="card">
+        <h4>Cách sử dụng</h4>
+        <p>Thêm trình kết nối Surfacing vào AI của bạn (các bước có trên <a href="/vi/mcp.html">trang MCP</a>), tải tệp AI JSON của bạn lên, và đồng ý khi AI đề nghị dùng nó. Hoặc yêu cầu: “Dùng công cụ báo cáo của Surfacing cho tệp này.”</p>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:18px;flex-shrink:0;">🔒</span>
+        <p><strong>Vì sao vẫn theo định hướng HIPAA.</strong> Surfacing giữ dữ liệu của bạn trên điện thoại, và công cụ báo cáo không bao giờ nhận được dữ liệu đó. Việc tải tệp lên một dịch vụ AI là lựa chọn của bạn và nằm ngoài phạm vi HIPAA, vì các dịch vụ AI dành cho người tiêu dùng không thuộc phạm vi điều chỉnh của HIPAA. Công cụ này không làm thay đổi điều đó theo hướng nào cả.</p>
       </div>
     </div>
   </div>
@@ -278,7 +307,7 @@
         </div>
         <div class="chat-bubble ai">
           <div class="speaker">AI trả lời</div>
-          <p>Nhìn vào dữ liệu, nỗi lo âu của bạn không ngẫu nhiên - nó <span class="highlight-warn">gắn rất chặt với tối Chủ nhật và lúc chuyển sang tuần làm việc.</span> Trong 42 đợt bạn đã ghi, 28 đợt xảy ra vào ngày trong tuần, và <span class="highlight-warn">9 trong 12 ghi chép mức độ cao nhất (từ 8 trở lên) xảy ra vào Chủ nhật, từ 4 giờ chiều đến 8 giờ tối.</span> Sáng thứ Bảy có mức độ trung bình thấp nhất (3.1), kể cả khi đêm trước bạn ngủ kém.</p>
+          <p>Nhìn vào dữ liệu, nỗi lo âu của bạn không ngẫu nhiên: nó <span class="highlight-warn">gắn rất chặt với tối Chủ nhật và lúc chuyển sang tuần làm việc.</span> Trong 42 đợt bạn đã ghi, 28 đợt xảy ra vào ngày trong tuần, và <span class="highlight-warn">9 trong 12 ghi chép mức độ cao nhất (từ 8 trở lên) xảy ra vào Chủ nhật, từ 4 giờ chiều đến 8 giờ tối.</span> Sáng thứ Bảy có mức độ trung bình thấp nhất (3.1), kể cả khi đêm trước bạn ngủ kém.</p>
           <br>
           <p>Các chủ đề lo lắng của bạn kể một câu chuyện nhất quán: <span class="highlight-phrase">“hiệu suất công việc”</span> xuất hiện trong 67% ghi chép mức độ cao, còn <span class="highlight-phrase">“tài chính”</span> dồn hẳn vào tuần cuối mỗi tháng. Việc chúng xuất hiện cùng nhau rất đáng chú ý - những ghi chép tồi tệ nhất thường gộp cả hai chủ đề trong cùng một lần.</p>
           <br>
@@ -310,7 +339,7 @@
           <br>
           <p>Thở theo nhịp, kỹ năng bạn dùng nhiều nhất (11 lần), cho thấy <span class="highlight-warn">độ dao động rộng nhất trong mọi kỹ năng trong dữ liệu của bạn:</span> hiệu quả 9 khi dùng buổi sáng hoặc giữa ngày, giảm xuống trung bình 5 sau 7 giờ tối. Những ghi chép tối muộn mà nó kém hiệu quả có một điểm chung - <span class="highlight-warn">phần lớn ghi “dấu hiệu bị bỏ rơi” là loại yếu tố kích hoạt.</span> Đó là một trạng thái khác về sinh lý và cảm xúc so với căng thẳng chung, và các kỹ thuật thở có thể kém hiệu quả hơn khi sự rối loạn điều hòa đó đã khởi động.</p>
           <br>
-          <p>Những ghi chép mà bạn đã hành động theo cảm xúc (7 trên 31) cũng đáng xem. Sáu trong bảy ghi mức hối hận cao sau đó 20-40 phút. Nhưng ghi chép còn lại - một tối thứ Ba - đã dùng Chấp nhận triệt để và đánh giá hiệu quả 7/10. <span class="highlight-insight">Mẫu nhỏ, nhưng đó là ghi chép có hành động duy nhất mà sau đó không hối hận nhiều.</span></p>
+          <p>Những ghi chép mà bạn đã hành động theo cảm xúc (7 trên 31) cũng đáng xem. Sáu trong bảy ghi mức hối hận cao sau đó 20 đến 40 phút. Nhưng ghi chép còn lại, một tối thứ Ba, đã dùng Chấp nhận triệt để và đánh giá hiệu quả 7/10. <span class="highlight-insight">Mẫu nhỏ, nhưng đó là ghi chép có hành động duy nhất mà sau đó không hối hận nhiều.</span></p>
           <br>
           <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Điều có thể tìm hiểu cùng nhà trị liệu DBT của bạn: TIPP cho những trạng thái rối loạn điều hòa cao vào tối muộn, và nhìn kỹ hơn xem các đợt do dấu hiệu bị bỏ rơi khác gì với các yếu tố kích hoạt khác.</em></p>
         </div>
@@ -332,7 +361,7 @@
           <div class="speaker">AI trả lời</div>
           <p>Có - và khá rõ. <span class="highlight-warn">Trong 7 trên 9 tuần bạn ghi dữ liệu, các đợt PTSD mức độ cao nhất xảy ra trong vòng 48 giờ kể từ một cơn đau mãn tính bùng lên ở mức từ 7 trở lên.</span> Chiều hướng dường như đi cả hai phía: các cơn đau bùng lên có vẻ đến trước các đỉnh PTSD, nhưng ba ghi chép đau mức độ cao nhất cũng theo sau một đợt PTSD mức độ cao trong vòng 24 giờ.</p>
           <br>
-          <p>Cụ thể: các cơn đau tồi tệ nhất (khoảng 8-10) có mức độ trung bình 4.1 vào những ngày không ghi hoạt động PTSD. Vào những ngày trong vòng 24 giờ của một đợt PTSD, mức trung bình đó nhảy lên <span class="highlight-warn">7.8.</span> Đó không phải dao động ngẫu nhiên - đó là một quy luật hai chiều nhất quán trong toàn bộ dữ liệu của bạn.</p>
+          <p>Cụ thể: các cơn đau tồi tệ nhất (khoảng 8 đến 10) có mức độ trung bình 4.1 vào những ngày không ghi hoạt động PTSD. Vào những ngày trong vòng 24 giờ của một đợt PTSD, mức trung bình đó nhảy lên <span class="highlight-warn">7.8.</span> Đó không phải dao động ngẫu nhiên, mà là một quy luật hai chiều nhất quán trong toàn bộ dữ liệu của bạn.</p>
           <br>
           <p>Còn có mạch về giấc ngủ: <span class="highlight-phrase">mọi lần bạn ghi ngủ dưới 4 giờ đều có ít nhất một ghi chép ở cả hai tình trạng theo sau trong vòng 36 giờ.</span> Ngủ kém dường như là yếu tố chung ở phía trước, đều đặn đến trước những ngày nhiều tình trạng có mức độ cao.</p>
           <br>

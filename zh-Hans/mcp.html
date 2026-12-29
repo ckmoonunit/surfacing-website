@@ -160,6 +160,15 @@
   </div>
   <p style="margin-top:12px">所有工具都是只读的。词表与 Surfacing 应用内置的、以及<a href="/zh-Hans/feelings.html">感受词表</a>页面上显示的相同。</p>
 
+  <h2>适用于 AI JSON 文件的报告工具</h2>
+  <p>不建议，但可以使用。如果你把 Surfacing 应用导出的 AI JSON 文件上传给你的 AI，同一个服务器可以告诉你的 AI 如何按你记录的每种健康状况排版报告。是否上传由你决定，而面向消费者的 AI 服务不受 HIPAA 约束。</p>
+  <div class="tools">
+    <div><code>get_report_guide</code><p>文件包含什么、报告的排列顺序，以及你的 AI 首先进行的同意确认。</p></div>
+    <div><code>get_condition_layout</code><p>某一种健康状况的版式，比如 OCD、哀伤或 ADHD：画哪些图表、比较什么、在你的笔记里留意什么。</p></div>
+    <div><code>list_report_conditions</code><p>所有提供版式的健康状况。</p></div>
+  </div>
+  <p style="margin-top:12px">你的 AI 只发送健康状况的名称。你的记录从不离开你的对话，分析由你的 AI 自己完成。在对话中可以试试：“用 Surfacing 的报告工具分析这个文件。”更多内容见 <a href="/zh-Hans/ai-analytics.html#analysis-tool">AI 分析</a>页面。</p>
+
   <h2>隐私</h2>
   <p>服务器不存储任何内容。它没有数据库，请求日志已关闭，也绝不会看到你的 Surfacing 记录。你的对话留在你的 AI 服务商那里。完整说明见<a href="/privacy.html#mcp">隐私政策第 8 节</a>。</p>
 

@@ -160,6 +160,15 @@
   </div>
   <p style="margin-top:12px">Alla verktyg är skrivskyddade. Ordlistan är densamma som finns i Surfacing-appen och visas på sidan <a href="/sv/feelings.html">Känslor</a>.</p>
 
+  <h2>Rapportverktyg för din AI JSON-fil</h2>
+  <p>Rekommenderas inte, men finns tillgängligt. Om du laddar upp AI JSON-filen från Surfacing-appen till din AI kan samma server tala om för din AI hur rapporten ska läggas upp för varje tillstånd du följer. Att ladda upp är ditt eget val, och AI-tjänster för konsumenter omfattas inte av HIPAA.</p>
+  <div class="tools">
+    <div><code>get_report_guide</code><p>Vad filen innehåller, i vilken ordning rapporten läggs upp och samtyckeskontrollen som din AI gör först.</p></div>
+    <div><code>get_condition_layout</code><p>Upplägget för ett tillstånd, till exempel OCD, sorg eller ADHD: vilka diagram som ska ritas, vad som ska jämföras och vad din AI ska leta efter i dina anteckningar.</p></div>
+    <div><code>list_report_conditions</code><p>Alla tillstånd som har ett upplägg.</p></div>
+  </div>
+  <p style="margin-top:12px">Din AI skickar bara namnet på ett tillstånd. Dina inlägg lämnar aldrig din chatt, och din AI gör analysen själv. Testa i en chatt: "Använd Surfacings rapportverktyg på den här filen." Mer om detta på sidan <a href="/sv/ai-analytics.html#analysis-tool">AI-analys</a>.</p>
+
   <h2>Integritet</h2>
   <p>Servern lagrar ingenting. Den har ingen databas, loggning av anrop är avstängd och den ser aldrig dina Surfacing-inlägg. Din konversation stannar hos din AI-leverantör. Alla detaljer finns i <a href="/privacy.html#mcp">avsnitt 8 i integritetspolicyn</a>.</p>
 

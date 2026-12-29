@@ -160,6 +160,15 @@
   </div>
   <p style="margin-top:12px">Tüm araçlar salt okunurdur. Sözcük listesi, Surfacing uygulamasında yerleşik olan ve <a href="/tr/feelings.html">Duygular</a> sayfasında gösterilen listenin aynısıdır.</p>
 
+  <h2>Yapay zeka JSON dosyan için rapor araçları</h2>
+  <p>Önerilmez, ama mevcut. Surfacing uygulamasındaki yapay zeka JSON dosyasını yapay zekana yüklersen, aynı sunucu yapay zekana takip ettiğin her sağlık durumu için raporun nasıl düzenleneceğini söyleyebilir. Yüklemek senin tercihindir ve tüketicilere yönelik yapay zeka hizmetleri HIPAA kapsamında değildir.</p>
+  <div class="tools">
+    <div><code>get_report_guide</code><p>Dosyanın içeriği, raporun sıralaması ve yapay zekanın önce yaptığı onay kontrolü.</p></div>
+    <div><code>get_condition_layout</code><p>OKB, yas veya DEHB gibi tek bir sağlık durumu için düzen: hangi grafiklerin çizileceği, neyin karşılaştırılacağı ve notlarında nelere bakılacağı.</p></div>
+    <div><code>list_report_conditions</code><p>Düzeni olan tüm sağlık durumları.</p></div>
+  </div>
+  <p style="margin-top:12px">Yapay zekan yalnızca bir sağlık durumunun adını gönderir. Kayıtların sohbetinden hiç çıkmaz ve analizi yapay zekan kendisi yapar. Bir sohbette şunu dene: "Bu dosyada Surfacing'in rapor aracını kullan." Daha fazlası <a href="/tr/ai-analytics.html#analysis-tool">YZ Analizi</a> sayfasında.</p>
+
   <h2>Gizlilik</h2>
   <p>Sunucu hiçbir şey saklamaz. Veritabanı yoktur, istek günlüğü kapalıdır ve Surfacing kayıtlarını asla görmez. Konuşman yapay zeka sağlayıcında kalır. Ayrıntıların tamamı <a href="/privacy.html#mcp">gizlilik politikasının 8. bölümünde</a>.</p>
 

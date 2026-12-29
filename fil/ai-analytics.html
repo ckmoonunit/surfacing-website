@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>I-export ang JSON mo</h4>
-          <p>Sa Surfacing app, pindutin ang Ulat → piliin ang JSON. Mada-download sa device mo ang plain-text file ng lahat ng tala mo.</p>
+          <p>Sa Surfacing app, i-tap ang Export at piliin ang AI JSON. Mada-download sa device mo ang isang plain-text na file ng lahat ng tala mo.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -222,6 +222,35 @@
           <h4>Basahin ang salaysay</h4>
           <p>Isinasalin ng AI ang mga numero mo sa mga pattern, buod sa simpleng salita, at obserbasyong hindi talaga mailalabas ng talahanayan.</p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Opsyonal</div>
+      <h2 class="h2">Ang report tool ng Surfacing para sa AI mo</h2>
+      <p class="lead">Hindi namin inirerekomenda na i-upload ang health data mo sa isang AI. Kung pipiliin mo pa rin ito, may libreng tool na magagamit ng AI mo para mailatag nang tama ang ulat para sa bawat kondisyong sinusubaybayan mo.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="card">
+        <h4>Hindi nito kailanman nakukuha ang data mo</h4>
+        <p>Hinihingi ng AI mo sa tool ang layout para sa isang kondisyon, gaya ng OCD o pagdadalamhati. Nagbabalik ang tool ng mga tagubilin: aling mga tsart ang gagawin, ano ang paghahambingin, at ano ang hahanapin sa mga tala mo. Ang AI mo ang gumagawa ng trabaho sa loob mismo ng chat mo. Ang tanging nakakarating sa server namin ay ang pangalan ng kondisyon.</p>
+      </div>
+      <div class="card">
+        <h4>Ano ang makukuha mo</h4>
+        <p>Isang buod na may dalawang talata sa itaas. Sa ibaba nito, mga tsart at pattern na pinili para sa bawat kondisyong sinusubaybayan mo, pati ang lumalabas sa mga tala mo sa talaarawan: mga tao, petsa, at pangyayari. May ilang kondisyon na nagdaragdag ng maikling paalala sa kaligtasan kapag kailangan ito ayon sa mga tala mo, at mga tanong na puwede mong dalhin sa susunod mong appointment.</p>
+      </div>
+      <div class="card">
+        <h4>Paano ito gamitin</h4>
+        <p>Idagdag ang Surfacing connector sa AI mo (nasa <a href="/fil/mcp.html">pahina ng MCP</a> ang mga hakbang), i-upload ang AI JSON file mo, at pumayag kapag inalok ng AI mo na gamitin ito. O kaya sabihin: "Gamitin ang report tool ng Surfacing sa file na ito."</p>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:18px;flex-shrink:0;">🔒</span>
+        <p><strong>Kung paano ito nananatiling HIPAA-aligned.</strong> Nasa phone mo lang ang data mo sa Surfacing, at hindi ito kailanman natatanggap ng report tool. Desisyon mo ang pag-upload ng file mo sa isang AI service, at nasa labas na iyon ng HIPAA, dahil hindi sakop nito ang mga consumer AI service. Wala ring binabago ang tool doon.</p>
       </div>
     </div>
   </div>
@@ -278,7 +307,7 @@
         </div>
         <div class="chat-bubble ai">
           <div class="speaker">Sagot ng AI</div>
-          <p>Sa pagtingin sa data mo, hindi basta-basta ang anxiety mo - <span class="highlight-warn">malalim itong nakaugnay sa mga Linggo ng gabi at sa paglipat sa linggo ng trabaho.</span> Sa 42 naitala mong episode, 28 ang nangyari sa mga weekday, at <span class="highlight-warn">9 sa 12 talang may pinakamataas na tindi (markang 8 pataas) ang nangyari noong Linggo sa pagitan ng 4 at 8 PM.</span> Ipinapakita ng mga Sabado ng umaga mo ang pinakamababa mong karaniwang tindi (3.1), kahit hindi maganda ang tulog mo noong gabing sinundan.</p>
+          <p>Batay sa data mo, hindi basta-basta ang anxiety mo: <span class="highlight-warn">malalim itong nakaugnay sa mga Linggo ng gabi at sa paglipat papunta sa linggo ng trabaho.</span> Sa 42 episode na naitala mo, 28 ang nangyari sa weekdays, at <span class="highlight-warn">9 sa 12 tala mong may pinakamataas na tindi (marka 8 pataas) ay nangyari tuwing Linggo, mula 4 hanggang 8 PM.</span> Ang mga Sabado ng umaga mo ang may pinakamababang karaniwang tindi (3.1), kahit hindi maganda ang tulog mo noong nakaraang gabi.</p>
           <br>
           <p>Iisa ang kuwento ng mga paksa ng alalahanin mo: lumabas ang <span class="highlight-phrase">"pagganap sa trabaho"</span> sa 67% ng mga tala mong mataas ang tindi, at nagkumpol ang <span class="highlight-phrase">"pera"</span> sa huling linggo mismo ng bawat buwan. Kapansin-pansin ang pagsasabay - madalas pinagsasama ng pinakamasasama mong tala ang dalawang paksa sa iisang session.</p>
           <br>
@@ -310,7 +339,7 @@
           <br>
           <p>Ang paced breathing, ang pinakamadalas mong gamiting kasanayan (11 beses), ay may <span class="highlight-warn">pinakamalawak na pagkakaiba-iba sa lahat ng kasanayan sa data mo:</span> bisa na 9 kapag ginamit sa umaga o tanghali, na bumababa sa average na 5 pagkalipas ng 7 PM. May iisang sinulid ang mga tala sa malalim na gabi kung saan mahina ito - <span class="highlight-warn">karamihan sa mga talang iyon ang nagtala ng "senyales ng pag-iwan" bilang uri ng nag-udyok.</span> Ibang kalagayan iyon ng katawan at emosyon kumpara sa pangkalahatang stress, at maaaring hindi kasing-bisa ang mga teknik sa paghinga kapag aktibo na ang dysregulation na iyon.</p>
           <br>
-          <p>Sulit ding tingnan ang mga talang kumilos ka ayon sa emosyon (7 sa 31). Anim sa pitong iyon ang may mataas na pagsisisi na itinala pagkalipas ng 20 hanggang 40 minuto. Pero ang isang wala - tala noong Martes ng gabi - ay gumamit ng Radical Acceptance at minarkahan ng 7/10 na bisa. <span class="highlight-insight">Maliit ang sample, pero iyon lang ang talang kumilos ka na walang mataas na pagsisisi pagkatapos.</span></p>
+          <p>Sulit ding tingnan ang mga tala kung saan kumilos ka ayon sa isang emosyon (7 sa 31). Anim sa pitong iyon ang may mataas na pagsisising naitala 20 hanggang 40 minuto pagkatapos. Pero ang isang hindi ganoon, isang tala noong Martes ng gabi, ay gumamit ng Radical Acceptance at minarkahang 7/10 ang bisa. <span class="highlight-insight">Maliit ang sample, pero iyon lang ang talang kinilusan na walang mataas na pagsisisi pagkatapos.</span></p>
           <br>
           <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Bagay na puwedeng tuklasin kasama ang DBT therapist mo: TIPP para sa mga kalagayang mataas ang dysregulation sa malalim na gabi, at mas malapit na pagtingin sa kung ano ang naiiba sa mga episode na may senyales ng pag-iwan kumpara sa ibang nag-uudyok.</em></p>
         </div>
@@ -332,7 +361,7 @@
           <div class="speaker">Sagot ng AI</div>
           <p>Oo - at malinaw ito. <span class="highlight-warn">Sa 7 sa 9 na linggong nagtala ka ng data, nangyari ang mga PTSD episode mong may pinakamataas na tindi sa loob ng 48 oras mula sa chronic pain flare na minarkahan ng 7 pataas.</span> Mukhang dalawang direksyon ito: parang nauuna ang mga pain flare sa pagtaas ng PTSD, pero tatlo sa mga tala mong may pinakamatinding sakit ay sumunod din sa loob ng 24 oras mula sa PTSD episode na mataas ang tindi.</p>
           <br>
-          <p>Sa partikular: 4.1 ang karaniwang tindi ng pinakamasasama mong pain flare (saklaw na 8 hanggang 10) sa mga araw na walang naitalang PTSD. Sa mga araw na nasa loob ng 24 oras mula sa PTSD episode, tumatalon ang average na iyon sa <span class="highlight-warn">7.8.</span> Hindi iyon basta pagkakaiba-iba - iyon ay tuloy-tuloy na dalawang-direksyong pattern sa buong dataset mo.</p>
+          <p>Sa partikular: ang pinakamalalang pain flare mo (saklaw na 8 hanggang 10) ay may karaniwang tindi na 4.1 sa mga araw na walang naitalang PTSD activity. Sa mga araw na nasa loob ng 24 oras ng isang PTSD episode, tumataas ang karaniwang iyon sa <span class="highlight-warn">7.8.</span> Hindi iyon basta-bastang pagbabago: pare-parehong pattern iyon na magkabilang direksyon sa buong dataset mo.</p>
           <br>
           <p>May kaugnayan din sa tulog: <span class="highlight-phrase">bawat pagkakataong nagtala ka ng tulog na wala pang 4 na oras ay sinundan sa loob ng 36 oras ng kahit isang tala sa parehong kondisyon.</span> Mukhang ang kulang na tulog ang karaniwang pinagmumulan na palagiang nauuna sa mga araw na mataas ang tindi sa maraming kondisyon.</p>
           <br>

@@ -170,6 +170,15 @@
   </div>
   <p style="margin-top:12px">All tools are read-only. The word list is the same one built into the Surfacing app and shown on the <a href="feelings.html">Feelings List</a> page.</p>
 
+  <h2>Report tools for your AI JSON file</h2>
+  <p>Not recommended, but available. If you upload the AI JSON file from the Surfacing app to your AI, the same server can tell your AI how to lay out the report for each condition you track. Uploading is your choice, and consumer AI services aren't covered by HIPAA.</p>
+  <div class="tools">
+    <div><code>get_report_guide</code><p>What the file contains, how the report is ordered, and the consent check your AI runs first.</p></div>
+    <div><code>get_condition_layout</code><p>The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.</p></div>
+    <div><code>list_report_conditions</code><p>Every condition that has a layout.</p></div>
+  </div>
+  <p style="margin-top:12px">Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: "Use Surfacing's report tool on this file." More on the <a href="ai-analytics.html#analysis-tool">AI Analytics</a> page.</p>
+
   <h2>Privacy</h2>
   <p>The server stores nothing. It has no database, request logging is off, and it never sees your Surfacing entries. Your conversation stays with your AI provider. Full details are in <a href="privacy.html#mcp">section 8 of the privacy policy</a>.</p>
 

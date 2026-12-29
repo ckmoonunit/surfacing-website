@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>Wyeksportuj JSON</h4>
-          <p>W aplikacji Surfacing dotknij Eksport → wybierz JSON. Na urządzenie pobierze się plik tekstowy ze wszystkimi twoimi wpisami.</p>
+          <p>W aplikacji Surfacing dotknij Eksport i wybierz AI JSON. Na urządzenie pobierze się plik tekstowy ze wszystkimi twoimi wpisami.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -222,6 +222,35 @@
           <h4>Przeczytaj opowieść</h4>
           <p>AI przekłada twoje liczby na wzorce, podsumowania prostym językiem i obserwacje, których tabela po prostu nie pokaże.</p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Opcjonalnie</div>
+      <h2 class="h2">Narzędzie raportów Surfacing dla twojej AI</h2>
+      <p class="lead">Nie zalecamy przesyłania danych o zdrowiu do AI. Jeśli jednak się na to zdecydujesz, istnieje bezpłatne narzędzie, z którego twoja AI może skorzystać, aby właściwie ułożyć raport dla każdego śledzonego przez ciebie schorzenia.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="card">
+        <h4>Nigdy nie dostaje twoich danych</h4>
+        <p>Twoja AI prosi narzędzie o układ dla danego schorzenia, np. OCD albo żałoby. Narzędzie odsyła instrukcje: jakie wykresy narysować, co porównać i na co zwrócić uwagę w twoich notatkach. Całą pracę twoja AI wykonuje w twoim własnym czacie. Do naszego serwera trafia wyłącznie nazwa schorzenia.</p>
+      </div>
+      <div class="card">
+        <h4>Co otrzymujesz</h4>
+        <p>Na górze dwuakapitowe podsumowanie. Pod nim wykresy i wzorce dobrane do każdego śledzonego schorzenia, a także to, co pojawia się w notatkach w dzienniku: osoby, daty i wydarzenia. Przy niektórych schorzeniach, gdy wymagają tego twoje notatki, pojawia się krótka uwaga dotycząca bezpieczeństwa oraz pytania, które możesz zabrać na następną wizytę.</p>
+      </div>
+      <div class="card">
+        <h4>Jak z niego korzystać</h4>
+        <p>Dodaj konektor Surfacing do swojej AI (kroki na <a href="/pl/mcp.html">stronie MCP</a>), prześlij plik AI JSON i zgódź się, gdy AI zaproponuje użycie narzędzia. Możesz też poprosić: „Użyj narzędzia raportów Surfacing na tym pliku”.</p>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:18px;flex-shrink:0;">🔒</span>
+        <p><strong>Dlaczego to nadal uwzględnia wymogi HIPAA.</strong> Surfacing przechowuje twoje dane na telefonie, a narzędzie raportów nigdy ich nie otrzymuje. Przesłanie pliku do usługi AI to twój wybór i wykracza poza HIPAA, bo konsumenckie usługi AI nie są nim objęte. Narzędzie niczego w tym nie zmienia, ani na plus, ani na minus.</p>
       </div>
     </div>
   </div>
@@ -278,7 +307,7 @@
         </div>
         <div class="chat-bubble ai">
           <div class="speaker">Odpowiedź AI</div>
-          <p>Z twoich danych wynika, że twój lęk nie jest przypadkowy - jest <span class="highlight-warn">mocno związany z niedzielnymi wieczorami i przejściem w tydzień pracy.</span> Z 42 zapisanych epizodów 28 wystąpiło w dni robocze, a <span class="highlight-warn">9 z 12 wpisów o najwyższym nasileniu (ocena 8 lub więcej) przypadło na niedzielę między 16:00 a 20:00.</span> Sobotnie poranki mają najniższe średnie nasilenie (3,1), nawet po źle przespanej nocy.</p>
+          <p>Z twoich danych wynika, że twój lęk nie jest przypadkowy: <span class="highlight-warn">jest silnie związany z niedzielnymi wieczorami i przejściem w tydzień pracy.</span> Z 42 zapisanych epizodów 28 wystąpiło w dni robocze, a <span class="highlight-warn">9 z 12 wpisów o najwyższym nasileniu (ocena 8 lub wyższa) przypadło na niedzielę między 16:00 a 20:00.</span> Soboty rano mają najniższe średnie nasilenie (3,1), nawet gdy poprzedniej nocy spałeś źle.</p>
           <br>
           <p>Tematy zmartwień układają się w spójną opowieść: <span class="highlight-phrase">„wyniki w pracy”</span> pojawiły się w 67% wpisów o wysokim nasileniu, a <span class="highlight-phrase">„finanse”</span> skupiały się konkretnie w ostatnim tygodniu każdego miesiąca. Warto zauważyć ich współwystępowanie - najgorsze wpisy zwykle łączą oba tematy naraz.</p>
           <br>
@@ -310,7 +339,7 @@
           <br>
           <p>Miarowe oddychanie, najczęściej używana umiejętność (11 razy), ma <span class="highlight-warn">największą rozpiętość ze wszystkich umiejętności w twoich danych:</span> skuteczność 9 rano lub w środku dnia spada do średnio 5 po 19:00. Późnowieczorne wpisy, w których wypadło słabiej, mają wspólny wątek - <span class="highlight-warn">w większości z nich typ wyzwalacza to „sygnał porzucenia”.</span> To fizjologicznie i emocjonalnie inny stan niż ogólny stres, a techniki oddechowe mogą być mniej skuteczne, gdy ta dysregulacja już się uruchomi.</p>
           <br>
-          <p>Warto też przyjrzeć się wpisom z działaniem pod wpływem emocji (7 z 31). W sześciu z tych siedmiu zapisano wysoki poziom żalu 20 do 40 minut później. Ale w jednym nie - wpis z wtorkowego wieczoru zawierał radykalną akceptację z oceną skuteczności 7/10. <span class="highlight-insight">Mała próba, ale to jedyny wpis z działaniem pod wpływem emocji bez późniejszego wysokiego żalu.</span></p>
+          <p>Warto też przyjrzeć się wpisom, w których działałeś pod wpływem emocji (7 z 31). Sześć z tych siedmiu wykazało silny żal zapisany 20 do 40 minut później. Ten jeden wyjątek, wpis z wtorkowego wieczoru, korzystał z radykalnej akceptacji i otrzymał ocenę skuteczności 7/10. <span class="highlight-insight">Mała próba, ale to jedyny wpis z działaniem pod wpływem emocji bez silnego żalu po fakcie.</span></p>
           <br>
           <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Do omówienia z twoim terapeutą DBT: TIPP w późnowieczornych stanach silnej dysregulacji oraz bliższe spojrzenie na to, czym epizody z sygnałem porzucenia różnią się od innych wyzwalaczy.</em></p>
         </div>
@@ -332,7 +361,7 @@
           <div class="speaker">Odpowiedź AI</div>
           <p>Tak - i to wyraźny. <span class="highlight-warn">W 7 z 9 tygodni z zapisanymi danymi epizody PTSD o najwyższym nasileniu wystąpiły w ciągu 48 godzin od zaostrzenia przewlekłego bólu ocenionego na 7 lub więcej.</span> Kierunek wydaje się dwustronny: zaostrzenia bólu zdają się poprzedzać skoki PTSD, ale trzy wpisy o najsilniejszym bólu pojawiły się też w ciągu 24 godzin po epizodzie PTSD o wysokim nasileniu.</p>
           <br>
-          <p>Konkretnie: najgorsze zaostrzenia bólu (zakres 8 do 10) mają średnie nasilenie 4,1 w dni bez zapisanej aktywności PTSD. W dni w ciągu 24 godzin od epizodu PTSD ta średnia skacze do <span class="highlight-warn">7,8.</span> To nie przypadkowa zmienność - to spójny, dwukierunkowy wzorzec w całym zbiorze danych.</p>
+          <p>Konkretnie: twoje najgorsze nasilenia bólu (zakres 8 do 10) mają średnią intensywność 4,1 w dni bez zapisanej aktywności PTSD. W dni do 24 godzin od epizodu PTSD ta średnia skacze do <span class="highlight-warn">7,8.</span> To nie przypadkowe wahania, tylko spójny, dwukierunkowy wzorzec w całym twoim zbiorze danych.</p>
           <br>
           <p>Jest też wątek snu: <span class="highlight-phrase">po każdym zapisie snu poniżej 4 godzin w ciągu 36 godzin pojawił się co najmniej jeden wpis w obu schorzeniach.</span> Zły sen wydaje się wspólnym czynnikiem, który niezawodnie poprzedza dni wysokiego nasilenia w wielu schorzeniach.</p>
           <br>

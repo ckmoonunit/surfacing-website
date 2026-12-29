@@ -160,6 +160,15 @@
   </div>
   <p style="margin-top:12px">모든 도구는 읽기 전용이에요. 단어 목록은 Surfacing 앱에 들어 있고 <a href="/ko/feelings.html">감정 목록</a> 페이지에 나오는 것과 같아요.</p>
 
+  <h2>AI용 JSON 파일을 위한 보고서 도구</h2>
+  <p>권장하지 않지만 쓸 수는 있어요. Surfacing 앱의 AI용 JSON 파일을 AI에 올리면, 같은 서버가 기록하는 건강 상태마다 보고서를 어떻게 구성할지 AI에게 알려 줄 수 있어요. 올리는 것은 내 선택이고, 일반 소비자용 AI 서비스는 HIPAA 적용 대상이 아니에요.</p>
+  <div class="tools">
+    <div><code>get_report_guide</code><p>파일에 담긴 내용, 보고서의 순서, 그리고 AI가 가장 먼저 하는 동의 확인.</p></div>
+    <div><code>get_condition_layout</code><p>OCD, 애도, ADHD 같은 건강 상태 하나의 구성: 어떤 차트를 그릴지, 무엇을 비교할지, 메모에서 무엇을 살펴볼지.</p></div>
+    <div><code>list_report_conditions</code><p>구성이 마련된 모든 건강 상태.</p></div>
+  </div>
+  <p style="margin-top:12px">AI는 건강 상태의 이름만 보내요. 내 기록은 채팅 밖으로 나가지 않고, 분석은 AI가 직접 해요. 채팅에서 이렇게 해 보세요: "이 파일에 Surfacing 보고서 도구를 써 줘." 자세한 내용은 <a href="/ko/ai-analytics.html#analysis-tool">AI 분석</a> 페이지에 있어요.</p>
+
   <h2>개인정보 보호</h2>
   <p>서버는 아무것도 저장하지 않아요. 데이터베이스가 없고, 요청 로그는 꺼져 있으며, Surfacing 기록은 절대 보지 않아요. 대화는 이용 중인 AI 제공업체에 남아요. 자세한 내용은 <a href="/privacy.html#mcp">개인정보 처리방침 제8항</a>에 있어요.</p>
 

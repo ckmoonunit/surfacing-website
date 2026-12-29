@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>JSON'unu dışa aktar</h4>
-          <p>Surfacing uygulamasında Dışa Aktar'a dokun → JSON'u seç. Tüm kayıtlarının düz metin dosyası cihazına iner.</p>
+          <p>Surfacing uygulamasında Dışa Aktar'a dokun ve yapay zeka JSON'u seç. Tüm kayıtlarının düz metin dosyası cihazına iner.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -222,6 +222,35 @@
           <h4>Anlatıyı oku</h4>
           <p>Yapay zeka sayılarını örüntülere, sade dilli özetlere ve bir tablonun ortaya çıkaramayacağı gözlemlere çevirir.</p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">İsteğe bağlı</div>
+      <h2 class="h2">Yapay zekan için Surfacing rapor aracı</h2>
+      <p class="lead">Sağlık verilerini bir yapay zekaya yüklemeni önermiyoruz. Yine de yüklemeyi seçersen, yapay zekanın takip ettiğin her sağlık durumu için raporu doğru düzende hazırlamakta kullanabileceği ücretsiz bir araç var.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="card">
+        <h4>Verilerin araca asla ulaşmaz</h4>
+        <p>Yapay zekan araçtan OKB veya yas gibi bir sağlık durumu için düzeni ister. Araç talimatları geri gönderir: hangi grafiklerin çizileceğini, neyin karşılaştırılacağını ve notlarında nelere bakılacağını. İşi yapay zekan kendi sohbetinin içinde yapar. Sunucumuza ulaşan tek şey sağlık durumunun adıdır.</p>
+      </div>
+      <div class="card">
+        <h4>Neler alırsın</h4>
+        <p>En üstte iki paragraflık bir özet. Altında, takip ettiğin her sağlık durumu için seçilmiş grafikler ve örüntüler, ayrıca günlük notlarında öne çıkanlar: kişiler, tarihler ve olaylar. Bazı sağlık durumlarında, notların gerektirdiğinde kısa bir güvenlik notu ve bir sonraki randevuna götürebileceğin sorular da eklenir.</p>
+      </div>
+      <div class="card">
+        <h4>Nasıl kullanılır</h4>
+        <p>Surfacing bağlayıcısını yapay zekana ekle (adımlar <a href="/tr/mcp.html">MCP sayfasında</a>), yapay zeka JSON dosyanı yükle ve yapay zekan aracı kullanmayı önerdiğinde evet de. Ya da şunu iste: "Bu dosyada Surfacing'in rapor aracını kullan."</p>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:18px;flex-shrink:0;">🔒</span>
+        <p><strong>Bu süreç nasıl HIPAA odaklı kalır?</strong> Surfacing verilerini telefonunda tutar ve rapor aracı onları hiç almaz. Dosyanı bir yapay zeka hizmetine yüklemek senin tercihindir ve HIPAA'nın dışında kalır, çünkü tüketicilere yönelik yapay zeka hizmetleri HIPAA kapsamında değildir. Araç bunu hiçbir şekilde değiştirmez.</p>
       </div>
     </div>
   </div>
@@ -278,7 +307,7 @@
         </div>
         <div class="chat-bubble ai">
           <div class="speaker">Yapay Zeka Yanıtı</div>
-          <p>Verilerine bakınca kaygının rastgele olmadığı görülüyor - <span class="highlight-warn">pazar akşamlarına ve iş haftasına geçişe derinden bağlı.</span> Kaydettiğin 42 ataktan 28'i hafta içi yaşandı ve <span class="highlight-warn">en yüksek yoğunluklu 12 kaydından 9'u (8 veya üzeri puanlı) pazar günü 16:00 ile 20:00 arasında oldu.</span> Cumartesi sabahların, önceki gece kötü uyuduğunda bile en düşük ortalama yoğunluğunu gösteriyor (3,1).</p>
+          <p>Verilerine bakıldığında kaygın rastgele değil; <span class="highlight-warn">pazar akşamlarına ve iş haftasına geçişe derinden bağlı.</span> Kaydettiğin 42 atağın 28'i hafta içi yaşandı ve <span class="highlight-warn">en yüksek yoğunluklu 12 kaydının 9'u (8 ve üzeri puanlananlar) pazar günü 16.00 ile 20.00 arasında gerçekleşti.</span> Cumartesi sabahların, önceki gece kötü uyuduğunda bile en düşük ortalama yoğunluğu (3,1) gösteriyor.</p>
           <br>
           <p>Endişe konuların tutarlı bir hikaye anlatıyor: <span class="highlight-phrase">"iş performansı"</span> yüksek yoğunluklu kayıtlarının %67'sinde geçti, <span class="highlight-phrase">"maddi durum"</span> ise özellikle her ayın son haftasında kümelendi. Birlikte görülmeleri dikkat çekici - en kötü kayıtların genellikle iki konuyu aynı kayıtta birleştiriyor.</p>
           <br>
@@ -310,7 +339,7 @@
           <br>
           <p>En çok kullandığın beceri olan tempolu nefes (11 kez), <span class="highlight-warn">verilerindeki tüm beceriler arasında en geniş değişkenliği gösteriyor:</span> sabah veya gün ortasında kullanıldığında etkililik 9, 19:00'dan sonra ortalama 5'e düşüyor. Yetersiz kaldığı geç akşam kayıtlarının ortak bir noktası var - <span class="highlight-warn">bu kayıtların çoğunda tetikleyici türü olarak "terk edilme işareti" kaydedilmiş.</span> Bu, genel stresten fizyolojik ve duygusal olarak farklı bir durum; düzensizlik bir kez etkinleştiğinde nefes teknikleri o kadar etkili olmayabilir.</p>
           <br>
-          <p>Bir duyguyla hareket ettiğin kayıtlara da (31'de 7) bakmaya değer. Bu yedi kayıttan altısında 20 ile 40 dakika sonra kaydedilmiş yüksek pişmanlık var. Ama farklı olan biri - bir salı akşamı kaydı - Radikal Kabul kullanmış ve etkililiği 7/10 puanlanmış. <span class="highlight-insight">Küçük bir örneklem, ama duyguyla hareket edilip sonrasında yüksek pişmanlık olmayan tek kayıt bu.</span></p>
+          <p>Bir duyguya göre davrandığın kayıtlar (31'de 7) da incelemeye değer. Bu yedi kaydın altısında 20 ila 40 dakika sonra yüksek pişmanlık kaydedilmiş. Ama pişmanlık kaydedilmeyen tek kayıt, bir salı akşamı girişi, Radikal Kabul'ü kullanmış ve etkinliği 7/10 olarak puanlamış. <span class="highlight-insight">Örneklem küçük, ama ardından yüksek pişmanlık gelmeyen tek eyleme dökülmüş kayıt bu.</span></p>
           <br>
           <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>DBT terapistinle keşfedebileceğin bir konu: geç akşamdaki yüksek düzensizlik halleri için TIPP ve terk edilme işareti ataklarının diğer tetikleyicilerden nasıl farklı olduğuna daha yakından bakmak.</em></p>
         </div>
@@ -332,7 +361,7 @@
           <div class="speaker">Yapay Zeka Yanıtı</div>
           <p>Evet - hem de net bir bağlantı. <span class="highlight-warn">Veri kaydettiğin 9 haftanın 7'sinde, en yüksek yoğunluklu TSSB atakların 7 veya üzeri puanlanan bir kronik ağrı alevlenmesinden sonraki 48 saat içinde yaşandı.</span> Yön iki taraflı görünüyor: ağrı alevlenmeleri TSSB artışlarından önce geliyor gibi, ama en yüksek yoğunluklu ağrı kayıtlarından üçü de yüksek yoğunluklu bir TSSB atağını izleyen 24 saat içinde gelmiş.</p>
           <br>
-          <p>Daha açık söylemek gerekirse: en kötü ağrı alevlenmelerin (8 ile 10 arası), TSSB etkinliği kaydedilmeyen günlerde ortalama 4,1 yoğunlukta. Bir TSSB atağına 24 saatten yakın günlerde bu ortalama <span class="highlight-warn">7,8'e</span> çıkıyor. Bu rastgele bir dalgalanma değil - tüm veri kümende tutarlı, iki yönlü bir örüntü.</p>
+          <p>Özellikle: en kötü ağrı alevlenmelerin (8 ila 10 aralığı), TSSB etkinliği kaydedilmeyen günlerde ortalama 4,1 yoğunlukta. Bir TSSB atağından sonraki 24 saat içindeki günlerde bu ortalama <span class="highlight-warn">7,8'e</span> çıkıyor. Bu rastgele bir dalgalanma değil; tüm veri setin boyunca tutarlı, iki yönlü bir örüntü.</p>
           <br>
           <p>Bir de uyku bağlantısı var: <span class="highlight-phrase">4 saatin altında uyku kaydettiğin her seferi, 36 saat içinde iki sağlık durumunda da en az bir kayıt izledi.</span> Kötü uyku, birden fazla durumun yüksek yoğunlukta olduğu günlerden önce düzenli olarak görülen ortak etken gibi duruyor.</p>
           <br>

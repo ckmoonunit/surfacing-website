@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>导出你的 JSON</h4>
-          <p>在 Surfacing 应用中，点“导出”→ 选择 JSON。包含你所有记录的纯文本文件会下载到设备上。</p>
+          <p>在 Surfacing 应用中，点“导出”，选择 AI JSON。包含你所有记录的纯文本文件会下载到设备上。</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -222,6 +222,35 @@
           <h4>阅读叙述</h4>
           <p>AI 会把你的数字转化为规律、通俗的总结，以及表格无法呈现的观察。</p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">可选</div>
+      <h2 class="h2">给你的 AI 用的 Surfacing 报告工具</h2>
+      <p class="lead">我们不建议把你的健康数据上传给 AI。如果你决定上传，有一个免费工具可以让你的 AI 按你记录的每种健康状况，用正确的方式排版报告。</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="card">
+        <h4>它永远拿不到你的数据</h4>
+        <p>你的 AI 向这个工具索取某种健康状况的报告版式，比如 OCD 或哀伤。工具回传的是一份说明：画哪些图表、比较什么、在你的笔记里留意什么。分析由你的 AI 在你自己的对话里完成。传到我们服务器的唯一信息，就是这种健康状况的名称。</p>
+      </div>
+      <div class="card">
+        <h4>你会得到什么</h4>
+        <p>最上方是两段总结。下面是按你记录的每种健康状况挑选的图表和规律，以及你日记笔记里出现的内容：人物、日期和事件。某些健康状况在你的笔记需要时会加上一段简短的安全提示，还会给出你可以在下次就诊时提出的问题。</p>
+      </div>
+      <div class="card">
+        <h4>使用方法</h4>
+        <p>把 Surfacing 连接器添加到你的 AI（步骤见 <a href="/zh-Hans/mcp.html">MCP 页面</a>），上传你的 AI JSON 文件，在 AI 提出使用它时同意即可。也可以直接说：“用 Surfacing 的报告工具分析这个文件。”</p>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:18px;flex-shrink:0;">🔒</span>
+        <p><strong>为什么这仍然与 HIPAA 对齐。</strong>Surfacing 把你的数据保存在你的手机上，报告工具也从不接收这些数据。把文件上传到 AI 服务是你自己的选择，不在 HIPAA 的范围内，因为面向消费者的 AI 服务不受 HIPAA 约束。无论你是否上传，这个工具都不会改变这一点。</p>
       </div>
     </div>
   </div>
@@ -278,7 +307,7 @@
         </div>
         <div class="chat-bubble ai">
           <div class="speaker">AI 回答</div>
-          <p>从你的数据来看，你的焦虑并不是随机的 - 它<span class="highlight-warn">与周日傍晚以及向工作周的过渡密切相关。</span>在你记录的 42 次发作中，28 次发生在工作日，而<span class="highlight-warn">强度最高的 12 条记录（评分 8 或以上）中有 9 条发生在周日 16 至 20 点之间。</span>你周六上午的平均强度最低（3.1），即使前一晚睡得不好也是如此。</p>
+          <p>从你的数据来看，你的焦虑并不是随机的，它<span class="highlight-warn">与周日傍晚以及向工作周的过渡密切相关。</span>在你记录的 42 次发作中，28 次发生在工作日，而<span class="highlight-warn">强度最高的 12 条记录（评分 8 或以上）中有 9 条发生在周日 16 至 20 点之间。</span>你周六上午的平均强度最低（3.1），即使前一晚没睡好也是如此。</p>
           <br>
           <p>你担忧的话题讲述了一个一致的故事：<span class="highlight-phrase">“工作表现”</span>出现在 67% 的高强度记录中，而<span class="highlight-phrase">“财务”</span>则集中在每个月的最后一周。两者的同时出现值得注意 - 你最糟的记录往往在同一次里包含这两个话题。</p>
           <br>
@@ -310,7 +339,7 @@
           <br>
           <p>节律呼吸是你用得最多的技巧（11 次），也显示出<span class="highlight-warn">你的数据中所有技巧里最大的波动：</span>在早上或中午使用时效果为 9，晚上 7 点之后则降到平均 5。那些效果欠佳的深夜记录有一个共同点 - <span class="highlight-warn">其中大多数记录把“被抛弃的信号”记为诱因类型。</span>这在生理和情绪上都是与一般压力不同的状态，一旦这种失调已被激活，呼吸技巧可能就没那么有效。</p>
           <br>
-          <p>你依情绪行事的记录（31 条中的 7 条）也值得看看。七条中有六条在 20 至 40 分钟后记录了较高的后悔程度。而没有的那一条 - 一个周二傍晚的记录 - 使用了全然接纳，效果评分 7/10。<span class="highlight-insight">样本很小，但这是唯一一条依情绪行事后没有出现高度后悔的记录。</span></p>
+          <p>你依情绪行事的记录（31 条中的 7 条）也值得看看。七条中有六条在 20 至 40 分钟后记录了较高的后悔程度。而没有的那一条（一个周二傍晚的记录）使用了全然接纳，效果评分 7/10。<span class="highlight-insight">样本很小，但这是唯一一条依情绪行事后没有出现高度后悔的记录。</span></p>
           <br>
           <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>可以与你的 DBT 治疗师探讨：在深夜高度失调状态下使用 TIPP，以及更仔细地看看被抛弃的信号引起的发作与其他诱因有何不同。</em></p>
         </div>
@@ -332,7 +361,7 @@
           <div class="speaker">AI 回答</div>
           <p>有 - 而且很清楚。<span class="highlight-warn">在你记录数据的 9 周中，有 7 周你强度最高的 PTSD 发作出现在评分 7 或以上的慢性疼痛发作后 48 小时内。</span>方向似乎是双向的：疼痛发作似乎先于 PTSD 高峰，但你强度最高的疼痛记录中，也有三条出现在高强度 PTSD 发作后 24 小时内。</p>
           <br>
-          <p>具体来说：你最糟的疼痛发作（8 至 10 分）在没有记录 PTSD 活动的日子里平均强度为 4.1。在 PTSD 发作 24 小时内的日子里，平均值跃升至 <span class="highlight-warn">7.8。</span>这不是随机波动 - 而是贯穿整个数据集的一致的双向规律。</p>
+          <p>具体来说：在没有记录 PTSD 活动的日子里，你最严重的疼痛发作（8 至 10 分）平均强度为 4.1。而在 PTSD 发作后 24 小时内的日子里，这个平均值跳到 <span class="highlight-warn">7.8。</span>这不是随机波动，而是贯穿你全部数据的一致的双向规律。</p>
           <br>
           <p>还有一条与睡眠有关的线索：<span class="highlight-phrase">每一次你记录睡眠不足 4 小时，之后 36 小时内两种健康状况都至少出现一条记录。</span>睡眠不佳似乎是共同的上游因素，总是先于多种健康状况的高强度日子出现。</p>
           <br>

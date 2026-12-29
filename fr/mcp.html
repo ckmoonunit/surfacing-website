@@ -160,6 +160,15 @@
   </div>
   <p style="margin-top:12px">Tous les outils sont en lecture seule. La liste de mots est la même que celle intégrée à l'app Surfacing et affichée sur la page <a href="/fr/feelings.html">Liste des ressentis</a>.</p>
 
+  <h2>Outils de rapport pour ton fichier AI JSON</h2>
+  <p>Non recommandé, mais disponible. Si tu charges dans ton IA le fichier AI JSON de l'app Surfacing, le même serveur peut indiquer à ton IA comment présenter le rapport pour chaque problème de santé que tu suis. Le chargement est ton choix, et les services d'IA grand public ne sont pas soumis à HIPAA.</p>
+  <div class="tools">
+    <div><code>get_report_guide</code><p>Ce que contient le fichier, l'ordre du rapport et la vérification du consentement que ton IA fait en premier.</p></div>
+    <div><code>get_condition_layout</code><p>La présentation pour un problème de santé, comme le TOC, le deuil ou le TDAH : quels graphiques tracer, quoi comparer et quoi chercher dans tes notes.</p></div>
+    <div><code>list_report_conditions</code><p>Tous les problèmes de santé qui ont une présentation.</p></div>
+  </div>
+  <p style="margin-top:12px">Ton IA n'envoie que le nom d'un problème de santé. Tes entrées ne quittent jamais ta conversation, et ton IA fait l'analyse elle-même. Dans une conversation, essaie : « Utilise l'outil de rapport de Surfacing sur ce fichier. » Plus de détails sur la page <a href="/fr/ai-analytics.html#analysis-tool">Analyse IA</a>.</p>
+
   <h2>Confidentialité</h2>
   <p>Le serveur ne stocke rien. Il n'a pas de base de données, la journalisation des requêtes est désactivée et il ne voit jamais tes entrées Surfacing. Ta conversation reste chez ton fournisseur d'IA. Tous les détails sont dans la <a href="/privacy.html#mcp">section 8 de la politique de confidentialité</a>.</p>
 

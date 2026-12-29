@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>Exporta tu JSON</h4>
-          <p>En la app Surfacing, toca Exportar → elige JSON. Se descarga en tu dispositivo un archivo de texto simple con todos tus registros.</p>
+          <p>En la app Surfacing, toca Exportar y elige AI JSON. Se descarga en tu dispositivo un archivo de texto plano con todos tus registros.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -222,6 +222,35 @@
           <h4>Lee el relato</h4>
           <p>La IA traduce tus números a patrones, resúmenes en lenguaje sencillo y observaciones que una tabla simplemente no puede mostrar.</p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Opcional</div>
+      <h2 class="h2">La herramienta de informes de Surfacing para tu IA</h2>
+      <p class="lead">No recomendamos subir tus datos de salud a una IA. Si decides hacerlo, hay una herramienta gratuita que tu IA puede usar para organizar el informe como corresponde para cada afección que registras.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="card">
+        <h4>Nunca recibe tus datos</h4>
+        <p>Tu IA le pide a la herramienta el formato para una afección, como el TOC o el duelo. La herramienta le devuelve instrucciones: qué gráficos dibujar, qué comparar y qué buscar en tus notas. Tu IA hace el trabajo dentro de tu propio chat. Lo único que llega a nuestro servidor es el nombre de la afección.</p>
+      </div>
+      <div class="card">
+        <h4>Qué recibes</h4>
+        <p>Un resumen de dos párrafos al principio. Debajo, gráficos y patrones elegidos para cada afección que registras, además de lo que aparece en las notas de tu diario: personas, fechas y eventos. Algunas afecciones agregan una breve nota de seguridad cuando tus notas lo ameritan, y preguntas que podrías llevar a tu próxima cita.</p>
+      </div>
+      <div class="card">
+        <h4>Cómo usarla</h4>
+        <p>Agrega el conector de Surfacing a tu IA (los pasos están en la <a href="/es/mcp.html">página MCP</a>), sube tu archivo AI JSON y di que sí cuando tu IA ofrezca usarla. O pídele: "Usa la herramienta de informes de Surfacing con este archivo."</p>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:18px;flex-shrink:0;">🔒</span>
+        <p><strong>Cómo esto sigue alineado con HIPAA.</strong> Surfacing guarda tus datos en tu teléfono, y la herramienta de informes nunca los recibe. Subir tu archivo a un servicio de IA es tu decisión y queda fuera de HIPAA, porque los servicios de IA para consumidores no están cubiertos por esa ley. La herramienta no cambia eso en ningún sentido.</p>
       </div>
     </div>
   </div>
@@ -278,7 +307,7 @@
         </div>
         <div class="chat-bubble ai">
           <div class="speaker">Respuesta de la IA</div>
-          <p>Al ver tus datos, tu ansiedad no es aleatoria - está <span class="highlight-warn">muy ligada a las tardes y noches de domingo y a la transición hacia la semana laboral.</span> De tus 42 episodios registrados, 28 ocurrieron entre semana, y <span class="highlight-warn">9 de tus 12 registros de mayor intensidad (calificados con 8 o más) ocurrieron en domingo entre las 4 y las 8 p. m.</span> Tus sábados por la mañana muestran tu intensidad promedio más baja (3.1), incluso cuando dormiste mal la noche anterior.</p>
+          <p>Al mirar tus datos, tu ansiedad no es aleatoria: está <span class="highlight-warn">muy ligada a los domingos por la tarde y al paso a la semana laboral.</span> De tus 42 episodios registrados, 28 ocurrieron entre semana, y <span class="highlight-warn">9 de tus 12 registros de mayor intensidad (calificados con 8 o más) fueron un domingo entre las 4 y las 8 p. m.</span> Los sábados por la mañana muestran tu intensidad promedio más baja (3.1), incluso cuando dormiste mal la noche anterior.</p>
           <br>
           <p>Tus temas de preocupación cuentan una historia coherente: <span class="highlight-phrase">«desempeño laboral»</span> apareció en el 67% de tus registros de alta intensidad, y <span class="highlight-phrase">«finanzas»</span> se concentró específicamente en la última semana de cada mes. La coincidencia es notable - tus peores registros suelen combinar ambos temas en la misma sesión.</p>
           <br>
@@ -310,7 +339,7 @@
           <br>
           <p>La respiración pausada, tu habilidad más usada (11 veces), muestra <span class="highlight-warn">la mayor variación de todas las habilidades en tus datos:</span> una eficacia de 9 cuando la usas por la mañana o al mediodía, que baja a un promedio de 5 después de las 7 p. m. Los registros de la noche en los que rindió menos tienen un hilo común - <span class="highlight-warn">la mayoría de esos registros anotó «señal de abandono» como tipo de desencadenante.</span> Ese es un estado fisiológica y emocionalmente distinto del estrés general, y las técnicas de respiración quizá no sean tan eficaces una vez que esa desregulación ya está activada.</p>
           <br>
-          <p>Los registros en los que actuaste según una emoción (7 de 31) también merecen atención. Seis de esos siete mostraron un arrepentimiento alto registrado de 20 a 40 minutos después. Pero el que no lo mostró - un registro de un martes por la noche - usó Aceptación radical y calificó la eficacia con 7/10. <span class="highlight-insight">Es una muestra pequeña, pero es el único registro en el que actuaste según la emoción sin un arrepentimiento alto posterior.</span></p>
+          <p>También vale la pena mirar los registros en los que actuaste según una emoción (7 de 31). Seis de esos siete mostraron un arrepentimiento alto registrado entre 20 y 40 minutos después. Pero el que no, un registro de un martes por la noche, usó Aceptación radical y calificó su eficacia con 7/10. <span class="highlight-insight">Es una muestra pequeña, pero es el único registro en el que actuaste sin un arrepentimiento alto después.</span></p>
           <br>
           <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Algo para explorar con tu terapeuta de DBT: TIPP para los estados de alta desregulación por la noche, y una mirada más cercana a qué cambia en los episodios con señal de abandono frente a otros desencadenantes.</em></p>
         </div>
@@ -332,7 +361,7 @@
           <div class="speaker">Respuesta de la IA</div>
           <p>Sí - y es clara. <span class="highlight-warn">En 7 de las 9 semanas en que registraste datos, tus episodios de TEPT de mayor intensidad ocurrieron dentro de las 48 horas de un brote de dolor crónico calificado con 7 o más.</span> La dirección parece ir en ambos sentidos: los brotes de dolor parecen preceder a los picos de TEPT, pero tres de tus registros de dolor de mayor intensidad también llegaron dentro de las 24 horas siguientes a un episodio de TEPT de alta intensidad.</p>
           <br>
-          <p>En concreto: tus peores brotes de dolor (rango de 8 a 10) tienen una intensidad promedio de 4.1 en días sin actividad de TEPT registrada. En días dentro de las 24 horas de un episodio de TEPT, ese promedio sube a <span class="highlight-warn">7.8.</span> Eso no es variación aleatoria - es un patrón bidireccional constante en todo tu conjunto de datos.</p>
+          <p>En concreto: tus peores brotes de dolor (rango de 8 a 10) tienen una intensidad promedio de 4.1 los días sin actividad de TEPT registrada. Los días que caen dentro de las 24 horas de un episodio de TEPT, ese promedio sube a <span class="highlight-warn">7.8.</span> Eso no es variación aleatoria: es un patrón bidireccional constante en todos tus datos.</p>
           <br>
           <p>También hay un hilo con el sueño: <span class="highlight-phrase">cada vez que registraste menos de 4 horas de sueño, dentro de las 36 horas siguientes hubo al menos un registro en ambas afecciones.</span> Dormir mal parece ser el factor previo común que precede de forma constante a los días de alta intensidad en varias afecciones.</p>
           <br>

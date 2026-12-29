@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>Vie JSON-tiedostosi</h4>
-          <p>Napauta Surfacing-sovelluksessa Vie → valitse JSON. Laitteellesi latautuu tekstitiedosto, jossa ovat kaikki merkintäsi.</p>
+          <p>Napauta Surfacing-sovelluksessa Vie ja valitse AI JSON. Laitteellesi latautuu tekstitiedosto, jossa ovat kaikki merkintäsi.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -222,6 +222,35 @@
           <h4>Lue kertomus</h4>
           <p>Tekoäly kääntää lukusi toistuviksi kaavoiksi, selkeiksi yhteenvedoiksi ja havainnoiksi, joita taulukko ei yksinkertaisesti voi tuoda esiin.</p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Valinnainen</div>
+      <h2 class="h2">Surfacingin raporttityökalu tekoälyllesi</h2>
+      <p class="lead">Emme suosittele terveystietojesi lataamista tekoälyyn. Jos kuitenkin päätät tehdä niin, tekoälysi voi käyttää ilmaista työkalua, joka kertoo, miten raportti kannattaa koota kullekin seuraamallesi sairaudelle.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="card">
+        <h4>Se ei koskaan saa tietojasi</h4>
+        <p>Tekoälysi pyytää työkalulta raporttipohjan yhdelle sairaudelle, esimerkiksi OCD:lle tai surulle. Työkalu palauttaa ohjeet: mitkä kaaviot piirretään, mitä verrataan ja mitä muistiinpanoistasi kannattaa etsiä. Tekoälysi tekee työn omassa keskustelussasi. Palvelimellemme päätyy vain sairauden nimi.</p>
+      </div>
+      <div class="card">
+        <h4>Mitä saat</h4>
+        <p>Ylimpänä kahden kappaleen yhteenveto. Sen alla kaaviot ja toistuvat kaavat, jotka on valittu kullekin seuraamallesi sairaudelle, sekä se, mitä päiväkirjamuistiinpanoistasi nousee esiin: ihmiset, päivämäärät ja tapahtumat. Joissakin sairauksissa mukana on lyhyt turvallisuushuomautus, kun muistiinpanosi antavat siihen aihetta, sekä kysymyksiä, jotka voit ottaa mukaan seuraavalle vastaanotolle.</p>
+      </div>
+      <div class="card">
+        <h4>Näin käytät sitä</h4>
+        <p>Lisää Surfacing-liitin tekoälyysi (ohjeet <a href="/fi/mcp.html">MCP-sivulla</a>), lataa AI JSON -tiedostosi ja vastaa kyllä, kun tekoälysi tarjoutuu käyttämään sitä. Tai pyydä: ”Käytä Surfacingin raporttityökalua tähän tiedostoon.”</p>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:18px;flex-shrink:0;">🔒</span>
+        <p><strong>Miksi tämä pysyy linjassa HIPAAn kanssa.</strong> Surfacing pitää tietosi puhelimessasi, eikä raporttityökalu koskaan vastaanota niitä. Tiedoston lataaminen tekoälypalveluun on oma valintasi, eikä se kuulu HIPAAn piiriin, koska kuluttajille tarkoitetut tekoälypalvelut eivät ole sen alaisia. Työkalu ei muuta tätä suuntaan eikä toiseen.</p>
       </div>
     </div>
   </div>
@@ -278,7 +307,7 @@
         </div>
         <div class="chat-bubble ai">
           <div class="speaker">Tekoälyn vastaus</div>
-          <p>Tietojesi perusteella ahdistuksesi ei ole satunnaista - se <span class="highlight-warn">liittyy vahvasti sunnuntai-iltoihin ja siirtymään työviikkoon.</span> 42 kirjaamastasi kohtauksesta 28 sattui arkipäivinä, ja <span class="highlight-warn">12 voimakkaimmasta merkinnästäsi (arvio 8 tai enemmän) 9 osui sunnuntaille klo 16-20.</span> Lauantaiaamuina voimakkuutesi keskiarvo on matalin (3,1), silloinkin, kun olit nukkunut edellisen yön huonosti.</p>
+          <p>Tietojesi perusteella ahdistuksesi ei ole sattumanvaraista: se on <span class="highlight-warn">tiiviisti sidoksissa sunnuntai-iltoihin ja siirtymään työviikkoon.</span> Kirjaamistasi 42 kohtauksesta 28 sattui arkipäivinä, ja <span class="highlight-warn">12 voimakkaimmasta merkinnästäsi (arvio 8 tai yli) 9 osui sunnuntaille kello 16 ja 20 välille.</span> Lauantaiaamujesi keskimääräinen voimakkuus on matalin (3,1), vaikka olisit nukkunut edellisenä yönä huonosti.</p>
           <br>
           <p>Huolenaiheesi kertovat johdonmukaista tarinaa: <span class="highlight-phrase">”työsuoritus”</span> esiintyi 67 %:ssa voimakkaista merkinnöistäsi, ja <span class="highlight-phrase">”raha-asiat”</span> kasautui nimenomaan kunkin kuukauden viimeiselle viikolle. Yhteisesiintyminen on huomionarvoista - pahimmissa merkinnöissäsi molemmat aiheet ovat yleensä läsnä samalla kertaa.</p>
           <br>
@@ -310,7 +339,7 @@
           <br>
           <p>Tahdistetussa hengityksessä, eniten käyttämässäsi taidossa (11 kertaa), on <span class="highlight-warn">tietojesi taidoista suurin vaihtelu:</span> tehokkuus on 9 aamulla tai keskipäivällä ja laskee keskiarvoon 5 klo 19 jälkeen. Myöhäisillan merkinnöissä, joissa se toimi heikommin, on yhteinen piirre - <span class="highlight-warn">useimmissa niistä laukaisijan tyypiksi oli kirjattu ”hylkäämisen merkki”.</span> Se on fyysisesti ja tunteellisesti eri tila kuin yleinen stressi, eivätkä hengitystekniikat välttämättä ole yhtä tehokkaita, kun säätelyn vaikeus on jo käynnistynyt.</p>
           <br>
-          <p>Myös merkintöjä, joissa toimit tunteen mukaan (7/31), kannattaa katsoa. Kuudessa näistä seitsemästä kirjattiin suuri katumus 20-40 minuuttia myöhemmin. Mutta siinä, jossa sitä ei ollut - tiistai-illan merkintä - käytettiin radikaalia hyväksyntää ja tehokkuudeksi arvioitiin 7/10. <span class="highlight-insight">Pieni otos, mutta se on ainoa tunteen mukaan toimittu merkintä ilman suurta katumusta jälkikäteen.</span></p>
+          <p>Myös merkinnät, joissa toimit tunteen varassa (7/31), ovat tarkastelemisen arvoisia. Kuudessa niistä seitsemästä kirjattiin voimakas katumus 20 minuutista 40 minuuttiin myöhemmin. Se yksi poikkeus, tiistai-illan merkintä, käytti radikaalia hyväksyntää ja sai tehokkuusarvion 7/10. <span class="highlight-insight">Otos on pieni, mutta se on ainoa tunteen varassa toimittu merkintä ilman voimakasta jälkikäteistä katumusta.</span></p>
           <br>
           <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Pohdittavaksi DBT-terapeuttisi kanssa: TIPP myöhäisillan tiloihin, joissa tunteiden säätely on hyvin vaikeaa, sekä tarkempi katsaus siihen, miten hylkäämisen merkistä alkaneet kohtaukset eroavat muista laukaisijoista.</em></p>
         </div>
@@ -332,7 +361,7 @@
           <div class="speaker">Tekoälyn vastaus</div>
           <p>Kyllä - ja se on selvä. <span class="highlight-warn">Seitsemällä niistä 9 viikosta, joilta kirjasit tietoja, voimakkaimmat PTSD-kohtauksesi tulivat 48 tunnin kuluessa kroonisen kivun yltymisestä, jonka arvio oli 7 tai enemmän.</span> Suunta näyttää kulkevan molempiin suuntiin: kivun yltymiset näyttävät edeltävän PTSD-piikkejä, mutta kolme voimakkainta kipumerkintääsi myös seurasi 24 tunnin kuluessa voimakasta PTSD-kohtausta.</p>
           <br>
-          <p>Tarkemmin: pahimpien kivun yltymisten (arvio 8-10) voimakkuuden keskiarvo on 4,1 päivinä, joille ei ole kirjattu PTSD-oireita. Päivinä, jotka ovat 24 tunnin sisällä PTSD-kohtauksesta, keskiarvo nousee lukuun <span class="highlight-warn">7,8.</span> Se ei ole satunnaisvaihtelua - se on johdonmukainen, molempiin suuntiin kulkeva kaava koko aineistossasi.</p>
+          <p>Tarkemmin: pahimpien kipupiikkiesi (arviot 8 ja 10 välillä) keskimääräinen voimakkuus on 4,1 päivinä, joille ei ole kirjattu PTSD-oireita. Päivinä, jotka ovat 24 tunnin sisällä PTSD-kohtauksesta, keskiarvo nousee <span class="highlight-warn">7,8:aan.</span> Se ei ole satunnaista vaihtelua, vaan johdonmukainen kaksisuuntainen kaava koko aineistossasi.</p>
           <br>
           <p>Myös uni liittyy tähän: <span class="highlight-phrase">joka kerta, kun kirjasit alle 4 tuntia unta, seurasi 36 tunnin kuluessa vähintään yksi merkintä kummastakin sairaudesta.</span> Huono uni näyttää olevan yhteinen taustatekijä, joka luotettavasti edeltää päiviä, joina useampi sairaus on voimakkaana.</p>
           <br>

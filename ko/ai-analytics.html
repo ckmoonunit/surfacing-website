@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>JSON 내보내기</h4>
-          <p>Surfacing 앱에서 내보내기를 누르고 → JSON을 고르세요. 모든 기록이 담긴 텍스트 파일이 기기에 저장돼요.</p>
+          <p>Surfacing 앱에서 내보내기를 누르고 AI용 JSON을 고르세요. 모든 기록이 담긴 텍스트 파일이 기기에 저장돼요.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -222,6 +222,35 @@
           <h4>이야기로 읽기</h4>
           <p>AI가 숫자를 패턴, 쉬운 말 요약, 그리고 표로는 드러나지 않는 관찰로 옮겨 줘요.</p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">선택 사항</div>
+      <h2 class="h2">AI를 위한 Surfacing 보고서 도구</h2>
+      <p class="lead">건강 데이터를 AI에 올리는 것은 권장하지 않아요. 그래도 올리기로 했다면, 기록하는 건강 상태마다 보고서를 제대로 구성하도록 AI가 쓸 수 있는 무료 도구가 있어요.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="card">
+        <h4>도구는 내 데이터를 절대 받지 않아요</h4>
+        <p>AI가 OCD나 애도 같은 건강 상태 하나의 구성을 도구에 요청해요. 도구는 어떤 차트를 그릴지, 무엇을 비교할지, 메모에서 무엇을 살펴볼지 안내를 돌려보내요. 분석은 AI가 내 채팅 안에서 해요. 저희 서버에 닿는 것은 건강 상태의 이름뿐이에요.</p>
+      </div>
+      <div class="card">
+        <h4>받게 되는 것</h4>
+        <p>맨 위에 두 단락 요약이 있어요. 그 아래에는 기록하는 건강 상태마다 고른 차트와 패턴, 그리고 일기 메모에 나타나는 사람, 날짜, 사건이 정리돼요. 일부 건강 상태는 메모 내용상 필요할 때 짧은 안전 안내와, 다음 진료 때 물어볼 만한 질문을 덧붙여요.</p>
+      </div>
+      <div class="card">
+        <h4>사용 방법</h4>
+        <p>AI에 Surfacing 커넥터를 추가하고(방법은 <a href="/ko/mcp.html">MCP 페이지</a>에 있어요), AI용 JSON 파일을 올린 뒤, AI가 도구를 쓰겠다고 하면 허락하세요. 아니면 이렇게 요청하세요: "이 파일에 Surfacing 보고서 도구를 써 줘."</p>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:18px;flex-shrink:0;">🔒</span>
+        <p><strong>HIPAA에 맞춘 방식이 유지되는 이유.</strong> Surfacing은 데이터를 내 휴대폰에 두고, 보고서 도구는 그 데이터를 받지 않아요. 파일을 AI 서비스에 올리는 것은 내 선택이고, 일반 소비자용 AI 서비스는 HIPAA 적용 대상이 아니기 때문에 HIPAA 범위 밖이에요. 도구는 이 점을 어느 쪽으로도 바꾸지 않아요.</p>
       </div>
     </div>
   </div>
