@@ -21,7 +21,23 @@ const page = src => {
 <meta name="robots" content="noindex">
 <title>Get Surfacing</title>
 <link rel="canonical" href="https://surfacingapp.com/download.html">
+<meta name="description" content="Surfacing: a free, private mental health symptom tracker for iPhone and Android. No account, no data collected.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/download.html">
+<meta property="og:title" content="Surfacing - Private Mental Health Symptom Tracker">
+<meta property="og:description" content="Free, collects no data. Log what happened in seconds and share an encrypted report with your therapist. iPhone and Android.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta name="twitter:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
 <link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
 <meta name="theme-color" content="#050D1E">
 <script>
 (function () {
