@@ -1,0 +1,69 @@
+{
+  "specVersion": "0.9",
+  "host": {
+    "displayName": "Surfacing",
+    "identifier": "surfacingapp.com",
+    "documentationUrl": "https://surfacingapp.com/mcp.html",
+    "logoUrl": "https://surfacingapp.com/assets/icon-192.png"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:surfacingapp.com:feelings:mcp",
+      "displayName": "Surfacing Feelings",
+      "type": "application/mcp-server-card+json",
+      "description": "Feelings vocabulary from the Surfacing app: 859 feeling words in 22 categories and 544 body sensations in 18 body regions, in 60 languages. Also report layouts for the 47 conditions in the app, for people who choose to have their AI read the AI JSON file they export from Surfacing. The tools take a condition name or a word, never the file or any entries. Read-only, stores nothing, no account and no authentication.",
+      "tags": [
+        "feelings",
+        "emotions",
+        "feelings wheel",
+        "body sensations",
+        "mental health",
+        "journaling",
+        "multilingual",
+        "report layouts"
+      ],
+      "version": "1.2.1",
+      "publisher": {
+        "identifier": "knightdevelopers.com",
+        "displayName": "Knight Developers",
+        "identityType": "dns"
+      },
+      "data": {
+        "name": "com.surfacingapp/feelings",
+        "title": "Surfacing Feelings",
+        "description": "Feeling words, body sensations and AI JSON report layouts from the Surfacing app, in 60 languages.",
+        "version": "1.2.1",
+        "websiteUrl": "https://surfacingapp.com/mcp.html",
+        "repository": {
+          "url": "https://github.com/ckmoonunit/surfacing-feelings-mcp",
+          "source": "github"
+        },
+        "remotes": [
+          {
+            "type": "streamable-http",
+            "url": "https://mcp.surfacingapp.com/mcp"
+          }
+        ],
+        "icons": [
+          {
+            "src": "https://mcp.surfacingapp.com/icon.png",
+            "mimeType": "image/png",
+            "sizes": [
+              "192x192"
+            ]
+          }
+        ]
+      },
+      "extensions": {
+        "com.surfacingapp.mcp": {
+          "registryName": "com.surfacingapp/feelings",
+          "transport": "streamable-http",
+          "authentication": "none",
+          "contact": "service@surfacingapp.com",
+          "privacy": "https://surfacingapp.com/privacy.html#mcp",
+          "terms": "https://surfacingapp.com/terms.html"
+        }
+      }
+    }
+  ]
+}
