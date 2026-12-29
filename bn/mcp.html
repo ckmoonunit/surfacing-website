@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/bn/mcp.html">
 <meta property="og:title" content="Surfacing Feelings MCP সার্ভার">
-<meta property="og:description" content="আপনার AI অ্যাসিস্ট্যান্টকে দিন 833টি অনুভূতির শব্দ এবং 537টি শারীরিক অনুভূতির একটি বডি ম্যাপ। শুধু পড়া যায়, কিছু জমা রাখে না।">
+<meta property="og:description" content="আপনার AI অ্যাসিস্ট্যান্টকে দিন 859টি অনুভূতির শব্দ এবং 544টি শারীরিক অনুভূতির একটি বডি ম্যাপ। শুধু পড়া যায়, কিছু জমা রাখে না।">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">MCP সার্ভার</p>
   <h1 class="h1">আপনার AI অ্যাসিস্ট্যান্টের জন্য Surfacing Feelings</h1>
-  <p class="lead">একটি ফ্রি MCP সার্ভার, যা Claude, ChatGPT এবং অন্যান্য AI অ্যাসিস্ট্যান্টকে <a href="/bn/feelings.html">Surfacing অনুভূতির তালিকা</a> দেয়: 22টি বিভাগে 833টি অনুভূতির শব্দ এবং 537টি শারীরিক অনুভূতির একটি বডি ম্যাপ। কেউ যখন নিজের অনুভূতি বোঝানোর শব্দ খুঁজে পান না, তখন অ্যাসিস্ট্যান্ট অনুমান না করে তালিকা থেকে শব্দটি খুঁজে দেখতে পারে।</p>
+  <p class="lead">একটি ফ্রি MCP সার্ভার, যা Claude, ChatGPT এবং অন্যান্য AI অ্যাসিস্ট্যান্টকে <a href="/bn/feelings.html">Surfacing অনুভূতির তালিকা</a> দেয়: 22টি বিভাগে 859টি অনুভূতির শব্দ এবং 544টি শারীরিক অনুভূতির একটি বডি ম্যাপ। কেউ যখন নিজের অনুভূতি বোঝানোর শব্দ খুঁজে পান না, তখন অ্যাসিস্ট্যান্ট অনুমান না করে তালিকা থেকে শব্দটি খুঁজে দেখতে পারে।</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">URL কপি করুন</button></div>
   <p style="font-size:14px">Streamable HTTP। কোনো অ্যাকাউন্ট, API key বা সাইন-ইন লাগে না। তালিকাভুক্ত আছে অফিসিয়াল MCP Registry-তে <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code> নামে, <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a>-তে (টুলের স্কোর ও লাইভ টেস্ট সহ) এবং <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPT plugin directory</a>-তে। সোর্স কোড সবার জন্য উন্মুক্ত আছে <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>-এ।</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>ফাইলে কী কী থাকে, রিপোর্ট কোন ক্রমে সাজানো হয়, আর আপনার AI শুরুতে কোন সম্মতি যাচাই করে।</p></div>
     <div><code>get_condition_layout</code><p>কোনো একটি সমস্যার লেআউট, যেমন OCD, শোক বা ADHD: কোন চার্টগুলো আঁকতে হবে, কী কী তুলনা করতে হবে, আর আপনার নোটে কী খুঁজতে হবে।</p></div>
     <div><code>list_report_conditions</code><p>যেসব সমস্যার লেআউট আছে, তার সবগুলো।</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">আপনার AI শুধু সমস্যাটির নাম পাঠায়। আপনার এন্ট্রি কখনও আপনার চ্যাটের বাইরে যায় না, আর বিশ্লেষণের কাজটা আপনার AI নিজেই করে। চ্যাটে লিখে দেখতে পারেন: "এই ফাইলে Surfacing-এর রিপোর্ট টুল ব্যবহার করুন।" আরও জানতে দেখুন <a href="/bn/ai-analytics.html#analysis-tool">AI বিশ্লেষণ</a> পেজ।</p>
 

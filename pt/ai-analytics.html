@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>Exporte seu JSON</h4>
-          <p>No app Surfacing, toque em Exportar e escolha AI JSON. Um arquivo de texto simples com todos os seus registros é baixado no seu aparelho.</p>
+          <p>In the Surfacing app, export your report and open it. Tap AI JSON to save a plain-text file of your entries.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -227,26 +227,36 @@
   </div>
 </section>
 
-<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<!-- ── Analysis tool: the free report and how to make one ──────────────────────── -->
 <section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
   <div class="container-sm">
     <div class="section-head fade-up">
-      <div class="label">Opcional</div>
-      <h2 class="h2">A ferramenta de relatório do Surfacing para a sua IA</h2>
-      <p class="lead">Não recomendamos enviar seus dados de saúde a uma IA. Se você decidir fazer isso, existe uma ferramenta gratuita que a sua IA pode usar para montar o relatório do jeito certo para cada condição que você acompanha.</p>
+      <div class="label">Free report</div>
+      <h2 class="h2">A report from your own journal</h2>
+      <p class="lead">We don't recommend uploading your health data to an AI. People asked for it, so it's here if you want it, at your own discretion. Here's how.</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
       <div class="card">
-        <h4>Ela nunca recebe seus dados</h4>
-        <p>A sua IA pede à ferramenta o layout de uma condição, como TOC ou luto. A ferramenta devolve instruções: quais gráficos desenhar, o que comparar e o que procurar nas suas anotações. A sua IA faz o trabalho dentro da sua própria conversa. A única coisa que chega ao nosso servidor é o nome da condição.</p>
-      </div>
-      <div class="card">
         <h4>O que você recebe</h4>
-        <p>Um resumo de dois parágrafos no topo. Abaixo dele, gráficos e padrões escolhidos para cada condição que você acompanha, além do que aparece nas anotações do seu diário: pessoas, datas e acontecimentos. Algumas condições acrescentam um breve aviso de segurança quando suas anotações pedem, e perguntas que você pode levar à sua próxima consulta.</p>
+        <p>One chart of your intensity over time. Your segments show as the chapters of your log, and medication starts, stops and dose changes are marked on it. Newer versions of the app also put your phone's sleep, steps, exercise and resting heart rate in the file, and you can turn those on next to it.</p>
+        <p style="margin-top:10px;">Below that, a section for each part of your condition's layout, each with its own chart: triggers, the skills that helped, what your journal says, and sleep and movement against how you felt when the file has them. Sections start closed, so you read the finding first and open what you want. A short "Bring to a session" list sits at the top. Anything without enough data yet is listed at the end instead of guessed at.</p>
+        <p style="margin-top:10px;">There's a layout for each of the 47 conditions in the app, and a general one for conditions you made yourself.</p>
       </div>
       <div class="card">
-        <h4>Como usar</h4>
-        <p>Adicione o conector do Surfacing à sua IA (o passo a passo está na <a href="/pt/mcp.html">página do MCP</a>), envie seu arquivo AI JSON e diga sim quando a sua IA oferecer usá-lo. Ou peça: “Use a ferramenta de relatório do Surfacing neste arquivo.”</p>
+        <h4>How to make one</h4>
+        <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
+          <li>In Surfacing, export your report and open it with your password. Tap <strong>AI JSON</strong> to save the file.</li>
+          <li>Open Claude. The first time only, add the connector: <strong>Settings</strong>, then <strong>Connectors</strong>, then <strong>Add custom connector</strong>. Name it Surfacing and paste <code>https://mcp.surfacingapp.com/mcp</code>. There's no sign-in.</li>
+          <li>Start a chat and attach the file.</li>
+          <li>Your AI asks two things first: are you sure you want your journal analyzed there, and do you want Surfacing's report or its own read. Answer both.</li>
+          <li>Wait 3 to 5 minutes. The report comes back as one page you can save.</li>
+        </ol>
+        <p style="margin-top:12px;">Using ChatGPT or another AI? The Surfacing report tools for ChatGPT are still in review. Until then, attach the file and ask it to follow <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+      </div>
+      <div class="card">
+        <h4>Ela nunca recebe seus dados</h4>
+        <p>Your AI asks the connector for the layout for a condition, like OCD or grief, and fills in the numbers from your file inside your own chat. The only thing that reaches our server is the name of the condition. The server stores and logs nothing.</p>
+        <p style="margin-top:10px;">The file isn't encrypted. Anyone with a copy can read it, so keep it private. Newer versions of the app add a Safety AI check, so your AI asks you before it reads your journal.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

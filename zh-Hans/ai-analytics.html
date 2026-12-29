@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>导出你的 JSON</h4>
-          <p>在 Surfacing 应用中，点“导出”，选择 AI JSON。包含你所有记录的纯文本文件会下载到设备上。</p>
+          <p>In the Surfacing app, export your report and open it. Tap AI JSON to save a plain-text file of your entries.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -227,26 +227,36 @@
   </div>
 </section>
 
-<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<!-- ── Analysis tool: the free report and how to make one ──────────────────────── -->
 <section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
   <div class="container-sm">
     <div class="section-head fade-up">
-      <div class="label">可选</div>
-      <h2 class="h2">给你的 AI 用的 Surfacing 报告工具</h2>
-      <p class="lead">我们不建议把你的健康数据上传给 AI。如果你决定上传，有一个免费工具可以让你的 AI 按你记录的每种健康状况，用正确的方式排版报告。</p>
+      <div class="label">Free report</div>
+      <h2 class="h2">A report from your own journal</h2>
+      <p class="lead">We don't recommend uploading your health data to an AI. People asked for it, so it's here if you want it, at your own discretion. Here's how.</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
       <div class="card">
-        <h4>它永远拿不到你的数据</h4>
-        <p>你的 AI 向这个工具索取某种健康状况的报告版式，比如 OCD 或哀伤。工具回传的是一份说明：画哪些图表、比较什么、在你的笔记里留意什么。分析由你的 AI 在你自己的对话里完成。传到我们服务器的唯一信息，就是这种健康状况的名称。</p>
-      </div>
-      <div class="card">
         <h4>你会得到什么</h4>
-        <p>最上方是两段总结。下面是按你记录的每种健康状况挑选的图表和规律，以及你日记笔记里出现的内容：人物、日期和事件。某些健康状况在你的笔记需要时会加上一段简短的安全提示，还会给出你可以在下次就诊时提出的问题。</p>
+        <p>One chart of your intensity over time. Your segments show as the chapters of your log, and medication starts, stops and dose changes are marked on it. Newer versions of the app also put your phone's sleep, steps, exercise and resting heart rate in the file, and you can turn those on next to it.</p>
+        <p style="margin-top:10px;">Below that, a section for each part of your condition's layout, each with its own chart: triggers, the skills that helped, what your journal says, and sleep and movement against how you felt when the file has them. Sections start closed, so you read the finding first and open what you want. A short "Bring to a session" list sits at the top. Anything without enough data yet is listed at the end instead of guessed at.</p>
+        <p style="margin-top:10px;">There's a layout for each of the 47 conditions in the app, and a general one for conditions you made yourself.</p>
       </div>
       <div class="card">
-        <h4>使用方法</h4>
-        <p>把 Surfacing 连接器添加到你的 AI（步骤见 <a href="/zh-Hans/mcp.html">MCP 页面</a>），上传你的 AI JSON 文件，在 AI 提出使用它时同意即可。也可以直接说：“用 Surfacing 的报告工具分析这个文件。”</p>
+        <h4>How to make one</h4>
+        <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
+          <li>In Surfacing, export your report and open it with your password. Tap <strong>AI JSON</strong> to save the file.</li>
+          <li>Open Claude. The first time only, add the connector: <strong>Settings</strong>, then <strong>Connectors</strong>, then <strong>Add custom connector</strong>. Name it Surfacing and paste <code>https://mcp.surfacingapp.com/mcp</code>. There's no sign-in.</li>
+          <li>Start a chat and attach the file.</li>
+          <li>Your AI asks two things first: are you sure you want your journal analyzed there, and do you want Surfacing's report or its own read. Answer both.</li>
+          <li>Wait 3 to 5 minutes. The report comes back as one page you can save.</li>
+        </ol>
+        <p style="margin-top:12px;">Using ChatGPT or another AI? The Surfacing report tools for ChatGPT are still in review. Until then, attach the file and ask it to follow <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+      </div>
+      <div class="card">
+        <h4>它永远拿不到你的数据</h4>
+        <p>Your AI asks the connector for the layout for a condition, like OCD or grief, and fills in the numbers from your file inside your own chat. The only thing that reaches our server is the name of the condition. The server stores and logs nothing.</p>
+        <p style="margin-top:10px;">The file isn't encrypted. Anyone with a copy can read it, so keep it private. Newer versions of the app add a Safety AI check, so your AI asks you before it reads your journal.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/mr/mcp.html">
 <meta property="og:title" content="Surfacing Feelings MCP सर्व्हर">
-<meta property="og:description" content="तुमच्या AI असिस्टंटला 833 भावना-शब्द आणि 537 संवेदनांचा शरीर नकाशा द्या. फक्त वाचन, काहीही साठवत नाही.">
+<meta property="og:description" content="तुमच्या AI असिस्टंटला 859 भावना-शब्द आणि 544 संवेदनांचा शरीर नकाशा द्या. फक्त वाचन, काहीही साठवत नाही.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">MCP सर्व्हर</p>
   <h1 class="h1">तुमच्या AI असिस्टंटसाठी Surfacing Feelings</h1>
-  <p class="lead">एक मोफत MCP सर्व्हर, जो Claude, ChatGPT आणि इतर AI असिस्टंटना <a href="/mr/feelings.html">Surfacing भावनांची यादी</a> देतो: 22 गटांमधील 833 भावना-शब्द आणि 537 शारीरिक संवेदनांचा शरीर नकाशा. एखाद्याला मनातल्या भावनेसाठी शब्द सापडत नसेल, तेव्हा असिस्टंट अंदाज लावण्याऐवजी तो यादीत शोधू शकतो.</p>
+  <p class="lead">एक मोफत MCP सर्व्हर, जो Claude, ChatGPT आणि इतर AI असिस्टंटना <a href="/mr/feelings.html">Surfacing भावनांची यादी</a> देतो: 22 गटांमधील 859 भावना-शब्द आणि 544 शारीरिक संवेदनांचा शरीर नकाशा. एखाद्याला मनातल्या भावनेसाठी शब्द सापडत नसेल, तेव्हा असिस्टंट अंदाज लावण्याऐवजी तो यादीत शोधू शकतो.</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">URL कॉपी करा</button></div>
   <p style="font-size:14px">Streamable HTTP. खाते नाही, API key नाही, साइन-इन नाही. अधिकृत MCP Registry मध्ये <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code> या नावाने, <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> वर (टूलचे स्कोअर आणि लाइव्ह चाचणी) आणि <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPT plugin डिरेक्टरी</a> मध्ये नोंद आहे. सोर्स कोड <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a> वर सर्वांसाठी खुला आहे.</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>फाइलमध्ये काय असते, रिपोर्टचा क्रम कसा असतो, आणि तुमचा AI सर्वात आधी कोणती संमती तपासतो.</p></div>
     <div><code>get_condition_layout</code><p>एका आजार किंवा त्रासासाठी मांडणी, उदा. OCD, दुःख किंवा ADHD: कोणते चार्ट काढायचे, कशाची तुलना करायची आणि तुमच्या नोट्समध्ये काय शोधायचे.</p></div>
     <div><code>list_report_conditions</code><p>ज्यांच्यासाठी मांडणी उपलब्ध आहे असे सर्व आजार आणि त्रास.</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">तुमचा AI फक्त आजार किंवा त्रासाचे नाव पाठवतो. तुमच्या नोंदी तुमच्या चॅटच्या बाहेर कधीच जात नाहीत, आणि विश्लेषण तुमचा AI स्वतः करतो. चॅटमध्ये असे वापरून पाहा: "या फाइलवर Surfacing चे रिपोर्ट टूल वापरा." अधिक माहिती <a href="/mr/ai-analytics.html#analysis-tool">AI विश्लेषण</a> पानावर.</p>
 

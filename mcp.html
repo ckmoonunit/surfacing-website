@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/mcp.html">
 <meta property="og:title" content="Surfacing Feelings MCP Server">
-<meta property="og:description" content="Give your AI assistant 833 feeling words and a body map of 537 sensations. Read-only, stores nothing.">
+<meta property="og:description" content="Give your AI assistant 859 feeling words and a body map of 544 sensations. Read-only, stores nothing.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -141,7 +141,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">MCP server</p>
   <h1 class="h1">Surfacing Feelings for your AI assistant</h1>
-  <p class="lead">A free MCP server that gives Claude, ChatGPT, and other AI assistants the <a href="feelings.html">Surfacing feelings list</a>: 833 feeling words in 22 categories and a body map of 537 physical sensations. When someone can't find the word for what they feel, the assistant can look it up instead of guessing.</p>
+  <p class="lead">A free MCP server that gives Claude, ChatGPT, and other AI assistants the <a href="feelings.html">Surfacing feelings list</a>: 859 feeling words in 22 categories and a body map of 544 physical sensations. When someone can't find the word for what they feel, the assistant can look it up instead of guessing.</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Copy URL</button></div>
   <p style="font-size:14px">Streamable HTTP. No account, no API key, no sign-in. Listed in the official MCP Registry as <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, on <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (tool scores and a live test), in the <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPT plugin directory</a>, and with public source on <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
@@ -176,7 +176,7 @@
     <div><code>get_report_guide</code><p>What the file contains, how the report is ordered, and the consent check your AI runs first.</p></div>
     <div><code>get_condition_layout</code><p>The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.</p></div>
     <div><code>list_report_conditions</code><p>Every condition that has a layout.</p></div>
-    <div><code>get_unlock_key</code><p>The key that opens the journal in the file after you say yes to the analysis. It's a consent step, not encryption.</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: "Use Surfacing's report tool on this file." More on the <a href="ai-analytics.html#analysis-tool">AI Analytics</a> page.</p>
 

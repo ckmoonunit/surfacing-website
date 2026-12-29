@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/am/mcp.html">
 <meta property="og:title" content="Surfacing Feelings MCP ሰርቨር">
-<meta property="og:description" content="ለAI ረዳትዎ 833 የስሜት ቃላትና 537 የአካል ስሜቶችን የያዘ የሰውነት ካርታ ይስጡት። ለንባብ ብቻ፣ ምንም አያስቀምጥም።">
+<meta property="og:description" content="ለAI ረዳትዎ 859 የስሜት ቃላትና 544 የአካል ስሜቶችን የያዘ የሰውነት ካርታ ይስጡት። ለንባብ ብቻ፣ ምንም አያስቀምጥም።">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">MCP ሰርቨር</p>
   <h1 class="h1">Surfacing Feelings ለAI ረዳትዎ</h1>
-  <p class="lead">ለClaude፣ ለChatGPT እና ለሌሎች የAI ረዳቶች <a href="/am/feelings.html">የSurfacing የስሜቶች ዝርዝር</a>ን የሚሰጥ ነጻ MCP ሰርቨር ነው፦ በ22 ምድቦች የተከፋፈሉ 833 የስሜት ቃላት እና 537 የአካል ስሜቶችን የያዘ የሰውነት ካርታ። አንድ ሰው የሚሰማውን የሚገልጽ ቃል ማግኘት ሲቸገር፣ ረዳቱ በመገመት ፋንታ ቃሉን ፈልጎ ሊያገኝ ይችላል።</p>
+  <p class="lead">ለClaude፣ ለChatGPT እና ለሌሎች የAI ረዳቶች <a href="/am/feelings.html">የSurfacing የስሜቶች ዝርዝር</a>ን የሚሰጥ ነጻ MCP ሰርቨር ነው፦ በ22 ምድቦች የተከፋፈሉ 859 የስሜት ቃላት እና 544 የአካል ስሜቶችን የያዘ የሰውነት ካርታ። አንድ ሰው የሚሰማውን የሚገልጽ ቃል ማግኘት ሲቸገር፣ ረዳቱ በመገመት ፋንታ ቃሉን ፈልጎ ሊያገኝ ይችላል።</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">URL ቅዳ</button></div>
   <p style="font-size:14px">Streamable HTTP። መለያ የለም፣ API key የለም፣ መግባት አያስፈልግም። በይፋዊው MCP Registry ውስጥ እንደ <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>፣ በ<a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> ላይ (የመሣሪያ ነጥቦች እና ቀጥታ ሙከራ)፣ በ<a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPT plugin directory</a> ውስጥ፣ እና ምንጩ በይፋ በ<a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a> ላይ ተዘርዝሯል።</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>ፋይሉ ምን እንደያዘ፣ ሪፖርቱ በምን ቅደም ተከተል እንደሚቀርብ፣ እና AI ረዳትዎ መጀመሪያ የሚያደርገው የፈቃድ ማረጋገጫ።</p></div>
     <div><code>get_condition_layout</code><p>ለአንድ ሁኔታ፣ ለምሳሌ ለOCD፣ ለሐዘን ወይም ለADHD፣ የሪፖርቱ አቀማመጥ፦ የትኞቹን ቻርቶች እንደሚስል፣ ምን ከምን ጋር እንደሚያነጻጽር፣ እና በማስታወሻዎችዎ ውስጥ ምን እንደሚፈልግ።</p></div>
     <div><code>list_report_conditions</code><p>አቀማመጥ ያላቸው ሁሉም ሁኔታዎች።</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">AI ረዳትዎ የሚልከው የሁኔታውን ስም ብቻ ነው። መዝገቦችዎ ከውይይትዎ በጭራሽ አይወጡም፣ ትንተናውንም AI ረዳትዎ ራሱ ይሠራል። በውይይት ውስጥ እንዲህ ብለው ይሞክሩ፦ "በዚህ ፋይል ላይ የSurfacingን የሪፖርት መሣሪያ ተጠቀም።" ተጨማሪ መረጃ በ<a href="/am/ai-analytics.html#analysis-tool">AI ትንታኔ</a> ገጽ ላይ ያገኛሉ።</p>
 

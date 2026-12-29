@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/ca/mcp.html">
 <meta property="og:title" content="Servidor MCP Surfacing Feelings">
-<meta property="og:description" content="Dona al teu assistent d'IA 833 paraules sobre emocions i un mapa corporal de 537 sensacions. Només de lectura, no desa res.">
+<meta property="og:description" content="Dona al teu assistent d'IA 859 paraules sobre emocions i un mapa corporal de 544 sensacions. Només de lectura, no desa res.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">Servidor MCP</p>
   <h1 class="h1">Surfacing Feelings per al teu assistent d'IA</h1>
-  <p class="lead">Un servidor MCP gratuït que dona a Claude, ChatGPT i altres assistents d'IA la <a href="/ca/feelings.html">llista d'emocions de Surfacing</a>: 833 paraules sobre emocions en 22 categories i un mapa corporal de 537 sensacions físiques. Quan algú no troba la paraula per al que sent, l'assistent la pot buscar en lloc d'endevinar-la.</p>
+  <p class="lead">Un servidor MCP gratuït que dona a Claude, ChatGPT i altres assistents d'IA la <a href="/ca/feelings.html">llista d'emocions de Surfacing</a>: 859 paraules sobre emocions en 22 categories i un mapa corporal de 544 sensacions físiques. Quan algú no troba la paraula per al que sent, l'assistent la pot buscar en lloc d'endevinar-la.</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Copia l'URL</button></div>
   <p style="font-size:14px">Streamable HTTP. Sense compte, sense clau d'API, sense iniciar sessió. Figura al registre oficial d'MCP (MCP Registry) com a <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, a <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (puntuacions de les eines i una prova en directe), al <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">directori de connectors de ChatGPT</a> i amb el codi font públic a <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>Què conté el fitxer, en quin ordre va l'informe i la comprovació de consentiment que la teva IA fa primer.</p></div>
     <div><code>get_condition_layout</code><p>L'estructura per a una afecció, com el TOC, el dol o el TDAH: quins gràfics ha de dibuixar, què ha de comparar i què ha de buscar a les teves notes.</p></div>
     <div><code>list_report_conditions</code><p>Totes les afeccions que tenen una estructura.</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">La teva IA només envia el nom d'una afecció. Els teus registres no surten mai del xat, i la teva IA fa l'anàlisi pel seu compte. En un xat, prova: "Fes servir l'eina d'informes de Surfacing amb aquest fitxer." Més informació a la pàgina <a href="/ca/ai-analytics.html#analysis-tool">Anàlisi amb IA</a>.</p>
 

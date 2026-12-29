@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/th/mcp.html">
 <meta property="og:title" content="เซิร์ฟเวอร์ MCP Surfacing Feelings">
-<meta property="og:description" content="ให้ผู้ช่วยเอไอของคุณมีคำบอกความรู้สึก 833 คำและแผนที่ร่างกายที่มีความรู้สึกทางกาย 537 อย่าง อ่านได้อย่างเดียว ไม่จัดเก็บอะไร">
+<meta property="og:description" content="ให้ผู้ช่วยเอไอของคุณมีคำบอกความรู้สึก 859 คำและแผนที่ร่างกายที่มีความรู้สึกทางกาย 544 อย่าง อ่านได้อย่างเดียว ไม่จัดเก็บอะไร">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">เซิร์ฟเวอร์ MCP</p>
   <h1 class="h1">Surfacing Feelings สำหรับผู้ช่วยเอไอของคุณ</h1>
-  <p class="lead">เซิร์ฟเวอร์ MCP ฟรีที่ให้ Claude, ChatGPT และผู้ช่วยเอไออื่น ๆ ใช้<a href="/th/feelings.html">รายการความรู้สึกของ Surfacing</a>: คำบอกความรู้สึก 833 คำใน 22 หมวด และแผนที่ร่างกายที่มีความรู้สึกทางกาย 537 อย่าง เมื่อใครหาคำสำหรับสิ่งที่รู้สึกไม่เจอ ผู้ช่วยค้นหาให้ได้แทนที่จะเดา</p>
+  <p class="lead">เซิร์ฟเวอร์ MCP ฟรีที่ให้ Claude, ChatGPT และผู้ช่วยเอไออื่น ๆ ใช้<a href="/th/feelings.html">รายการความรู้สึกของ Surfacing</a>: คำบอกความรู้สึก 859 คำใน 22 หมวด และแผนที่ร่างกายที่มีความรู้สึกทางกาย 544 อย่าง เมื่อใครหาคำสำหรับสิ่งที่รู้สึกไม่เจอ ผู้ช่วยค้นหาให้ได้แทนที่จะเดา</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">คัดลอก URL</button></div>
   <p style="font-size:14px">Streamable HTTP ไม่มีบัญชี ไม่มีคีย์ API ไม่ต้องลงชื่อเข้าใช้ มีรายชื่อใน MCP Registry ทางการในชื่อ <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code> บน <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (คะแนนเครื่องมือและการทดสอบใช้งานจริง) ใน<a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ไดเรกทอรีปลั๊กอินของ ChatGPT</a> และมีซอร์สโค้ดสาธารณะบน <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a></p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>ไฟล์มีข้อมูลอะไรบ้าง รายงานเรียงลำดับอย่างไร และการตรวจสอบความยินยอมที่เอไอของคุณทำเป็นอันดับแรก</p></div>
     <div><code>get_condition_layout</code><p>รูปแบบรายงานสำหรับหนึ่งภาวะ เช่น OCD ความโศกเศร้า หรือ ADHD ได้แก่ ควรวาดแผนภูมิอะไร เปรียบเทียบอะไร และควรมองหาอะไรในบันทึกของคุณ</p></div>
     <div><code>list_report_conditions</code><p>ทุกภาวะที่มีรูปแบบรายงาน</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">เอไอของคุณส่งเพียงชื่อของภาวะ บันทึกของคุณไม่เคยออกจากแชตของคุณ และเอไอของคุณวิเคราะห์เอง ในแชต ลองพิมพ์ว่า “ใช้เครื่องมือรายงานของ Surfacing กับไฟล์นี้” ดูเพิ่มเติมได้ที่หน้า<a href="/th/ai-analytics.html#analysis-tool">วิเคราะห์ด้วยเอไอ</a></p>
 

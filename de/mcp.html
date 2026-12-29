@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/de/mcp.html">
 <meta property="og:title" content="Surfacing Feelings MCP-Server">
-<meta property="og:description" content="Gib deinem KI-Assistenten 833 Gefühlswörter und eine Körperkarte mit 537 Empfindungen. Nur lesend, speichert nichts.">
+<meta property="og:description" content="Gib deinem KI-Assistenten 859 Gefühlswörter und eine Körperkarte mit 544 Empfindungen. Nur lesend, speichert nichts.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">MCP-Server</p>
   <h1 class="h1">Surfacing Feelings für deinen KI-Assistenten</h1>
-  <p class="lead">Ein kostenloser MCP-Server, der Claude, ChatGPT und anderen KI-Assistenten die <a href="/de/feelings.html">Gefühlsliste von Surfacing</a> gibt: 833 Gefühlswörter in 22 Kategorien und eine Körperkarte mit 537 Körperempfindungen. Wenn jemand das Wort für ein Gefühl nicht findet, kann der Assistent nachschlagen, statt zu raten.</p>
+  <p class="lead">Ein kostenloser MCP-Server, der Claude, ChatGPT und anderen KI-Assistenten die <a href="/de/feelings.html">Gefühlsliste von Surfacing</a> gibt: 859 Gefühlswörter in 22 Kategorien und eine Körperkarte mit 544 Körperempfindungen. Wenn jemand das Wort für ein Gefühl nicht findet, kann der Assistent nachschlagen, statt zu raten.</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">URL kopieren</button></div>
   <p style="font-size:14px">Streamable HTTP. Kein Konto, kein API-Schlüssel, keine Anmeldung. Eingetragen in der offiziellen MCP Registry als <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, bei <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (Bewertungen der Tools und ein Live-Test), im <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Plugin-Verzeichnis von ChatGPT</a> und mit öffentlichem Quellcode auf <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>Was die Datei enthält, in welcher Reihenfolge der Bericht aufgebaut ist und welche Einwilligung deine KI zuerst abfragt.</p></div>
     <div><code>get_condition_layout</code><p>Der Aufbau für eine Erkrankung, etwa Zwangsstörung, Trauer oder ADHS: welche Diagramme gezeichnet werden, was verglichen wird und worauf in deinen Notizen zu achten ist.</p></div>
     <div><code>list_report_conditions</code><p>Alle Erkrankungen, für die es einen Aufbau gibt.</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">Deine KI sendet nur den Namen einer Erkrankung. Deine Einträge verlassen deinen Chat nie, und deine KI macht die Analyse selbst. Probier im Chat: „Nutze das Berichtswerkzeug von Surfacing für diese Datei.“ Mehr dazu auf der Seite <a href="/de/ai-analytics.html#analysis-tool">KI-Analyse</a>.</p>
 

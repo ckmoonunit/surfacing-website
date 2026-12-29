@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/sl/mcp.html">
 <meta property="og:title" content="Surfacing Feelings MCP strežnik">
-<meta property="og:description" content="Daj svojemu UI pomočniku 833 besed za občutja in zemljevid telesa s 537 občutki. Samo za branje, ne shranjuje ničesar.">
+<meta property="og:description" content="Daj svojemu UI pomočniku 859 besed za občutja in zemljevid telesa s 544 občutki. Samo za branje, ne shranjuje ničesar.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">MCP strežnik</p>
   <h1 class="h1">Surfacing Feelings za tvojega UI pomočnika</h1>
-  <p class="lead">Brezplačen MCP strežnik, ki pomočnikom Claude, ChatGPT in drugim UI pomočnikom ponuja <a href="/sl/feelings.html">seznam občutij Surfacing</a>: 833 besed za občutja v 22 kategorijah in zemljevid telesa s 537 telesnimi občutki. Ko nekdo ne najde besede za to, kar čuti, jo lahko pomočnik poišče, namesto da ugiba.</p>
+  <p class="lead">Brezplačen MCP strežnik, ki pomočnikom Claude, ChatGPT in drugim UI pomočnikom ponuja <a href="/sl/feelings.html">seznam občutij Surfacing</a>: 859 besed za občutja v 22 kategorijah in zemljevid telesa s 544 telesnimi občutki. Ko nekdo ne najde besede za to, kar čuti, jo lahko pomočnik poišče, namesto da ugiba.</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Kopiraj URL</button></div>
   <p style="font-size:14px">Streamable HTTP. Brez računa, brez ključa API, brez prijave. Naveden je v uradnem registru MCP Registry kot <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, na <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (ocene orodij in preizkus v živo), v <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">imeniku vtičnikov za ChatGPT</a>, izvorna koda pa je javno dostopna na <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>Kaj vsebuje datoteka, v kakšnem vrstnem redu je poročilo in kakšno preverjanje privolitve tvoja UI opravi najprej.</p></div>
     <div><code>get_condition_layout</code><p>Postavitev za eno stanje, na primer OCD, žalovanje ali ADHD: katere grafe narisati, kaj primerjati in na kaj biti pozoren v tvojih zapiskih.</p></div>
     <div><code>list_report_conditions</code><p>Vsa stanja, ki imajo postavitev.</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">Tvoja UI pošlje samo ime stanja. Tvoji vnosi nikoli ne zapustijo tvojega klepeta, analizo pa opravi tvoja UI sama. V klepetu poskusi: »Na tej datoteki uporabi orodje Surfacing za poročila.« Več na strani <a href="/sl/ai-analytics.html#analysis-tool">Analitika z UI</a>.</p>
 

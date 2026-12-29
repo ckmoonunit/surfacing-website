@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/ru/mcp.html">
 <meta property="og:title" content="MCP-сервер Surfacing Feelings">
-<meta property="og:description" content="Дай своему ИИ-ассистенту 833 слов о чувствах и карту тела с 537 ощущениями. Только чтение, ничего не хранит.">
+<meta property="og:description" content="Дай своему ИИ-ассистенту 859 слов о чувствах и карту тела с 544 ощущениями. Только чтение, ничего не хранит.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">MCP-сервер</p>
   <h1 class="h1">Surfacing Feelings для твоего ИИ-ассистента</h1>
-  <p class="lead">Бесплатный MCP-сервер, который даёт Claude, ChatGPT и другим ИИ-ассистентам <a href="/ru/feelings.html">список чувств Surfacing</a>: 833 слов о чувствах в 22 категориях и карту тела с 537 физическими ощущениями. Когда человек не может найти слово для того, что чувствует, ассистент может посмотреть его, а не угадывать.</p>
+  <p class="lead">Бесплатный MCP-сервер, который даёт Claude, ChatGPT и другим ИИ-ассистентам <a href="/ru/feelings.html">список чувств Surfacing</a>: 859 слов о чувствах в 22 категориях и карту тела с 544 физическими ощущениями. Когда человек не может найти слово для того, что чувствует, ассистент может посмотреть его, а не угадывать.</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Скопировать URL</button></div>
   <p style="font-size:14px">Streamable HTTP. Без аккаунта, без ключа API, без входа. Есть в официальном MCP Registry как <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, на <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (оценки инструментов и живой тест), в <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">каталоге плагинов ChatGPT</a>, а открытый исходный код лежит на <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>Что содержится в файле, в каком порядке идёт отчёт и какую проверку согласия твой ИИ выполняет первой.</p></div>
     <div><code>get_condition_layout</code><p>Схема для одного состояния, например ОКР, горя или СДВГ: какие графики построить, что с чем сравнить и на что обратить внимание в твоих заметках.</p></div>
     <div><code>list_report_conditions</code><p>Все состояния, для которых есть схема.</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">Твой ИИ отправляет только название состояния. Твои записи не покидают чат, а анализ ИИ делает сам. В чате попробуй: «Используй инструмент отчётов Surfacing для этого файла». Подробнее на странице <a href="/ru/ai-analytics.html#analysis-tool">ИИ-анализ</a>.</p>
 

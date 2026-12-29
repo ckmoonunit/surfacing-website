@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/ar/mcp.html">
 <meta property="og:title" content="خادم MCP للمشاعر من Surfacing">
-<meta property="og:description" content="أتح لمساعد الذكاء الاصطناعي لديك 833 كلمة للمشاعر وخريطة للجسم تضم 537 إحساسًا. للقراءة فقط، ولا يخزّن شيئًا.">
+<meta property="og:description" content="أتح لمساعد الذكاء الاصطناعي لديك 859 كلمة للمشاعر وخريطة للجسم تضم 544 إحساسًا. للقراءة فقط، ولا يخزّن شيئًا.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">خادم MCP</p>
   <h1 class="h1">مشاعر Surfacing لمساعد الذكاء الاصطناعي لديك</h1>
-  <p class="lead">خادم MCP مجاني يتيح لـ Claude و ChatGPT وغيرهما من مساعدي الذكاء الاصطناعي <a href="/ar/feelings.html">قائمة المشاعر من Surfacing</a>: 833 كلمة للمشاعر في 22 فئة، وخريطة للجسم تضم 537 إحساسًا جسديًا. عندما يصعب على شخص ما إيجاد الكلمة التي تصف شعوره، يمكن للمساعد البحث عنها بدلًا من التخمين.</p>
+  <p class="lead">خادم MCP مجاني يتيح لـ Claude و ChatGPT وغيرهما من مساعدي الذكاء الاصطناعي <a href="/ar/feelings.html">قائمة المشاعر من Surfacing</a>: 859 كلمة للمشاعر في 22 فئة، وخريطة للجسم تضم 544 إحساسًا جسديًا. عندما يصعب على شخص ما إيجاد الكلمة التي تصف شعوره، يمكن للمساعد البحث عنها بدلًا من التخمين.</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">نسخ الرابط</button></div>
   <p style="font-size:14px">Streamable HTTP. بلا حساب، وبلا مفتاح API، وبلا تسجيل دخول. مدرج في سجل MCP Registry الرسمي باسم <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>، وعلى <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (تقييمات الأدوات وتجربة مباشرة)، وفي <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">دليل إضافات ChatGPT</a>، ومصدره البرمجي متاح للعموم على <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>ما يحتويه الملف، وترتيب التقرير، والتحقق من الموافقة الذي يجريه مساعد الذكاء الاصطناعي أولًا.</p></div>
     <div><code>get_condition_layout</code><p>تخطيط التقرير لحالة واحدة، مثل الوسواس القهري أو الحزن أو اضطراب فرط الحركة وتشتت الانتباه (ADHD): أي الرسوم البيانية يرسم، وما الذي يقارنه، وما الذي يبحث عنه في ملاحظاتك.</p></div>
     <div><code>list_report_conditions</code><p>كل حالة لها تخطيط.</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">لا يرسل مساعد الذكاء الاصطناعي سوى اسم الحالة. لا تغادر مدخلاتك محادثتك أبدًا، ويجري المساعد التحليل بنفسه. جرّب في المحادثة: «استخدم أداة التقارير من Surfacing على هذا الملف». المزيد في صفحة <a href="/ar/ai-analytics.html#analysis-tool">تحليلات الذكاء الاصطناعي</a>.</p>
 

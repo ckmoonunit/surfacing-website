@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/cs/mcp.html">
 <meta property="og:title" content="Server MCP Surfacing Feelings">
-<meta property="og:description" content="Dej svému asistentovi AI 833 slov pro pocity a mapu těla s 537 tělesnými pocity. Jen pro čtení, nic neukládá.">
+<meta property="og:description" content="Dej svému asistentovi AI 859 slov pro pocity a mapu těla s 544 tělesnými pocity. Jen pro čtení, nic neukládá.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">Server MCP</p>
   <h1 class="h1">Surfacing Feelings pro tvého asistenta AI</h1>
-  <p class="lead">Bezplatný server MCP, který dává Claude, ChatGPT a dalším asistentům AI <a href="/cs/feelings.html">seznam pocitů Surfacing</a>: 833 slov pro pocity ve 22 kategoriích a mapu těla s 537 tělesnými pocity. Když někdo nemůže najít slovo pro to, co cítí, asistent ho může vyhledat, a nemusí hádat.</p>
+  <p class="lead">Bezplatný server MCP, který dává Claude, ChatGPT a dalším asistentům AI <a href="/cs/feelings.html">seznam pocitů Surfacing</a>: 859 slov pro pocity ve 22 kategoriích a mapu těla s 544 tělesnými pocity. Když někdo nemůže najít slovo pro to, co cítí, asistent ho může vyhledat, a nemusí hádat.</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Kopírovat URL</button></div>
   <p style="font-size:14px">Streamable HTTP. Bez účtu, bez klíče API, bez přihlášení. Uvedeno v oficiálním registru MCP Registry jako <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, na webu <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (hodnocení nástrojů a živý test), v <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">adresáři pluginů ChatGPT</a> a s veřejným zdrojovým kódem na <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>Co soubor obsahuje, jak je zpráva uspořádaná a kontrola souhlasu, kterou tvá AI provede jako první.</p></div>
     <div><code>get_condition_layout</code><p>Rozvržení pro jednu zdravotní potíž, například OCD, zármutek nebo ADHD: jaké grafy vykreslit, co porovnat a co hledat v tvých poznámkách.</p></div>
     <div><code>list_report_conditions</code><p>Všechny zdravotní potíže, které mají rozvržení.</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">Tvá AI posílá jen název zdravotní potíže. Tvé záznamy nikdy neopustí tvůj chat a analýzu udělá tvá AI sama. V chatu zkus napsat: „Použij na tento soubor nástroj Surfacing pro zprávy.“ Víc na stránce <a href="/cs/ai-analytics.html#analysis-tool">Analýza AI</a>.</p>
 

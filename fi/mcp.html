@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/fi/mcp.html">
 <meta property="og:title" content="Surfacing Feelings -MCP-palvelin">
-<meta property="og:description" content="Anna tekoälyavustajallesi 833 tunnesanaa ja kehokartta, jossa on 537 tuntemusta. Vain luku, ei tallenna mitään.">
+<meta property="og:description" content="Anna tekoälyavustajallesi 859 tunnesanaa ja kehokartta, jossa on 544 tuntemusta. Vain luku, ei tallenna mitään.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">MCP-palvelin</p>
   <h1 class="h1">Surfacing Feelings tekoälyavustajallesi</h1>
-  <p class="lead">Ilmainen MCP-palvelin, joka antaa Claudelle, ChatGPT:lle ja muille tekoälyavustajille <a href="/fi/feelings.html">Surfacingin tunnelistan</a>: 833 tunnesanaa 22 luokassa sekä kehokartan, jossa on 537 fyysistä tuntemusta. Kun joku ei löydä sanaa tunteelleen, avustaja voi etsiä sen arvaamisen sijaan.</p>
+  <p class="lead">Ilmainen MCP-palvelin, joka antaa Claudelle, ChatGPT:lle ja muille tekoälyavustajille <a href="/fi/feelings.html">Surfacingin tunnelistan</a>: 859 tunnesanaa 22 luokassa sekä kehokartan, jossa on 544 fyysistä tuntemusta. Kun joku ei löydä sanaa tunteelleen, avustaja voi etsiä sen arvaamisen sijaan.</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Kopioi URL</button></div>
   <p style="font-size:14px">Streamable HTTP. Ei tiliä, ei API-avainta, ei kirjautumista. Löytyy virallisesta MCP Registrystä nimellä <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, palvelusta <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (työkalujen pisteet ja live-testi) ja <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPT:n lisäosahakemistosta</a>, ja lähdekoodi on julkisesti <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>-palvelussa.</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>Mitä tiedosto sisältää, missä järjestyksessä raportti etenee ja mikä suostumustarkistus tekoälysi tekee ensin.</p></div>
     <div><code>get_condition_layout</code><p>Raporttipohja yhdelle sairaudelle, esimerkiksi OCD:lle, surulle tai ADHD:lle: mitkä kaaviot piirretään, mitä verrataan ja mitä muistiinpanoistasi kannattaa etsiä.</p></div>
     <div><code>list_report_conditions</code><p>Kaikki sairaudet, joille on raporttipohja.</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">Tekoälysi lähettää vain sairauden nimen. Merkintäsi eivät koskaan poistu keskustelustasi, ja tekoälysi tekee analyysin itse. Kokeile keskustelussa: ”Käytä Surfacingin raporttityökalua tähän tiedostoon.” Lisää tietoa <a href="/fi/ai-analytics.html#analysis-tool">Tekoälyanalyysi</a>-sivulla.</p>
 

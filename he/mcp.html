@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/he/mcp.html">
 <meta property="og:title" content="שרת ה-MCP של Surfacing Feelings">
-<meta property="og:description" content="לתת לעוזר ה-AI שלכם 833 מילים לרגשות ומפת גוף עם 537 תחושות. לקריאה בלבד, לא שומר שום דבר.">
+<meta property="og:description" content="לתת לעוזר ה-AI שלכם 859 מילים לרגשות ומפת גוף עם 544 תחושות. לקריאה בלבד, לא שומר שום דבר.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">שרת MCP</p>
   <h1 class="h1">Surfacing Feelings לעוזר ה-AI שלכם</h1>
-  <p class="lead">שרת MCP חינמי שנותן ל-Claude, ל-ChatGPT ולעוזרי AI אחרים את <a href="/he/feelings.html">רשימת הרגשות של Surfacing</a>: 833 מילים לרגשות ב-22 קטגוריות ומפת גוף עם 537 תחושות פיזיות. כשמישהו לא מוצא את המילה למה שהוא מרגיש, העוזר יכול לחפש אותה במקום לנחש.</p>
+  <p class="lead">שרת MCP חינמי שנותן ל-Claude, ל-ChatGPT ולעוזרי AI אחרים את <a href="/he/feelings.html">רשימת הרגשות של Surfacing</a>: 859 מילים לרגשות ב-22 קטגוריות ומפת גוף עם 544 תחושות פיזיות. כשמישהו לא מוצא את המילה למה שהוא מרגיש, העוזר יכול לחפש אותה במקום לנחש.</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">להעתיק את ה-URL</button></div>
   <p style="font-size:14px">Streamable HTTP. בלי חשבון, בלי מפתח API, בלי התחברות. רשום ב-MCP Registry הרשמי בשם <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, ב-<a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (ציוני כלים ובדיקה חיה), ב<a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ספריית התוספים של ChatGPT</a>, וקוד המקור פתוח לעיון ב-<a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>מה יש בקובץ, באיזה סדר בנוי הדוח, ובדיקת ההסכמה שה-AI שלך מריץ קודם.</p></div>
     <div><code>get_condition_layout</code><p>המבנה של מצב אחד, כמו OCD, אבל או ADHD: אילו תרשימים לשרטט, מה להשוות ומה לחפש בהערות שלך.</p></div>
     <div><code>list_report_conditions</code><p>כל המצבים שיש להם מבנה.</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">ה-AI שלך שולח רק את שם המצב. הרשומות שלך אף פעם לא יוצאות מהצ'אט, וה-AI עושה את הניתוח בעצמו. בצ'אט, אפשר לנסות: "תשתמש בכלי הדוחות של Surfacing על הקובץ הזה." עוד מידע בעמוד <a href="/he/ai-analytics.html#analysis-tool">ניתוח עם AI</a>.</p>
 

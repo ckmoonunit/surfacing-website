@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/zh-Hant/mcp.html">
 <meta property="og:title" content="Surfacing Feelings MCP 伺服器">
-<meta property="og:description" content="為你的 AI 助理提供 833 個感受詞和包含 537 種感覺的身體圖。唯讀、不儲存任何內容。">
+<meta property="og:description" content="為你的 AI 助理提供 859 個感受詞和包含 544 種感覺的身體圖。唯讀、不儲存任何內容。">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">MCP 伺服器</p>
   <h1 class="h1">給你的 AI 助理的 Surfacing Feelings</h1>
-  <p class="lead">一個免費的 MCP 伺服器，為 Claude、ChatGPT 和其他 AI 助理提供 <a href="/zh-Hant/feelings.html">Surfacing 感受清單</a>：22 個類別的 833 個感受詞，以及包含 537 種身體感覺的身體圖。當有人找不到詞來形容自己的感受時，助理可以查詞，而不是猜測。</p>
+  <p class="lead">一個免費的 MCP 伺服器，為 Claude、ChatGPT 和其他 AI 助理提供 <a href="/zh-Hant/feelings.html">Surfacing 感受清單</a>：22 個類別的 859 個感受詞，以及包含 544 種身體感覺的身體圖。當有人找不到詞來形容自己的感受時，助理可以查詞，而不是猜測。</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">複製 URL</button></div>
   <p style="font-size:14px">Streamable HTTP。不需帳號、不需 API 金鑰、不需登入。在官方 MCP Registry 中收錄為 <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>，也收錄於 <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a>（含工具評分與線上測試）和 <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPT 外掛程式目錄</a>，原始碼公開於 <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>。</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>檔案包含哪些內容、報告的排列順序，以及你的 AI 會先進行的同意確認。</p></div>
     <div><code>get_condition_layout</code><p>單一健康狀況的版面，例如 OCD、悲傷或 ADHD：要畫哪些圖表、要比較什麼、要在你的筆記中留意什麼。</p></div>
     <div><code>list_report_conditions</code><p>所有提供版面的健康狀況。</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">你的 AI 只會傳送健康狀況的名稱。你的紀錄從不離開你的對話，分析由你的 AI 自己完成。在對話中可以試試：「對這個檔案使用 Surfacing 的報告工具。」更多資訊請見 <a href="/zh-Hant/ai-analytics.html#analysis-tool">AI 分析</a>頁面。</p>
 

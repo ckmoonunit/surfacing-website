@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/nb/mcp.html">
 <meta property="og:title" content="Surfacing Feelings MCP-server">
-<meta property="og:description" content="Gi AI-assistenten din 833 følelsesord og et kroppskart med 537 fornemmelser. Skrivebeskyttet, lagrer ingenting.">
+<meta property="og:description" content="Gi AI-assistenten din 859 følelsesord og et kroppskart med 544 fornemmelser. Skrivebeskyttet, lagrer ingenting.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">MCP-server</p>
   <h1 class="h1">Surfacing Feelings for AI-assistenten din</h1>
-  <p class="lead">En gratis MCP-server som gir Claude, ChatGPT og andre AI-assistenter <a href="/nb/feelings.html">Surfacings liste over følelser</a>: 833 følelsesord i 22 kategorier og et kroppskart med 537 kroppsfornemmelser. Når noen ikke finner ordet for det de føler, kan assistenten slå det opp i stedet for å gjette.</p>
+  <p class="lead">En gratis MCP-server som gir Claude, ChatGPT og andre AI-assistenter <a href="/nb/feelings.html">Surfacings liste over følelser</a>: 859 følelsesord i 22 kategorier og et kroppskart med 544 kroppsfornemmelser. Når noen ikke finner ordet for det de føler, kan assistenten slå det opp i stedet for å gjette.</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Kopier URL</button></div>
   <p style="font-size:14px">Streamable HTTP. Ingen konto, ingen API-nøkkel, ingen innlogging. Oppført i det offisielle MCP-registeret som <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, på <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (poeng for verktøyene og en live test), i <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPTs katalog over programtillegg</a>, og med offentlig kildekode på <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>Hva filen inneholder, hvordan rapporten er ordnet, og samtykkesjekken AI-en din kjører først.</p></div>
     <div><code>get_condition_layout</code><p>Oppsettet for én tilstand, for eksempel OCD, sorg eller ADHD: hvilke diagrammer som skal lages, hva som skal sammenlignes, og hva den skal se etter i notatene dine.</p></div>
     <div><code>list_report_conditions</code><p>Alle tilstander som har et oppsett.</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">AI-en din sender bare navnet på en tilstand. Registreringene dine forlater aldri chatten, og AI-en gjør analysen selv. I en chat kan du prøve: «Bruk Surfacings rapportverktøy på denne filen.» Mer på siden <a href="/nb/ai-analytics.html#analysis-tool">AI-analyse</a>.</p>
 

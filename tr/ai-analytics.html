@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>JSON'unu dışa aktar</h4>
-          <p>Surfacing uygulamasında Dışa Aktar'a dokun ve yapay zeka JSON'u seç. Tüm kayıtlarının düz metin dosyası cihazına iner.</p>
+          <p>In the Surfacing app, export your report and open it. Tap AI JSON to save a plain-text file of your entries.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -227,26 +227,36 @@
   </div>
 </section>
 
-<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<!-- ── Analysis tool: the free report and how to make one ──────────────────────── -->
 <section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
   <div class="container-sm">
     <div class="section-head fade-up">
-      <div class="label">İsteğe bağlı</div>
-      <h2 class="h2">Yapay zekan için Surfacing rapor aracı</h2>
-      <p class="lead">Sağlık verilerini bir yapay zekaya yüklemeni önermiyoruz. Yine de yüklemeyi seçersen, yapay zekanın takip ettiğin her sağlık durumu için raporu doğru düzende hazırlamakta kullanabileceği ücretsiz bir araç var.</p>
+      <div class="label">Free report</div>
+      <h2 class="h2">A report from your own journal</h2>
+      <p class="lead">We don't recommend uploading your health data to an AI. People asked for it, so it's here if you want it, at your own discretion. Here's how.</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
       <div class="card">
-        <h4>Verilerin araca asla ulaşmaz</h4>
-        <p>Yapay zekan araçtan OKB veya yas gibi bir sağlık durumu için düzeni ister. Araç talimatları geri gönderir: hangi grafiklerin çizileceğini, neyin karşılaştırılacağını ve notlarında nelere bakılacağını. İşi yapay zekan kendi sohbetinin içinde yapar. Sunucumuza ulaşan tek şey sağlık durumunun adıdır.</p>
-      </div>
-      <div class="card">
         <h4>Neler alırsın</h4>
-        <p>En üstte iki paragraflık bir özet. Altında, takip ettiğin her sağlık durumu için seçilmiş grafikler ve örüntüler, ayrıca günlük notlarında öne çıkanlar: kişiler, tarihler ve olaylar. Bazı sağlık durumlarında, notların gerektirdiğinde kısa bir güvenlik notu ve bir sonraki randevuna götürebileceğin sorular da eklenir.</p>
+        <p>One chart of your intensity over time. Your segments show as the chapters of your log, and medication starts, stops and dose changes are marked on it. Newer versions of the app also put your phone's sleep, steps, exercise and resting heart rate in the file, and you can turn those on next to it.</p>
+        <p style="margin-top:10px;">Below that, a section for each part of your condition's layout, each with its own chart: triggers, the skills that helped, what your journal says, and sleep and movement against how you felt when the file has them. Sections start closed, so you read the finding first and open what you want. A short "Bring to a session" list sits at the top. Anything without enough data yet is listed at the end instead of guessed at.</p>
+        <p style="margin-top:10px;">There's a layout for each of the 47 conditions in the app, and a general one for conditions you made yourself.</p>
       </div>
       <div class="card">
-        <h4>Nasıl kullanılır</h4>
-        <p>Surfacing bağlayıcısını yapay zekana ekle (adımlar <a href="/tr/mcp.html">MCP sayfasında</a>), yapay zeka JSON dosyanı yükle ve yapay zekan aracı kullanmayı önerdiğinde evet de. Ya da şunu iste: "Bu dosyada Surfacing'in rapor aracını kullan."</p>
+        <h4>How to make one</h4>
+        <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
+          <li>In Surfacing, export your report and open it with your password. Tap <strong>AI JSON</strong> to save the file.</li>
+          <li>Open Claude. The first time only, add the connector: <strong>Settings</strong>, then <strong>Connectors</strong>, then <strong>Add custom connector</strong>. Name it Surfacing and paste <code>https://mcp.surfacingapp.com/mcp</code>. There's no sign-in.</li>
+          <li>Start a chat and attach the file.</li>
+          <li>Your AI asks two things first: are you sure you want your journal analyzed there, and do you want Surfacing's report or its own read. Answer both.</li>
+          <li>Wait 3 to 5 minutes. The report comes back as one page you can save.</li>
+        </ol>
+        <p style="margin-top:12px;">Using ChatGPT or another AI? The Surfacing report tools for ChatGPT are still in review. Until then, attach the file and ask it to follow <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+      </div>
+      <div class="card">
+        <h4>Verilerin araca asla ulaşmaz</h4>
+        <p>Your AI asks the connector for the layout for a condition, like OCD or grief, and fills in the numbers from your file inside your own chat. The only thing that reaches our server is the name of the condition. The server stores and logs nothing.</p>
+        <p style="margin-top:10px;">The file isn't encrypted. Anyone with a copy can read it, so keep it private. Newer versions of the app add a Safety AI check, so your AI asks you before it reads your journal.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

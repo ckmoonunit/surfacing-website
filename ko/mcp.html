@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/ko/mcp.html">
 <meta property="og:title" content="Surfacing Feelings MCP 서버">
-<meta property="og:description" content="AI 어시스턴트에 감정 단어 833개와 신체 감각 537개를 담은 신체 지도를 더하세요. 읽기 전용, 아무것도 저장하지 않음.">
+<meta property="og:description" content="AI 어시스턴트에 감정 단어 859개와 신체 감각 544개를 담은 신체 지도를 더하세요. 읽기 전용, 아무것도 저장하지 않음.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">MCP 서버</p>
   <h1 class="h1">AI 어시스턴트를 위한 Surfacing Feelings</h1>
-  <p class="lead">Claude, ChatGPT 등 AI 어시스턴트에 <a href="/ko/feelings.html">Surfacing 감정 목록</a>을 제공하는 무료 MCP 서버예요. 22개 범주의 감정 단어 833개와 신체 감각 537개를 담은 신체 지도가 들어 있어요. 느끼는 것을 표현할 단어를 찾지 못할 때, 어시스턴트가 짐작하는 대신 찾아볼 수 있어요.</p>
+  <p class="lead">Claude, ChatGPT 등 AI 어시스턴트에 <a href="/ko/feelings.html">Surfacing 감정 목록</a>을 제공하는 무료 MCP 서버예요. 22개 범주의 감정 단어 859개와 신체 감각 544개를 담은 신체 지도가 들어 있어요. 느끼는 것을 표현할 단어를 찾지 못할 때, 어시스턴트가 짐작하는 대신 찾아볼 수 있어요.</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">URL 복사</button></div>
   <p style="font-size:14px">Streamable HTTP. 계정도, API 키도, 로그인도 필요 없어요. 공식 MCP Registry에 <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>로 등록되어 있고, <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a>(도구 점수와 라이브 테스트)와 <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPT 플러그인 디렉터리</a>에도 올라가 있어요. 소스 코드는 <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>에 공개되어 있어요.</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>파일에 담긴 내용, 보고서의 순서, 그리고 AI가 가장 먼저 하는 동의 확인.</p></div>
     <div><code>get_condition_layout</code><p>OCD, 애도, ADHD 같은 건강 상태 하나의 구성: 어떤 차트를 그릴지, 무엇을 비교할지, 메모에서 무엇을 살펴볼지.</p></div>
     <div><code>list_report_conditions</code><p>구성이 마련된 모든 건강 상태.</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">AI는 건강 상태의 이름만 보내요. 내 기록은 채팅 밖으로 나가지 않고, 분석은 AI가 직접 해요. 채팅에서 이렇게 해 보세요: "이 파일에 Surfacing 보고서 도구를 써 줘." 자세한 내용은 <a href="/ko/ai-analytics.html#analysis-tool">AI 분석</a> 페이지에 있어요.</p>
 

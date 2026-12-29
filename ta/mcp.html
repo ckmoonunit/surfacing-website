@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/ta/mcp.html">
 <meta property="og:title" content="Surfacing Feelings MCP சர்வர்">
-<meta property="og:description" content="உங்கள் AI உதவியாளருக்கு 833 உணர்வுச் சொற்களையும் 537 உடல் உணர்ச்சிகளின் வரைபடத்தையும் வழங்குங்கள். படிக்க மட்டும், எதையும் சேமிக்காது.">
+<meta property="og:description" content="உங்கள் AI உதவியாளருக்கு 859 உணர்வுச் சொற்களையும் 544 உடல் உணர்ச்சிகளின் வரைபடத்தையும் வழங்குங்கள். படிக்க மட்டும், எதையும் சேமிக்காது.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">MCP சர்வர்</p>
   <h1 class="h1">உங்கள் AI உதவியாளருக்கு Surfacing Feelings</h1>
-  <p class="lead">Claude, ChatGPT மற்றும் பிற AI உதவியாளர்களுக்கு <a href="/ta/feelings.html">Surfacing உணர்வுகள் பட்டியலை</a> வழங்கும் இலவச MCP சர்வர்: 22 வகைகளில் 833 உணர்வுச் சொற்கள், 537 உடல் உணர்ச்சிகள் கொண்ட உடல் வரைபடம். ஒருவர் தான் உணர்வதைச் சொல்ல வார்த்தை கிடைக்காமல் இருக்கும்போது, உதவியாளர் ஊகிக்காமல் இதில் தேடிப் பார்க்கலாம்.</p>
+  <p class="lead">Claude, ChatGPT மற்றும் பிற AI உதவியாளர்களுக்கு <a href="/ta/feelings.html">Surfacing உணர்வுகள் பட்டியலை</a> வழங்கும் இலவச MCP சர்வர்: 22 வகைகளில் 859 உணர்வுச் சொற்கள், 544 உடல் உணர்ச்சிகள் கொண்ட உடல் வரைபடம். ஒருவர் தான் உணர்வதைச் சொல்ல வார்த்தை கிடைக்காமல் இருக்கும்போது, உதவியாளர் ஊகிக்காமல் இதில் தேடிப் பார்க்கலாம்.</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">URL-ஐ நகலெடு</button></div>
   <p style="font-size:14px">Streamable HTTP. கணக்கு, API key, உள்நுழைவு எதுவும் தேவையில்லை. அதிகாரப்பூர்வ MCP Registry-யில் <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code> என்றும், <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a>-வில் (tool மதிப்பெண்கள் மற்றும் நேரடிச் சோதனை), <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPT plugin பட்டியலிலும்</a> உள்ளது. இதன் மூலக் குறியீடு <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>-இல் பொதுவில் உள்ளது.</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>கோப்பில் என்ன உள்ளது, அறிக்கை எந்த வரிசையில் அமையும், உங்கள் AI முதலில் செய்யும் சம்மதச் சரிபார்ப்பு.</p></div>
     <div><code>get_condition_layout</code><p>OCD, துக்கம், ADHD போன்ற ஒரு பாதிப்புக்கான அமைப்பு: எந்த வரைபடங்களை வரைய வேண்டும், எதை எதனுடன் ஒப்பிட வேண்டும், உங்கள் குறிப்புகளில் எதைத் தேட வேண்டும்.</p></div>
     <div><code>list_report_conditions</code><p>அமைப்பு உள்ள எல்லாப் பாதிப்புகளும்.</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">உங்கள் AI ஒரு பாதிப்பின் பெயரை மட்டுமே அனுப்பும். உங்கள் பதிவுகள் உங்கள் chat-ஐ விட்டு வெளியே போவதில்லை, பகுப்பாய்வை உங்கள் AI தானே செய்கிறது. Chat-இல் இப்படி முயன்று பாருங்கள்: "இந்தக் கோப்பில் Surfacing-இன் அறிக்கைக் கருவியைப் பயன்படுத்து." மேலும் விவரங்கள் <a href="/ta/ai-analytics.html#analysis-tool">AI பகுப்பாய்வு</a> பக்கத்தில்.</p>
 

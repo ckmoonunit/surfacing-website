@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>Eksport JSON anda</h4>
-          <p>Dalam aplikasi Surfacing, ketik Eksport dan pilih JSON AI. Satu fail teks biasa yang mengandungi semua catatan anda dimuat turun ke peranti anda.</p>
+          <p>In the Surfacing app, export your report and open it. Tap AI JSON to save a plain-text file of your entries.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -227,26 +227,36 @@
   </div>
 </section>
 
-<!-- ── Analysis tool (optional) ──────────────────────────────────────────────── -->
+<!-- ── Analysis tool: the free report and how to make one ──────────────────────── -->
 <section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
   <div class="container-sm">
     <div class="section-head fade-up">
-      <div class="label">Pilihan</div>
-      <h2 class="h2">Alat laporan Surfacing untuk AI anda</h2>
-      <p class="lead">Kami tidak mengesyorkan anda memuat naik data kesihatan anda ke AI. Jika anda memilih untuk berbuat demikian, ada alat percuma yang boleh digunakan oleh AI anda untuk menyusun laporan dengan cara yang betul bagi setiap keadaan yang anda jejak.</p>
+      <div class="label">Free report</div>
+      <h2 class="h2">A report from your own journal</h2>
+      <p class="lead">We don't recommend uploading your health data to an AI. People asked for it, so it's here if you want it, at your own discretion. Here's how.</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
       <div class="card">
-        <h4>Ia tidak pernah menerima data anda</h4>
-        <p>AI anda meminta susun atur untuk sesuatu keadaan daripada alat itu, contohnya OCD atau kesedihan akibat kehilangan. Alat itu menghantar semula arahan: carta mana yang perlu dilukis, apa yang perlu dibandingkan dan apa yang perlu dicari dalam nota anda. AI anda membuat kerja itu dalam perbualan anda sendiri. Satu-satunya perkara yang sampai ke pelayan kami ialah nama keadaan itu.</p>
-      </div>
-      <div class="card">
         <h4>Apa yang anda dapat</h4>
-        <p>Ringkasan dua perenggan di bahagian atas. Di bawahnya, carta dan corak yang dipilih untuk setiap keadaan yang anda jejak, serta apa yang muncul dalam nota jurnal anda: orang, tarikh dan peristiwa. Sesetengah keadaan menambah nota keselamatan ringkas apabila nota anda memerlukannya, serta soalan yang boleh anda bawa ke temu janji seterusnya.</p>
+        <p>One chart of your intensity over time. Your segments show as the chapters of your log, and medication starts, stops and dose changes are marked on it. Newer versions of the app also put your phone's sleep, steps, exercise and resting heart rate in the file, and you can turn those on next to it.</p>
+        <p style="margin-top:10px;">Below that, a section for each part of your condition's layout, each with its own chart: triggers, the skills that helped, what your journal says, and sleep and movement against how you felt when the file has them. Sections start closed, so you read the finding first and open what you want. A short "Bring to a session" list sits at the top. Anything without enough data yet is listed at the end instead of guessed at.</p>
+        <p style="margin-top:10px;">There's a layout for each of the 47 conditions in the app, and a general one for conditions you made yourself.</p>
       </div>
       <div class="card">
-        <h4>Cara menggunakannya</h4>
-        <p>Tambah penyambung Surfacing pada AI anda (langkahnya ada di <a href="/ms/mcp.html">halaman MCP</a>), muat naik fail JSON AI anda, dan jawab ya apabila AI anda menawarkan untuk menggunakannya. Atau minta: "Gunakan alat laporan Surfacing pada fail ini."</p>
+        <h4>How to make one</h4>
+        <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
+          <li>In Surfacing, export your report and open it with your password. Tap <strong>AI JSON</strong> to save the file.</li>
+          <li>Open Claude. The first time only, add the connector: <strong>Settings</strong>, then <strong>Connectors</strong>, then <strong>Add custom connector</strong>. Name it Surfacing and paste <code>https://mcp.surfacingapp.com/mcp</code>. There's no sign-in.</li>
+          <li>Start a chat and attach the file.</li>
+          <li>Your AI asks two things first: are you sure you want your journal analyzed there, and do you want Surfacing's report or its own read. Answer both.</li>
+          <li>Wait 3 to 5 minutes. The report comes back as one page you can save.</li>
+        </ol>
+        <p style="margin-top:12px;">Using ChatGPT or another AI? The Surfacing report tools for ChatGPT are still in review. Until then, attach the file and ask it to follow <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+      </div>
+      <div class="card">
+        <h4>Ia tidak pernah menerima data anda</h4>
+        <p>Your AI asks the connector for the layout for a condition, like OCD or grief, and fills in the numbers from your file inside your own chat. The only thing that reaches our server is the name of the condition. The server stores and logs nothing.</p>
+        <p style="margin-top:10px;">The file isn't encrypted. Anyone with a copy can read it, so keep it private. Newer versions of the app add a Safety AI check, so your AI asks you before it reads your journal.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

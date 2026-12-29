@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/ro/mcp.html">
 <meta property="og:title" content="Server MCP Surfacing Feelings">
-<meta property="og:description" content="Oferă-i asistentului tău AI 833 de cuvinte pentru emoții și o hartă a corpului cu 537 de senzații. Doar pentru citire, nu stochează nimic.">
+<meta property="og:description" content="Oferă-i asistentului tău AI 859 de cuvinte pentru emoții și o hartă a corpului cu 544 de senzații. Doar pentru citire, nu stochează nimic.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">Server MCP</p>
   <h1 class="h1">Surfacing Feelings pentru asistentul tău AI</h1>
-  <p class="lead">Un server MCP gratuit care oferă lui Claude, ChatGPT și altor asistenți AI <a href="/ro/feelings.html">lista de emoții Surfacing</a>: 833 de cuvinte pentru emoții în 22 de categorii și o hartă a corpului cu 537 de senzații fizice. Când cineva nu găsește cuvântul pentru ce simte, asistentul îl poate căuta în loc să ghicească.</p>
+  <p class="lead">Un server MCP gratuit care oferă lui Claude, ChatGPT și altor asistenți AI <a href="/ro/feelings.html">lista de emoții Surfacing</a>: 859 de cuvinte pentru emoții în 22 de categorii și o hartă a corpului cu 544 de senzații fizice. Când cineva nu găsește cuvântul pentru ce simte, asistentul îl poate căuta în loc să ghicească.</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Copiază URL-ul</button></div>
   <p style="font-size:14px">Streamable HTTP. Fără cont, fără cheie API, fără autentificare. Listat în registrul oficial MCP ca <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, pe <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (scoruri ale instrumentelor și un test live), în <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">directorul de pluginuri ChatGPT</a> și cu cod sursă public pe <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>Ce conține fișierul, în ce ordine este raportul și verificarea de consimțământ pe care AI-ul tău o face mai întâi.</p></div>
     <div><code>get_condition_layout</code><p>Structura pentru o singură afecțiune, de exemplu TOC, doliu sau ADHD: ce grafice să deseneze, ce să compare și ce să caute în notițele tale.</p></div>
     <div><code>list_report_conditions</code><p>Toate afecțiunile care au o structură.</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">AI-ul tău trimite doar numele unei afecțiuni. Înregistrările tale nu ies niciodată din conversație, iar AI-ul tău face singur analiza. Într-o conversație, încearcă: „Folosește instrumentul de rapoarte Surfacing pe acest fișier.” Mai multe pe pagina <a href="/ro/ai-analytics.html#analysis-tool">Analiză AI</a>.</p>
 

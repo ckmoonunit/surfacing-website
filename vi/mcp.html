@@ -68,7 +68,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://surfacingapp.com/vi/mcp.html">
 <meta property="og:title" content="Máy chủ MCP Surfacing Feelings">
-<meta property="og:description" content="Cho trợ lý AI của bạn 833 từ cảm xúc và bản đồ cơ thể gồm 537 cảm giác. Chỉ đọc, không lưu gì.">
+<meta property="og:description" content="Cho trợ lý AI của bạn 859 từ cảm xúc và bản đồ cơ thể gồm 544 cảm giác. Chỉ đọc, không lưu gì.">
 <meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -131,7 +131,7 @@
 <div class="container-sm">
   <p class="section-label" style="font-size:12px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:var(--teal)">Máy chủ MCP</p>
   <h1 class="h1">Surfacing Feelings cho trợ lý AI của bạn</h1>
-  <p class="lead">Một máy chủ MCP miễn phí mang đến cho Claude, ChatGPT và các trợ lý AI khác <a href="/vi/feelings.html">danh sách cảm xúc của Surfacing</a>: 833 từ cảm xúc trong 22 nhóm và bản đồ cơ thể gồm 537 cảm giác cơ thể. Khi ai đó không tìm được từ cho điều mình cảm thấy, trợ lý có thể tra cứu thay vì đoán.</p>
+  <p class="lead">Một máy chủ MCP miễn phí mang đến cho Claude, ChatGPT và các trợ lý AI khác <a href="/vi/feelings.html">danh sách cảm xúc của Surfacing</a>: 859 từ cảm xúc trong 22 nhóm và bản đồ cơ thể gồm 544 cảm giác cơ thể. Khi ai đó không tìm được từ cho điều mình cảm thấy, trợ lý có thể tra cứu thay vì đoán.</p>
 
   <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">Sao chép URL</button></div>
   <p style="font-size:14px">Streamable HTTP. Không tài khoản, không khóa API, không đăng nhập. Có trong MCP Registry chính thức với tên <code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>, trên <a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a> (điểm đánh giá công cụ và bản thử trực tiếp), trong <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">thư mục plugin của ChatGPT</a>, và có mã nguồn công khai trên <a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>.</p>
@@ -166,6 +166,7 @@
     <div><code>get_report_guide</code><p>Tệp chứa những gì, báo cáo được sắp xếp theo thứ tự nào, và bước kiểm tra sự đồng ý mà AI của bạn thực hiện trước tiên.</p></div>
     <div><code>get_condition_layout</code><p>Cách trình bày cho một tình trạng, chẳng hạn OCD, mất mát đau buồn hay ADHD: vẽ biểu đồ nào, so sánh gì, và cần tìm gì trong ghi chú của bạn.</p></div>
     <div><code>list_report_conditions</code><p>Mọi tình trạng đã có cách trình bày.</p></div>
+    <div><code>get_unlock_key</code><p>Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.</p></div>
   </div>
   <p style="margin-top:12px">AI của bạn chỉ gửi tên của một tình trạng. Các ghi chép của bạn không bao giờ rời khỏi cuộc trò chuyện, và AI của bạn tự phân tích. Trong cuộc trò chuyện, hãy thử: “Dùng công cụ báo cáo của Surfacing cho tệp này.” Xem thêm trên trang <a href="/vi/ai-analytics.html#analysis-tool">Phân tích AI</a>.</p>
 
