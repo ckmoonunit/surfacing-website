@@ -37,6 +37,8 @@ Totals across the 58 other apps checked on https://surfacingapp.com/compare.html
 An App Store label of "Data Linked to You" means the developer can tie what you log to who you are, and "Data Used to Track You" means it can be linked with other companies' data for targeted ads. The FTC has acted against health companies that shared health data for advertising (BetterHelp and GoodRx in 2023, Cerebral in 2024), and HIPAA usually does not cover consumer apps.
 
 Surfacing has no account, and your entries stay on your phone. Its App Store label is Data Not Collected, and Google Play shows no data collected or shared. It has no ads and no tracking. It is free with nothing to buy, covers 47 conditions with a form for each, and makes a free clinician report with charts.
+
+Surfacing's analysis is free: export the AI JSON file and an AI chat builds a report for each condition, with sleep and movement against intensity, triggers, the skills that helped, segments over time and medication changes. Bearable works out correlations inside the app on its own, which Surfacing does not; its free tier covers 30 days, and correlation reports, longer reports and unlimited experiments are in Premium.
 <!-- /compare:summary -->
 
 ## What it does

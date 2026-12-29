@@ -65,6 +65,8 @@ const SKEY = {
   's-report': ['Surfacing: the clinician report', `${SITE}/reporting.html`],
   's-cond': ['Surfacing: conditions you can track', `${SITE}/conditions/`],
   's-home': ['Surfacing home page (medications, supplements and peptides, sleep and activity from Health Connect, reminders)', `${SITE}/`],
+  's-ai': ['Surfacing: AI report from your AI JSON file (how it works, setup)', `${SITE}/ai-analytics.html#analysis-tool`],
+  's-guide': ['Surfacing report guide on its MCP server (what the AI computes)', 'https://mcp.surfacingapp.com/report'],
 };
 const LABEL = {
   'https://bearable.app/pricing': 'Bearable pricing',
@@ -83,6 +85,8 @@ const LABEL = {
   'https://howwefeel.substack.com/p/finding-the-patterns': 'How We Feel: Finding the patterns (PDF export)',
   'https://healthify.nz/apps/h/how-we-feel-app': 'Healthify: How We Feel app review',
   'https://pmc.ncbi.nlm.nih.gov/articles/PMC4795288': 'Kuhn et al., CBT-i Coach study, J Clin Sleep Med 2016',
+  'https://bearable.app/support/common-questions/bearable-free-vs-premium-features/': 'Bearable support: free vs premium features',
+  'https://bearable.app/medical-professionals/': 'Bearable: for medical professionals',
 };
 // "Why this matters": each source read on its own page on the check date (HHS pages refused automated reads, so the
 // HIPAA line cites the FTC's tool, which says the same thing).
@@ -302,12 +306,62 @@ const WHY_PARAS = [
 const WHY_SHORT = 'An App Store label of "Data Linked to You" means the developer can tie what you log to who you are, and "Data Used to Track You" means it can be linked with other companies\' data for targeted ads. The FTC has acted against health companies that shared health data for advertising (BetterHelp and GoodRx in 2023, Cerebral in 2024), and HIPAA usually does not cover consumer apps.';
 const whyHtml = () => `    <h3 class="cmp-gh" id="why">${esc(WHY_TITLE)}</h3>
 ${WHY_PARAS.map(([t, keys]) => `    <p class="cmp-why">${esc(t)} <sup class="cmp-src">${sup(keys.map(k => WHY[k][0]))}</sup></p>`).join('\n')}`;
+// ── Analysis: Surfacing's AI report next to Bearable's correlations ───────────
+// Checked on its own date, on Bearable's own pages (free vs premium, medical professionals, pricing, App Store) and
+// Surfacing's live report guide. Bearable only: the other apps' analysis features were not part of this check.
+const ANALYSIS_CHECKED = '2026-12-29';
+const B_TIERS = 'https://bearable.app/support/common-questions/bearable-free-vs-premium-features/';
+const B_PRO = 'https://bearable.app/medical-professionals/';
+const B_AS = 'https://apps.apple.com/us/app/id1482581097';
+const B_PRICE = 'https://bearable.app/pricing';
+const ANALYSIS = [
+  ['What it looks for', ['Sleep the night before vs that day\'s intensity, short nights vs the rest, exercise days vs rest days (same day and next day), steps, triggers, which skills helped by their ratings, and what your journal mentions next to your ratings.', ['s-guide']],
+    ['What correlates with your symptoms: sleep, food, stress, activity, medication and weather, set to the same day, the next day or up to 7 days later.', [B_AS]]],
+  ['Where it is worked out', ['In an AI chat you choose, such as Claude, from the AI JSON file you export. The app itself does not compute correlations.', ['s-ai']],
+    ['Automatically, inside the app.', [B_AS]]],
+  ['Free', ['All of it, on every condition, for all the entries in your file. Surfacing has nothing to buy.', ['s-ai', 's-as']],
+    ['A comparison graph and trend reports for the past 30 days, and a limited number of experiments.', [B_TIERS]]],
+  ['Paid', ['Nothing. The AI chat may have its own plans and limits.', ['s-as']],
+    ['Premium ($6.99 a month or $34.99 a year) adds the Impacts tab with correlation reports, the correlations grid, 60, 90 and 365 day reports, and unlimited experiments.', [B_TIERS, B_PRICE]]],
+  ['Made for the condition', ['Yes: a report layout for each of the 47 built-in conditions, and a general one for custom conditions.', ['s-guide']],
+    [NC, [B_TIERS]]],
+  ['Periods and before and after', ['Your segments (named date ranges) are the report\'s chapters, and each period is compared with the others.', ['s-guide']],
+    ['Before-and-after Experiments on any symptom, mood or measurement (limited on the free tier).', [B_AS, B_TIERS]]],
+  ['Medication changes', ['Starts, stops and dose changes marked on the overview chart.', ['s-guide']],
+    ['Log medications and run a before-and-after Experiment on them.', [B_AS]]],
+  ['Something to bring to a clinician', ['A report page with charts in every section and a short "Bring to a session" list.', ['s-guide']],
+    ['Reports with averages, patterns and correlations you can show your doctor; screenshots of a report, or a CSV export.', [B_AS, B_PRO]]],
+  ['AI', ['Optional, in your own AI chat. Consumer AI services are not covered by HIPAA, so the AI asks before it reads your journal.', ['s-ai']],
+    ['Its page for clinicians says the app itself uses no AI.', [B_PRO]]],
+];
+const ANALYSIS_LINE = 'Surfacing\'s analysis is free: export the AI JSON file and an AI chat builds a report for each condition, with sleep and movement against intensity, triggers, the skills that helped, segments over time and medication changes. Bearable works out correlations inside the app on its own, which Surfacing does not; its free tier covers 30 days, and correlation reports, longer reports and unlimited experiments are in Premium.';
+const analysisHtml = () => `<section class="cmp-sec" id="analysis" style="background:var(--surface);border-top:1px solid var(--border);">
+  <div class="container">
+    <h2 class="h2">Finding patterns: Surfacing and Bearable</h2>
+    <p>Of the apps here, Bearable leads with correlations, so we checked its analysis against Surfacing's AI report. Surfacing gives the same kind of pattern finding for free and builds it around each condition. Bearable does it on its own inside the app, and Surfacing needs an AI chat for it. <a href="ai-analytics.html#analysis-tool">How the AI report works</a>.</p>
+    <p class="cmp-hint">Swipe the table sideways to see both apps.</p>
+    <div class="cmp-scroll" tabindex="0" role="region" aria-label="Analysis table, scrolls sideways">
+    <table class="cmp-table cmp-overview">
+      <thead><tr><th scope="col">&nbsp;</th><th scope="col">Surfacing</th><th scope="col">Bearable</th></tr></thead>
+      <tbody>
+${ANALYSIS.map(([label, [st, sk], [bt, bk]]) => `      <tr>
+        <th scope="row">${esc(label)}</th>
+        <td class="cmp-us">${cell(st, sk)}</td>
+        <td>${cell(bt, bk, 'Bearable')}</td>
+      </tr>`).join('\n')}
+      </tbody>
+    </table>
+    </div>
+    <p style="margin-top:14px;font-size:13.5px;">Checked on ${ANALYSIS_CHECKED}. The other apps' analysis features were not part of this check.</p>
+  </div>
+</section>`;
 const GLANCE = [
   `${N} other apps checked, across ${conds.length} conditions.`,
   `${T.priceFree.length} of them are free with nothing to buy.`,
   `${T.appleNotCollected.length} of the ${appleListed} on the App Store say Data Not Collected.`,
   `${T.appleTrack.length} have an App Store label saying they use data to track you.`,
   `${T.scopeOne.length} cover one condition or one group of related conditions. Surfacing covers ${conds.length}.`,
+  'Surfacing\'s pattern finding (an AI report for each condition) is free. Bearable\'s correlation reports are part of its Premium subscription.',
 ];
 const HEADLINE = `People rarely have just one condition. Most apps here cover one. Surfacing covers ${conds.length} in one app and one report.`;
 const summaryHtml = () => `<section class="cmp-sec" id="summary" style="background:var(--surface);border-top:1px solid var(--border);">
@@ -344,9 +398,13 @@ const ld = { '@context': 'https://schema.org', '@graph': [
 
 // Render in page order, so sources number from the top down
 const OVERVIEW_HTML = overviewRows();
+const ANALYSIS_HTML = analysisHtml();
 const CONDS_HTML = condBlocks();
 const SUMMARY_HTML = summaryHtml();
-const sourcesHtml = SRC.map(([url, label], i) => `      <li id="src-${i + 1}"><a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a><span class="cmp-url">${esc(url)}</span> Checked ${CHECKED}.</li>`).join('\n');
+// Sources read for the analysis table carry its date (the two Bearable pages read on both dates say so)
+const SRC_DATE = { [B_TIERS]: ANALYSIS_CHECKED, [B_PRO]: ANALYSIS_CHECKED, [SKEY['s-guide'][1]]: ANALYSIS_CHECKED, [SKEY['s-ai'][1]]: ANALYSIS_CHECKED,
+  [B_AS]: `${CHECKED} and ${ANALYSIS_CHECKED}`, [B_PRICE]: `${CHECKED} and ${ANALYSIS_CHECKED}` };
+const sourcesHtml = SRC.map(([url, label], i) => `      <li id="src-${i + 1}"><a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a><span class="cmp-url">${esc(url)}</span> Checked ${SRC_DATE[url] || CHECKED}.</li>`).join('\n');
 
 const html = `<!DOCTYPE html>
 <html lang="en">
@@ -493,6 +551,8 @@ ${OVERVIEW_HTML}
   </div>
 </section>
 
+${ANALYSIS_HTML}
+
 <section class="cmp-sec" id="conditions" style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
   <div class="container cmp-wide">
     <h2 class="h2">Condition by condition</h2>
@@ -568,6 +628,8 @@ writeFileSync(join(ROOT, 'compare.html'), html);
     WHY_SHORT,
     '',
     SURF_LINE,
+    '',
+    ANALYSIS_LINE,
   ].join('\n'), (x, full) => x.replace(/^## What it does$/m, m => `${full}\n\n${m}`));
   const line = `- [Comparison](${URL_}): Surfacing next to Bearable, Daylio, eMoods and How We Feel (price, account, data storage, store privacy labels, clinician export, languages), then a table for each of its ${conds.length} conditions with up to three other apps checked for it, and totals across all ${N} apps. Every competitor fact has a source; facts checked ${CHECKED}.`;
   const RTL = LANGS.filter(l => l.shipped && l.rtl).map(l => l.english);
