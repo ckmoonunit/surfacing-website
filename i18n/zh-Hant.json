@@ -902,5 +902,22 @@
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
  "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "所有提供版面的健康狀況。",
- "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "你的 AI 只會傳送健康狀況的名稱。你的紀錄從不離開你的對話，分析由你的 AI 自己完成。在對話中可以試試：「對這個檔案使用 Surfacing 的報告工具。」更多資訊請見 <1>AI 分析</1>頁面。"
+ "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "你的 AI 只會傳送健康狀況的名稱。你的紀錄從不離開你的對話，分析由你的 AI 自己完成。在對話中可以試試：「對這個檔案使用 Surfacing 的報告工具。」更多資訊請見 <1>AI 分析</1>頁面。",
+ "In the Surfacing app, export your report and open it. Tap AI JSON to save a plain-text file of your entries.": "在 Surfacing 應用程式中匯出報告並開啟。點選 AI JSON，即可把你的紀錄存成純文字檔。",
+ "Free report": "免費報告",
+ "A report from your own journal": "來自你自己日記的報告",
+ "We don't recommend uploading your health data to an AI. People asked for it, so it's here if you want it, at your own discretion. Here's how.": "我們不建議把健康資料上傳給 AI。因為有人提出需求，所以提供這個功能，要不要使用由你自行決定。做法如下。",
+ "One chart of your intensity over time. Your segments show as the chapters of your log, and medication starts, stops and dose changes are marked on it. Newer versions of the app also put your phone's sleep, steps, exercise and resting heart rate in the file, and you can turn those on next to it.": "一張呈現你強度變化的圖表。你的區段會顯示成紀錄中的章節，開始用藥、停藥和劑量調整也會標在上面。較新版本的應用程式也會把手機的睡眠、步數、運動和靜止心率放進檔案，你可以在旁邊開啟這些項目。",
+ "Below that, a section for each part of your condition's layout, each with its own chart: triggers, the skills that helped, what your journal says, and sleep and movement against how you felt when the file has them. Sections start closed, so you read the finding first and open what you want. A short \"Bring to a session\" list sits at the top. Anything without enough data yet is listed at the end instead of guessed at.": "下方依照你健康狀況版面的每個部分各有一個區塊，各自附有圖表：誘發因素、有幫助的技巧、你的日記透露了什麼，以及檔案中若有資料，睡眠和活動與你感受的對照。區塊一開始是收合的，你可以先看結論，再打開想看的部分。最上方有一份簡短的「帶去會談」清單。資料還不夠的項目會列在最後，而不是用猜的。",
+ "There's a layout for each of the 47 conditions in the app, and a general one for conditions you made yourself.": "應用程式中的 47 種健康狀況各有一套版面，另有一套通用版面給你自己建立的健康狀況。",
+ "How to make one": "如何製作",
+ "In Surfacing, export your report and open it with your password. Tap <1>AI JSON</1> to save the file.": "在 Surfacing 中匯出報告，並用你的密碼開啟。點選 <1>AI JSON</1> 儲存檔案。",
+ "Open Claude. The first time only, add the connector: <1>Settings</1>, then <2>Connectors</2>, then <3>Add custom connector</3>. Name it Surfacing and paste <4>https://mcp.surfacingapp.com/mcp</4>. There's no sign-in.": "開啟 Claude。僅第一次需要新增連接器：<1>Settings</1>（設定），然後 <2>Connectors</2>（連接器），再點 <3>Add custom connector</3>（新增自訂連接器）。命名為 Surfacing，並貼上 <4>https://mcp.surfacingapp.com/mcp</4>。不需要登入。",
+ "Start a chat and attach the file.": "開始一個對話，並附上檔案。",
+ "Your AI asks two things first: are you sure you want your journal analyzed there, and do you want Surfacing's report or its own read. Answer both.": "你的 AI 會先問兩件事：你確定要在那裡分析你的日記嗎？你想要 Surfacing 的報告，還是 AI 自己的解讀？兩題都請回答。",
+ "Wait 3 to 5 minutes. The report comes back as one page you can save.": "等待 3 到 5 分鐘。報告會以一個可以儲存的頁面傳回。",
+ "Using ChatGPT or another AI? The Surfacing report tools for ChatGPT are still in review. Until then, attach the file and ask it to follow <1>mcp.surfacingapp.com/report</1>.": "使用 ChatGPT 或其他 AI？給 ChatGPT 的 Surfacing 報告工具仍在審核中。在那之前，請附上檔案，並請它依照 <1>mcp.surfacingapp.com/report</1> 進行。",
+ "Your AI asks the connector for the layout for a condition, like OCD or grief, and fills in the numbers from your file inside your own chat. The only thing that reaches our server is the name of the condition. The server stores and logs nothing.": "你的 AI 會向連接器索取某個健康狀況的版面，例如強迫症或哀傷，然後在你自己的對話中填入檔案裡的數字。傳到我們伺服器的只有健康狀況的名稱。伺服器不儲存也不記錄任何內容。",
+ "The file isn't encrypted. Anyone with a copy can read it, so keep it private. Newer versions of the app add a Safety AI check, so your AI asks you before it reads your journal.": "這個檔案沒有加密。任何拿到副本的人都能讀取，所以請妥善保管。較新版本的應用程式加入了 AI 安全檢查，你的 AI 會在讀取日記前先詢問你。",
+ "Newer versions of the app put a Safety AI check on the journal in the file. This gives your AI the key after you say yes to the analysis. It's a consent step, not encryption.": "較新版本的應用程式會為檔案中的日記加上 AI 安全檢查。在你同意分析之後，它會把金鑰交給你的 AI。這是同意的步驟，不是加密。"
 }

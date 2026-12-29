@@ -206,7 +206,7 @@
         <div class="step-num">1</div>
         <div>
           <h4>Vyexportuj svůj JSON</h4>
-          <p>In the Surfacing app, export your report and open it. Tap AI JSON to save a plain-text file of your entries.</p>
+          <p>V aplikaci Surfacing exportuj zprávu a otevři ji. Klepnutím na AI JSON uložíš textový soubor se svými záznamy.</p>
         </div>
       </div>
       <div class="step-simple fade-up fade-up-delay-2">
@@ -231,32 +231,32 @@
 <section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
   <div class="container-sm">
     <div class="section-head fade-up">
-      <div class="label">Free report</div>
-      <h2 class="h2">A report from your own journal</h2>
-      <p class="lead">We don't recommend uploading your health data to an AI. People asked for it, so it's here if you want it, at your own discretion. Here's how.</p>
+      <div class="label">Zpráva zdarma</div>
+      <h2 class="h2">Zpráva z tvého vlastního deníku</h2>
+      <p class="lead">Nahrávat zdravotní údaje do AI nedoporučujeme. Lidé o to žádali, takže je to tu, pokud chceš, na tvé vlastní uvážení. Tady je návod.</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
       <div class="card">
         <h4>Co dostaneš</h4>
-        <p>One chart of your intensity over time. Your segments show as the chapters of your log, and medication starts, stops and dose changes are marked on it. Newer versions of the app also put your phone's sleep, steps, exercise and resting heart rate in the file, and you can turn those on next to it.</p>
-        <p style="margin-top:10px;">Below that, a section for each part of your condition's layout, each with its own chart: triggers, the skills that helped, what your journal says, and sleep and movement against how you felt when the file has them. Sections start closed, so you read the finding first and open what you want. A short "Bring to a session" list sits at the top. Anything without enough data yet is listed at the end instead of guessed at.</p>
-        <p style="margin-top:10px;">There's a layout for each of the 47 conditions in the app, and a general one for conditions you made yourself.</p>
+        <p>Jeden graf tvé intenzity v čase. Tvé úseky se v něm ukazují jako kapitoly tvého záznamu a jsou v něm vyznačené i začátky, ukončení a změny dávek léků. Novější verze aplikace do souboru přidávají také spánek, kroky, cvičení a klidovou tepovou frekvenci z telefonu a zapnout si je můžeš hned vedle.</p>
+        <p style="margin-top:10px;">Pod ním je oddíl pro každou část rozvržení tvé zdravotní potíže, každý s vlastním grafem: spouštěče, dovednosti, které pomohly, co říká tvůj deník, a spánek a pohyb ve srovnání s tvým rozpoložením, pokud je soubor obsahuje. Oddíly jsou na začátku zavřené, takže si nejdřív přečteš zjištění a otevřeš, co chceš. Nahoře je krátký seznam „Vzít na sezení“. Cokoli, k čemu zatím není dost dat, je uvedeno na konci, místo aby se to odhadovalo.</p>
+        <p style="margin-top:10px;">Pro každou ze 47 zdravotních potíží v aplikaci je připravené rozvržení a k tomu jedno obecné pro potíže, které si vytvoříš sám.</p>
       </div>
       <div class="card">
-        <h4>How to make one</h4>
+        <h4>Jak ji vytvořit</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>In Surfacing, export your report and open it with your password. Tap <strong>AI JSON</strong> to save the file.</li>
-          <li>Open Claude. The first time only, add the connector: <strong>Settings</strong>, then <strong>Connectors</strong>, then <strong>Add custom connector</strong>. Name it Surfacing and paste <code>https://mcp.surfacingapp.com/mcp</code>. There's no sign-in.</li>
-          <li>Start a chat and attach the file.</li>
-          <li>Your AI asks two things first: are you sure you want your journal analyzed there, and do you want Surfacing's report or its own read. Answer both.</li>
-          <li>Wait 3 to 5 minutes. The report comes back as one page you can save.</li>
+          <li>V Surfacing exportuj zprávu a otevři ji svým heslem. Klepnutím na <strong>AI JSON</strong> soubor uložíš.</li>
+          <li>Otevři Claude. Jen poprvé přidej konektor: <strong>Settings</strong> (Nastavení), pak <strong>Connectors</strong> (Konektory), pak <strong>Add custom connector</strong> (Přidat vlastní konektor). Pojmenuj ho Surfacing a vlož <code>https://mcp.surfacingapp.com/mcp</code>. Přihlášení není potřeba.</li>
+          <li>Začni chat a přilož soubor.</li>
+          <li>Tvá AI se nejdřív zeptá na dvě věci: jestli opravdu chceš, aby tam tvůj deník analyzovala, a jestli chceš zprávu od Surfacing, nebo její vlastní rozbor. Odpověz na obě.</li>
+          <li>Počkej 3 až 5 minut. Zpráva se vrátí jako jedna stránka, kterou si můžeš uložit.</li>
         </ol>
-        <p style="margin-top:12px;">Using ChatGPT or another AI? The Surfacing report tools for ChatGPT are still in review. Until then, attach the file and ask it to follow <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+        <p style="margin-top:12px;">Používáš ChatGPT nebo jinou AI? Nástroje Surfacing pro zprávy v ChatGPT se zatím schvalují. Do té doby přilož soubor a požádej ji, ať postupuje podle <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
       </div>
       <div class="card">
         <h4>Tvá data nikdy nedostane</h4>
-        <p>Your AI asks the connector for the layout for a condition, like OCD or grief, and fills in the numbers from your file inside your own chat. The only thing that reaches our server is the name of the condition. The server stores and logs nothing.</p>
-        <p style="margin-top:10px;">The file isn't encrypted. Anyone with a copy can read it, so keep it private. Newer versions of the app add a Safety AI check, so your AI asks you before it reads your journal.</p>
+        <p>Tvá AI si od konektoru vyžádá rozvržení pro danou potíž, třeba OCD nebo zármutek, a čísla ze souboru doplní přímo v tvém chatu. Na náš server se dostane jen název potíže. Server nic neukládá ani nezaznamenává.</p>
+        <p style="margin-top:10px;">Soubor není šifrovaný. Kdokoli s jeho kopií si ho může přečíst, tak si ho nech pro sebe. Novější verze aplikace přidávají bezpečnostní kontrolu AI, takže se tě AI zeptá, než si přečte tvůj deník.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>
