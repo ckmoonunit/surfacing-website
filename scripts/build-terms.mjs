@@ -54,7 +54,9 @@ if (start < 0 || end < 0) throw new Error('privacy.html shell markers not found'
 let head = shell.slice(0, start)
   .replace(/<title>[^<]*<\/title>/, '<title>Surfacing - Terms of Service</title>')
   .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="Surfacing Terms of Service: the same terms shown in the app, plus terms for this website and the Surfacing Feelings MCP server.">')
-  .replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="https://surfacingapp.com/terms.html">');
+  .replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="https://surfacingapp.com/terms.html">')
+  .replace(/<meta property="og:title" content="[^"]*">/, '<meta property="og:title" content="Surfacing - Terms of Service">')
+  .replace(/<meta property="og:description" content="[^"]*">/, '<meta property="og:description" content="Surfacing Terms of Service: the same terms shown in the app, plus terms for this website and the Surfacing Feelings MCP server.">');
 // Drop any page-specific structured data or social tags copied from privacy.html that name the privacy page.
 head = head.replace(/privacy\.html/g, 'terms.html');
 
