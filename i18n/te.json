@@ -904,6 +904,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "OCD, దుఃఖం లేదా ADHD లాంటి ఒక ఆరోగ్య సమస్యకు లేఅవుట్: ఏ చార్ట్‌లు గీయాలి, వేటిని పోల్చాలి, మీ నోట్స్‌లో ఏం వెతకాలి.",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "లేఅవుట్ ఉన్న అన్ని ఆరోగ్య సమస్యలు.",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "మీ AI ఆరోగ్య సమస్య పేరును మాత్రమే పంపుతుంది. మీ ఎంట్రీలు మీ చాట్ దాటి ఎక్కడికీ వెళ్లవు, విశ్లేషణ అంతా మీ AI స్వయంగా చేస్తుంది. చాట్‌లో ఇలా అడిగి చూడండి: \"ఈ ఫైల్‌పై Surfacing రిపోర్ట్ సాధనాన్ని వాడు.\" మరిన్ని వివరాలు <1>AI విశ్లేషణ</1> పేజీలో."
 }

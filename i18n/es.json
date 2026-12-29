@@ -904,6 +904,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "El formato para una afección, como el TOC, el duelo o el TDAH: qué gráficos dibujar, qué comparar y qué buscar en tus notas.",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "Todas las afecciones que tienen un formato.",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "Tu IA solo envía el nombre de una afección. Tus registros nunca salen de tu chat, y tu IA hace el análisis por su cuenta. En un chat, prueba: \"Usa la herramienta de informes de Surfacing con este archivo.\" Más información en la página <1>Análisis con IA</1>."
 }

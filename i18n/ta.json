@@ -904,6 +904,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "OCD, துக்கம், ADHD போன்ற ஒரு பாதிப்புக்கான அமைப்பு: எந்த வரைபடங்களை வரைய வேண்டும், எதை எதனுடன் ஒப்பிட வேண்டும், உங்கள் குறிப்புகளில் எதைத் தேட வேண்டும்.",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "அமைப்பு உள்ள எல்லாப் பாதிப்புகளும்.",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "உங்கள் AI ஒரு பாதிப்பின் பெயரை மட்டுமே அனுப்பும். உங்கள் பதிவுகள் உங்கள் chat-ஐ விட்டு வெளியே போவதில்லை, பகுப்பாய்வை உங்கள் AI தானே செய்கிறது. Chat-இல் இப்படி முயன்று பாருங்கள்: \"இந்தக் கோப்பில் Surfacing-இன் அறிக்கைக் கருவியைப் பயன்படுத்து.\" மேலும் விவரங்கள் <1>AI பகுப்பாய்வு</1> பக்கத்தில்."
 }

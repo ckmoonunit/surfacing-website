@@ -900,6 +900,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "強迫症、悲嘆、ADHDなど、ひとつの病気のレイアウト。どのグラフを描くか、何を比べるか、メモの中で何に注目するか。",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "レイアウトがあるすべての病気。",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "AIが送るのは病気の名前だけです。あなたの記録がチャットの外に出ることはなく、分析はAI自身が行います。チャットで「このファイルにSurfacingのレポートツールを使って」と試してください。詳しくは<1>AI分析</1>のページをご覧ください。"
 }

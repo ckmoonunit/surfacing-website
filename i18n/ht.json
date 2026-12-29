@@ -904,6 +904,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "Fason pou òganize rapò a pou yon kondisyon, tankou OCD, lapenn oswa ADHD: ki graf pou l fè, kisa pou l konpare, ak kisa pou l chèche nan nòt ou yo.",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "Tout kondisyon ki gen yon fason pou òganize rapò a.",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "AI ou voye sèlman non yon kondisyon. Antre ou yo pa janm kite chat ou, epi se AI ou menm ki fè analiz la. Nan yon chat, eseye: \"Sèvi ak zouti rapò Surfacing la sou fichye sa a.\" Plis enfòmasyon sou paj <1>Analiz AI</1> a."
 }

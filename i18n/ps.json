@@ -904,6 +904,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "د یوه حالت ترتیب، لکه OCD، غم یا ADHD: کوم چارټونه جوړ شي، څه سره پرتله شي، او ستاسو په یادښتونو کې د څه شي لټون وشي.",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "هر هغه حالت چې ترتیب لري.",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "ستاسو AI یوازې د یوه حالت نوم لېږي. ستاسو ثبتونه هېڅکله ستاسو له چټ څخه نه وځي، او ستاسو AI شننه پخپله کوي. په چټ کې دا وآزمویئ: «د Surfacing د راپور وسیله په دې فایل وکاروه.» نور معلومات د <1>د AI شننه</1> په پاڼه کې."
 }

@@ -904,6 +904,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "OCD၊ ဝမ်းနည်းကြေကွဲမှု သို့မဟုတ် ADHD စတဲ့ အခြေအနေတစ်ခုအတွက် ပုံစံ။ ဘယ်ဇယားတွေ ဆွဲရမလဲ၊ ဘာတွေကို နှိုင်းယှဉ်ရမလဲ၊ သင့်မှတ်စုတွေထဲမှာ ဘာတွေကို ရှာရမလဲ ဆိုတာပါ။",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "ပုံစံရှိတဲ့ အခြေအနေအားလုံး။",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "သင့် AI က အခြေအနေရဲ့ အမည်ကိုပဲ ပို့ပါတယ်။ သင့်မှတ်တမ်းတွေက သင့် chat ထဲက ဘယ်တော့မှ မထွက်သွားဘဲ ခွဲခြမ်းစိတ်ဖြာမှုကို သင့် AI ကိုယ်တိုင် လုပ်ပါတယ်။ chat ထဲမှာ \"ဒီဖိုင်ပေါ်မှာ Surfacing ရဲ့ အစီရင်ခံစာကိရိယာကို သုံးပါ။\" လို့ စမ်းကြည့်ပါ။ <1>AI ခွဲခြမ်းစိတ်ဖြာမှု</1> စာမျက်နှာမှာ ပိုမိုကြည့်ရှုနိုင်ပါတယ်။"
 }

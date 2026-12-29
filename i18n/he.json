@@ -904,6 +904,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "המבנה של מצב אחד, כמו OCD, אבל או ADHD: אילו תרשימים לשרטט, מה להשוות ומה לחפש בהערות שלך.",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "כל המצבים שיש להם מבנה.",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "ה-AI שלך שולח רק את שם המצב. הרשומות שלך אף פעם לא יוצאות מהצ'אט, וה-AI עושה את הניתוח בעצמו. בצ'אט, אפשר לנסות: \"תשתמש בכלי הדוחות של Surfacing על הקובץ הזה.\" עוד מידע בעמוד <1>ניתוח עם AI</1>."
 }

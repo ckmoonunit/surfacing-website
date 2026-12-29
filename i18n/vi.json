@@ -880,6 +880,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "Cách trình bày cho một tình trạng, chẳng hạn OCD, mất mát đau buồn hay ADHD: vẽ biểu đồ nào, so sánh gì, và cần tìm gì trong ghi chú của bạn.",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "Mọi tình trạng đã có cách trình bày.",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "AI của bạn chỉ gửi tên của một tình trạng. Các ghi chép của bạn không bao giờ rời khỏi cuộc trò chuyện, và AI của bạn tự phân tích. Trong cuộc trò chuyện, hãy thử: “Dùng công cụ báo cáo của Surfacing cho tệp này.” Xem thêm trên trang <1>Phân tích AI</1>."
 }

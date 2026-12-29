@@ -880,6 +880,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "Upplägget för ett tillstånd, till exempel OCD, sorg eller ADHD: vilka diagram som ska ritas, vad som ska jämföras och vad din AI ska leta efter i dina anteckningar.",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "Alla tillstånd som har ett upplägg.",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "Din AI skickar bara namnet på ett tillstånd. Dina inlägg lämnar aldrig din chatt, och din AI gör analysen själv. Testa i en chatt: \"Använd Surfacings rapportverktyg på den här filen.\" Mer om detta på sidan <1>AI-analys</1>."
 }

@@ -900,6 +900,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "某一种健康状况的版式，比如 OCD、哀伤或 ADHD：画哪些图表、比较什么、在你的笔记里留意什么。",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "所有提供版式的健康状况。",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "你的 AI 只发送健康状况的名称。你的记录从不离开你的对话，分析由你的 AI 自己完成。在对话中可以试试：“用 Surfacing 的报告工具分析这个文件。”更多内容见 <1>AI 分析</1>页面。"
 }

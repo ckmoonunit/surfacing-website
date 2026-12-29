@@ -904,6 +904,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "Txoj kev teeb rau ib yam mob, xws li OCD, kev tu siab, los yog ADHD: kos cov duab qhia twg, muab dab tsi piv, thiab nrhiav dab tsi hauv koj cov ntawv sau.",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "Txhua yam mob uas muaj txoj kev teeb.",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "Koj tus AI tsuas xa lub npe ntawm ib yam mob xwb. Koj cov ntawv sau yeej tsis tawm ntawm koj kev sib tham, thiab koj tus AI ua kev tshuaj xyuas nws tus kheej. Hauv kev sib tham, sim hais tias: \"Siv Surfacing lub cuab yeej ua daim ntawv qhia rau daim ntawv no.\" Saib ntxiv ntawm nplooj ntawv <1>AI tshuaj xyuas</1>."
 }

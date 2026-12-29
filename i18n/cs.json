@@ -880,6 +880,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "Rozvržení pro jednu zdravotní potíž, například OCD, zármutek nebo ADHD: jaké grafy vykreslit, co porovnat a co hledat v tvých poznámkách.",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "Všechny zdravotní potíže, které mají rozvržení.",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "Tvá AI posílá jen název zdravotní potíže. Tvé záznamy nikdy neopustí tvůj chat a analýzu udělá tvá AI sama. V chatu zkus napsat: „Použij na tento soubor nástroj Surfacing pro zprávy.“ Víc na stránce <1>Analýza AI</1>."
 }

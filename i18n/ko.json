@@ -900,6 +900,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "OCD, 애도, ADHD 같은 건강 상태 하나의 구성: 어떤 차트를 그릴지, 무엇을 비교할지, 메모에서 무엇을 살펴볼지.",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "구성이 마련된 모든 건강 상태.",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "AI는 건강 상태의 이름만 보내요. 내 기록은 채팅 밖으로 나가지 않고, 분석은 AI가 직접 해요. 채팅에서 이렇게 해 보세요: \"이 파일에 Surfacing 보고서 도구를 써 줘.\" 자세한 내용은 <1>AI 분석</1> 페이지에 있어요."
 }

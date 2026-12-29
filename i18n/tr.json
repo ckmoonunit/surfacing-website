@@ -880,6 +880,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "OKB, yas veya DEHB gibi tek bir sağlık durumu için düzen: hangi grafiklerin çizileceği, neyin karşılaştırılacağı ve notlarında nelere bakılacağı.",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "Düzeni olan tüm sağlık durumları.",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "Yapay zekan yalnızca bir sağlık durumunun adını gönderir. Kayıtların sohbetinden hiç çıkmaz ve analizi yapay zekan kendisi yapar. Bir sohbette şunu dene: \"Bu dosyada Surfacing'in rapor aracını kullan.\" Daha fazlası <1>YZ Analizi</1> sayfasında."
 }

@@ -904,6 +904,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "Raspored za jedno stanje, na primjer OKP, tugovanje ili ADHD: koje grafikone nacrtati, što usporediti i na što obratiti pažnju u tvojim bilješkama.",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "Sva stanja za koja postoji raspored.",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "Tvoj AI šalje samo naziv stanja. Tvoji unosi nikad ne napuštaju tvoj razgovor, a analizu tvoj AI radi sam. U razgovoru probaj: \"Upotrijebi Surfacing alat za izvještaje na ovoj datoteci.\" Više na stranici <1>AI analitika</1>."
 }

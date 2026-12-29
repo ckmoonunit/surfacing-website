@@ -900,6 +900,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "Der Aufbau für eine Erkrankung, etwa Zwangsstörung, Trauer oder ADHS: welche Diagramme gezeichnet werden, was verglichen wird und worauf in deinen Notizen zu achten ist.",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "Alle Erkrankungen, für die es einen Aufbau gibt.",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "Deine KI sendet nur den Namen einer Erkrankung. Deine Einträge verlassen deinen Chat nie, und deine KI macht die Analyse selbst. Probier im Chat: „Nutze das Berichtswerkzeug von Surfacing für diese Datei.“ Mehr dazu auf der Seite <1>KI-Analyse</1>."
 }

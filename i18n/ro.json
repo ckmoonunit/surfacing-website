@@ -880,6 +880,7 @@
  "<1>get_condition_layout</1>": "<1>get_condition_layout</1>",
  "The layout for one condition, such as OCD, grief, or ADHD: which charts to draw, what to compare, and what to look for in your notes.": "Structura pentru o singură afecțiune, de exemplu TOC, doliu sau ADHD: ce grafice să deseneze, ce să compare și ce să caute în notițele tale.",
  "<1>list_report_conditions</1>": "<1>list_report_conditions</1>",
+ "<1>get_unlock_key</1>": "<1>get_unlock_key</1>",
  "Every condition that has a layout.": "Toate afecțiunile care au o structură.",
  "Your AI only sends the name of a condition. Your entries never leave your chat, and your AI does the analysis itself. In a chat, try: \"Use Surfacing's report tool on this file.\" More on the <1>AI Analytics</1> page.": "AI-ul tău trimite doar numele unei afecțiuni. Înregistrările tale nu ies niciodată din conversație, iar AI-ul tău face singur analiza. Într-o conversație, încearcă: „Folosește instrumentul de rapoarte Surfacing pe acest fișier.” Mai multe pe pagina <1>Analiză AI</1>."
 }
