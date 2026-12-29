@@ -133,7 +133,7 @@
   <h1 class="h1">AIアシスタントのためのSurfacing Feelings</h1>
   <p class="lead">Claude、ChatGPT、その他のAIアシスタントで<a href="/ja/feelings.html">Surfacingの気持ち一覧</a>を使えるようにする、無料のMCPサーバーです。22のカテゴリーに分かれた833の気持ちの言葉と、537の体の感覚のボディマップが含まれます。感じていることを表す言葉が見つからないとき、アシスタントは推測するのではなく、調べることができます。</p>
 
-  <div class="endpoint"><code id="ep">https://surfacing-mcp.knightdevelopers.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">URLをコピー</button></div>
+  <div class="endpoint"><code id="ep">https://mcp.surfacingapp.com/mcp</code><button class="btn btn-ghost btn-sm" type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('ep').textContent);this.textContent='Copied'">URLをコピー</button></div>
   <p style="font-size:14px">Streamable HTTP。アカウントも、APIキーも、サインインも不要です。公式のMCP Registryに<code style="font-family:var(--mono);color:var(--teal)">com.surfacingapp/feelings</code>として掲載されているほか、<a href="https://glama.ai/mcp/connectors/com.surfacingapp/feelings" rel="noopener">Glama</a>（ツールのスコアとライブテスト）と<a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">ChatGPTのプラグインディレクトリ</a>にも掲載されており、ソースコードは<a href="https://github.com/ckmoonunit/surfacing-feelings-mcp" rel="noopener">GitHub</a>で公開しています。</p>
 
   <h2>Claudeに追加する</h2>
@@ -148,7 +148,7 @@
   <h2>ほかのアシスタントに追加する</h2>
   <ul>
     <li><strong>ChatGPT:</strong> <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">プラグインディレクトリのSurfacing Feelings</a>を開き、「接続」をクリックします。または、開発者モードをオンにし、上のURLを使って認証なしでコネクタを追加します。</li>
-    <li><strong>Claude Code、Cursor、VS Code、その他のMCPクライアント:</strong> 上のURLでリモート(HTTP)MCPサーバーを追加します。Claude Codeの場合: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://surfacing-mcp.knightdevelopers.com/mcp</code></li>
+    <li><strong>Claude Code、Cursor、VS Code、その他のMCPクライアント:</strong> 上のURLでリモート(HTTP)MCPサーバーを追加します。Claude Codeの場合: <code style="font-family:var(--mono);color:var(--teal)">claude mcp add --transport http surfacing-feelings https://mcp.surfacingapp.com/mcp</code></li>
   </ul>
 
   <h2>ツール</h2>
