@@ -324,6 +324,8 @@ ${hreflang(url)}<meta property="og:type" content="website">
 <meta property="og:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
 <meta property="og:site_name" content="Surfacing">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${ORIGIN}/assets/og-image.png">
+<meta name="twitter:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
 <link rel="icon" href="${root(depth)}assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
 <link rel="icon" href="${root(depth)}assets/favicon.ico?v=4" sizes="any">
 <link rel="icon" href="/assets/icon-48.png" sizes="48x48" type="image/png">

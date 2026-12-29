@@ -315,7 +315,7 @@ const B_PRO = 'https://bearable.app/medical-professionals/';
 const B_AS = 'https://apps.apple.com/us/app/id1482581097';
 const B_PRICE = 'https://bearable.app/pricing';
 const ANALYSIS = [
-  ['What it looks for', ['Sleep the night before vs that day\'s intensity, short nights vs the rest, exercise days vs rest days (same day and next day), steps, triggers, which skills helped by their ratings, and what your journal mentions next to your ratings.', ['s-guide']],
+  ['What it looks for', ['Triggers, which skills helped by their ratings, intensity across your segments and around medication changes, the hours of sleep you log on conditions that ask for them, and what your journal mentions next to your ratings. Newer versions of the app add your phone\'s sleep, steps and exercise to the file: sleep the night before vs that day\'s intensity, and exercise days vs rest days.', ['s-guide']],
     ['What correlates with your symptoms: sleep, food, stress, activity, medication and weather, set to the same day, the next day or up to 7 days later.', [B_AS]]],
   ['Where it is worked out', ['In an AI chat you choose, such as Claude, from the AI JSON file you export. The app itself does not compute correlations.', ['s-ai']],
     ['Automatically, inside the app.', [B_AS]]],
@@ -331,10 +331,10 @@ const ANALYSIS = [
     ['Log medications and run a before-and-after Experiment on them.', [B_AS]]],
   ['Something to bring to a clinician', ['A report page with charts in every section and a short "Bring to a session" list.', ['s-guide']],
     ['Reports with averages, patterns and correlations you can show your doctor; screenshots of a report, or a CSV export.', [B_AS, B_PRO]]],
-  ['AI', ['Optional, in your own AI chat. Consumer AI services are not covered by HIPAA, so the AI asks before it reads your journal.', ['s-ai']],
+  ['AI', ['Optional, in your own AI chat. Consumer AI services are not covered by HIPAA. With Surfacing\'s connector, the AI asks before it reads your journal.', ['s-ai']],
     ['Its page for clinicians says the app itself uses no AI.', [B_PRO]]],
 ];
-const ANALYSIS_LINE = 'Surfacing\'s analysis is free: export the AI JSON file and an AI chat builds a report for each condition, with sleep and movement against intensity, triggers, the skills that helped, segments over time and medication changes. Bearable works out correlations inside the app on its own, which Surfacing does not; its free tier covers 30 days, and correlation reports, longer reports and unlimited experiments are in Premium.';
+const ANALYSIS_LINE = 'Surfacing\'s analysis is free: export the AI JSON file and an AI chat builds a report for each condition, with triggers, the skills that helped, segments over time and medication changes. Newer versions of the app add sleep and movement against intensity. Bearable works out correlations inside the app on its own, which Surfacing does not; its free tier covers 30 days, and correlation reports, longer reports and unlimited experiments are in Premium.';
 const analysisHtml = () => `<section class="cmp-sec" id="analysis" style="background:var(--surface);border-top:1px solid var(--border);">
   <div class="container">
     <h2 class="h2">Finding patterns: Surfacing and Bearable</h2>
@@ -427,6 +427,8 @@ const html = `<!DOCTYPE html>
 <meta property="og:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
 <meta property="og:site_name" content="Surfacing">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${SITE}/assets/og-image.png">
+<meta name="twitter:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
 <meta name="twitter:title" content="${esc(TITLE)}">
 <meta name="twitter:description" content="${esc(DESC)}">
 <link rel="icon" href="assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
