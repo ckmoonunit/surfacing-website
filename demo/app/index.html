@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <!-- Web demo: everything comes from this site. No analytics, no fonts or scripts from anywhere else, and the
+         page can't send anything out (connect-src 'self'). wasm-unsafe-eval lets sql.js start its WebAssembly. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+    <meta name="theme-color" content="#0D1017" />
+    <title>Surfacing demo</title>
+    <link rel="icon" href="/demo/app/favicon.ico" />
+    <!-- Opened straight in a desktop window (not inside the phone frame): go to the frame page at /demo/ -->
+    <script src="/demo/app/frame-check.js"></script>
+    <style id="expo-reset">
+      html, body { height: 100%; margin: 0; background: #0D1017; }
+      body { overflow: hidden; }
+      #root { display: flex; height: 100%; flex: 1; }
+      /* Text (react-native-web renders it with dir="auto"): a word wider than its box breaks inside the word, as on
+         iOS and Android. */
+      [dir="auto"] { overflow-wrap: break-word; }
+      /* Chart table headers (kit.tsx DataTable): the label's { flex: 0, flexShrink: 1 } is an auto basis in Yoga but
+         "0 1 0%" on the web, so the label either ran into the next column or collapsed. Give it Yoga's auto basis and
+         let a long word break (important: the label's style is inline), so "Average Intensity" wraps inside its column as it does on the phone. */
+      button[aria-label$=". Sort"] > [dir="auto"]:first-child,
+      button[aria-label$=". Sorted up"] > [dir="auto"]:first-child,
+      button[aria-label$=". Sorted down"] > [dir="auto"]:first-child { flex-basis: auto !important; min-width: 0; overflow-wrap: anywhere; }
+    </style>
+  <!-- deployed by scripts/deploy-demo.sh from surfacing web-demo cdc2071 -->
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/demo/">
+<meta property="og:title" content="Try Surfacing in your browser">
+<meta property="og:description" content="The real Surfacing app with a sample history, in your browser. Nothing you enter is saved.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+</head>
+  <body>
+    <noscript>The Surfacing demo needs JavaScript.</noscript>
+    <div id="root"></div>
+  <script src="/demo/app/_expo/static/js/web/AppEntry-25bba274faf833591ff6743b6d8d621d.js" defer></script>
+</body>
+</html>
