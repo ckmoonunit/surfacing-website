@@ -1023,8 +1023,11 @@ html[lang="ta"] .fcat h3, html[lang="te"] .fcat h3, html[lang="kn"] .fcat h3, ht
   html[lang="hi"] .fam-wheel, html[lang="ta"] .fam-wheel, html[lang="te"] .fam-wheel, html[lang="kn"] .fam-wheel, html[lang="ml"] .fam-wheel, html[lang="mr"] .fam-wheel, html[lang="gu"] .fam-wheel, html[lang="pa"] .fam-wheel, html[lang="or"] .fam-wheel { grid-row: 1; }
   html[lang="ta"] .fam-hero h1, html[lang="te"] .fam-hero h1, html[lang="kn"] .fam-hero h1, html[lang="ml"] .fam-hero h1, html[lang="mr"] .fam-hero h1, html[lang="gu"] .fam-hero h1, html[lang="pa"] .fam-hero h1, html[lang="or"] .fam-hero h1 { font-size: 1.5rem; }
 }
-.footer-alt-badge { display: inline-block; margin-top: 16px; line-height: 0; }
+/* Directory badges sit side by side and wrap on narrow screens (SaaSHub added 12/31, official PNG self-hosted). */
+.footer-alt-badge, .footer-saashub-badge { display: inline-block; margin-top: 16px; line-height: 0; vertical-align: top; }
+.footer-alt-badge { margin-inline-end: 12px; }
 .footer-alt-badge img { width: 171px; height: 55px; }
+.footer-saashub-badge img { width: 165px; height: 55px; }
 
 /* 12/23 batch 4 (am my ne, plus prs ps right to left): Inter has no Ethiopic, Myanmar or Devanagari letters. Amharic and
    Nepali get the Indic treatment; Burmese stacks tall, so it gets more line height again and no negative letter-spacing. */

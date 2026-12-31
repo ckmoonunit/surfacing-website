@@ -51,7 +51,7 @@ export const BRAND = {
   '@type': 'Organization', '@id': BRAND_ID, name: 'Surfacing', alternateName: ['Surfacing app', 'Surfacing: Symptom Tracker'],
   url: `${SITE}/`, logo: image(ICONS[0], { '@id': `${SITE}/#logo`, caption: 'Surfacing app icon' }),
   parentOrganization: { '@id': ORG_ID },
-  sameAs: [APP_STORE, PLAY_STORE, 'https://www.wikidata.org/wiki/Q142555720', 'https://alternativeto.net/software/surfacing/about/', 'https://www.instagram.com/surfacingapp/', 'https://www.threads.com/@surfacingapp', 'https://x.com/SurfacingApp', 'https://www.tiktok.com/@surfacingapp', 'https://www.reddit.com/user/SurfacingApp/'],
+  sameAs: [APP_STORE, PLAY_STORE, 'https://www.wikidata.org/wiki/Q142555720', 'https://alternativeto.net/software/surfacing/about/', 'https://www.saashub.com/surfacing', 'https://www.instagram.com/surfacingapp/', 'https://www.threads.com/@surfacingapp', 'https://x.com/SurfacingApp', 'https://www.tiktok.com/@surfacingapp', 'https://www.reddit.com/user/SurfacingApp/'],
 };
 
 export const APP = {
@@ -70,7 +70,7 @@ export const APP = {
   // 12/16: Wikidata + AlternativeTo tie this app to its third-party records (the name "Surfacing" is shared by a novel,
   // an album, songs and films), and thumbnailUrl names the icon outright for engines that show one beside the name.
   thumbnailUrl: `${SITE}/${ICONS[1].file}`,
-  sameAs: [APP_STORE, PLAY_STORE, 'https://www.wikidata.org/wiki/Q142555720', 'https://alternativeto.net/software/surfacing/about/', 'https://www.instagram.com/surfacingapp/', 'https://www.threads.com/@surfacingapp', 'https://x.com/SurfacingApp', 'https://www.tiktok.com/@surfacingapp', 'https://www.reddit.com/user/SurfacingApp/'],
+  sameAs: [APP_STORE, PLAY_STORE, 'https://www.wikidata.org/wiki/Q142555720', 'https://alternativeto.net/software/surfacing/about/', 'https://www.saashub.com/surfacing', 'https://www.instagram.com/surfacingapp/', 'https://www.threads.com/@surfacingapp', 'https://x.com/SurfacingApp', 'https://www.tiktok.com/@surfacingapp', 'https://www.reddit.com/user/SurfacingApp/'],
   featureList: [
     'Quick check-ins: what happened, intensity from 1 to 10, the trigger, the coping skill used and whether it helped',
     'Field sets for 40+ conditions (PTSD, anxiety, depression, OCD, ADHD, grief, period tracking and more), plus custom conditions',
