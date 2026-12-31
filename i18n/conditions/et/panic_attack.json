@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "Paanikahood",
+ "Is there an app to track panic attacks?": "Kas on olemas äppi paanikahoogude jälgimiseks?",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacingus on seisund „Paanikahoog“. Igasse sissekandesse saab märkida hoo asjaolud, kestuse minutites, päästiku, kas lahkusid olukorrast või vältisid seda, tugevuse taseme 1 kuni 10, tunded, kehalised sümptomid ja kasutatud oskuse. See on iPhone'is ja Androidis tasuta.",
+ "Can I log an attack that woke me up at night?": "Kas saan kirja panna hoo, mis mind öösel üles äratas?",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "Jah. „Öine“ on üks hoo asjaolude valikutest ja kui paned hoo kirja hommikul, saad kuupäeva ja kellaaega muuta.",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "Paanikahoo päevik: asjaolud, kestus ja päästikud",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "Pane kirja iga paanikahoog: ootamatu, ootuspärane, öine või olukorrast tingitud, kestus, päästik, kehalised sümptomid ja mis aitas. Tasuta, privaatne, kontota. Aruanne terapeudile.",
+ "Panic attack": "Paanikahoog",
+ "Panic attack tracker and log": "Paanikahoogude jälgija ja päevik",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "Surfacing on tasuta päevikuäpp iPhone'ile ja Androidile, kuhu saad kirja panna paanikahood: hoo asjaolud (ootamatu, ootuspärane, öine või olukorrast tingitud), mitu minutit see kestis, mis selle vallandas, kas lahkusid olukorrast ja millist oskust kasutasid.",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "Aja jooksul näitavad sissekanded, millist laadi hooge esineb kõige rohkem, kui kaua need kestavad, mis kellaajal need tulevad ja milliseid oskusi oled hinnanud abistavaks.",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "Ärkasin kell 3 öösel, süda peksis. Istusin köögipõrandal, kuni see üle läks."
+}

@@ -1,0 +1,14 @@
+{
+ "Migraine": "Migreen",
+ "Dark room": "Pime tuba",
+ "Is there an app to track migraine triggers?": "Kas on olemas äpp migreeni päästikute jälgimiseks?",
+ "Surfacing has a Migraine Disorder condition. Each entry can record the trigger, aura, where it hurts, what came with it, duration in hours, severity, medication, intensity, feelings and body symptoms. It is free on iPhone and Android.": "Rakenduses Surfacing on seisund „Migreen“. Igasse sissekandesse saab märkida päästiku, aura, valu asukoha, kaasnenud nähud, kestuse tundides, raskusastme, ravimi, tugevuse taseme, tunded ja kehalised sümptomid. See on iPhone'is ja Androidis tasuta.",
+ "Can I use it as a headache diary for my doctor?": "Kas saan seda kasutada peavalupäevikuna, mida arstile näidata?",
+ "Yes. Export a report: a password-protected file that opens in any web browser, with a card for each question, the full entry history, and CSV and JSON downloads.": "Jah. Ekspordi aruanne: see on parooliga kaitstud fail, mis avaneb igas veebibrauseris ning sisaldab kaarti iga küsimuse kohta, kogu sissekannete ajalugu ning CSV ja JSON allalaadimisi.",
+ "Migraine Tracker and Headache Diary: Triggers, Aura, Duration, Severity": "Migreeni jälgija ja peavalupäevik: päästikud, aura, kestus, raskusaste",
+ "Log migraines: triggers (stress, sleep, hormones, food or drink, light, sound, smell, weather), aura, duration in hours, severity, and medication. Free, private, no account.": "Märgi üles migreenihood: päästikud (stress, uni, hormoonid, toit või jook, valgus, heli, lõhn, ilm), aura, kestus tundides, raskusaste ja ravimid. Tasuta, privaatne, ilma kontota.",
+ "Migraine tracker and headache diary": "Migreeni jälgija ja peavalupäevik",
+ "Surfacing is a free journal app for iPhone and Android with a Migraine Disorder condition. Each entry can record the trigger, with suggestions for stress, sleep disruption, hormones, food or drink, light, sound, smell and weather, aura, where it hurts, what came with it, duration in hours, severity from 1 to 10, and medication.": "Surfacing on tasuta päevikuäpp iPhone'ile ja Androidile, milles on seisund „Migreen“. Igasse sissekandesse saab märkida päästiku (soovitusteks on stress, unehäired, hormoonid, toit või jook, valgus, heli, lõhn ja ilm), aura, valu asukoha, kaasnenud nähud, kestuse tundides, raskusastme 1 kuni 10 ja ravimi.",
+ "Over time the entries show which triggers come before migraines, how often aura came first, duration and severity over time, and which skills you rated as helping.": "Aja jooksul näitavad sissekanded, millised päästikud eelnevad migreenile, kui sageli tuli enne aura, kuidas muutuvad kestus ja raskusaste ning milliseid oskusi hindasid abistavaks.",
+ "Short night, then a bright afternoon on the patio. Started behind my right eye.": "Lühike öö, siis ere pärastlõuna terrassil. Valu algas parema silma tagant."
+}

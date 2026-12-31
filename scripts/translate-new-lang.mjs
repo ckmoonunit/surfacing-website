@@ -1,5 +1,5 @@
 // Website translation for new languages: fills <site>/i18n/<kind>/<lang>.json from the English keys of a reference language file.
-//   node webtr.mjs <siteDir> <lang> <kind: page|chrome|sample> [--par 4]
+//   node webtr.mjs <siteDir> <lang> <kind: page|chrome|sample|best> [--par 4]
 //   node webtr.mjs <siteDir> <lang> conditions [--par 2] [--reuse-only]   condition pages: the shared text (i18n/conditions-chrome/<lang>.json)
 //                                                          and every condition's own copy (i18n/conditions/<lang>/<id>.json)
 // The conditions kind needs SURFACING_APP (or APP) for scripts/build-conditions.mjs --strings. It reuses before it translates:
@@ -21,8 +21,15 @@ const RULES = `Keep every <1>, </1>, <2/> style marker and every {name} placehol
 let bad = 0;
 const good = (k, v) => typeof v === 'string' && v.trim() && !DASH.test(v) && tags(v) === tags(k) && !/HIPAA[ -]?complian/i.test(v);
 
+// The app's own words (its catalog) for short terms that appear in a batch, so the site says what the app shows.
+const appCat = existsSync(join(APP, `src/i18n/${lang}.json`)) ? JSON.parse(readFileSync(join(APP, `src/i18n/${lang}.json`), 'utf8')) : {};
+const glossTerms = Object.entries(appCat).filter(([k, v]) => typeof v === 'string' && !k.includes('\u0004') && /^[A-Z][A-Za-z' ]{2,30}$/.test(k) && k.split(' ').length <= 3 && v.trim());
+function glossFor(text) {
+  const hit = glossTerms.filter(([k]) => new RegExp(`\\b${k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(text)).sort((a, b) => b[0].length - a[0].length).slice(0, 120);
+  return hit.length ? `The app's own words for these terms (use the same words where the sense matches, in sentences too, so the site matches the app): ${JSON.stringify(Object.fromEntries(hit))}` : '';
+}
 if (kind !== 'conditions') {
-  const dir = kind === 'page' ? 'i18n' : kind === 'chrome' ? 'i18n/feelings-chrome' : 'i18n/sample';
+  const dir = kind === 'page' ? 'i18n' : kind === 'chrome' ? 'i18n/feelings-chrome' : kind === 'best' ? 'i18n/best' : 'i18n/sample';
   const ref = JSON.parse(readFileSync(join(site, dir, 'es.json'), 'utf8'));
   const outF = join(site, dir, `${lang}.json`);
   const have = existsSync(outF) ? JSON.parse(readFileSync(outF, 'utf8')) : {};
@@ -32,7 +39,9 @@ if (kind !== 'conditions') {
     const job = Object.fromEntries(b.map(k => [k, '']));
     const prompt = `Translate the website text for Surfacing (surfacingapp.com) into ${style.name}. ${style.notes}
 Rules: Return ONLY a JSON object with the SAME keys, each value the translation. ${RULES}
+${glossFor(b.join(' '))}
 ${kind === 'sample' ? 'These are an invented demo person\'s diary lines and the sample banner: keep them natural and first person.' : ''}
+${kind === 'best' ? 'These are the "best apps for <condition>" comparison pages: headings, verdicts, table cells, prices and notes about Surfacing and other apps. Keep app names, {placeholders} and numbers exactly; never make a claim about an app stronger or weaker than the English. Condition names: use what people who speak the language type into a search engine. Translate every English phrase inside a sentence, including the App Store label: write it as ' + JSON.stringify(have['Data Not Collected'] || 'the translated label') + ', never "Data Not Collected" in English.' : ''}
 ${JSON.stringify(job, null, 1)}`;
     for (let attempt = 0; attempt < 2; attempt++) {
       try {

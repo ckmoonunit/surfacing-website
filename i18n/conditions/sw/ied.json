@@ -1,0 +1,16 @@
+{
+ "Car": "Garini",
+ "Anger outbursts": "Milipuko ya hasira",
+ "Timeout": "Kujitenga kwa muda",
+ "Is there an app to track anger outbursts?": "Je, kuna app ya kufuatilia milipuko ya hasira?",
+ "Surfacing has an Intermittent Explosive Disorder condition. Each entry can record the trigger, the episode type, duration, regret level from 1 to 10, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing ina hali ya afya ya Ugonjwa wa Mlipuko wa Hasira wa Vipindi. Kila kumbukumbu inaweza kurekodi kichochezi, aina ya tukio, muda, kiwango cha majuto kuanzia 1 hadi 10, dawa, kiwango, hisia, dalili za mwili na mbinu uliyotumia. Ni bure kwenye iPhone na Android.",
+ "Can I log anger that I kept inside?": "Je, naweza kurekodi hasira niliyoibakiza ndani?",
+ "Yes. Internal only is one of the episode types.": "Ndiyo. Ndani tu ni mojawapo ya aina za tukio.",
+ "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret": "Kifuatiliaji cha Milipuko ya Hasira kwa IED: Vichochezi, Aina ya Tukio, Majuto",
+ "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.": "Rekodi milipuko ya hasira: kichochezi (kuhisi umedharauliwa, kukerwa, kutotendewa haki, mgogoro wa mahusiano), kwa maneno, kimwili, uharibifu wa mali au ndani tu, muda na kiwango cha majuto. Bure na ya faragha.",
+ "Intermittent explosive disorder": "Ugonjwa wa mlipuko wa hasira wa vipindi",
+ "Anger outburst tracker for intermittent explosive disorder": "Kifuatiliaji cha milipuko ya hasira kwa ugonjwa wa mlipuko wa hasira wa vipindi",
+ "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication.": "Surfacing ni app ya shajara ya bure kwa iPhone na Android yenye hali ya afya ya Ugonjwa wa Mlipuko wa Hasira wa Vipindi. Kila kumbukumbu inaweza kurekodi kichochezi, pamoja na mapendekezo ya kuhisi umedharauliwa, kukerwa, kutotendewa haki na mgogoro wa mahusiano, aina ya tukio (kwa maneno, kimwili, uharibifu wa mali, ndani tu), muda kwa dakika, kiwango cha majuto, na dawa.",
+ "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.": "Kadiri muda unavyopita, kumbukumbu zinaonyesha ni vichochezi vipi hutangulia milipuko, ni mara ngapi ilibaki ndani, majuto kadiri muda unavyopita, na ni mbinu zipi ulisema zilisaidia.",
+ "Got cut off in traffic and yelled until my throat hurt. Pulled over and waited it out.": "Mtu aliniingilia ghafla barabarani nikapiga kelele hadi koo likauma. Niliegesha kando na kusubiri hadi hasira ipite."
+}

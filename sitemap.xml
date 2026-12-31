@@ -943,6 +943,24 @@
     <loc>https://surfacingapp.com/sl/</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/</loc>
   </url>
   <url>
@@ -962,6 +980,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/</loc>
@@ -1102,6 +1123,24 @@
     <loc>https://surfacingapp.com/sl/patients.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/patients.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/patients.html</loc>
   </url>
   <url>
@@ -1121,6 +1160,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/patients.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/patients.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/patients.html</loc>
@@ -1261,6 +1303,24 @@
     <loc>https://surfacingapp.com/sl/clinicians.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/clinicians.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/clinicians.html</loc>
   </url>
   <url>
@@ -1280,6 +1340,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/clinicians.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/clinicians.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/clinicians.html</loc>
@@ -1420,6 +1483,24 @@
     <loc>https://surfacingapp.com/sl/research.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/research.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/research.html</loc>
   </url>
   <url>
@@ -1439,6 +1520,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/research.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/research.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/research.html</loc>
@@ -1579,6 +1663,24 @@
     <loc>https://surfacingapp.com/sl/reporting.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/reporting.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/reporting.html</loc>
   </url>
   <url>
@@ -1598,6 +1700,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/reporting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/reporting.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/reporting.html</loc>
@@ -1738,6 +1843,24 @@
     <loc>https://surfacingapp.com/sl/ai-analytics.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/ai-analytics.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/ai-analytics.html</loc>
   </url>
   <url>
@@ -1757,6 +1880,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/ai-analytics.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/ai-analytics.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/ai-analytics.html</loc>
@@ -1897,6 +2023,24 @@
     <loc>https://surfacingapp.com/sl/download.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/download.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/download.html</loc>
   </url>
   <url>
@@ -1916,6 +2060,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/download.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/download.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/download.html</loc>
@@ -2056,6 +2203,24 @@
     <loc>https://surfacingapp.com/sl/mcp.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/mcp.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/mcp.html</loc>
   </url>
   <url>
@@ -2075,6 +2240,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/mcp.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/mcp.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/mcp.html</loc>
@@ -2215,6 +2383,24 @@
     <loc>https://surfacingapp.com/sl/feelings.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings.html</loc>
   </url>
   <url>
@@ -2234,6 +2420,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings.html</loc>
@@ -2374,6 +2563,24 @@
     <loc>https://surfacingapp.com/sl/feelings-wheel.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings-wheel.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings-wheel.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings-wheel.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings-wheel.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings-wheel.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings-wheel.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings-wheel.html</loc>
   </url>
   <url>
@@ -2393,6 +2600,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings-wheel.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings-wheel.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings-wheel.html</loc>
@@ -2533,6 +2743,24 @@
     <loc>https://surfacingapp.com/sl/feelings/joy-and-energy.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/joy-and-energy.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/joy-and-energy.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/joy-and-energy.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/joy-and-energy.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/joy-and-energy.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/joy-and-energy.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/joy-and-energy.html</loc>
   </url>
   <url>
@@ -2552,6 +2780,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/joy-and-energy.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/joy-and-energy.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/joy-and-energy.html</loc>
@@ -2692,6 +2923,24 @@
     <loc>https://surfacingapp.com/sl/feelings/playful-and-light.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/playful-and-light.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/playful-and-light.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/playful-and-light.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/playful-and-light.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/playful-and-light.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/playful-and-light.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/playful-and-light.html</loc>
   </url>
   <url>
@@ -2711,6 +2960,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/playful-and-light.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/playful-and-light.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/playful-and-light.html</loc>
@@ -2851,6 +3103,24 @@
     <loc>https://surfacingapp.com/sl/feelings/self-and-identity.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/self-and-identity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/self-and-identity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/self-and-identity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/self-and-identity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/self-and-identity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/self-and-identity.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/self-and-identity.html</loc>
   </url>
   <url>
@@ -2870,6 +3140,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/self-and-identity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/self-and-identity.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/self-and-identity.html</loc>
@@ -3010,6 +3283,24 @@
     <loc>https://surfacingapp.com/sl/feelings/strong-and-capable.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/strong-and-capable.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/strong-and-capable.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/strong-and-capable.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/strong-and-capable.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/strong-and-capable.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/strong-and-capable.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/strong-and-capable.html</loc>
   </url>
   <url>
@@ -3029,6 +3320,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/strong-and-capable.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/strong-and-capable.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/strong-and-capable.html</loc>
@@ -3169,6 +3463,24 @@
     <loc>https://surfacingapp.com/sl/feelings/calm-and-grounded.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/calm-and-grounded.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/calm-and-grounded.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/calm-and-grounded.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/calm-and-grounded.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/calm-and-grounded.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/calm-and-grounded.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/calm-and-grounded.html</loc>
   </url>
   <url>
@@ -3188,6 +3500,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/calm-and-grounded.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/calm-and-grounded.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/calm-and-grounded.html</loc>
@@ -3328,6 +3643,24 @@
     <loc>https://surfacingapp.com/sl/feelings/seen-and-valued.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/seen-and-valued.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/seen-and-valued.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/seen-and-valued.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/seen-and-valued.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/seen-and-valued.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/seen-and-valued.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/seen-and-valued.html</loc>
   </url>
   <url>
@@ -3347,6 +3680,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/seen-and-valued.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/seen-and-valued.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/seen-and-valued.html</loc>
@@ -3487,6 +3823,24 @@
     <loc>https://surfacingapp.com/sl/feelings/connection-and-intimacy.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/connection-and-intimacy.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/connection-and-intimacy.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/connection-and-intimacy.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/connection-and-intimacy.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/connection-and-intimacy.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/connection-and-intimacy.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/connection-and-intimacy.html</loc>
   </url>
   <url>
@@ -3506,6 +3860,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/connection-and-intimacy.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/connection-and-intimacy.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/connection-and-intimacy.html</loc>
@@ -3646,6 +4003,24 @@
     <loc>https://surfacingapp.com/sl/feelings/spiritual-and-meaning.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/spiritual-and-meaning.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/spiritual-and-meaning.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/spiritual-and-meaning.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/spiritual-and-meaning.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/spiritual-and-meaning.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/spiritual-and-meaning.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/spiritual-and-meaning.html</loc>
   </url>
   <url>
@@ -3665,6 +4040,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/spiritual-and-meaning.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/spiritual-and-meaning.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/spiritual-and-meaning.html</loc>
@@ -3805,6 +4183,24 @@
     <loc>https://surfacingapp.com/sl/feelings/conflicted-and-uncertain.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/conflicted-and-uncertain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/conflicted-and-uncertain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/conflicted-and-uncertain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/conflicted-and-uncertain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/conflicted-and-uncertain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/conflicted-and-uncertain.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/conflicted-and-uncertain.html</loc>
   </url>
   <url>
@@ -3824,6 +4220,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/conflicted-and-uncertain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/conflicted-and-uncertain.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/conflicted-and-uncertain.html</loc>
@@ -3964,6 +4363,24 @@
     <loc>https://surfacingapp.com/sl/feelings/fear-and-anxiety.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/fear-and-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/fear-and-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/fear-and-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/fear-and-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/fear-and-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/fear-and-anxiety.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/fear-and-anxiety.html</loc>
   </url>
   <url>
@@ -3983,6 +4400,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/fear-and-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/fear-and-anxiety.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/fear-and-anxiety.html</loc>
@@ -4123,6 +4543,24 @@
     <loc>https://surfacingapp.com/sl/feelings/surprise-and-shock.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/surprise-and-shock.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/surprise-and-shock.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/surprise-and-shock.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/surprise-and-shock.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/surprise-and-shock.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/surprise-and-shock.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/surprise-and-shock.html</loc>
   </url>
   <url>
@@ -4142,6 +4580,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/surprise-and-shock.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/surprise-and-shock.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/surprise-and-shock.html</loc>
@@ -4282,6 +4723,24 @@
     <loc>https://surfacingapp.com/sl/feelings/shame-and-guilt.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/shame-and-guilt.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/shame-and-guilt.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/shame-and-guilt.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/shame-and-guilt.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/shame-and-guilt.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/shame-and-guilt.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/shame-and-guilt.html</loc>
   </url>
   <url>
@@ -4301,6 +4760,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/shame-and-guilt.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/shame-and-guilt.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/shame-and-guilt.html</loc>
@@ -4441,6 +4903,24 @@
     <loc>https://surfacingapp.com/sl/feelings/relational-hurt.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/relational-hurt.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/relational-hurt.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/relational-hurt.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/relational-hurt.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/relational-hurt.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/relational-hurt.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/relational-hurt.html</loc>
   </url>
   <url>
@@ -4460,6 +4940,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/relational-hurt.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/relational-hurt.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/relational-hurt.html</loc>
@@ -4600,6 +5083,24 @@
     <loc>https://surfacingapp.com/sl/feelings/contempt-and-malice.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/contempt-and-malice.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/contempt-and-malice.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/contempt-and-malice.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/contempt-and-malice.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/contempt-and-malice.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/contempt-and-malice.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/contempt-and-malice.html</loc>
   </url>
   <url>
@@ -4619,6 +5120,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/contempt-and-malice.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/contempt-and-malice.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/contempt-and-malice.html</loc>
@@ -4759,6 +5263,24 @@
     <loc>https://surfacingapp.com/sl/feelings/anger.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/anger.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/anger.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/anger.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/anger.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/anger.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/anger.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/anger.html</loc>
   </url>
   <url>
@@ -4778,6 +5300,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/anger.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/anger.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/anger.html</loc>
@@ -4918,6 +5443,24 @@
     <loc>https://surfacingapp.com/sl/feelings/disgust.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/disgust.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/disgust.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/disgust.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/disgust.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/disgust.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/disgust.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/disgust.html</loc>
   </url>
   <url>
@@ -4937,6 +5480,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/disgust.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/disgust.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/disgust.html</loc>
@@ -5077,6 +5623,24 @@
     <loc>https://surfacingapp.com/sl/feelings/activated-and-restless.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/activated-and-restless.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/activated-and-restless.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/activated-and-restless.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/activated-and-restless.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/activated-and-restless.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/activated-and-restless.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/activated-and-restless.html</loc>
   </url>
   <url>
@@ -5096,6 +5660,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/activated-and-restless.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/activated-and-restless.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/activated-and-restless.html</loc>
@@ -5236,6 +5803,24 @@
     <loc>https://surfacingapp.com/sl/feelings/overwhelmed.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/overwhelmed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/overwhelmed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/overwhelmed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/overwhelmed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/overwhelmed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/overwhelmed.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/overwhelmed.html</loc>
   </url>
   <url>
@@ -5255,6 +5840,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/overwhelmed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/overwhelmed.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/overwhelmed.html</loc>
@@ -5395,6 +5983,24 @@
     <loc>https://surfacingapp.com/sl/feelings/tired-and-depleted.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/tired-and-depleted.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/tired-and-depleted.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/tired-and-depleted.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/tired-and-depleted.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/tired-and-depleted.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/tired-and-depleted.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/tired-and-depleted.html</loc>
   </url>
   <url>
@@ -5414,6 +6020,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/tired-and-depleted.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/tired-and-depleted.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/tired-and-depleted.html</loc>
@@ -5554,6 +6163,24 @@
     <loc>https://surfacingapp.com/sl/feelings/numb-and-disconnected.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/numb-and-disconnected.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/numb-and-disconnected.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/numb-and-disconnected.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/numb-and-disconnected.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/numb-and-disconnected.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/numb-and-disconnected.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/numb-and-disconnected.html</loc>
   </url>
   <url>
@@ -5573,6 +6200,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/numb-and-disconnected.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/numb-and-disconnected.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/numb-and-disconnected.html</loc>
@@ -5713,6 +6343,24 @@
     <loc>https://surfacingapp.com/sl/feelings/sadness.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/sadness.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/sadness.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/sadness.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/sadness.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/sadness.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/sadness.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/sadness.html</loc>
   </url>
   <url>
@@ -5732,6 +6380,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/sadness.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/sadness.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/sadness.html</loc>
@@ -5872,6 +6523,24 @@
     <loc>https://surfacingapp.com/sl/feelings/grief-and-longing.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/feelings/grief-and-longing.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/feelings/grief-and-longing.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/feelings/grief-and-longing.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/feelings/grief-and-longing.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/feelings/grief-and-longing.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/feelings/grief-and-longing.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/feelings/grief-and-longing.html</loc>
   </url>
   <url>
@@ -5891,6 +6560,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/feelings/grief-and-longing.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/feelings/grief-and-longing.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/feelings/grief-and-longing.html</loc>
@@ -6031,6 +6703,27 @@
     <loc>https://surfacingapp.com/sl/conditions/</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/acute-stress.html</loc>
   </url>
   <url>
@@ -6164,6 +6857,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/acute-stress.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/acute-stress.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/acute-stress.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/acute-stress.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/acute-stress.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/acute-stress.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/acute-stress.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/acute-stress.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/adhd.html</loc>
@@ -6301,6 +7015,27 @@
     <loc>https://surfacingapp.com/sl/conditions/adhd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/adhd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/adhd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/adhd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/adhd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/adhd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/adhd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/adhd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/adjustment.html</loc>
   </url>
   <url>
@@ -6434,6 +7169,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/adjustment.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/adjustment.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/adjustment.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/adjustment.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/adjustment.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/adjustment.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/adjustment.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/adjustment.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/agoraphobia.html</loc>
@@ -6571,6 +7327,27 @@
     <loc>https://surfacingapp.com/sl/conditions/agoraphobia.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/agoraphobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/agoraphobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/agoraphobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/agoraphobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/agoraphobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/agoraphobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/agoraphobia.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/anorexia.html</loc>
   </url>
   <url>
@@ -6704,6 +7481,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/anorexia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/anorexia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/anorexia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/anorexia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/anorexia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/anorexia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/anorexia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/anorexia.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/arfid.html</loc>
@@ -6841,6 +7639,27 @@
     <loc>https://surfacingapp.com/sl/conditions/arfid.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/arfid.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/arfid.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/arfid.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/arfid.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/arfid.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/arfid.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/arfid.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/autism.html</loc>
   </url>
   <url>
@@ -6974,6 +7793,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/autism.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/autism.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/autism.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/autism.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/autism.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/autism.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/autism.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/autism.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/bdd.html</loc>
@@ -7111,6 +7951,27 @@
     <loc>https://surfacingapp.com/sl/conditions/bdd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/bdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/bdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/bdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/bdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/bdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/bdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/bdd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/bed.html</loc>
   </url>
   <url>
@@ -7244,6 +8105,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/bed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/bed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/bed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/bed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/bed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/bed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/bed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/bed.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/bipolar.html</loc>
@@ -7381,6 +8263,27 @@
     <loc>https://surfacingapp.com/sl/conditions/bipolar.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/bipolar.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/bipolar.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/bipolar.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/bipolar.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/bipolar.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/bipolar.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/bipolar.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/bpd.html</loc>
   </url>
   <url>
@@ -7514,6 +8417,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/bpd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/bpd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/bpd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/bpd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/bpd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/bpd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/bpd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/bpd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/bulimia.html</loc>
@@ -7651,6 +8575,27 @@
     <loc>https://surfacingapp.com/sl/conditions/bulimia.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/bulimia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/bulimia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/bulimia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/bulimia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/bulimia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/bulimia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/bulimia.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/chronic-pain.html</loc>
   </url>
   <url>
@@ -7784,6 +8729,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/chronic-pain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/chronic-pain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/chronic-pain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/chronic-pain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/chronic-pain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/chronic-pain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/chronic-pain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/chronic-pain.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/contamination-ocd.html</loc>
@@ -7921,6 +8887,27 @@
     <loc>https://surfacingapp.com/sl/conditions/contamination-ocd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/contamination-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/contamination-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/contamination-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/contamination-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/contamination-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/contamination-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/contamination-ocd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/cyclothymia.html</loc>
   </url>
   <url>
@@ -8054,6 +9041,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/cyclothymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/cyclothymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/cyclothymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/cyclothymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/cyclothymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/cyclothymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/cyclothymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/cyclothymia.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/dissociative.html</loc>
@@ -8191,6 +9199,27 @@
     <loc>https://surfacingapp.com/sl/conditions/dissociative.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/dissociative.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/dissociative.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/dissociative.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/dissociative.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/dissociative.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/dissociative.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/dissociative.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/dysthymia.html</loc>
   </url>
   <url>
@@ -8324,6 +9353,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/dysthymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/dysthymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/dysthymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/dysthymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/dysthymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/dysthymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/dysthymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/dysthymia.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/excoriation.html</loc>
@@ -8461,6 +9511,27 @@
     <loc>https://surfacingapp.com/sl/conditions/excoriation.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/excoriation.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/excoriation.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/excoriation.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/excoriation.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/excoriation.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/excoriation.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/excoriation.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/gad.html</loc>
   </url>
   <url>
@@ -8594,6 +9665,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/gad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/gad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/gad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/gad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/gad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/gad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/gad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/gad.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/gambling.html</loc>
@@ -8731,6 +9823,27 @@
     <loc>https://surfacingapp.com/sl/conditions/gambling.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/gambling.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/gambling.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/gambling.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/gambling.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/gambling.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/gambling.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/gambling.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/grief.html</loc>
   </url>
   <url>
@@ -8864,6 +9977,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/grief.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/grief.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/grief.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/grief.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/grief.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/grief.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/grief.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/grief.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/harm-ocd.html</loc>
@@ -9001,6 +10135,27 @@
     <loc>https://surfacingapp.com/sl/conditions/harm-ocd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/harm-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/harm-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/harm-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/harm-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/harm-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/harm-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/harm-ocd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/health-anxiety.html</loc>
   </url>
   <url>
@@ -9134,6 +10289,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/health-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/health-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/health-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/health-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/health-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/health-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/health-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/health-anxiety.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/ied.html</loc>
@@ -9271,6 +10447,27 @@
     <loc>https://surfacingapp.com/sl/conditions/ied.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/ied.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/ied.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/ied.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/ied.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/ied.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/ied.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/ied.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/insomnia.html</loc>
   </url>
   <url>
@@ -9404,6 +10601,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/insomnia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/insomnia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/insomnia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/insomnia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/insomnia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/insomnia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/insomnia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/insomnia.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/mdd.html</loc>
@@ -9541,6 +10759,27 @@
     <loc>https://surfacingapp.com/sl/conditions/mdd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/mdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/mdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/mdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/mdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/mdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/mdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/mdd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/migraine.html</loc>
   </url>
   <url>
@@ -9674,6 +10913,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/migraine.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/migraine.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/migraine.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/migraine.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/migraine.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/migraine.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/migraine.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/migraine.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/nail-biting.html</loc>
@@ -9811,6 +11071,27 @@
     <loc>https://surfacingapp.com/sl/conditions/nail-biting.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/nail-biting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/nail-biting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/nail-biting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/nail-biting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/nail-biting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/nail-biting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/nail-biting.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/ocd.html</loc>
   </url>
   <url>
@@ -9944,6 +11225,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/ocd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/odd.html</loc>
@@ -10081,6 +11383,27 @@
     <loc>https://surfacingapp.com/sl/conditions/odd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/odd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/odd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/odd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/odd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/odd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/odd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/odd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/panic.html</loc>
   </url>
   <url>
@@ -10214,6 +11537,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/panic.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/panic.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/panic.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/panic.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/panic.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/panic.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/panic.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/panic.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/panic-attack.html</loc>
@@ -10351,6 +11695,27 @@
     <loc>https://surfacingapp.com/sl/conditions/panic-attack.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/panic-attack.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/panic-attack.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/panic-attack.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/panic-attack.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/panic-attack.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/panic-attack.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/panic-attack.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/pmdd.html</loc>
   </url>
   <url>
@@ -10484,6 +11849,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/pmdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/pmdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/pmdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/pmdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/pmdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/pmdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/pmdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/pmdd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/ptsd.html</loc>
@@ -10621,6 +12007,27 @@
     <loc>https://surfacingapp.com/sl/conditions/ptsd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/ptsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/ptsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/ptsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/ptsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/ptsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/ptsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/ptsd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/relationship-ocd.html</loc>
   </url>
   <url>
@@ -10754,6 +12161,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/relationship-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/relationship-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/relationship-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/relationship-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/relationship-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/relationship-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/relationship-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/relationship-ocd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/rsd.html</loc>
@@ -10891,6 +12319,27 @@
     <loc>https://surfacingapp.com/sl/conditions/rsd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/rsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/rsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/rsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/rsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/rsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/rsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/rsd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/sad.html</loc>
   </url>
   <url>
@@ -11024,6 +12473,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/sad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/sad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/sad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/sad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/sad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/sad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/sad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/sad.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/schizophrenia.html</loc>
@@ -11161,6 +12631,27 @@
     <loc>https://surfacingapp.com/sl/conditions/schizophrenia.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/schizophrenia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/schizophrenia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/schizophrenia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/schizophrenia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/schizophrenia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/schizophrenia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/schizophrenia.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/scrupulosity.html</loc>
   </url>
   <url>
@@ -11294,6 +12785,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/scrupulosity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/scrupulosity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/scrupulosity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/scrupulosity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/scrupulosity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/scrupulosity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/scrupulosity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/scrupulosity.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/social-anxiety.html</loc>
@@ -11431,6 +12943,27 @@
     <loc>https://surfacingapp.com/sl/conditions/social-anxiety.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/social-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/social-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/social-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/social-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/social-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/social-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/social-anxiety.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/specific-phobia.html</loc>
   </url>
   <url>
@@ -11564,6 +13097,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/specific-phobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/specific-phobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/specific-phobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/specific-phobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/specific-phobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/specific-phobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/specific-phobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/specific-phobia.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/substance-use.html</loc>
@@ -11701,6 +13255,27 @@
     <loc>https://surfacingapp.com/sl/conditions/substance-use.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/substance-use.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/substance-use.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/substance-use.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/substance-use.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/substance-use.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/substance-use.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/substance-use.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/symmetry-ocd.html</loc>
   </url>
   <url>
@@ -11834,6 +13409,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/symmetry-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/symmetry-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/symmetry-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/symmetry-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/symmetry-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/symmetry-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/symmetry-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/symmetry-ocd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/tourette.html</loc>
@@ -11971,6 +13567,27 @@
     <loc>https://surfacingapp.com/sl/conditions/tourette.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/tourette.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/tourette.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/tourette.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/tourette.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/tourette.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/tourette.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/tourette.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/trich.html</loc>
   </url>
   <url>
@@ -12104,6 +13721,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/trich.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/trich.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/trich.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/trich.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/trich.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/trich.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/trich.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/trich.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/conditions/type-1-diabetes.html</loc>
@@ -12241,6 +13879,27 @@
     <loc>https://surfacingapp.com/sl/conditions/type-1-diabetes.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/conditions/type-1-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/type-1-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/type-1-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/type-1-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/type-1-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/type-1-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/type-1-diabetes.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/es/conditions/type-2-diabetes.html</loc>
   </url>
   <url>
@@ -12374,6 +14033,27 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/sl/conditions/type-2-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sw/conditions/type-2-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/conditions/type-2-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/conditions/type-2-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/conditions/type-2-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/conditions/type-2-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/conditions/type-2-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/conditions/type-2-diabetes.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/es/best/</loc>
@@ -12511,6 +14191,24 @@
     <loc>https://surfacingapp.com/sl/best/</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/</loc>
   </url>
   <url>
@@ -12530,6 +14228,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/</loc>
@@ -12670,6 +14371,24 @@
     <loc>https://surfacingapp.com/sl/best/ptsd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/ptsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/ptsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/ptsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/ptsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/ptsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/ptsd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/ptsd.html</loc>
   </url>
   <url>
@@ -12689,6 +14408,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/ptsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/ptsd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/ptsd.html</loc>
@@ -12829,6 +14551,24 @@
     <loc>https://surfacingapp.com/sl/best/acute-stress.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/acute-stress.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/acute-stress.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/acute-stress.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/acute-stress.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/acute-stress.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/acute-stress.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/acute-stress.html</loc>
   </url>
   <url>
@@ -12848,6 +14588,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/acute-stress.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/acute-stress.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/acute-stress.html</loc>
@@ -12988,6 +14731,24 @@
     <loc>https://surfacingapp.com/sl/best/gad.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/gad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/gad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/gad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/gad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/gad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/gad.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/gad.html</loc>
   </url>
   <url>
@@ -13007,6 +14768,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/gad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/gad.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/gad.html</loc>
@@ -13147,6 +14911,24 @@
     <loc>https://surfacingapp.com/sl/best/panic.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/panic.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/panic.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/panic.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/panic.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/panic.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/panic.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/panic.html</loc>
   </url>
   <url>
@@ -13166,6 +14948,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/panic.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/panic.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/panic.html</loc>
@@ -13306,6 +15091,24 @@
     <loc>https://surfacingapp.com/sl/best/panic-attack.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/panic-attack.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/panic-attack.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/panic-attack.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/panic-attack.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/panic-attack.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/panic-attack.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/panic-attack.html</loc>
   </url>
   <url>
@@ -13325,6 +15128,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/panic-attack.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/panic-attack.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/panic-attack.html</loc>
@@ -13465,6 +15271,24 @@
     <loc>https://surfacingapp.com/sl/best/social-anxiety.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/social-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/social-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/social-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/social-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/social-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/social-anxiety.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/social-anxiety.html</loc>
   </url>
   <url>
@@ -13484,6 +15308,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/social-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/social-anxiety.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/social-anxiety.html</loc>
@@ -13624,6 +15451,24 @@
     <loc>https://surfacingapp.com/sl/best/specific-phobia.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/specific-phobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/specific-phobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/specific-phobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/specific-phobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/specific-phobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/specific-phobia.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/specific-phobia.html</loc>
   </url>
   <url>
@@ -13643,6 +15488,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/specific-phobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/specific-phobia.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/specific-phobia.html</loc>
@@ -13783,6 +15631,24 @@
     <loc>https://surfacingapp.com/sl/best/agoraphobia.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/agoraphobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/agoraphobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/agoraphobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/agoraphobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/agoraphobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/agoraphobia.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/agoraphobia.html</loc>
   </url>
   <url>
@@ -13802,6 +15668,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/agoraphobia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/agoraphobia.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/agoraphobia.html</loc>
@@ -13942,6 +15811,24 @@
     <loc>https://surfacingapp.com/sl/best/dissociative.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/dissociative.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/dissociative.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/dissociative.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/dissociative.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/dissociative.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/dissociative.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/dissociative.html</loc>
   </url>
   <url>
@@ -13961,6 +15848,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/dissociative.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/dissociative.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/dissociative.html</loc>
@@ -14101,6 +15991,24 @@
     <loc>https://surfacingapp.com/sl/best/mdd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/mdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/mdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/mdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/mdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/mdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/mdd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/mdd.html</loc>
   </url>
   <url>
@@ -14120,6 +16028,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/mdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/mdd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/mdd.html</loc>
@@ -14260,6 +16171,24 @@
     <loc>https://surfacingapp.com/sl/best/bipolar.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/bipolar.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/bipolar.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/bipolar.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/bipolar.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/bipolar.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/bipolar.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/bipolar.html</loc>
   </url>
   <url>
@@ -14279,6 +16208,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/bipolar.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/bipolar.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/bipolar.html</loc>
@@ -14419,6 +16351,24 @@
     <loc>https://surfacingapp.com/sl/best/dysthymia.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/dysthymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/dysthymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/dysthymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/dysthymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/dysthymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/dysthymia.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/dysthymia.html</loc>
   </url>
   <url>
@@ -14438,6 +16388,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/dysthymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/dysthymia.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/dysthymia.html</loc>
@@ -14578,6 +16531,24 @@
     <loc>https://surfacingapp.com/sl/best/cyclothymia.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/cyclothymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/cyclothymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/cyclothymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/cyclothymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/cyclothymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/cyclothymia.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/cyclothymia.html</loc>
   </url>
   <url>
@@ -14597,6 +16568,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/cyclothymia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/cyclothymia.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/cyclothymia.html</loc>
@@ -14737,6 +16711,24 @@
     <loc>https://surfacingapp.com/sl/best/sad.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/sad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/sad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/sad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/sad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/sad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/sad.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/sad.html</loc>
   </url>
   <url>
@@ -14756,6 +16748,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/sad.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/sad.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/sad.html</loc>
@@ -14896,6 +16891,24 @@
     <loc>https://surfacingapp.com/sl/best/pmdd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/pmdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/pmdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/pmdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/pmdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/pmdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/pmdd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/pmdd.html</loc>
   </url>
   <url>
@@ -14915,6 +16928,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/pmdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/pmdd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/pmdd.html</loc>
@@ -15055,6 +17071,24 @@
     <loc>https://surfacingapp.com/sl/best/adjustment.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/adjustment.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/adjustment.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/adjustment.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/adjustment.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/adjustment.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/adjustment.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/adjustment.html</loc>
   </url>
   <url>
@@ -15074,6 +17108,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/adjustment.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/adjustment.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/adjustment.html</loc>
@@ -15214,6 +17251,24 @@
     <loc>https://surfacingapp.com/sl/best/grief.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/grief.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/grief.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/grief.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/grief.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/grief.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/grief.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/grief.html</loc>
   </url>
   <url>
@@ -15233,6 +17288,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/grief.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/grief.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/grief.html</loc>
@@ -15373,6 +17431,24 @@
     <loc>https://surfacingapp.com/sl/best/adhd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/adhd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/adhd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/adhd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/adhd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/adhd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/adhd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/adhd.html</loc>
   </url>
   <url>
@@ -15392,6 +17468,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/adhd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/adhd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/adhd.html</loc>
@@ -15532,6 +17611,24 @@
     <loc>https://surfacingapp.com/sl/best/autism.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/autism.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/autism.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/autism.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/autism.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/autism.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/autism.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/autism.html</loc>
   </url>
   <url>
@@ -15551,6 +17648,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/autism.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/autism.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/autism.html</loc>
@@ -15691,6 +17791,24 @@
     <loc>https://surfacingapp.com/sl/best/tourette.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/tourette.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/tourette.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/tourette.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/tourette.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/tourette.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/tourette.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/tourette.html</loc>
   </url>
   <url>
@@ -15710,6 +17828,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/tourette.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/tourette.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/tourette.html</loc>
@@ -15850,6 +17971,24 @@
     <loc>https://surfacingapp.com/sl/best/trich.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/trich.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/trich.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/trich.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/trich.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/trich.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/trich.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/trich.html</loc>
   </url>
   <url>
@@ -15869,6 +18008,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/trich.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/trich.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/trich.html</loc>
@@ -16009,6 +18151,24 @@
     <loc>https://surfacingapp.com/sl/best/excoriation.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/excoriation.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/excoriation.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/excoriation.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/excoriation.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/excoriation.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/excoriation.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/excoriation.html</loc>
   </url>
   <url>
@@ -16028,6 +18188,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/excoriation.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/excoriation.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/excoriation.html</loc>
@@ -16168,6 +18331,24 @@
     <loc>https://surfacingapp.com/sl/best/nail-biting.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/nail-biting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/nail-biting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/nail-biting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/nail-biting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/nail-biting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/nail-biting.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/nail-biting.html</loc>
   </url>
   <url>
@@ -16187,6 +18368,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/nail-biting.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/nail-biting.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/nail-biting.html</loc>
@@ -16327,6 +18511,24 @@
     <loc>https://surfacingapp.com/sl/best/bdd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/bdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/bdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/bdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/bdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/bdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/bdd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/bdd.html</loc>
   </url>
   <url>
@@ -16346,6 +18548,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/bdd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/bdd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/bdd.html</loc>
@@ -16486,6 +18691,24 @@
     <loc>https://surfacingapp.com/sl/best/anorexia.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/anorexia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/anorexia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/anorexia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/anorexia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/anorexia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/anorexia.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/anorexia.html</loc>
   </url>
   <url>
@@ -16505,6 +18728,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/anorexia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/anorexia.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/anorexia.html</loc>
@@ -16645,6 +18871,24 @@
     <loc>https://surfacingapp.com/sl/best/bulimia.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/bulimia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/bulimia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/bulimia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/bulimia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/bulimia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/bulimia.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/bulimia.html</loc>
   </url>
   <url>
@@ -16664,6 +18908,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/bulimia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/bulimia.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/bulimia.html</loc>
@@ -16804,6 +19051,24 @@
     <loc>https://surfacingapp.com/sl/best/bed.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/bed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/bed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/bed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/bed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/bed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/bed.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/bed.html</loc>
   </url>
   <url>
@@ -16823,6 +19088,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/bed.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/bed.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/bed.html</loc>
@@ -16963,6 +19231,24 @@
     <loc>https://surfacingapp.com/sl/best/arfid.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/arfid.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/arfid.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/arfid.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/arfid.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/arfid.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/arfid.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/arfid.html</loc>
   </url>
   <url>
@@ -16982,6 +19268,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/arfid.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/arfid.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/arfid.html</loc>
@@ -17122,6 +19411,24 @@
     <loc>https://surfacingapp.com/sl/best/ocd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/ocd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/ocd.html</loc>
   </url>
   <url>
@@ -17141,6 +19448,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/ocd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/ocd.html</loc>
@@ -17281,6 +19591,24 @@
     <loc>https://surfacingapp.com/sl/best/health-anxiety.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/health-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/health-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/health-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/health-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/health-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/health-anxiety.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/health-anxiety.html</loc>
   </url>
   <url>
@@ -17300,6 +19628,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/health-anxiety.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/health-anxiety.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/health-anxiety.html</loc>
@@ -17440,6 +19771,24 @@
     <loc>https://surfacingapp.com/sl/best/scrupulosity.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/scrupulosity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/scrupulosity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/scrupulosity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/scrupulosity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/scrupulosity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/scrupulosity.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/scrupulosity.html</loc>
   </url>
   <url>
@@ -17459,6 +19808,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/scrupulosity.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/scrupulosity.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/scrupulosity.html</loc>
@@ -17599,6 +19951,24 @@
     <loc>https://surfacingapp.com/sl/best/contamination-ocd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/contamination-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/contamination-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/contamination-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/contamination-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/contamination-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/contamination-ocd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/contamination-ocd.html</loc>
   </url>
   <url>
@@ -17618,6 +19988,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/contamination-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/contamination-ocd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/contamination-ocd.html</loc>
@@ -17758,6 +20131,24 @@
     <loc>https://surfacingapp.com/sl/best/harm-ocd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/harm-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/harm-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/harm-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/harm-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/harm-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/harm-ocd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/harm-ocd.html</loc>
   </url>
   <url>
@@ -17777,6 +20168,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/harm-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/harm-ocd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/harm-ocd.html</loc>
@@ -17917,6 +20311,24 @@
     <loc>https://surfacingapp.com/sl/best/symmetry-ocd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/symmetry-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/symmetry-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/symmetry-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/symmetry-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/symmetry-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/symmetry-ocd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/symmetry-ocd.html</loc>
   </url>
   <url>
@@ -17936,6 +20348,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/symmetry-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/symmetry-ocd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/symmetry-ocd.html</loc>
@@ -18076,6 +20491,24 @@
     <loc>https://surfacingapp.com/sl/best/relationship-ocd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/relationship-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/relationship-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/relationship-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/relationship-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/relationship-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/relationship-ocd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/relationship-ocd.html</loc>
   </url>
   <url>
@@ -18095,6 +20528,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/relationship-ocd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/relationship-ocd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/relationship-ocd.html</loc>
@@ -18235,6 +20671,24 @@
     <loc>https://surfacingapp.com/sl/best/migraine.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/migraine.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/migraine.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/migraine.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/migraine.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/migraine.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/migraine.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/migraine.html</loc>
   </url>
   <url>
@@ -18254,6 +20708,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/migraine.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/migraine.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/migraine.html</loc>
@@ -18394,6 +20851,24 @@
     <loc>https://surfacingapp.com/sl/best/insomnia.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/insomnia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/insomnia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/insomnia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/insomnia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/insomnia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/insomnia.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/insomnia.html</loc>
   </url>
   <url>
@@ -18413,6 +20888,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/insomnia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/insomnia.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/insomnia.html</loc>
@@ -18553,6 +21031,24 @@
     <loc>https://surfacingapp.com/sl/best/chronic-pain.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/chronic-pain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/chronic-pain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/chronic-pain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/chronic-pain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/chronic-pain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/chronic-pain.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/chronic-pain.html</loc>
   </url>
   <url>
@@ -18572,6 +21068,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/chronic-pain.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/chronic-pain.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/chronic-pain.html</loc>
@@ -18712,6 +21211,24 @@
     <loc>https://surfacingapp.com/sl/best/type-1-diabetes.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/type-1-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/type-1-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/type-1-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/type-1-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/type-1-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/type-1-diabetes.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/type-1-diabetes.html</loc>
   </url>
   <url>
@@ -18731,6 +21248,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/type-1-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/type-1-diabetes.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/type-1-diabetes.html</loc>
@@ -18871,6 +21391,24 @@
     <loc>https://surfacingapp.com/sl/best/type-2-diabetes.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/type-2-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/type-2-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/type-2-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/type-2-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/type-2-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/type-2-diabetes.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/type-2-diabetes.html</loc>
   </url>
   <url>
@@ -18890,6 +21428,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/type-2-diabetes.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/type-2-diabetes.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/type-2-diabetes.html</loc>
@@ -19030,6 +21571,24 @@
     <loc>https://surfacingapp.com/sl/best/ied.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/ied.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/ied.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/ied.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/ied.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/ied.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/ied.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/ied.html</loc>
   </url>
   <url>
@@ -19049,6 +21608,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/ied.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/ied.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/ied.html</loc>
@@ -19189,6 +21751,24 @@
     <loc>https://surfacingapp.com/sl/best/odd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/odd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/odd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/odd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/odd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/odd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/odd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/odd.html</loc>
   </url>
   <url>
@@ -19208,6 +21788,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/odd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/odd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/odd.html</loc>
@@ -19348,6 +21931,24 @@
     <loc>https://surfacingapp.com/sl/best/substance-use.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/substance-use.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/substance-use.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/substance-use.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/substance-use.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/substance-use.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/substance-use.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/substance-use.html</loc>
   </url>
   <url>
@@ -19367,6 +21968,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/substance-use.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/substance-use.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/substance-use.html</loc>
@@ -19507,6 +22111,24 @@
     <loc>https://surfacingapp.com/sl/best/gambling.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/gambling.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/gambling.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/gambling.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/gambling.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/gambling.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/gambling.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/gambling.html</loc>
   </url>
   <url>
@@ -19526,6 +22148,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/gambling.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/gambling.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/gambling.html</loc>
@@ -19666,6 +22291,24 @@
     <loc>https://surfacingapp.com/sl/best/schizophrenia.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/schizophrenia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/schizophrenia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/schizophrenia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/schizophrenia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/schizophrenia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/schizophrenia.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/schizophrenia.html</loc>
   </url>
   <url>
@@ -19685,6 +22328,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/schizophrenia.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/schizophrenia.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/schizophrenia.html</loc>
@@ -19825,6 +22471,24 @@
     <loc>https://surfacingapp.com/sl/best/bpd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/bpd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/bpd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/bpd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/bpd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/bpd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/bpd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/bpd.html</loc>
   </url>
   <url>
@@ -19844,6 +22508,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/bpd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/bpd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/bpd.html</loc>
@@ -19984,6 +22651,24 @@
     <loc>https://surfacingapp.com/sl/best/rsd.html</loc>
   </url>
   <url>
+    <loc>https://surfacingapp.com/sw/best/rsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/sr/best/rsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/bg/best/rsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lt/best/rsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/lv/best/rsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/et/best/rsd.html</loc>
+  </url>
+  <url>
     <loc>https://surfacingapp.com/prs/best/rsd.html</loc>
   </url>
   <url>
@@ -20003,6 +22688,9 @@
   </url>
   <url>
     <loc>https://surfacingapp.com/my/best/rsd.html</loc>
+  </url>
+  <url>
+    <loc>https://surfacingapp.com/ksw/best/rsd.html</loc>
   </url>
   <url>
     <loc>https://surfacingapp.com/ne/best/rsd.html</loc>

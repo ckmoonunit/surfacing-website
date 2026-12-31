@@ -1,0 +1,14 @@
+{
+ "Migraine": "Migrena",
+ "Dark room": "Tamsus kambarys",
+ "Is there an app to track migraine triggers?": "Ar yra programėlė migrenos dirgikliams sekti?",
+ "Surfacing has a Migraine Disorder condition. Each entry can record the trigger, aura, where it hurts, what came with it, duration in hours, severity, medication, intensity, feelings and body symptoms. It is free on iPhone and Android.": "Surfacing turi būklę „Migrena“. Kiekviename įraše galima pažymėti dirgiklį, aurą, kur skauda, kas atėjo kartu, trukmę valandomis, sunkumą, vaistus, stiprumo lygį, jausmus ir kūno simptomus. Programėlė nemokama iPhone ir Android telefonuose.",
+ "Can I use it as a headache diary for my doctor?": "Ar galiu ją naudoti kaip galvos skausmo dienoraštį, skirtą gydytojui?",
+ "Yes. Export a report: a password-protected file that opens in any web browser, with a card for each question, the full entry history, and CSV and JSON downloads.": "Taip. Eksportuok ataskaitą: tai slaptažodžiu apsaugotas failas, kurį galima atidaryti bet kurioje naršyklėje. Jame yra kortelė kiekvienam klausimui, visa įrašų istorija ir galimybė atsisiųsti CSV bei JSON failus.",
+ "Migraine Tracker and Headache Diary: Triggers, Aura, Duration, Severity": "Migrenos sekimas ir galvos skausmo dienoraštis: dirgikliai, aura",
+ "Log migraines: triggers (stress, sleep, hormones, food or drink, light, sound, smell, weather), aura, duration in hours, severity, and medication. Free, private, no account.": "Žymėk migreną: dirgiklius (stresą, miegą, hormonus, maistą ar gėrimus, šviesą, garsą, kvapus, orus), aurą, trukmę valandomis, sunkumą ir vaistus. Nemokama, privati, be paskyros.",
+ "Migraine tracker and headache diary": "Migrenos sekimas ir galvos skausmo dienoraštis",
+ "Surfacing is a free journal app for iPhone and Android with a Migraine Disorder condition. Each entry can record the trigger, with suggestions for stress, sleep disruption, hormones, food or drink, light, sound, smell and weather, aura, where it hurts, what came with it, duration in hours, severity from 1 to 10, and medication.": "Surfacing yra nemokama dienoraščio programėlė, skirta iPhone ir Android, turinti būklę „Migrena“. Kiekviename įraše galima pažymėti dirgiklį (siūlomi variantai: stresas, sutrikęs miegas, hormonai, maistas ar gėrimai, šviesa, garsas, kvapai ir orai), aurą, kur skauda, kas atėjo kartu, trukmę valandomis, sunkumą nuo 1 iki 10 ir vaistus.",
+ "Over time the entries show which triggers come before migraines, how often aura came first, duration and severity over time, and which skills you rated as helping.": "Ilgainiui įrašai parodo, kokie dirgikliai būna prieš migreną, kaip dažnai pirmiausia atsirasdavo aura, kaip kinta trukmė ir sunkumas ir kuriuos įgūdžius įvertinai kaip padedančius.",
+ "Short night, then a bright afternoon on the patio. Started behind my right eye.": "Trumpa naktis, paskui saulėta popietė terasoje. Prasidėjo už dešinės akies."
+}

@@ -1,0 +1,15 @@
+{
+ "Phobia": "Fobija",
+ "Park": "Parkas",
+ "Is there an app to log phobia exposures?": "Ar yra programėlė, kurioje galima žymėti susidūrimus su fobijos objektu?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you faced it (on purpose or not) or avoided it, how long the fear lasted, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing turi būklę „Specifinė fobija“. Kiekviename įraše gali pažymėti fobijos tipą, ar nevengei (tyčia ar ne), ar vengei to, kiek laiko truko baimė, stiprumo lygį nuo 1 iki 10, jausmus, kūno simptomus ir naudotą įgūdį. Programėlė nemokama iPhone ir Android telefonuose.",
+ "Can I log a phobia that is not on the list?": "Ar galiu įrašyti fobiją, kurios nėra sąraše?",
+ "Yes. Phobia type has an Other option where you type your own.": "Taip. Skiltyje „Fobijos tipas“ yra pasirinkimas „Kita“, kur gali įrašyti savo.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "Fobijos sekimas: susidūrimai, vengimas ir baimės stiprumas",
+ "Log phobia exposures: phobia type, whether you faced it or avoided it, fear intensity, body symptoms and the skill you used. Free, private, no account.": "Žymėk susidūrimus su fobija: fobijos tipą, ar nevengei, ar vengei, baimės stiprumą, kūno simptomus ir naudotą įgūdį. Nemokama, privati, be paskyros.",
+ "Specific phobia": "Specifinė fobija",
+ "Phobia tracker and exposure log": "Fobijos sekimas ir susidūrimų su baime žurnalas",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you faced it (on purpose or not) or avoided it, how long the fear lasted, how intense it was, and what you did.": "Surfacing yra nemokama dienoraščio programėlė iPhone ir Android telefonams, skirta specifinei fobijai žymėti: tipą (gyvūnas, gamtinė aplinka, kraujas, sužalojimai ar medicina, situacinis arba tavo įrašytas), ar nevengei (tyčia ar ne), ar vengei to, kiek laiko truko baimė, kokia stipri ji buvo ir ką darei.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "Ilgainiui įrašai parodo, kaip dažnai susiduri su dirgikliu, kaip dažnai jo vengi, ar keičiasi stiprumo lygis ir kuriuos įgūdžius įvertinai kaip padėjusius.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "Parke šuo be pavadėlio. Perėjau į kitą gatvės pusę, paskui prisiverčiau grįžti."
+}

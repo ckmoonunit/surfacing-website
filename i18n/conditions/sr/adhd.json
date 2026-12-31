@@ -1,0 +1,15 @@
+{
+ "ADHD": "АДХД",
+ "Timer": "Тајмер",
+ "Is there an app to track ADHD symptoms?": "Постоји ли апликација за праћење симптома АДХД-а?",
+ "Surfacing has an ADHD condition. Each entry can record the episode type, medication taken today, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. Entries take under 30 seconds, and you can change the date and time if you log later. It is free on iPhone and Android.": "Surfacing има стање АДХД. Сваки унос може да забележи врсту епизоде, лекове узете данас, ниво јачине од 1 до 10, осећања, телесне симптоме и коришћене вештине. За унос треба мање од 30 секунди, а ако бележиш касније, можеш да промениш датум и време. Бесплатна је на iPhone и Android уређајима.",
+ "Can I track rejection sensitive dysphoria too?": "Могу ли да пратим и дисфорију због осетљивости на одбацивање?",
+ "Yes. Rejection sensitivity is an ADHD episode type, and Rejection Sensitive Dysphoria is also its own condition in the app with its own questions.": "Да. Осетљивост на одбацивање је једна од врста епизоде код АДХД-а, а дисфорија због осетљивости на одбацивање постоји у апликацији и као посебно стање са својим питањима.",
+ "ADHD Tracker: Log Hyperfocus, Shutdown, Impulsivity and Medication": "Праћење АДХД-а: хиперфокус, блокада, импулсивност и лекови",
+ "Log ADHD episodes: rejection sensitivity, hyperfocus, shutdown, impulsivity or a distraction spiral, plus medication, intensity and what helped. Free, private, no account.": "Бележи епизоде АДХД-а: осетљивост на одбацивање, хиперфокус, блокаду, импулсивност или спиралу ометања пажње, уз лекове, ниво јачине и оно што је помогло. Бесплатно, приватно, без налога.",
+ "Attention deficit hyperactivity disorder": "Поремећај пажње са хиперактивношћу",
+ "ADHD symptom tracker and journal": "Дневник и праћење симптома АДХД-а",
+ "Surfacing is a free journal app for iPhone and Android with an ADHD condition. Each entry can record the episode type (rejection sensitivity, hyperfocus, shutdown, impulsivity, distraction spiral), whether you took your medication today, how intense it was, and what you did about it.": "Surfacing је бесплатна апликација за вођење дневника за iPhone и Android, са стањем АДХД. Сваки унос може да забележи врсту епизоде (осетљивост на одбацивање, хиперфокус, блокада, импулсивност, спирала ометања пажње), да ли је лек данас узет, колико је епизода била јака и шта је урађено поводом тога.",
+ "Over time the entries show which episode types come most, when in the day they happen, how they line up with medication days, and which skills you rated as helping.": "Временом уноси показују које врсте епизода се јављају најчешће, у које доба дана, како се то поклапа са данима узимања лекова и које су вештине по твојој оцени помогле.",
+ "Sat down to answer one email and looked up three hours later deep in an unrelated project.": "Седам да одговорим на један мејл и подигнем поглед три сата касније, дубоко у неком сасвим другом пројекту."
+}

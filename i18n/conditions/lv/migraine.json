@@ -1,0 +1,14 @@
+{
+ "Migraine": "Migrēna",
+ "Dark room": "Tumša istaba",
+ "Is there an app to track migraine triggers?": "Vai ir lietotne, kurā sekot migrēnas izraisītājiem?",
+ "Surfacing has a Migraine Disorder condition. Each entry can record the trigger, aura, where it hurts, what came with it, duration in hours, severity, medication, intensity, feelings and body symptoms. It is free on iPhone and Android.": "Surfacing ir veselības stāvoklis „Migrēna”. Katrā ierakstā var atzīmēt izraisītāju, auru, kur sāp, kas nāca tam līdzi, ilgumu stundās, smagumu, zāles, intensitātes līmeni, jūtas un ķermeņa simptomus. Lietotne iPhone un Android ierīcēs ir bez maksas.",
+ "Can I use it as a headache diary for my doctor?": "Vai varu to izmantot kā galvassāpju dienasgrāmatu, ko parādīt ārstam?",
+ "Yes. Export a report: a password-protected file that opens in any web browser, with a card for each question, the full entry history, and CSV and JSON downloads.": "Jā. Eksportē pārskatu: ar paroli aizsargātu failu, kas atveras jebkurā tīmekļa pārlūkā un kurā ir kartīte katram jautājumam, pilna ierakstu vēsture, kā arī CSV un JSON lejupielādes.",
+ "Migraine Tracker and Headache Diary: Triggers, Aura, Duration, Severity": "Migrēnas un galvassāpju dienasgrāmata: izraisītāji, aura, ilgums, smagums",
+ "Log migraines: triggers (stress, sleep, hormones, food or drink, light, sound, smell, weather), aura, duration in hours, severity, and medication. Free, private, no account.": "Pieraksti migrēnas: izraisītāji (stress, miegs, hormoni, ēdiens vai dzēriens, gaisma, skaņa, smarža, laikapstākļi), aura, ilgums stundās, smagums un zāles. Bez maksas, privāti, bez konta.",
+ "Migraine tracker and headache diary": "Migrēnas un galvassāpju dienasgrāmata",
+ "Surfacing is a free journal app for iPhone and Android with a Migraine Disorder condition. Each entry can record the trigger, with suggestions for stress, sleep disruption, hormones, food or drink, light, sound, smell and weather, aura, where it hurts, what came with it, duration in hours, severity from 1 to 10, and medication.": "Surfacing ir bezmaksas dienasgrāmatas lietotne iPhone un Android ierīcēm, kurā ir veselības stāvoklis „Migrēna”. Katrā ierakstā var atzīmēt izraisītāju (ar ieteikumiem: stress, miega traucējumi, hormoni, ēdiens vai dzēriens, gaisma, skaņa, smarža un laikapstākļi), auru, kur sāp, kas nāca tam līdzi, ilgumu stundās, smagumu no 1 līdz 10 un zāles.",
+ "Over time the entries show which triggers come before migraines, how often aura came first, duration and severity over time, and which skills you rated as helping.": "Laika gaitā ieraksti parāda, kuri izraisītāji ir pirms migrēnas, cik bieži vispirms parādījās aura, kā laika gaitā mainās ilgums un smagums un kuras prasmes novērtēji kā tādas, kas palīdz.",
+ "Short night, then a bright afternoon on the patio. Started behind my right eye.": "Īsa nakts, pēc tam spilgta pēcpusdiena uz terases. Sākās aiz labās acs."
+}

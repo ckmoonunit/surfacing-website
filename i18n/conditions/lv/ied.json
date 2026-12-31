@@ -1,0 +1,16 @@
+{
+ "Car": "Automašīna",
+ "Anger outbursts": "Dusmu lēkmes",
+ "Timeout": "Pauze",
+ "Is there an app to track anger outbursts?": "Vai ir lietotne, kurā sekot līdzi dusmu lēkmēm?",
+ "Surfacing has an Intermittent Explosive Disorder condition. Each entry can record the trigger, the episode type, duration, regret level from 1 to 10, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing ir veselības stāvoklis „Intermitējoši eksplozīvi traucējumi”. Katrā ierakstā var atzīmēt izraisītāju, epizodes veidu, ilgumu, nožēlas līmeni no 1 līdz 10, zāles, intensitātes līmeni, jūtas, ķermeņa simptomus un izmantoto prasmi. Lietotne ir bezmaksas iPhone un Android ierīcēs.",
+ "Can I log anger that I kept inside?": "Vai varu pierakstīt dusmas, ko paturēju sevī?",
+ "Yes. Internal only is one of the episode types.": "Jā. „Tikai iekšēji” ir viens no epizodes veidiem.",
+ "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret": "Dusmu lēkmju dienasgrāmata: izraisītāji, epizodes veids, nožēla",
+ "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.": "Pieraksti dusmu lēkmes: izraisītāju (šķietama necieņa, frustrācija, netaisnība, konflikts attiecībās), vai tās izpaudās vārdiski, fiziski, kā īpašuma bojājumi vai tikai iekšēji, ilgumu un nožēlas līmeni. Bez maksas un privāti.",
+ "Intermittent explosive disorder": "Intermitējoši eksplozīvi traucējumi",
+ "Anger outburst tracker for intermittent explosive disorder": "Dusmu lēkmju dienasgrāmata intermitējošiem eksplozīviem traucējumiem",
+ "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication.": "Surfacing ir bezmaksas dienasgrāmatas lietotne iPhone un Android ierīcēm, kurā ir veselības stāvoklis „Intermitējoši eksplozīvi traucējumi”. Katrā ierakstā var atzīmēt izraisītāju (ar ieteikumiem: šķietama necieņa, frustrācija, netaisnība un konflikts attiecībās), epizodes veidu (vārdiski, fiziski, īpašuma bojājumi, tikai iekšēji), ilgumu minūtēs, nožēlas līmeni un zāles.",
+ "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.": "Ar laiku ieraksti parāda, kuri izraisītāji ir pirms lēkmēm, cik bieži tās palika tikai iekšēji, kā laika gaitā mainās nožēla un kuras prasmes tu esi atzīmējis/-usi kā noderīgas.",
+ "Got cut off in traffic and yelled until my throat hurt. Pulled over and waited it out.": "Satiksmē man aizšķērsoja ceļu, un es kliedzu, līdz sāka sāpēt kakls. Nobraucu malā un nogaidīju, līdz pāriet."
+}

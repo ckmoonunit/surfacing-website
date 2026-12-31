@@ -1,0 +1,16 @@
+{
+ "Car": "Auto",
+ "Anger outbursts": "Vihapursked",
+ "Timeout": "Võtsin aja maha",
+ "Is there an app to track anger outbursts?": "Kas vihapursete jälgimiseks on mõni äpp?",
+ "Surfacing has an Intermittent Explosive Disorder condition. Each entry can record the trigger, the episode type, duration, regret level from 1 to 10, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacingus on seisund Vahelduv plahvatuslik häire. Igasse sissekandesse saab märkida päästiku, episoodi tüübi, kestuse, kahetsuse taseme 1 kuni 10, ravimid, tugevuse taseme, tunded, kehalised sümptomid ja kasutatud oskuse. Äpp on iPhone'is ja Androidis tasuta.",
+ "Can I log anger that I kept inside?": "Kas saan kirja panna ka viha, mille hoidsin endas?",
+ "Yes. Internal only is one of the episode types.": "Jah. Üks episoodi tüüpidest on „Ainult sisemiselt“.",
+ "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret": "Vihapursete päevik: päästikud, episoodi tüüp, kahetsus",
+ "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.": "Pane kirja vihapursked: päästik (tajutud lugupidamatus, frustratsioon, ebaõiglus, suhtekonflikt), sõnaline, füüsiline, vara kahjustamine või ainult sisemiselt, kestus ja kahetsuse tase. Tasuta ja privaatne.",
+ "Intermittent explosive disorder": "Vahelduv plahvatuslik häire",
+ "Anger outburst tracker for intermittent explosive disorder": "Vihapursete päevik vahelduva plahvatusliku häire korral",
+ "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication.": "Surfacing on tasuta päevikuäpp iPhone'ile ja Androidile, milles on seisund Vahelduv plahvatuslik häire. Igasse sissekandesse saab märkida päästiku (pakutakse tajutud lugupidamatust, frustratsiooni, ebaõiglust ja suhtekonflikti), episoodi tüübi (sõnaline, füüsiline, vara kahjustamine, ainult sisemiselt), kestuse minutites, kahetsuse taseme ja ravimid.",
+ "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.": "Aja jooksul näitavad sissekanded, millised päästikud pursetele eelnevad, kui tihti jäid need sinu sisse, kuidas kahetsus aja jooksul muutub ja milliseid oskusi oled hinnanud abistavaks.",
+ "Got cut off in traffic and yelled until my throat hurt. Pulled over and waited it out.": "Keegi keeras liikluses ette ja ma karjusin, kuni kurk valutas. Sõitsin tee äärde ja ootasin, kuni see üle läks."
+}

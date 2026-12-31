@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<script>if(location.protocol!=='https:')location.replace('https:'+location.href.slice(location.protocol.length));</script>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Psichikos sveikatos dėsningumų analizė su DI - Surfacing</title>
+<meta name="description" content="Eksportuok savo Surfacing duomenis JSON formatu ir paprašyk ChatGPT, Claude ar Gemini išryškinti dėsningumus. Tavo duomenys, tavo užklausa, tavo įrenginys. Niekas nesiunčiama automatiškai.">
+<link rel="canonical" href="https://surfacingapp.com/lt/ai-analytics.html">
+<!-- lang -->
+<link rel="alternate" hreflang="en" href="https://surfacingapp.com/ai-analytics.html">
+<link rel="alternate" hreflang="es" href="https://surfacingapp.com/es/ai-analytics.html">
+<link rel="alternate" hreflang="fil" href="https://surfacingapp.com/fil/ai-analytics.html">
+<link rel="alternate" hreflang="fr" href="https://surfacingapp.com/fr/ai-analytics.html">
+<link rel="alternate" hreflang="de" href="https://surfacingapp.com/de/ai-analytics.html">
+<link rel="alternate" hreflang="pt" href="https://surfacingapp.com/pt/ai-analytics.html">
+<link rel="alternate" hreflang="ja" href="https://surfacingapp.com/ja/ai-analytics.html">
+<link rel="alternate" hreflang="it" href="https://surfacingapp.com/it/ai-analytics.html">
+<link rel="alternate" hreflang="ko" href="https://surfacingapp.com/ko/ai-analytics.html">
+<link rel="alternate" hreflang="nl" href="https://surfacingapp.com/nl/ai-analytics.html">
+<link rel="alternate" hreflang="pl" href="https://surfacingapp.com/pl/ai-analytics.html">
+<link rel="alternate" hreflang="sv" href="https://surfacingapp.com/sv/ai-analytics.html">
+<link rel="alternate" hreflang="da" href="https://surfacingapp.com/da/ai-analytics.html">
+<link rel="alternate" hreflang="nb" href="https://surfacingapp.com/nb/ai-analytics.html">
+<link rel="alternate" hreflang="fi" href="https://surfacingapp.com/fi/ai-analytics.html">
+<link rel="alternate" hreflang="cs" href="https://surfacingapp.com/cs/ai-analytics.html">
+<link rel="alternate" hreflang="hu" href="https://surfacingapp.com/hu/ai-analytics.html">
+<link rel="alternate" hreflang="ro" href="https://surfacingapp.com/ro/ai-analytics.html">
+<link rel="alternate" hreflang="el" href="https://surfacingapp.com/el/ai-analytics.html">
+<link rel="alternate" hreflang="tr" href="https://surfacingapp.com/tr/ai-analytics.html">
+<link rel="alternate" hreflang="ru" href="https://surfacingapp.com/ru/ai-analytics.html">
+<link rel="alternate" hreflang="uk" href="https://surfacingapp.com/uk/ai-analytics.html">
+<link rel="alternate" hreflang="id" href="https://surfacingapp.com/id/ai-analytics.html">
+<link rel="alternate" hreflang="ms" href="https://surfacingapp.com/ms/ai-analytics.html">
+<link rel="alternate" hreflang="vi" href="https://surfacingapp.com/vi/ai-analytics.html">
+<link rel="alternate" hreflang="th" href="https://surfacingapp.com/th/ai-analytics.html">
+<link rel="alternate" hreflang="hi" href="https://surfacingapp.com/hi/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://surfacingapp.com/zh-Hans/ai-analytics.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://surfacingapp.com/zh-Hant/ai-analytics.html">
+<link rel="alternate" hreflang="bn" href="https://surfacingapp.com/bn/ai-analytics.html">
+<link rel="alternate" hreflang="ar" href="https://surfacingapp.com/ar/ai-analytics.html">
+<link rel="alternate" hreflang="ur" href="https://surfacingapp.com/ur/ai-analytics.html">
+<link rel="alternate" hreflang="fa" href="https://surfacingapp.com/fa/ai-analytics.html">
+<link rel="alternate" hreflang="he" href="https://surfacingapp.com/he/ai-analytics.html">
+<link rel="alternate" hreflang="ta" href="https://surfacingapp.com/ta/ai-analytics.html">
+<link rel="alternate" hreflang="te" href="https://surfacingapp.com/te/ai-analytics.html">
+<link rel="alternate" hreflang="kn" href="https://surfacingapp.com/kn/ai-analytics.html">
+<link rel="alternate" hreflang="ml" href="https://surfacingapp.com/ml/ai-analytics.html">
+<link rel="alternate" hreflang="mr" href="https://surfacingapp.com/mr/ai-analytics.html">
+<link rel="alternate" hreflang="gu" href="https://surfacingapp.com/gu/ai-analytics.html">
+<link rel="alternate" hreflang="pa" href="https://surfacingapp.com/pa/ai-analytics.html">
+<link rel="alternate" hreflang="or" href="https://surfacingapp.com/or/ai-analytics.html">
+<link rel="alternate" hreflang="ca" href="https://surfacingapp.com/ca/ai-analytics.html">
+<link rel="alternate" hreflang="hr" href="https://surfacingapp.com/hr/ai-analytics.html">
+<link rel="alternate" hreflang="sk" href="https://surfacingapp.com/sk/ai-analytics.html">
+<link rel="alternate" hreflang="sl" href="https://surfacingapp.com/sl/ai-analytics.html">
+<link rel="alternate" hreflang="sw" href="https://surfacingapp.com/sw/ai-analytics.html">
+<link rel="alternate" hreflang="sr" href="https://surfacingapp.com/sr/ai-analytics.html">
+<link rel="alternate" hreflang="bg" href="https://surfacingapp.com/bg/ai-analytics.html">
+<link rel="alternate" hreflang="lt" href="https://surfacingapp.com/lt/ai-analytics.html">
+<link rel="alternate" hreflang="lv" href="https://surfacingapp.com/lv/ai-analytics.html">
+<link rel="alternate" hreflang="et" href="https://surfacingapp.com/et/ai-analytics.html">
+<link rel="alternate" hreflang="fa-AF" href="https://surfacingapp.com/prs/ai-analytics.html">
+<link rel="alternate" hreflang="ps" href="https://surfacingapp.com/ps/ai-analytics.html">
+<link rel="alternate" hreflang="so" href="https://surfacingapp.com/so/ai-analytics.html">
+<link rel="alternate" hreflang="am" href="https://surfacingapp.com/am/ai-analytics.html">
+<link rel="alternate" hreflang="ht" href="https://surfacingapp.com/ht/ai-analytics.html">
+<link rel="alternate" hreflang="hmn" href="https://surfacingapp.com/hmn/ai-analytics.html">
+<link rel="alternate" hreflang="my" href="https://surfacingapp.com/my/ai-analytics.html">
+<link rel="alternate" hreflang="ksw" href="https://surfacingapp.com/ksw/ai-analytics.html">
+<link rel="alternate" hreflang="ne" href="https://surfacingapp.com/ne/ai-analytics.html">
+<link rel="alternate" hreflang="x-default" href="https://surfacingapp.com/ai-analytics.html">
+<!-- /lang -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://surfacingapp.com/lt/ai-analytics.html">
+<meta property="og:title" content="Psichikos sveikatos dėsningumų analizė su DI - Surfacing DI analizė">
+<meta property="og:description" content="Įkelk eksportuotą JSON failą į ChatGPT, Claude ar Gemini ir gauk paprasta kalba pateiktų įžvalgų, kurių diagramos neparodo. Neprivaloma, o sprendžia pats pacientas.">
+<meta property="og:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
+<meta property="og:site_name" content="Surfacing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DI įžvalgos apie psichikos sveikatą - Surfacing">
+<meta name="twitter:description" content="Paprašyk ChatGPT ar Claude paprasta kalba paaiškinti tavo psichikos sveikatos duomenis. Dėsningumai, kurių diagramos niekada neparodys.">
+<meta name="twitter:image" content="https://surfacingapp.com/assets/og-image.png">
+<meta name="twitter:image:alt" content="Surfacing app icon with the words: Surfacing, private mental health symptom tracker. Offline, encrypted, no account.">
+<link rel="icon" href="/assets/favicon-32.png?v=4" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon.ico?v=4" sizes="any">
+<link rel="icon" href="/assets/icon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/assets/icon-96.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
+<meta name="theme-color" content="#050D1E">
+<link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=24">
+<noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+.ai-tool-card {
+  display: flex; align-items: center; gap: 16px;
+  padding: 18px 22px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); transition: border-color var(--transition);
+}
+.ai-tool-card:hover { border-color: rgba(139,92,246,0.4); }
+.ai-tool-logo {
+  width: 44px; height: 44px; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.ai-tool-card h4 { font-weight: 700; font-size: 15px; margin-bottom: 3px; }
+.ai-tool-card p  { font-size: 13px; color: var(--text3); }
+
+.chat-bubble {
+  border-radius: var(--radius-lg); padding: 18px 22px;
+  font-size: 15px; line-height: 1.8; position: relative;
+}
+.chat-bubble.user {
+  background: var(--blue-dim); border: 1px solid rgba(59,142,240,0.25);
+  border-radius: var(--radius-lg) var(--radius-lg) 4px var(--radius-lg);
+  color: var(--text);
+}
+.chat-bubble.ai {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 4px;
+  color: var(--text2);
+}
+.chat-bubble .speaker {
+  font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.chat-bubble.user .speaker { color: var(--blue); }
+.chat-bubble.ai .speaker { color: var(--teal); }
+.chat-thread { display: flex; flex-direction: column; gap: 16px; }
+
+.highlight-phrase { color: var(--blue); font-weight: 600; }
+.highlight-insight { color: #4ade80; font-weight: 600; }
+.highlight-warn { color: var(--amber); font-weight: 600; }
+
+.step-simple {
+  display: flex; align-items: flex-start; gap: 20px;
+  padding: 24px; background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.step-num {
+  width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+  background: var(--blue-dim); border: 2px solid var(--blue);
+  color: var(--blue); font-size: 15px; font-weight: 900;
+  display: flex; align-items: center; justify-content: center;
+}
+.step-simple h4 { font-weight: 700; margin-bottom: 5px; }
+.step-simple p  { color: var(--text2); font-size: 14px; line-height: 1.7; }
+
+.disclaimer-box {
+  background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.25);
+  border-radius: var(--radius); padding: 16px 20px;
+  display: flex; gap: 12px; align-items: flex-start;
+}
+.disclaimer-box p { font-size: 13px; color: var(--text2); line-height: 1.7; margin: 0; }
+.disclaimer-box strong { color: var(--amber); }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "AI Mental Health Pattern Analysis - ChatGPT, Claude & Gemini",
+  "description": "Export your Surfacing data as JSON and ask ChatGPT, Claude, or Gemini to surface patterns, trends, and personal insights.",
+  "url": "https://surfacingapp.com/ai-analytics.html"
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="/lt/" class="nav-logo"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180">Sur<span>facing</span></a>
+    <ul class="nav-links">
+      <li><a href="/lt/patients.html">Pacientams</a></li>
+      <li><a href="/lt/clinicians.html">Specialistams</a></li>
+      <li><a href="/lt/research.html">Tyrimams</a></li>
+      <li><a href="/lt/reporting.html">Ataskaitos</a></li>
+      <li><a href="/lt/ai-analytics.html" class="active">DI analitika</a></li>
+      <li><a href="/hipaa.html">HIPAA</a></li>
+      <li><a href="/demo/">Demonstracija</a></li>
+      <li><a href="/lt/download.html">Atsisiųsti</a></li>
+      <li><a href="#contact" class="nav-cta">Susisiek su mumis</a></li>
+    </ul>
+    <button type="button" class="nav-support" data-support-open aria-haspopup="dialog"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><span class="ns-long">Paremk kūrėją</span><span class="ns-short">Paremk</span></button>
+    <button class="hamburger" aria-label="Meniu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="/lt/">Pradžia</a><a href="/lt/patients.html">Pacientams</a><a href="/lt/clinicians.html">Specialistams</a> <a href="/lt/research.html">Tyrimams</a><a href="/lt/reporting.html">Ataskaitos</a><a href="/lt/ai-analytics.html">DI analizė</a><a href="/hipaa.html">HIPAA</a><a href="/demo/">Demonstracija</a><a href="/lt/download.html">Atsisiųsti</a><a href="#contact">Susisiek su mumis</a>
+</div>
+
+<!-- ── Hero ─────────────────────────────────────────────────────────────────── -->
+<div class="page-hero">
+  <div class="container-sm">
+    <span class="badge badge-purple" style="margin-bottom:20px;">🤖 DI analizė</span>
+    <h1 class="h1">Tavo duomenys yra skaičiai. <br>DI paverčia juos pasakojimu.</h1>
+    <p class="lead" style="margin-top:16px;">Jei tau priimtina pasidalyti asmeniniais psichikos sveikatos duomenimis su DI asistentu, kad geriau juos suprastum, gali eksportuoti JSON failą ir paprašyti bet kurio DI asistento paprasta kalba paaiškinti tavo epizodus, vertinimus ir įgūdžių balus: dėsningumus, sąsajas ir pastebėjimus, kurių vien diagramos ir skaičiai niekada neatskleis.</p>
+    <div class="disclaimer-box" style="margin-top:28px;text-align:left;max-width:600px;margin-left:auto;margin-right:auto;">
+      <span style="font-size:18px;">⚠️</span>
+      <p><strong>Tai NĖRA su HIPAA suderintas duomenų perdavimas.</strong> Sveikatos duomenų įkėlimas į bet kurią trečiosios šalies DI paslaugą nepatenka į HIPAA sistemą. Ši funkcija visiškai neprivaloma ir valdoma paties paciento. Surfacing niekur nesiunčia tavo duomenų: tu sprendi, ar ir kada ja naudotis.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── How it works ──────────────────────────────────────────────────────────── -->
+<section class="tight" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="grid-3" style="gap:16px;">
+      <div class="step-simple fade-up fade-up-delay-1">
+        <div class="step-num">1</div>
+        <div>
+          <h4>Eksportuok JSON failą</h4>
+          <p>Surfacing programėlėje eksportuok ataskaitą ir ją atidaryk. Paliesk „DI JSON failas“, kad išsaugotum savo įrašus paprasto teksto faile.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-2">
+        <div class="step-num">2</div>
+        <div>
+          <h4>Įkelk į bet kurį DI</h4>
+          <p>Atverk ChatGPT, Claude arba Gemini. Pridėk JSON failą arba įklijuok jo turinį ir paprasta kalba užduok klausimą.</p>
+        </div>
+      </div>
+      <div class="step-simple fade-up fade-up-delay-3">
+        <div class="step-num">3</div>
+        <div>
+          <h4>Perskaityk pasakojimą</h4>
+          <p>DI paverčia tavo skaičius dėsningumais, paprasta kalba parašytomis santraukomis ir pastebėjimais, kurių lentelė tiesiog negali atskleisti.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Analysis tool: the free report and how to make one ──────────────────────── -->
+<section id="analysis-tool" style="background:var(--surface);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Nemokama ataskaita</div>
+      <h2 class="h2">Ataskaita iš tavo paties dienoraščio</h2>
+      <p class="lead">Nerekomenduojame įkelti savo sveikatos duomenų į DI. Žmonės to prašė, todėl ši galimybė yra, jei jos nori, o sprendimą priimi savo nuožiūra. Štai kaip tai padaryti.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="card">
+        <h4>Ką gausi</h4>
+        <p>Viena diagrama, rodanti stiprumo kaitą. Tavo atkarpos rodomos kaip įrašų istorijos skyriai, o diagramoje pažymėta vaistų vartojimo pradžia, pabaiga ir dozės pakeitimai. Naujesnės programėlės versijos į failą taip pat įtraukia telefono duomenis apie miegą, žingsnius, mankštą ir ramybės pulsą, ir juos gali įjungti šalia diagramos.</p>
+        <p style="margin-top:10px;">Žemiau yra po skiltį kiekvienai tavo būklės išdėstymo daliai, kiekviena su savo diagrama: dirgikliai, padėję įgūdžiai, ką sako tavo dienoraštis, taip pat miegas ir judėjimas, palyginti su tavo savijauta, jei šie duomenys yra faile. Iš pradžių skiltys suskleistos, tad pirma perskaitai išvadą ir išskleidi tai, ką nori. Viršuje pateikiamas trumpas sąrašas „Aptarti per seansą“. Tai, kam dar trūksta duomenų, išvardijama pabaigoje, o ne spėliojama.</p>
+        <p style="margin-top:10px;">Kiekvienai iš 47 programėlėje esančių būklių yra atskiras išdėstymas, o tavo paties sukurtoms būklėms skirtas bendras.</p>
+      </div>
+      <div class="card">
+        <h4>Kaip ją sukurti</h4>
+        <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
+          <li>Surfacing programėlėje eksportuok ataskaitą ir atidaryk ją su savo slaptažodžiu. Paliesk <strong>DI JSON failas</strong>, kad išsaugotum failą. 1.6.34 ir naujesnėse versijose atsarginės kopijos failas (<strong>Nustatymai</strong>, tada <strong>Išsaugoti ats. k. failą</strong>) yra tas pats failas, apsaugotas atsarginės kopijos slaptažodžiu, todėl tinka bet kuris iš jų.</li>
+          <li>Atidaryk Claude arba ChatGPT. Tik pirmą kartą pridėk jungtį. Claude: <strong>Settings</strong>, tada <strong>Connectors</strong>, tada <strong>Add custom connector</strong>. Pavadink ją Surfacing ir įklijuok <code>https://mcp.surfacingapp.com/mcp</code>. ChatGPT: atidaryk <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing įskiepių kataloge</a> ir spustelėk Connect. Prisijungti nereikia.</li>
+          <li>Pradėk pokalbį ir pridėk failą. Jei tai atsarginė kopija, tavo DI paprašys atsarginės kopijos slaptažodžio.</li>
+          <li>Tavo DI pirmiausia paklaus dviejų dalykų: ar tikrai nori, kad tavo dienoraštis būtų ten analizuojamas, ir ar nori Surfacing ataskaitos, ar paties DI įžvalgų. Atsakyk į abu klausimus.</li>
+          <li>Palauk nuo 3 iki 5 minučių. Gausi vieno puslapio ataskaitą, kurią galėsi išsaugoti.</li>
+        </ol>
+        <p style="margin-top:12px;">Naudoji kitą DI? Pridėk failą ir paprašyk vadovautis <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+      </div>
+      <div class="card">
+        <h4>Jis niekada negauna tavo duomenų</h4>
+        <p>Jungtis nepaima jokių tavo duomenų. Ji tik nurodo tavo DI, kaip išdėstyti ataskaitą ir nubraižyti diagramas bei grafikus. Tavo paties DI, Claude ar ChatGPT, perskaito tavo failą ir visą darbą atlieka tavo pokalbyje. Niekas iš tavo failo nepatenka pas mus ir neperduodama per mūsų serverius.</p>
+        <p style="margin-top:10px;">Daugiausia, ką tavo DI kada nors nusiunčia jungčiai, yra būklės pavadinimas, pavyzdžiui, OKS ar sielvartas, kad gautų tinkamą išdėstymą. Serveris nieko nesaugo ir neregistruoja.</p>
+        <p style="margin-top:10px;">DI JSON failas neužšifruotas, todėl niekam jo neatskleisk. Atsarginės kopijos failas užrakintas tavo slaptažodžiu. Nuo 1.6.34 versijos abu failai turi DI saugos patikrą, tad tavo DI paklaus tavęs prieš skaitydamas dienoraštį.</p>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:18px;flex-shrink:0;">🔒</span>
+        <p><strong>Kaip išlaikomas suderinamumas su HIPAA.</strong> Surfacing laiko tavo duomenis tavo telefone, o ataskaitų įrankis jų niekada negauna. Įkelti failą į DI paslaugą ar ne, sprendi tu, ir tam HIPAA netaikoma, nes ji neapima plačiajai visuomenei skirtų DI paslaugų. Įrankis to niekaip nekeičia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Which AI tools ────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Tinkami įrankiai</div>
+      <h2 class="h2">Veikia su bet kuriuo pagrindiniu DI asistentu</h2>
+      <p class="lead">Įkelk JSON kaip pridėtą failą arba tiesiog įklijuok jo turinį. Specialiai nieko nustatyti nereikia.</p>
+    </div>
+    <div class="grid-2" style="gap:12px;max-width:700px;margin:0 auto;" class="fade-up">
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(16,163,127,0.15);">🟢</div>
+        <div><h4>ChatGPT (GPT-4o)</h4><p>Pridėk JSON kaip failą. Puikiai analizuoja duomenis ir kuria pasakojimą. Diagramoms naudok duomenų analizės režimą.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(212,155,89,0.15);">🟠</div>
+        <div><h4>Claude (Anthropic)</h4><p>Įklijuok JSON tiesiogiai arba įkelk kaip failą. Gerai atpažįsta subtilius dėsningumus ir rašo empatiškas, aiškias santraukas.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(66,133,244,0.15);">🔵</div>
+        <div><h4>Gemini (Google)</h4><p>Įkelk JSON kaip pridėtą failą. Gerai analizuoja laiko dėsningumus, kai įrašų daug.</p></div>
+      </div>
+      <div class="ai-tool-card">
+        <div class="ai-tool-logo" style="background:rgba(59,142,240,0.15);">🔷</div>
+        <div><h4>Microsoft Copilot</h4><p>Įklijuok arba pridėk. Gerai tinka struktūruotoms santraukoms, kurias gali tiesiai perkelti į dokumentą ar seanso pastabas.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Sample AI Responses ───────────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Pokalbių pavyzdžiai</div>
+      <h2 class="h2">Ką gali pamatyti DI, bet neparodo tavo diagramos</h2>
+      <p class="lead">Tai pavyzdiniai atsakymai, rodantys, kokių įžvalgų DI gali pateikti pagal Surfacing JSON duomenis. Tokius dėsningumus sunku pastebėti skaičių lentelėje.</p>
+    </div>
+
+    <!-- Sample 1: GAD -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-teal">Generalizuotas nerimo sutrikimas: 6 savaičių duomenys</div>
+        <div style="font-size:13px;color:var(--text3);">42 įrašai · worry_topic, stiprumas, įgūdžių įrašai</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Tu</div>
+          Štai mano Surfacing programėlės duomenys už pastarąsias 6 savaites. Kokius dėsningumus matai mano nerimo epizoduose? Ką turėčiau pasakyti savo terapeutui?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">DI atsakymas</div>
+          <p>Iš tavo duomenų matyti, kad nerimas nėra atsitiktinis: jis <span class="highlight-warn">glaudžiai susijęs su sekmadienio vakarais ir perėjimu į darbo savaitę.</span> Iš 42 įrašytų epizodų 28 buvo darbo dienomis, o <span class="highlight-warn">9 iš 12 stipriausių įrašų (įvertintų 8 ar daugiau) padaryti sekmadienį tarp 4 ir 8 val. vakaro.</span> Šeštadienių rytais vidutinis stiprumas būna žemiausias (3.1), net kai prieš tai prastai miegojai.</p>
+          <br>
+          <p>Tavo nerimo temos rodo nuoseklų vaizdą: <span class="highlight-phrase">„darbo rezultatai“</span> minimi 67% stipriausių įrašų, o <span class="highlight-phrase">„finansai“</span> telkiasi būtent paskutinę kiekvieno mėnesio savaitę. Verta atkreipti dėmesį, kad šios temos sutampa: sunkiausiuose įrašuose jos abi dažnai atsiranda tuo pačiu metu.</p>
+          <br>
+          <p>Kalbant apie įgūdžius, <span class="highlight-insight">lėtas ritmingas kvėpavimas aiškiai yra tavo stipriausia priemonė (vidutinis veiksmingumas 8.1, 11 naudojimų).</span> Tačiau svarbus ir laikas: jis veikia gerokai geriau, kai jį įrašai per 10 minučių nuo epizodo pradžios. Trys iš keturių žemiausių veiksmingumo įvertinimų yra įrašuose, kuriuose pažymėjai, kad epizodas jau tęsėsi 30 minučių ar ilgiau. <span class="highlight-insight">Panašu, kad tau labai svarbu jį pastebėti anksčiau.</span></p>
+          <br>
+          <p>Štai dėsningumas, kurio neparodytų jokia diagrama: <span class="highlight-insight">5 iš 6 dienų, kai įrašei prasmingą bendravimą su artimais draugais ar šeima, vidutinis epizodų stiprumas tą dieną buvo 3,6, palyginti su 7,1 panašiomis dienomis, praleistomis vienumoje ar su bendradarbiais.</span> Trijuose mažiausio stiprumo šeštadienių įrašuose paminėtas laikas su žmonėmis, kuriuos apibūdinai kaip raminančius ar padedančius įsižeminti. Galbūt tavo duomenys tyliai sako, kad tam tikri santykiai yra ne tik malonūs: jie gali būti dalis to, kas padeda tau jaustis ramiau.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Tokios įžvalgos stulpelinėje diagramoje nematyti: ji slypi ryšyje tarp socialinio konteksto, paros laiko ir stiprumo dešimtyse įrašų. Kad ji išryškėtų, DI turėjo sugretinti visus tris laukus.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 2: BPD/DBT -->
+    <div style="margin-bottom:64px;" class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-purple">Ribinis asmenybės sutrikimas: DBT įgūdžių stebėjimas</div>
+        <div style="font-size:13px;color:var(--text3);">31 įrašas · įgūdžių žurnalai, dirgiklių tipai, gailesčio lygiai</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Tu</div>
+          Jau du mėnesius stebiu savo DBT įgūdžius su Surfacing. Kas man iš tikrųjų padeda, o kas ne? Atrodo, kad niekas neveikia, bet duomenys galbūt rodo ką kita.
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">DI atsakymas</div>
+          <p>Tavo įgūdžių duomenys rodo sudėtingesnį vaizdą nei „niekas neveikia“, todėl verta atidžiai pažvelgti į kontekstą, ne tik į vidurkius.</p>
+          <br>
+          <p><span class="highlight-insight">Panaudojus TIPP, „šiek tiek palengvėjimo“ pažymėta 100% atvejų (visus 3 kartus)</span>, ir visi trys buvo didelio stiprumo epizodai (įvertinti 8 ar daugiau), įrašyti vakare. Tai rečiausiai tavo naudojamas įgūdis, bet jis gali ypač tikti tada, kai emocijas suvaldyti sunkiausia.</p>
+          <br>
+          <p>Ritmiškas kvėpavimas, dažniausiai tavo naudojamas įgūdis (11 kartų), rodo <span class="highlight-warn">didžiausius svyravimus iš visų įgūdžių tavo duomenyse:</span> naudojant ryte ar dieną veiksmingumas siekia 9, o po 19 val. nukrenta vidutiniškai iki 5. Vėlyvo vakaro įrašus, kai jis padėjo mažiau, kai kas sieja: <span class="highlight-warn">daugumoje jų dirgiklio tipas nurodytas kaip „palikimo užuomina“.</span> Fiziologiškai ir emociškai tai kitokia būsena nei bendras stresas, ir kvėpavimo technikos gali būti ne tokios veiksmingos, kai toks reguliacijos sutrikimas jau suaktyvėjęs.</p>
+          <br>
+          <p>Verta pažvelgti ir į įrašus, kai emocijai buvo pasiduota (7 iš 31). Šešiuose iš tų septynių po 20 ar net 40 minučių įrašytas stiprus gailestis. Tačiau vieninteliame kitokiame, antradienio vakaro įraše, buvo pritaikytas radikalus priėmimas, o jo veiksmingumas įvertintas 7/10. <span class="highlight-insight">Imtis maža, bet tai vienintelis įrašas su pasidavimu emocijai, po kurio nebuvo stipraus gailesčio.</span></p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Ką verta aptarti su savo DBT terapeutu: TIPP taikymą, kai vėlai vakare emocijas suvaldyti labai sunku, ir tai, kuo palikimo užuominos sukelti epizodai skiriasi nuo kitų dirgiklių sukeltų epizodų.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sample 3: PTSD + chronic pain -->
+    <div class="fade-up">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+        <div class="badge badge-amber">PTSS ir lėtinis skausmas: gretutinių būklių stebėjimas</div>
+        <div style="font-size:13px;color:var(--text3);">58 įrašai apie 2 būkles · 9 savaitės</div>
+      </div>
+      <div class="chat-thread">
+        <div class="chat-bubble user">
+          <div class="speaker">Tu</div>
+          Surfacing programėlėje stebiu ir PTSS epizodus, ir lėtinio skausmo paūmėjimus. Ar mano duomenyse matyti koks nors ryšys tarp jų?
+        </div>
+        <div class="chat-bubble ai">
+          <div class="speaker">DI atsakymas</div>
+          <p>Taip, ir gana aiškus. <span class="highlight-warn">Per 7 iš 9 savaičių, kai vedei įrašus, stipriausi PTSS epizodai pasireiškė per 48 valandas nuo lėtinio skausmo paūmėjimo, įvertinto 7 ar daugiau.</span> Panašu, kad ryšys veikia abiem kryptimis: skausmo paūmėjimai, regis, eina prieš PTSS suintensyvėjimą, tačiau trys stipriausio skausmo įrašai taip pat atsirado per 24 valandas po stipraus PTSS epizodo.</p>
+          <br>
+          <p>Konkrečiai: stipriausių skausmo paūmėjimų (nuo 8 iki 10) vidutinis stiprumas yra 4.1 tomis dienomis, kai neįrašyta jokio PTSS aktyvumo. Dienomis, kurios patenka į 24 valandų laikotarpį nuo PTSS epizodo, šis vidurkis pašoka iki <span class="highlight-warn">7.8.</span> Tai nėra atsitiktinis svyravimas, tai pastovus abipusis dėsningumas visuose tavo duomenyse.</p>
+          <br>
+          <p>Matyti ir ryšys su miegu: <span class="highlight-phrase">kiekvieną kartą, kai įrašytas trumpesnis nei 4 valandų miegas, per 36 valandas atsirado bent po vieną įrašą apie abi būkles.</span> Panašu, kad prastas miegas yra bendras pradinis veiksnys, nuosekliai einantis prieš dienas, kai stipriai pasireiškia kelios būklės.</p>
+          <br>
+          <p style="font-size:13px;color:var(--text3);border-top:1px solid var(--border);padding-top:12px;margin-top:4px;"><em>Kaip tik tokių dėsningumų tarp būklių nematyti, kai simptomai stebimi atskirai. Apsvarstyk galimybę tuo pasidalyti ir su terapeutu, ir su skausmo specialistu: tai gali pakeisti, kaip jie derina tavo priežiūrą.</em></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer-box" style="margin-top:40px;">
+      <span style="font-size:18px;flex-shrink:0;">ℹ️</span>
+      <p><strong>Šie atsakymai yra tik iliustraciniai.</strong> Pavyzdžiams sukurti naudoti pavyzdiniai duomenys. Jūsų gaunami DI atsakymai atspindės Jūsų tikrai įrašytus duomenis. DI pateikiami atsakymai nėra klinikinis įvertinimas, todėl jais neturėtumėte remtis priimdami sprendimus dėl sveikatos ar gydymo. Pastebėtus dėsningumus visada aptarkite su licencijuotu specialistu.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── What to ask ───────────────────────────────────────────────────────────── -->
+<section>
+  <div class="container">
+    <div class="section-head fade-up">
+      <div class="label">Užklausų idėjos</div>
+      <h2 class="h2">Ko iš tikrųjų klausti</h2>
+      <p class="lead">Įkėlęs/-usi savo JSON failą, nukopijuok šias užklausas tiesiai į bet kurį DI asistentą.</p>
+    </div>
+    <div class="grid-2" style="gap:16px;" class="fade-up">
+      <div class="card" style="border-left:3px solid var(--blue);">
+        <div class="label" style="margin-bottom:10px;color:var(--blue);">Pasiruošimas seansui</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Parašyk 3 pastraipų mano pastarųjų 4 savaičių psichikos sveikatos duomenų santrauką paprasta kalba: kokie dėsningumai ryškėja, kurie įgūdžiai padeda ir kas, regis, lemia sunkiausius mano epizodus.“</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--purple);">
+        <div class="label" style="margin-bottom:10px;color:var(--purple);">Dėsningumų paieška</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Ar sunkiausiuose mano epizoduose yra dėsningumų, kurių galbūt nepastebiu? Pažvelk į paros laiką, savaitės dieną, dirgiklio tipą ir tai, ką veikiau prieš tai.“</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--teal);">
+        <div class="label" style="margin-bottom:10px;color:var(--teal);">Įgūdžių analizė</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Kurie įveikos įgūdžiai, remiantis mano duomenimis, man padeda geriausiai? Kada jie veikia, o kada ne? Ką turėčiau naudoti dažniau?“</p>
+      </div>
+      <div class="card" style="border-left:3px solid var(--amber);">
+        <div class="label" style="margin-bottom:10px;color:var(--amber);">Pokyčiai laikui bėgant</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Palygink mano pirmųjų 3 savaičių duomenis su paskutinių 3 savaičių duomenimis. Ar man geriau, blogiau, ar niekas nesikeičia? Kas keičiasi?“</p>
+      </div>
+      <div class="card" style="border-left:3px solid #e05555;">
+        <div class="label" style="margin-bottom:10px;color:#e05555;">Dirgiklių apžvalga</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Kokie yra 5 pagrindiniai mano dirgikliai pagal dažnumą ir epizodų stiprumą? Ar kurių nors iš jų galima išvengti arba juos pakeisti?“</p>
+      </div>
+      <div class="card" style="border-left:3px solid #4ade80;">
+        <div class="label" style="margin-bottom:10px;color:#4ade80;">Laimėjimai ir stiprybės</div>
+        <p style="color:var(--text2);font-size:14px;line-height:1.8;font-style:italic;">„Žiūrint į mano duomenis, kas sekasi gerai? Kas bendra mano geroms dienoms? Ką man daryti dažniau?“</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Privacy full disclaimer ───────────────────────────────────────────────── -->
+<section style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Svarbi informacija</div>
+      <h2 class="h2">Ką turėtumėte žinoti prieš naudodamiesi šia funkcija</h2>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:16px;" class="fade-up">
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+        <div>
+          <p><strong>NEATITINKA HIPAA principų.</strong> Psichikos sveikatos duomenų įkėlimas į ChatGPT, Claude, Gemini ar bet kurią kitą trečiosios šalies DI paslaugą nėra su HIPAA suderintas duomenų perdavimas. Šios paslaugos veikia pagal savo privatumo politiką ir paslaugų teikimo sąlygas, o ne pagal verslo partnerio sutartį (Business Associate Agreement). Nesinaudokite šia funkcija, jei Jūsų duomenyse yra informacijos apie kitus žmones arba jei esate subjektas, kuriam taikoma HIPAA, ir dalijatės pacientų duomenimis.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🧠</span>
+        <div>
+          <p><strong>Tai nėra klinikinis įvertinimas.</strong> DI sugeneruota Jūsų Surfacing duomenų analizė nėra diagnozė, rizikos įvertinimas ar klinikinė rekomendacija. DI modeliai gali atpažinti dėsningumus duomenyse, bet negali įvertinti klinikinio konteksto, savižudybės rizikos, būklės staigaus pablogėjimo (dekompensacijos) ar viso Jūsų psichikos sveikatos vaizdo. DI santraukas parodykite savo gydytojui ar terapeutui ir nesiimkite veiksmų vien jų pagrindu.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">🔒</span>
+        <div>
+          <p><strong>Surfacing neliečia Jūsų DI duomenų.</strong> Eksportuotas JSON failas yra Jūsų įrenginyje. Surfacing niekaip nedalyvauja, nemato ir neturi prieigos prie jokių duomenų, kuriuos įkeliate į trečiosios šalies DI. Tam, kuo dalijatės su DI paslauga, galioja tik tos paslaugos sąlygos, todėl perskaitykite jas prieš įkeldami sveikatos informaciją.</p>
+        </div>
+      </div>
+      <div class="disclaimer-box">
+        <span style="font-size:22px;flex-shrink:0;">✅</span>
+        <div>
+          <p><strong>Sprendžiate tik Jūs.</strong> Ši funkcija neprivaloma. Daugeliui naudotojų DI sugeneruotos santraukos labai padeda geriau suprasti save ir pasiruošti seansams. Daugelis kitų renkasi savo duomenų niekam neatskleisti. Abu pasirinkimai yra tinkami. Klinikinė HTML ataskaita išlieka privatumą saugantis, su HIPAA suderintas būdas dalytis informacija su savo gydytoju ar terapeutu. Žr., <a href="/lt/reporting.html">kaip veikia ataskaitos</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Contact ───────────────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="cta-section fade-up">
+      <div class="label" style="margin-bottom:16px;">Susisiek</div>
+      <h2 class="h2" style="margin-bottom:16px;">Turi klausimų apie Surfacing?</h2>
+      <p class="lead" style="margin-bottom:32px;max-width:480px;margin-left:auto;margin-right:auto;">Surfacing jau yra App Store ir Google Play. Turi klausimą? Parašyk mums.</p>
+      <p style="color:var(--text3);font-size:14px;margin-top:16px;">Patogiau el. paštu? <a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></p>
+      <div style="max-width:480px;margin:0 auto;">
+        <div id="form-success" class="form-success">✓ Ačiū! Susisieksime su tavimi.</div>
+        <form class="form" id="contact-form" action="https://formspree.io/f/mjgjdewa" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Vardas (neprivaloma)</label>
+              <input type="text" id="fname" name="first_name" placeholder="Vardenė">
+            </div>
+            <div class="form-group">
+              <label for="email">El. paštas (neprivaloma)</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com">
+            </div>
+          </div>
+          <input type="hidden" name="role" value="ai-analytics-interest">
+          <div class="form-group">
+            <label for="message">Turi klausimų apie eksportavimo DI analizei funkciją?</label>
+            <textarea id="message" name="message" placeholder="Parašyk, kuo galime padėti…" style="min-height:80px;" required></textarea>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="device">Ką naudoji?</label>
+              <select id="device" name="device">
+                <option value="Not said">Pasirink vieną (neprivaloma)</option>
+                <option value="iPhone">iPhone</option>
+                <option value="Android phone">Android telefoną</option>
+                <option value="Computer or tablet">Kompiuterį arba planšetę</option>
+                <option value="Opening a report someone sent me">Atidarau man atsiųstą ataskaitą</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="app-version">Programėlės versija (neprivaloma)</label>
+              <input type="text" id="app-version" name="app_version" placeholder="1.6" autocomplete="off">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Siųsti žinutę</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/lt/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
+        <p>Privati, pirmiausia darbui be interneto sukurta psichikos sveikatos simptomų ir epizodų sekimo programėlė. Visi duomenys lieka įrenginyje.</p><div class="footer-social" aria-label="Surfacing socialiniuose tinkluose"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing „Instagram“ tinkle"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://www.threads.com/@surfacingapp" target="_blank" rel="me noopener" aria-label="Surfacing „Threads“ tinkle"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" transform="translate(1.2 1.2) scale(.9)" d="M12.19 24h-.01c-3.58-.02-6.33-1.2-8.18-3.51C2.35 18.44 1.5 15.59 1.47 12.01v-.02c.03-3.58.88-6.43 2.53-8.48C5.85 1.2 8.6.02 12.18 0h.01c2.75.02 5.04.73 6.83 2.1 1.68 1.29 2.86 3.13 3.51 5.47l-2.04.57c-1.1-3.96-3.9-5.98-8.3-6.02-2.91.02-5.11.94-6.54 2.72C4.31 6.5 3.62 8.91 3.59 12c.03 3.09.72 5.5 2.06 7.16 1.43 1.78 3.63 2.7 6.54 2.72 2.62-.02 4.36-.63 5.8-2.05 1.65-1.61 1.62-3.59 1.09-4.8-.31-.71-.87-1.3-1.63-1.75-.19 1.35-.62 2.45-1.28 3.27-.89 1.1-2.14 1.7-3.73 1.79-1.2.07-2.36-.22-3.26-.8-1.06-.69-1.69-1.74-1.75-2.96-.07-1.19.41-2.29 1.33-3.08.88-.76 2.12-1.21 3.58-1.29a13.85 13.85 0 0 1 3.02.14c-.13-.74-.38-1.33-.75-1.76-.51-.59-1.31-.88-2.36-.89h-.03c-.84 0-1.99.23-2.72 1.32L7.73 7.85c.98-1.45 2.57-2.26 4.48-2.26h.04c3.19.02 5.1 1.98 5.29 5.39.11.05.22.09.32.14 1.49.7 2.58 1.76 3.15 3.07.8 1.82.87 4.79-1.55 7.16-1.85 1.81-4.09 2.63-7.28 2.65zm1-11.69c-.24 0-.49.01-.74.02-1.84.1-2.98.95-2.92 2.14.07 1.26 1.45 1.84 2.78 1.77 1.22-.07 2.82-.54 3.09-3.71a10.5 10.5 0 0 0-2.22-.22z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing „X“ tinkle"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.tiktok.com/@surfacingapp" target="_blank" rel="me noopener" aria-label="Surfacing „TikTok“ tinkle"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" transform="translate(1.2 1.2) scale(.9)" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing „Reddit“ tinkle"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div><a class="footer-alt-badge" href="https://alternativeto.net/software/surfacing/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="/assets/alternativeto-badge.svg" alt="Surfacing svetainėje AlternativeTo" width="171" height="55" loading="lazy"></a><a class="footer-saashub-badge" href="https://www.saashub.com/surfacing?utm_source=badge&amp;utm_campaign=badge" target="_blank" rel="noopener"><img src="/assets/saashub-badge.png" alt="Surfacing „SaaSHub“ svetainėje" width="165" height="55" loading="lazy"></a>
+      </div>
+      <div class="footer-col"><h5>Programėlė</h5><ul>
+          <li><a href="/lt/patients.html">Pacientams</a></li>
+          <li><a href="/lt/clinicians.html">Gydytojams ir terapeutams</a></li>
+          <li><a href="/lt/research.html">Tyrimams</a></li>
+          <li><a href="/lt/mcp.html">DI asistentams</a></li>
+          <li><a href="/lt/download.html">Atsisiųsti</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Naršyk</h5>
+        <ul>
+          <li><a href="/lt/best/">Geriausios programėlės</a></li>
+          <li><a href="/compare.html">Palygink programėles</a></li>
+          <li><a href="/demo/">Demonstracija</a></li>
+          <li><a href="/lt/sample-report.html">Ataskaitos pavyzdys</a></li>
+          <li><a href="/lt/conditions/">Būklės</a></li>
+          <li><a href="/lt/feelings.html">Jausmų sąrašas</a></li>
+          <li><a href="/lt/feelings-wheel.html">Jausmų ratas</a></li>
+          <li><a href="/choose-private-mental-health-app.html">Kaip išsirinkti privačią programėlę</a></li>
+          <li><a href="/press.html">Medžiaga žiniasklaidai</a></li>
+        </ul>
+      </div>
+      <div class="footer-col"><h5>Analizė</h5><ul><li><a href="/lt/reporting.html">Klinikinės ataskaitos</a></li><li><a href="/lt/ai-analytics.html">DI analitika</a></li><li><a href="/hipaa.html">HIPAA apžvalga</a></li></ul></div>
+      <div class="footer-col"><h5>Kontaktai</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/lt/#contact">Bendra užklausa</a></li><li><a href="/lt/clinicians.html#contact">Klinikiniai partneriai</a></li><li><a href="/lt/research.html#contact">Bendri tyrimai</a></li></ul></div>
+    </div>
+    <div class="footer-badges">
+      <p class="footer-badges-label">Jau galima atsisiųsti iš</p>
+      <div class="footer-badges-row">
+        <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge-official" target="_blank" rel="noopener"><img class="sb-img sb-apple" src="/assets/badges/apple-lt.svg" alt="Atsisiųsk iš App Store" width="120" height="40"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge-official" target="_blank" rel="noopener"><img class="sb-img sb-google" src="/assets/badges/google-play-lt.png" alt="Atsisiųsk iš Google Play" width="135" height="52" style="--s:1.3021;--t:0.151;--r:0;--b:0.151;--l:0"></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Knight Developers LLC. Visos teisės saugomos.</span> <span>Surfacing nėra medicinos priemonė · Nepakeičia specialistų pagalbos</span> <span>Kuriant nuo pat pradžių galvota apie privatumą · <a href="/privacy.html">Surfacing programėlė nerenka jokių duomenų. Niekada.</a></span>
+    </div>
+  </div>
+</footer>
+<script src="/js/languages.js?v=5" defer></script>
+<script src="/js/main.js?v=17" defer></script>
+</body>
+</html>

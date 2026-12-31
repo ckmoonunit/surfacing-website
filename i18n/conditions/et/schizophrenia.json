@@ -1,0 +1,15 @@
+{
+ "Psychosis": "Psühhoos",
+ "Reality check": "Tegelikkusega võrdlemine",
+ "Is there an app to track psychosis symptoms?": "Kas on olemas rakendus psühhoosi sümptomite jälgimiseks?",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Rakenduses Surfacing on seisund „Skisofreenia / skisoafektiivne häire“. Igas sissekandes saab kirja panna sümptomi tüübi, kas said seda tegelikkusega võrrelda, ravimid, tugevuse taseme, tunded, kehalised sümptomid ja kasutatud oskuse. Rakendus on iPhone'is ja Androidis tasuta.",
+ "Does the app send my entries anywhere?": "Kas rakendus saadab mu sissekandeid kuhugi?",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "Ei. Pole ei kontot ega serverit. Ainus võrgupäring küsib App Store'ilt või Google Play'lt, kas uuendus on saadaval, ega saada ühtegi sinu andmet. Sina otsustad, kas ja millal aruande eksportida.",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "Psühhoosi sümptomite päevik: tüüp, tegelikkuse kontroll, ravimid",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "Pane kirja skisofreenia ja skisoafektiivse häire sümptomid: hallutsinatsioon, luulumõte, segane mõtlemine, negatiivsed sümptomid või paranoia, kas said seda tegelikkusega võrrelda, ja ravimid. Tasuta ja privaatne.",
+ "Schizophrenia and schizoaffective disorder": "Skisofreenia ja skisoafektiivne häire",
+ "Symptom journal for schizophrenia and psychosis": "Skisofreenia ja psühhoosi sümptomite päevik",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacing on tasuta päevikurakendus iPhone'ile ja Androidile, milles on seisund „Skisofreenia / skisoafektiivne häire“. Igas sissekandes saab kirja panna sümptomi tüübi (hallutsinatsioon, luulumõte, segane mõtlemine, negatiivne sümptom, paranoia), kas suutsid seda tegelikkusega võrrelda ja kas võtsid täna ravimeid.",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "Aja jooksul näitavad sissekanded, mis tüüpi sümptomeid esineb kõige rohkem, kui sageli tegelikkusega võrdlemine toimis, kuidas need haakuvad ravimite võtmise päevadega ja millised oskused on sinu hinnangul aidanud.",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "Kuulsin jälle koridorist oma nime. Küsisin toakaaslaselt. Keegi polnud hüüdnud."
+}

@@ -333,7 +333,7 @@ ${hreflang(url)}<meta property="og:type" content="website">
 <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="${root(depth)}assets/icon-180.png?v=4">
-<link rel="stylesheet" href="${root(depth)}css/style.css?v=23">
+<link rel="stylesheet" href="${root(depth)}css/style.css?v=24">
 <link rel="stylesheet" href="${root(depth)}css/feelings.css?v=__CSSVER__">
 ${langHead}<script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>`;

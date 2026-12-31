@@ -1,0 +1,15 @@
+{
+ "Psychosis": "Saikosisi",
+ "Reality check": "Kukagua kama ni kweli",
+ "Is there an app to track psychosis symptoms?": "Je, kuna app ya kufuatilia dalili za saikosisi?",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing ina hali ya afya ya Skizofrenia / Ugonjwa wa skizoafektivu. Kila kumbukumbu inaweza kurekodi aina ya dalili, kama uliweza kukagua kama ni kweli, dawa, kiwango, hisia, dalili za mwili na mbinu uliyotumia. Ni bure kwenye iPhone na Android.",
+ "Does the app send my entries anywhere?": "Je, app hutuma kumbukumbu zangu mahali popote?",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "Hapana. Hakuna akaunti wala seva. Ombi pekee la mtandao huuliza App Store au Google Play kama kuna sasisho, na halitumi data yako yoyote. Wewe ndiye unachagua kama utahamisha ripoti nje, na lini.",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "Shajara ya Dalili za Saikosisi: Aina ya Dalili, Ukaguzi wa Ukweli, Dawa",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "Rekodi dalili za skizofrenia na ugonjwa wa skizoafektivu: kuhisi yasiyopo, imani potofu, mawazo yaliyovurugika, dalili hasi au shuku kali, kama uliweza kukagua kama ni kweli, na dawa. Bure na ya faragha.",
+ "Schizophrenia and schizoaffective disorder": "Skizofrenia na ugonjwa wa skizoafektivu",
+ "Symptom journal for schizophrenia and psychosis": "Shajara ya dalili za skizofrenia na saikosisi",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacing ni app ya bure ya shajara kwa iPhone na Android yenye hali ya afya ya Skizofrenia / Ugonjwa wa skizoafektivu. Kila kumbukumbu inaweza kurekodi aina ya dalili (kuhisi yasiyopo, imani potofu, mawazo yaliyovurugika, dalili hasi, shuku kali), kama uliweza kukagua kama ni kweli, na kama ulikunywa dawa zako leo.",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "Kadiri muda unavyopita, kumbukumbu zinaonyesha ni aina zipi za dalili zinazotokea zaidi, ni mara ngapi kukagua ukweli kulifanya kazi, zinavyolingana na siku ulizotumia dawa, na ni mbinu zipi ulizosema zilisaidia.",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "Nilisikia tena jina langu likiitwa kutoka kwenye korido. Nilimuuliza ninayeishi naye chumbani. Hakuna aliyekuwa ameniita."
+}

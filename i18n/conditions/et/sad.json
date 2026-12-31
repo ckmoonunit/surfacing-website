@@ -1,0 +1,15 @@
+{
+ "Seasonal depression": "Talvedepressioon",
+ "Walk outside": "Jalutuskäik õues",
+ "Is there an app to track seasonal depression and sunlight?": "Kas on olemas rakendus talvedepressiooni ja päikesevalguse jälgimiseks?",
+ "Surfacing has a Seasonal Affective Disorder condition that asks for sunlight exposure today in hours (0 to 16). The report places each answer on the day it was logged, next to intensity over time and a calendar of the year. It is free on iPhone and Android.": "Rakenduses Surfacing on seisund „Sesoonne meeleoluhäire“, mis küsib, mitu tundi olid täna päikese käes (0 kuni 16). Aruandes on iga vastus selle päeva juures, mil see kirja pandi, ning kõrval on tugevuse tase ajas ja aasta kalender. Rakendus on iPhone'is ja Androidis tasuta.",
+ "Can I see a whole year?": "Kas ma näen tervet aastat?",
+ "Yes. The report and the app both have a calendar of entries by day, and time charts step from 1 hour up to 1 year.": "Jah. Nii aruandes kui ka rakenduses on sissekannete kalender päevade kaupa ning ajagraafikute vahemikke saab valida 1 tunnist kuni 1 aastani.",
+ "Seasonal Depression Tracker: Log Mood and Sunlight Hours": "Talvedepressiooni päevik: meeleolu ja päikesetunnid",
+ "Log seasonal affective disorder: hours of sunlight each day next to intensity, feelings, energy and medication. Free, private, no account. Report for your therapist.": "Jälgi sesoonset meeleoluhäiret: iga päeva päikesetunnid koos tugevuse taseme, tunnete, energia ja ravimitega. Tasuta, privaatne, ilma kontota. Aruanne terapeudile.",
+ "Seasonal affective disorder": "Sesoonne meeleoluhäire",
+ "Seasonal depression tracker with sunlight hours": "Talvedepressiooni päevik päikesetundidega",
+ "Surfacing is a free journal app for iPhone and Android with a Seasonal Affective Disorder condition. Each entry can record how many hours of sunlight you got today, alongside intensity, feelings, body symptoms, medication, and the coping skill you used.": "Surfacing on tasuta päevikurakendus iPhone'ile ja Androidile, milles on seisund „Sesoonne meeleoluhäire“. Igas sissekandes saab kirja panna, mitu tundi olid täna päikese käes, ning lisaks tugevuse taseme, tunded, kehalised sümptomid, ravimid ja kasutatud oskuse.",
+ "Over a season the entries show sunlight hours as dots by day, intensity over time, and the calendar of your year, so the months line up.": "Hooaja jooksul näitavad sissekanded päikesetunde päevade kaupa punktidena, tugevuse taset ajas ja sinu aasta kalendrit, nii et kuud on kõrvuti võrreldavad.",
+ "Dark when I left, dark when I got home. Ate lunch by the window on purpose.": "Läksin välja pimedas ja koju jõudsin pimedas. Sõin lõunat meelega akna all."
+}

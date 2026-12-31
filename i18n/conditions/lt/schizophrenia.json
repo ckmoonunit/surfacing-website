@@ -1,0 +1,15 @@
+{
+ "Psychosis": "Psichozė",
+ "Reality check": "Tikrovės patikrinimas",
+ "Is there an app to track psychosis symptoms?": "Ar yra programėlė psichozės simptomams sekti?",
+ "Surfacing has a Schizophrenia / Schizoaffective condition. Each entry can record symptom type, whether you could reality-check it, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing turi būklę „Šizofrenija / šizoafektinis sutrikimas“. Kiekviename įraše gali pažymėti simptomo tipą, ar pavyko patikrinti, ar tai tiesa, vaistus, stiprumo lygį, jausmus, kūno simptomus ir naudotą įgūdį. Programėlė nemokama iPhone ir Android telefonuose.",
+ "Does the app send my entries anywhere?": "Ar programėlė kur nors siunčia mano įrašus?",
+ "No. There is no account and no server. The only network request asks the App Store or Google Play whether an update exists, and it sends none of your data. You choose if and when to export a report.": "Ne. Nėra nei paskyros, nei serverio. Vienintelė tinklo užklausa skirta paklausti App Store arba Google Play, ar yra atnaujinimas, ir ja nesiunčiami jokie tavo duomenys. Tu nusprendi, ar ir kada eksportuoti ataskaitą.",
+ "Psychosis Symptom Journal: Log Symptom Type, Reality Checks, Medication": "Psichozės dienoraštis: simptomai, tikrovės patikrinimas, vaistai",
+ "Log schizophrenia and schizoaffective symptoms: hallucination, delusion, disorganized thinking, negative symptoms or paranoia, whether you could reality-check it, and medication. Free and private.": "Žymėk šizofrenijos ir šizoafektinio sutrikimo simptomus: haliucinaciją, kliedesį, padriką mąstymą, negatyviuosius simptomus ar paranoją, ar pavyko patikrinti, ar tai tiesa, ir vaistus. Nemokama ir privati.",
+ "Schizophrenia and schizoaffective disorder": "Šizofrenija ir šizoafektinis sutrikimas",
+ "Symptom journal for schizophrenia and psychosis": "Šizofrenijos ir psichozės simptomų dienoraštis",
+ "Surfacing is a free journal app for iPhone and Android with a Schizophrenia / Schizoaffective condition. Each entry can record the symptom type (hallucination, delusion, disorganized thinking, negative symptom, paranoia), whether you were able to reality-check it, and whether you took your medication today.": "Surfacing yra nemokama dienoraščio programėlė, skirta iPhone ir Android, turinti būklę „Šizofrenija / šizoafektinis sutrikimas“. Kiekviename įraše gali pažymėti simptomo tipą (haliucinacija, kliedesys, padrikas mąstymas, negatyvusis simptomas, paranoja), ar pavyko patikrinti, ar tai tiesa, ir ar šiandien išgėrei vaistus.",
+ "Over time the entries show which symptom types come most, how often a reality check worked, how they line up with medication days, and which skills you rated as helping.": "Ilgainiui įrašai parodo, kurių tipų simptomai pasireiškia dažniausiai, kaip dažnai padėjo tikrovės patikrinimas, kaip visa tai siejasi su dienomis, kai vartojai vaistus, ir kuriuos įgūdžius įvertinai kaip padėjusius.",
+ "Heard my name from the hallway again. Asked my roommate. Nobody had called.": "Vėl išgirdau, kaip koridoriuje kažkas ištarė mano vardą. Paklausiau kambarioko. Niekas nešaukė."
+}

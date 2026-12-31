@@ -665,7 +665,7 @@ img.bp-icon { background: none; object-fit: cover; }
 
 /** The page shell: head (title, meta, preview tags, icons, JSON-LD), nav, <main>, footer. */
 // Languages whose script Source Serif 4 has no glyphs for: headings use the site's sans there
-const SANS = new Set(['am', 'ar', 'bn', 'fa', 'gu', 'he', 'hi', 'ja', 'kn', 'ko', 'ml', 'mr', 'my', 'ne', 'or', 'pa', 'prs', 'ps', 'ta', 'te', 'th', 'ur', 'zh-Hans', 'zh-Hant']);
+const SANS = new Set(['am', 'ar', 'bn', 'fa', 'gu', 'he', 'hi', 'ja', 'kn', 'ko', 'ksw', 'ml', 'mr', 'my', 'ne', 'or', 'pa', 'prs', 'ps', 'ta', 'te', 'th', 'ur', 'zh-Hans', 'zh-Hant']);
 const page = ({ url, title, desc, ld, main, source, og, ogAlt }) => { const { navHtml, footer } = chromeOf(LANG); return `<!DOCTYPE html>
 <html lang="${LANG}"${RTL.has(LANG) ? ' dir="rtl"' : ''}>
 <head>
@@ -699,7 +699,7 @@ const page = ({ url, title, desc, ld, main, source, og, ogAlt }) => { const { na
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
 <link rel="preload" href="/assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/style.css?v=23">
+<link rel="stylesheet" href="/css/style.css?v=24">
 <link rel="stylesheet" href="/css/conditions.css?v=${cssV}">
 ${STYLE}
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>

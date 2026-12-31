@@ -1,0 +1,15 @@
+{
+ "Phobia": "Фобија",
+ "Park": "Парк",
+ "Is there an app to log phobia exposures?": "Постоји ли апликација за бележење излагања фобији?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you faced it (on purpose or not) or avoided it, how long the fear lasted, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing има стање „Специфична фобија“. У сваком уносу можеш да забележиш врсту фобије, да ли је било суочавања (намерно или не) или избегавања, колико је трајао страх, ниво јачине од 1 до 10, осећања, телесне симптоме и коришћену вештину. Бесплатна је за iPhone и Android.",
+ "Can I log a phobia that is not on the list?": "Могу ли да забележим фобију које нема на листи?",
+ "Yes. Phobia type has an Other option where you type your own.": "Да. Под „Врста фобије“ постоји опција „Друго“, где можеш да упишеш своју.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "Дневник фобија: излагање, избегавање и јачина страха",
+ "Log phobia exposures: phobia type, whether you faced it or avoided it, fear intensity, body symptoms and the skill you used. Free, private, no account.": "Бележи излагања фобији: врсту фобије, суочавање или избегавање, јачину страха, телесне симптоме и коришћену вештину. Бесплатно, приватно, без налога.",
+ "Specific phobia": "Специфична фобија",
+ "Phobia tracker and exposure log": "Дневник фобија и излагања страху",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you faced it (on purpose or not) or avoided it, how long the fear lasted, how intense it was, and what you did.": "Surfacing је бесплатна апликација за вођење дневника за iPhone и Android, у којој можеш да бележиш специфичну фобију: врсту (животиња, природно окружење, крв, повреде или медицинске ситуације, ситуационо или сопствена), да ли је било суочавања (намерно или не) или избегавања, колико је трајао страх, колико је био јак и шта је урађено.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "Временом уноси показују колико често наилазиш на окидач, колико често га избегаваш, да ли се јачина мења и које су вештине оцењене као корисне.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "Пас без повоца у парку. Прелазим на другу страну улице, а онда терам себе да се вратим."
+}

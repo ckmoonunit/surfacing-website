@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "Панически атаки",
+ "Is there an app to track panic attacks?": "Има ли приложение за проследяване на панически атаки?",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "В Surfacing има състояние „Паническа атака“. Във всеки запис можеш да отбележиш контекста на пристъпа, продължителността в минути, отключващия фактор, дали си тръгна или избегна ситуацията, нивото на интензивност от 1 до 10, чувствата, телесните симптоми и умението за справяне, което използва. Безплатно е за iPhone и Android.",
+ "Can I log an attack that woke me up at night?": "Мога ли да запиша пристъп, който ме е събудил през нощта?",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "Да. „През нощта“ е една от възможностите за контекст, а ако правиш записа сутринта, можеш да промениш датата и часа.",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "Паническа атака: дневник за контекст, времетраене и фактори",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "Записвай всяка паническа атака: неочаквана, очаквана, нощна или ситуативна, колко е продължила, фактора, телесните симптоми и какво е помогнало. Безплатно и лично, без акаунт. Отчет за терапевта ти.",
+ "Panic attack": "Паническа атака",
+ "Panic attack tracker and log": "Дневник за панически атаки",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "Surfacing е безплатно приложение дневник за iPhone и Android за записване на панически атаки: контекста (неочаквано, очаквано, през нощта или ситуативно), колко минути е продължил пристъпът, какво го е отключило, дали си тръгна от ситуацията и кое умение за справяне използва.",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "С времето записите показват кой вид пристъп идва най-често, колко продължават пристъпите, по кое време на деня се случват и кои умения отбелязваш като помогнали.",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "Събудих се в 3 през нощта с разтуптяно сърце. Седях на пода в кухнята, докато отмине."
+}

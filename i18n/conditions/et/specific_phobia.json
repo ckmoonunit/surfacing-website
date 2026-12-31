@@ -1,0 +1,15 @@
+{
+ "Phobia": "Foobia",
+ "Park": "Park",
+ "Is there an app to log phobia exposures?": "Kas on äppi, kuhu saab kirja panna kokkupuuteid foobiat tekitava olukorra või asjaga?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you faced it (on purpose or not) or avoided it, how long the fear lasted, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacingus on seisund „Spetsiifiline foobia“. Igasse sissekandesse saab märkida foobia tüübi, kas astusid hirmule vastu (tahtlikult või mitte) või vältisid seda, kui kaua hirm kestis, tugevuse taseme 1 kuni 10, tunded, kehalised sümptomid ja kasutatud oskuse. See on iPhone'is ja Androidis tasuta.",
+ "Can I log a phobia that is not on the list?": "Kas saan kirja panna foobia, mida nimekirjas pole?",
+ "Yes. Phobia type has an Other option where you type your own.": "Jah. Väljal „Foobia tüüp“ on valik „Muu“, kuhu saad ise kirjutada.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "Foobia päevik: kokkupuuted, vältimine ja hirmu tugevus",
+ "Log phobia exposures: phobia type, whether you faced it or avoided it, fear intensity, body symptoms and the skill you used. Free, private, no account.": "Pane kirja kokkupuuted foobiaga: foobia tüüp, kas astusid vastu või vältisid, hirmu tugevus, kehalised sümptomid ja kasutatud oskus. Tasuta, privaatne, ilma kontota.",
+ "Specific phobia": "Spetsiifiline foobia",
+ "Phobia tracker and exposure log": "Foobia jälgija ja kokkupuudete päevik",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you faced it (on purpose or not) or avoided it, how long the fear lasted, how intense it was, and what you did.": "Surfacing on tasuta päevikuäpp iPhone'ile ja Androidile, kuhu saad spetsiifilise foobia kohta kirja panna: tüübi (loom, looduskeskkond, veri, vigastus või meditsiiniline, olukorrast tingitud või sinu enda sõnastatud), kas astusid hirmule vastu (tahtlikult või mitte) või vältisid seda, kui kaua hirm kestis, kui tugev see oli ja mida sa tegid.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "Aja jooksul näitavad sissekanded, kui sageli sa päästikuga kokku puutud, kui sageli seda väldid, kas tugevuse tase muutub ja milliseid oskusi oled hinnanud abistavaks.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "Pargis oli koer rihmata. Läksin üle tee, siis sundisin end tagasi kõndima."
+}

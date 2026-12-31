@@ -1,0 +1,15 @@
+{
+ "Phobia": "Фобия",
+ "Park": "Парк",
+ "Is there an app to log phobia exposures?": "Има ли приложение за записване на излагания при фобия?",
+ "Surfacing has a Specific Phobia condition. Each entry can record the phobia type, whether you faced it (on purpose or not) or avoided it, how long the fear lasted, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "В Surfacing има състояние „Специфична фобия“. Всеки запис може да включва вида фобия, дали не си избегнал/а страха (нарочно или не), или си го избегнал/а, колко дълго е продължил, нивото на интензивност от 1 до 10, чувства, телесни симптоми и използваното умение. Приложението е безплатно за iPhone и Android.",
+ "Can I log a phobia that is not on the list?": "Мога ли да запиша фобия, която я няма в списъка?",
+ "Yes. Phobia type has an Other option where you type your own.": "Да. Във „Вид фобия“ има опция „Друго“, където можеш да напишеш своята.",
+ "Phobia Tracker: Log Exposures, Avoidance and Fear Intensity": "Дневник за фобии: излагане, избягване и сила на страха",
+ "Log phobia exposures: phobia type, whether you faced it or avoided it, fear intensity, body symptoms and the skill you used. Free, private, no account.": "Записвай излаганията при фобия: вид, посрещане или избягване, сила на страха, телесни симптоми и използвано умение. Безплатно, поверително, без акаунт.",
+ "Specific phobia": "Специфична фобия",
+ "Phobia tracker and exposure log": "Проследяване на фобии и дневник на излаганията",
+ "Surfacing is a free journal app for iPhone and Android for logging a specific phobia: the type (animal, natural environment, blood, injury or medical, situational, or your own), whether you faced it (on purpose or not) or avoided it, how long the fear lasted, how intense it was, and what you did.": "Surfacing е безплатно приложение дневник за iPhone и Android, в което можеш да записваш специфична фобия: вида (животно, природна среда, кръв, нараняване или медицински неща, ситуативно или твой собствен), дали не си избегнал/а страха (нарочно или не), или си го избегнал/а, колко дълго е продължил, колко силен е бил и какво си направил/а.",
+ "Over time the entries show how often you meet the trigger, how often you avoid it, whether the intensity changes, and which skills you rated as helping.": "С времето записите показват колко често се сблъскваш с фактора, колко често го избягваш, дали интензивността се променя и кои умения си отбелязал/а като помогнали.",
+ "Dog off its leash at the park. Crossed the street, then made myself walk back.": "Куче без повод в парка. Пресякох улицата, после се накарах да се върна."
+}

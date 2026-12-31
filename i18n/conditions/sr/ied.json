@@ -1,0 +1,16 @@
+{
+ "Car": "Ауто",
+ "Anger outbursts": "Изливи беса",
+ "Timeout": "Пауза",
+ "Is there an app to track anger outbursts?": "Постоји ли апликација за праћење излива беса?",
+ "Surfacing has an Intermittent Explosive Disorder condition. Each entry can record the trigger, the episode type, duration, regret level from 1 to 10, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing има стање „Интермитентни експлозивни поремећај“. У сваком уносу можеш да забележиш окидач, врсту епизоде, трајање, ниво кајања од 1 до 10, лекове, ниво јачине, осећања, телесне симптоме и коришћену вештину. Апликација је бесплатна за iPhone и Android.",
+ "Can I log anger that I kept inside?": "Могу ли да забележим бес који остане у мени?",
+ "Yes. Internal only is one of the episode types.": "Да. „Само у себи“ је једна од врста епизоде.",
+ "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret": "Изливи беса (ИЕП): окидачи, врста епизоде, кајање",
+ "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.": "Бележи изливе беса: окидач (доживљај непоштовања, фрустрација, неправда, сукоб у односу), да ли је било вербално, физички, оштећење имовине или само у себи, трајање и ниво кајања. Бесплатно и приватно.",
+ "Intermittent explosive disorder": "Интермитентни експлозивни поремећај",
+ "Anger outburst tracker for intermittent explosive disorder": "Дневник излива беса за интермитентни експлозивни поремећај",
+ "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication.": "Surfacing је бесплатна апликација за вођење дневника за iPhone и Android, са стањем „Интермитентни експлозивни поремећај“. У сваком уносу можеш да забележиш окидач, уз предлоге као што су доживљај непоштовања, фрустрација, неправда и сукоб у односу, врсту епизоде (вербално, физички, оштећење имовине, само у себи), трајање у минутима, ниво кајања и лекове.",
+ "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.": "Временом уноси показују који окидачи претходе изливима, колико често је све остало само у себи, како се кајање мења и које су вештине по твојој оцени помогле.",
+ "Got cut off in traffic and yelled until my throat hurt. Pulled over and waited it out.": "Неко ми у саобраћају улети испред аута и вичем док ме грло не заболи. Стајем са стране и чекам да прође."
+}

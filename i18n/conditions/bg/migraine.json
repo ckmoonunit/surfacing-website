@@ -1,0 +1,14 @@
+{
+ "Migraine": "Мигрена",
+ "Dark room": "Тъмна стая",
+ "Is there an app to track migraine triggers?": "Има ли приложение за проследяване на факторите, които отключват мигрена?",
+ "Surfacing has a Migraine Disorder condition. Each entry can record the trigger, aura, where it hurts, what came with it, duration in hours, severity, medication, intensity, feelings and body symptoms. It is free on iPhone and Android.": "В Surfacing има състояние „Мигрена“. Във всеки запис можеш да отбележиш фактора, аурата, къде те боли, какво дойде с това, продължителността в часове, тежестта, лекарствата, нивото на интензивност, чувствата и телесните симптоми. Приложението е безплатно за iPhone и Android.",
+ "Can I use it as a headache diary for my doctor?": "Мога ли да го използвам като дневник на главоболието за лекаря си?",
+ "Yes. Export a report: a password-protected file that opens in any web browser, with a card for each question, the full entry history, and CSV and JSON downloads.": "Да. Експортирай отчет: защитен с парола файл, който се отваря във всеки уеб браузър, с карта за всеки въпрос, пълната история на записите и файлове за изтегляне в CSV и JSON.",
+ "Migraine Tracker and Headache Diary: Triggers, Aura, Duration, Severity": "Мигрена и дневник на главоболието: фактори, аура, времетраене, тежест",
+ "Log migraines: triggers (stress, sleep, hormones, food or drink, light, sound, smell, weather), aura, duration in hours, severity, and medication. Free, private, no account.": "Записвай мигрените: фактори (стрес, сън, хормони, храна или напитки, светлина, звук, миризма, време), аура, часове, тежест и лекарства. Безплатно, поверително, без акаунт.",
+ "Migraine tracker and headache diary": "Проследяване на мигрена и дневник на главоболието",
+ "Surfacing is a free journal app for iPhone and Android with a Migraine Disorder condition. Each entry can record the trigger, with suggestions for stress, sleep disruption, hormones, food or drink, light, sound, smell and weather, aura, where it hurts, what came with it, duration in hours, severity from 1 to 10, and medication.": "Surfacing е безплатно приложение дневник за iPhone и Android със състояние „Мигрена“. Във всеки запис можеш да отбележиш фактора (с предложения за стрес, нарушен сън, хормони, храна или напитки, светлина, звук, миризма и време), аурата, къде те боли, какво дойде с това, продължителността в часове, тежестта от 1 до 10 и лекарствата.",
+ "Over time the entries show which triggers come before migraines, how often aura came first, duration and severity over time, and which skills you rated as helping.": "С времето записите показват кои фактори предхождат мигрената, колко често първо се е появявала аура, как се променят продължителността и тежестта и кои умения си отбелязал/а като помогнали.",
+ "Short night, then a bright afternoon on the patio. Started behind my right eye.": "Кратка нощ, после слънчев следобед на терасата. Започна зад дясното ми око."
+}

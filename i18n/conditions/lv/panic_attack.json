@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "Panikas lēkmes",
+ "Is there an app to track panic attacks?": "Vai ir lietotne, kurā sekot panikas lēkmēm?",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing ir veselības stāvoklis „Panikas lēkme”. Katrā ierakstā var atzīmēt lēkmes apstākļus, ilgumu minūtēs, izraisītāju, vai aizgāji no situācijas vai izvairījies/-usies no tās, intensitātes līmeni no 1 līdz 10, jūtas, ķermeņa simptomus un izmantoto prasmi. Lietotne ir bez maksas iPhone un Android ierīcēs.",
+ "Can I log an attack that woke me up at night?": "Vai var pierakstīt lēkmi, kas mani pamodināja naktī?",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "Jā. „Naktī” ir viena no lēkmes apstākļu izvēlēm, un, ja pieraksti to no rīta, vari mainīt datumu un laiku.",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "Panikas lēkmju dienasgrāmata: apstākļi un izraisītāji",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "Pieraksti katru panikas lēkmi: negaidīti, paredzama, naktī vai situatīvs, cik ilgi tā ilga, izraisītāju, ķermeņa simptomus un kas palīdzēja. Bez maksas un privāti, bez konta. Pārskats tavam terapeitam.",
+ "Panic attack": "Panikas lēkme",
+ "Panic attack tracker and log": "Panikas lēkmju dienasgrāmata",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "Surfacing ir bezmaksas dienasgrāmatas lietotne iPhone un Android ierīcēm, kurā pierakstīt panikas lēkmes: apstākļus (negaidīti, paredzama, naktī vai situatīvs), cik minūtes lēkme ilga, kas to izraisīja, vai aizgāji no situācijas un kādu prasmi izmantoji.",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "Laika gaitā ieraksti parāda, kāda veida lēkmes ir visbiežāk, cik ilgas tās ir, kurā diennakts laikā tās notiek un kuras prasmes novērtēji kā palīdzējušas.",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "Pamodos plkst. 3 naktī, sirds dauzījās. Sēdēju uz virtuves grīdas, līdz pārgāja."
+}

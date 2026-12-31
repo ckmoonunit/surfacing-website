@@ -1,0 +1,14 @@
+{
+ "Panic attacks": "Panikos priepuoliai",
+ "Is there an app to track panic attacks?": "Ar yra programėlė panikos priepuoliams sekti?",
+ "Surfacing has a Panic Attack condition. Each entry can record the attack context, the duration in minutes, the trigger, whether you left or avoided the situation, intensity from 1 to 10, feelings, body symptoms, and the coping skill you used. It is free on iPhone and Android.": "Surfacing turi būklę „Panikos priepuolis“. Kiekviename įraše gali pažymėti priepuolio aplinkybes, trukmę minutėmis, dirgiklį, ar pasitraukei iš situacijos arba jos vengei, stiprumo lygį nuo 1 iki 10, jausmus, kūno simptomus ir įgūdį, kurį naudojai. Programėlė nemokama iPhone ir Android telefonuose.",
+ "Can I log an attack that woke me up at night?": "Ar galiu užrašyti priepuolį, kuris mane pažadino naktį?",
+ "Yes. Nocturnal is one of the context options, and you can change the date and time if you log it in the morning.": "Taip. „Naktinis“ yra vienas iš aplinkybių variantų, o jei užrašai ryte, gali pakeisti datą ir laiką.",
+ "Panic Attack Tracker: Log Context, Duration and Triggers": "Panikos priepuolių dienoraštis: aplinkybės, trukmė, dirgikliai",
+ "Log each panic attack: unexpected, expected, nocturnal or situational, how long it lasted, the trigger, body symptoms, and what helped. Free and private, no account. Report for your therapist.": "Užrašyk kiekvieną panikos priepuolį: netikėtas, tikėtasis, naktinis ar situacinis, kiek truko, dirgiklį, kūno simptomus ir kas padėjo. Nemokama, privati, be paskyros. Ataskaita terapeutui.",
+ "Panic attack": "Panikos priepuolis",
+ "Panic attack tracker and log": "Panikos priepuolių sekimas ir žurnalas",
+ "Surfacing is a free journal app for iPhone and Android for logging panic attacks: the context (unexpected, expected, nocturnal or situational), how many minutes it lasted, what set it off, whether you left the situation, and the coping skill you used.": "Surfacing yra nemokama dienoraščio programėlė, skirta iPhone ir Android, kurioje gali užrašyti panikos priepuolius: aplinkybes (netikėtas, tikėtasis, naktinis ar situacinis), kiek minučių truko, kas jį sukėlė, ar pasitraukei iš situacijos ir kokį įgūdį naudojai.",
+ "Over time the entries show which kind of attack comes most, how long they last, when in the day they happen, and which skills you rated as helping.": "Ilgainiui įrašai parodo, kokie priepuoliai pasitaiko dažniausiai, kiek jie trunka, kuriuo paros metu būna ir kuriuos įgūdžius įvertinai kaip padedančius.",
+ "Woke at 3am with my heart pounding. Sat on the kitchen floor until it passed.": "Pabudau 3 val. nakties, širdis daužėsi. Sėdėjau ant virtuvės grindų, kol praėjo."
+}

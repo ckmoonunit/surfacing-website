@@ -1,0 +1,16 @@
+{
+ "Car": "Кола",
+ "Anger outbursts": "Гневни изблици",
+ "Timeout": "Пауза",
+ "Is there an app to track anger outbursts?": "Има ли приложение за проследяване на гневни изблици?",
+ "Surfacing has an Intermittent Explosive Disorder condition. Each entry can record the trigger, the episode type, duration, regret level from 1 to 10, medication, intensity, feelings, body symptoms and the coping skill you used. It is free on iPhone and Android.": "Surfacing има състояние „Интермитентно експлозивно разстройство“. Във всеки запис можеш да отбележиш фактора, вида епизод, продължителността, нивото на съжаление от 1 до 10, лекарствата, нивото на интензивност, чувствата, телесните симптоми и използваното умение. Безплатно е за iPhone и Android.",
+ "Can I log anger that I kept inside?": "Мога ли да запиша гняв, който съм задържал/а в себе си?",
+ "Yes. Internal only is one of the episode types.": "Да. „Само вътрешно“ е един от видовете епизоди.",
+ "Anger Outburst Tracker for IED: Triggers, Episode Type, Regret": "Гневни изблици и експлозивно разстройство: фактори и съжаление",
+ "Log anger outbursts: the trigger (perceived disrespect, frustration, injustice, relationship conflict), verbal, physical, property damage or internal only, duration and regret level. Free and private.": "Записвай гневните изблици: фактора (усетено неуважение, фрустрация, несправедливост, конфликт в отношенията), вида (словесно, физически, повреждане на имущество или само вътрешно), продължителността и нивото на съжаление. Безплатно и поверително.",
+ "Intermittent explosive disorder": "Интермитентно експлозивно разстройство",
+ "Anger outburst tracker for intermittent explosive disorder": "Дневник за гневни изблици при интермитентно експлозивно разстройство",
+ "Surfacing is a free journal app for iPhone and Android with an Intermittent Explosive Disorder condition. Each entry can record the trigger, with suggestions for perceived disrespect, frustration, injustice and relationship conflict, the episode type (verbal, physical, property damage, internal only), the duration in minutes, the regret level, and medication.": "Surfacing е безплатно приложение за дневник за iPhone и Android със състояние „Интермитентно експлозивно разстройство“. Във всеки запис можеш да отбележиш фактора, с предложения за усетено неуважение, фрустрация, несправедливост и конфликт в отношенията, вида епизод (словесно, физически, повреждане на имущество, само вътрешно), продължителността в минути, нивото на съжаление и лекарствата.",
+ "Over time the entries show which triggers come before outbursts, how often they stayed internal, regret over time, and which skills you rated as helping.": "С времето записите показват кои фактори предхождат изблиците, колко често са останали само вътрешни, как се променя съжалението и кои умения си отбелязал/а като помогнали.",
+ "Got cut off in traffic and yelled until my throat hurt. Pulled over and waited it out.": "Засякоха ме в трафика и виках, докато ме заболя гърлото. Отбих встрани и изчаках да ми мине."
+}
