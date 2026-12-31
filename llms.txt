@@ -56,6 +56,31 @@ Surfacing's analysis is free: export the AI JSON file and an AI chat builds a re
 - Customizable charts and tables.
 - Clinician reports: users export a password-protected, self-contained HTML report (charts, filters, full entry history) that opens in any browser, with CSV and AI-readable JSON downloads inside. The report can be read in English or the user's language.
 
+## How to export, send and open a report (step by step)
+Exact steps in the current app (1.6.33, iPhone and Android, labels in English). Full page with screenshots: https://surfacingapp.com/reporting.html#send-a-report
+
+Send it (the person using the app):
+1. Open the Export tab: tap Export in the bottom bar, between Dashboard and Settings.
+2. Pick what goes in: under Date range, All entries or one saved segment (a saved date range); Include locations (off unless turned on); Include recreational use (only shown if caffeine, alcohol or similar is logged); Report language, English or the app language (only shown when the app is not in English).
+3. Tap Export Encrypted Report. Confirm with Face ID, fingerprint or passcode if asked. The 2-Step Export window opens with this report's password (21 letters and numbers) and its report ID (R- and four characters).
+4. Send the password first: under 1. Share Password, tap via Text or via Email. Tapping the password opens the share sheet to copy it.
+5. Go back to Surfacing for step 2. This is the step people miss. On iPhone, Messages or Mail closes after sending and returns to Surfacing. On Android, the texting or email app stays open after sending, so switch back to Surfacing by hand. The window is still waiting; if the app locked, unlock it and the same window comes back.
+6. Tap 2. Send Report (it only turns on after step 1). The email app opens with the file attached (Surfacing_Log_R-XXXX.html). With no email app set up, the share sheet opens instead (Gmail, Messages, AirDrop, Files, Google Drive).
+- After step 6 the window closes and the password is not shown again; Surfacing keeps no copy. Copy it before step 6 to keep it.
+- Send the password and the file separately: a different channel (text the password, email the file) or say it in session. Never in the same message.
+
+Open it (the therapist or clinician):
+- On a computer: save the attachment, open it in Chrome, Safari, Edge or Firefox, type or paste the password, click Unlock Report. Lowercase works; pasting the whole password message works. No internet, account or app needed.
+- On a phone: do not open it from the email preview. Save the file, then open it in a web browser. A computer is easier.
+- A red box saying "Open this file in a browser" means it was opened in a preview (Mail, Gmail, the Files app). Download it and open it in a browser.
+
+If something goes wrong:
+- "Incorrect password": each export has its own password. The report ID in the password message must match the ID on the unlock screen.
+- Lost password: it cannot be recovered. Export a new report and send both again (free, unlimited).
+- "Altered or damaged in transit": send the original file again as an attachment.
+- "This report expired": a report opens for 30 days after it is made. Export a new one.
+- Sample report with invented data, no password: https://surfacingapp.com/sample-report.html
+
 ## Free resources
 - [Feelings List and Body Map](https://surfacingapp.com/feelings.html): 859 feeling words in 22 categories, plus 544 body sensations grouped by where they are felt. Free to print and share, no sign-up.
 - [Surfacing Feelings MCP server](https://surfacingapp.com/mcp.html): free remote MCP server (registry name com.surfacingapp/feelings) that gives AI assistants this same feelings list and body map. Endpoint https://mcp.surfacingapp.com/mcp, Streamable HTTP, no auth, read-only, stores nothing.

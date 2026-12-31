@@ -201,6 +201,21 @@
 .iso-badge.green { background: rgba(74,222,128,0.15);color: #4ade80; }
 .iso-entry-detail { flex: 1; color: #8a99a8; }
 .iso-entry-skill { color: #4ECDC4; font-size: 7px; flex-shrink: 0; }
+
+/* Step by step: how to send a report (12/31) */
+.howto { display: grid; grid-template-columns: 220px 1fr; gap: 32px; align-items: start; margin-bottom: 28px; }
+.howto-shot { margin: 0; }
+.howto-shot img { width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--border); display: block; }
+.howto-shot figcaption { font-size: 12.5px; color: var(--text3); margin-top: 8px; text-align: center; }
+.howto-steps { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 14px; }
+.howto-steps li { color: var(--text2); font-size: 15.5px; line-height: 1.7; }
+.howto-steps li strong, .howto-note strong, .howto-open strong { color: var(--text); }
+.howto-note { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 20px 24px; margin-bottom: 28px; }
+.howto-note p, .howto-open p { color: var(--text2); font-size: 15px; line-height: 1.7; margin-bottom: 10px; }
+.howto-note p:last-child, .howto-open p:last-child { margin-bottom: 0; }
+.howto-h3 { margin: 40px 0 18px; }
+.howto-sample { color: var(--text2); font-size: 15px; }
+@media (max-width: 640px) { .howto { grid-template-columns: 1fr; } .howto-shot { max-width: 260px; margin: 0 auto; } }
 </style>
 <script type="application/ld+json">
 {
@@ -209,6 +224,99 @@
   "name": "Encrypted Mental Health Clinical Reports - How Surfacing Reporting Works",
   "description": "AES-256 encrypted, self-contained HTML clinical reports for your therapist. Zero network activity, HIPAA-aligned design.",
   "url": "https://surfacingapp.com/reporting.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to send a Surfacing report to your therapist",
+  "description": "The same steps on iPhone and Android. You send the password first and the file second, in two separate messages.",
+  "url": "https://surfacingapp.com/reporting.html#send-a-report",
+  "inLanguage": "en",
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "The Surfacing app on iPhone or Android"
+    }
+  ],
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "Open the Export tab",
+      "text": "In Surfacing, tap Export in the bottom bar, between Dashboard and Settings.",
+      "url": "https://surfacingapp.com/reporting.html#send-a-report",
+      "image": "https://surfacingapp.com/assets/shots/report-howto/export-screen-iphone.webp"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "Pick what goes in",
+      "text": "Under Date range, choose All entries or one of your saved segments. Choose whether to include locations (off unless you turn it on). If you log caffeine, alcohol or other recreational use, choose whether to include it. If the app is in another language, choose English or your language.",
+      "url": "https://surfacingapp.com/reporting.html#send-a-report"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "Tap Export Encrypted Report",
+      "text": "Confirm with Face ID, your fingerprint or your passcode if the phone asks. The 2-Step Export window opens. It shows this report's password (21 letters and numbers) and its report ID, like R-X84N.",
+      "url": "https://surfacingapp.com/reporting.html#send-a-report"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "Send the password first",
+      "text": "Under 1. Share Password, tap via Text or via Email and send it to your therapist. To send it some other way, tap the password and copy it.",
+      "url": "https://surfacingapp.com/reporting.html#send-a-report"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "Go back to Surfacing for step 2",
+      "text": "This is the step people miss. On iPhone, Messages or Mail closes after you send and you land back in Surfacing. On Android, your texting or email app stays open after you send, so switch back to Surfacing yourself. The 2-Step Export window is still there. If the app locked while you were away, unlock it and the same window comes back.",
+      "url": "https://surfacingapp.com/reporting.html#send-a-report"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "Tap 2. Send Report",
+      "text": "It only works after step 1. Your email app opens with the report attached, a file named like Surfacing_Log_R-X84N.html. If no email app is set up, the share sheet opens instead, so you can pick Gmail, Messages, AirDrop, Files or Google Drive.",
+      "url": "https://surfacingapp.com/reporting.html#send-a-report"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I send a Surfacing report to my therapist?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In Surfacing, open the Export tab, pick what goes in and tap Export Encrypted Report. In the 2-Step Export window, send the password first with via Text or via Email. Then go back to Surfacing and tap 2. Send Report to attach the file to an email or share it. On Android your texting or email app stays open after you send the password, so switch back to Surfacing yourself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do I have to go back to the app after sending the password?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The report goes out in two steps. Step 1 sends the password. Step 2, the 2. Send Report button, is in Surfacing and only turns on after step 1. On iPhone you land back in Surfacing by itself. On Android your texting or email app stays open, so switch back to Surfacing to finish."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does my therapist open the report?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Save the attachment and open it in a web browser (Chrome, Safari, Edge or Firefox), not in the email preview. Enter the password and click Unlock Report. It works offline, with no account or app."
+      }
+    }
+  ]
 }
 </script>
 </head>
@@ -281,6 +389,58 @@
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- How to send a report, step by step -->
+<section id="send-a-report">
+  <div class="container-sm">
+    <div class="section-head fade-up">
+      <div class="label">Step by step</div>
+      <h2 class="h2">How to send a report to your therapist</h2>
+      <p class="lead">The same steps on iPhone and Android. You send the password first and the file second, in two separate messages.</p>
+    </div>
+    <div class="howto fade-up">
+      <figure class="howto-shot">
+        <img src="/assets/shots/report-howto/export-screen-iphone.webp" width="480" height="651" loading="lazy" alt="The Export tab in Surfacing on iPhone: a Date range card with All entries and a saved segment, an Include locations switch set to No, and the blue Export Encrypted Report button.">
+        <figcaption>The Export tab on iPhone. Android looks the same.</figcaption>
+      </figure>
+      <ol class="howto-steps">
+        <li><strong>Open the Export tab.</strong> In Surfacing, tap Export in the bottom bar, between Dashboard and Settings.</li>
+        <li><strong>Pick what goes in.</strong> Under Date range, choose All entries or one of your saved segments. Choose whether to include locations (off unless you turn it on). If you log caffeine, alcohol or other recreational use, choose whether to include it. If the app is in another language, choose English or your language.</li>
+        <li><strong>Tap Export Encrypted Report.</strong> Confirm with Face ID, your fingerprint or your passcode if the phone asks. The 2-Step Export window opens. It shows this report's password (21 letters and numbers) and its report ID, like R-X84N.</li>
+        <li><strong>Send the password first.</strong> Under 1. Share Password, tap via Text or via Email and send it to your therapist. To send it some other way, tap the password and copy it.</li>
+        <li><strong>Go back to Surfacing for step 2.</strong> This is the step people miss. On iPhone, Messages or Mail closes after you send and you land back in Surfacing. On Android, your texting or email app stays open after you send, so switch back to Surfacing yourself. The 2-Step Export window is still there. If the app locked while you were away, unlock it and the same window comes back.</li>
+        <li><strong>Tap 2. Send Report.</strong> It only works after step 1. Your email app opens with the report attached, a file named like Surfacing_Log_R-X84N.html. If no email app is set up, the share sheet opens instead, so you can pick Gmail, Messages, AirDrop, Files or Google Drive.</li>
+      </ol>
+    </div>
+    <div class="howto-note fade-up">
+      <p><strong>Why the order matters:</strong> when you tap 2. Send Report, the window closes and the password is not shown again. Surfacing keeps no copy. If you want to keep the password, copy it before step 6.</p>
+      <p><strong>Sending the password separately:</strong> use a different channel from the file. Text the password and email the file, or read the password out in your next session. Never put the password in the same message as the file.</p>
+    </div>
+
+    <h3 class="h3 howto-h3 fade-up">How your therapist opens it</h3>
+    <div class="howto fade-up">
+      <figure class="howto-shot">
+        <img src="/assets/shots/report-howto/report-unlock-screen.webp" width="440" height="540" loading="lazy" alt="The report's unlock screen in a web browser: the report ID and export date, a Decryption password field and an Unlock Report button.">
+        <figcaption>What the therapist sees first.</figcaption>
+      </figure>
+      <div class="howto-open">
+        <p><strong>On a computer:</strong> save the attachment, then open it in Chrome, Safari, Edge or Firefox (double-click it or drag it into a browser window). Type or paste the password and click Unlock Report. Lowercase works, and pasting the whole password message works too. No internet, account or app is needed.</p>
+        <p><strong>On a phone:</strong> do not open it from the email preview. Save the file first, then open it in a web browser such as Safari or Chrome. A computer is easier for a full report.</p>
+        <p><strong>If it shows a red box that says "Open this file in a browser":</strong> it was opened in a preview (Mail, Gmail or the Files app), which cannot run the report. Download the file and open it in a browser.</p>
+      </div>
+    </div>
+
+    <h3 class="h3 howto-h3 fade-up">If something goes wrong</h3>
+    <div class="howto-note fade-up">
+      <p><strong>"Incorrect password":</strong> each export has its own password. Check that the report ID in the password message matches the ID on the unlock screen. A password from an earlier or later export will not open this file.</p>
+      <p><strong>Lost the password:</strong> it cannot be recovered. Export a new report and send both again. Exports are free and unlimited.</p>
+      <p><strong>"This file was altered or damaged in transit":</strong> send the original file again as an attachment. Do not copy and paste its contents.</p>
+      <p><strong>"This report expired":</strong> a report opens for 30 days after it is made. Export a new one.</p>
+      <p><strong>A security program blocks it:</strong> some security programs warn about encrypted files. Try another computer or browser.</p>
+    </div>
+    <p class="howto-sample fade-up">Want to see the inside first? <a href="/ja/sample-report.html" target="_blank" rel="noopener">Open the sample report</a>. It uses invented data and needs no password.</p>
   </div>
 </section>
 
@@ -573,6 +733,18 @@
       <h2 class="h2">よくあるご質問</h2>
     </div>
     <div class="accordion fade-up">
+      <div class="accordion-item">
+        <div class="accordion-header">How do I send a Surfacing report to my therapist?<span class="icon">+</span></div>
+        <div class="accordion-body">In Surfacing, open the Export tab, pick what goes in and tap Export Encrypted Report. In the 2-Step Export window, send the password first with via Text or via Email. Then go back to Surfacing and tap 2. Send Report to attach the file to an email or share it. On Android your texting or email app stays open after you send the password, so switch back to Surfacing yourself.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">Why do I have to go back to the app after sending the password?<span class="icon">+</span></div>
+        <div class="accordion-body">The report goes out in two steps. Step 1 sends the password. Step 2, the 2. Send Report button, is in Surfacing and only turns on after step 1. On iPhone you land back in Surfacing by itself. On Android your texting or email app stays open, so switch back to Surfacing to finish.</div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-header">How does my therapist open the report?<span class="icon">+</span></div>
+        <div class="accordion-body">Save the attachment and open it in a web browser (Chrome, Safari, Edge or Firefox), not in the email preview. Enter the password and click Unlock Report. It works offline, with no account or app.</div>
+      </div>
       <div class="accordion-item">
         <div class="accordion-header">臨床レポートはどのファイル形式ですか?<span class="icon">+</span></div>
         <div class="accordion-body">標準的な.htmlファイルです - ウェブページと同じ形式です。専門家は、ダブルクリックするか、ブラウザのウィンドウにドラッグして開きます。専用のビューアも、独自の形式も、インストールするソフトもありません。</div>
