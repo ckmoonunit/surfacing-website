@@ -367,6 +367,10 @@ Clinician opens in browser
         <div class="accordion-body">The data on the phone remains encrypted and inaccessible without the device PIN/biometric. A factory reset or iOS/Android erase will destroy the data permanently - there is no cloud backup to recover from. This is intentional. Patients should be informed of this limitation: data loss means loss of that journaling history, but it also means a stolen device cannot be used to access their mental health records.</div>
       </div>
       <div class="accordion-item">
+        <div class="accordion-header">How does a patient send a report, and how does a clinician open it? <span class="icon">+</span></div>
+        <div class="accordion-body">In Surfacing, the patient opens the Export tab and taps Export Encrypted Report. In the 2-Step Export window they send the password first (via Text or via Email), then go back to Surfacing and tap 2. Send Report to attach the file. On Android the texting or email app stays open after sending, so they switch back to Surfacing themselves. The clinician saves the attachment, opens it in a web browser (not the email preview) and enters the password. Full steps: <a href="reporting.html#send-a-report">how to send a report</a>.</div>
+      </div>
+      <div class="accordion-item">
         <div class="accordion-header">Can a clinician store the exported file in an EHR? <span class="icon">+</span></div>
         <div class="accordion-body">Yes, with standard EHR security practices. The exported file is an encrypted HTML file - it can be attached to a patient record just like any other document. However, be aware that if the EHR stores the file unencrypted, the PHI protection shifts to the EHR's own security controls. The file itself is encrypted, so if the EHR storage is breached, the exported file remains protected as long as the export password is not also compromised.</div>
       </div>
