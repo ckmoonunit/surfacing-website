@@ -245,18 +245,19 @@
       <div class="card">
         <h4>So erstellst du einen</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>Exportiere in Surfacing deinen Bericht und öffne ihn mit deinem Passwort. Tippe auf <strong>AI JSON</strong>, um die Datei zu speichern.</li>
-          <li>Öffne Claude. Nur beim ersten Mal fügst du den Connector hinzu: <strong>Settings</strong>, dann <strong>Connectors</strong>, dann <strong>Add custom connector</strong>. Nenne ihn Surfacing und füge <code>https://mcp.surfacingapp.com/mcp</code> ein. Eine Anmeldung gibt es nicht.</li>
-          <li>Starte einen Chat und hänge die Datei an.</li>
+          <li>Exportiere in Surfacing deinen Bericht und öffne ihn mit deinem Passwort. Tippe auf <strong>KI-JSON</strong>, um die Datei zu speichern. Ab Version 1.6.34 ist deine Backup-Datei (<strong>Einstellungen</strong>, dann <strong>Backup-Datei speichern</strong>) dieselbe Datei, nur mit deinem Backup-Passwort geschützt, also funktioniert beides.</li>
+          <li>Öffne Claude oder ChatGPT. Nur beim ersten Mal fügst du den Connector hinzu. In Claude: <strong>Settings</strong>, dann <strong>Connectors</strong>, dann <strong>Add custom connector</strong>. Nenne ihn Surfacing und füge <code>https://mcp.surfacingapp.com/mcp</code> ein. In ChatGPT: Öffne <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing im Plugin-Verzeichnis</a> und klicke auf Connect. Eine Anmeldung gibt es nicht.</li>
+          <li>Starte einen Chat und hänge die Datei an. Ist es ein Backup, fragt deine KI nach dem Backup-Passwort.</li>
           <li>Deine KI fragt zuerst zwei Dinge: ob du sicher bist, dass dein Tagebuch dort ausgewertet werden soll, und ob du den Bericht von Surfacing willst oder ihre eigene Auswertung. Beantworte beides.</li>
           <li>Warte 3 bis 5 Minuten. Der Bericht kommt als eine Seite zurück, die du speichern kannst.</li>
         </ol>
-        <p style="margin-top:12px;">Du nutzt ChatGPT oder eine andere KI? Die Berichtswerkzeuge von Surfacing für ChatGPT sind noch in Prüfung. Bis dahin hängst du die Datei an und bittest sie, <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a> zu folgen.</p>
+        <p style="margin-top:12px;">Du nutzt eine andere KI? Hänge die Datei an und bitte sie, <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a> zu folgen.</p>
       </div>
       <div class="card">
         <h4>Es bekommt deine Daten nie</h4>
-        <p>Deine KI fragt den Connector nach dem Aufbau für eine Erkrankung, etwa Zwangsstörung oder Trauer, und trägt die Zahlen aus deiner Datei in deinem eigenen Chat ein. Bei unserem Server kommt nur der Name der Erkrankung an. Der Server speichert und protokolliert nichts.</p>
-        <p style="margin-top:10px;">Die Datei ist nicht verschlüsselt. Jeder mit einer Kopie kann sie lesen, also behalte sie für dich. Neuere Versionen der App fügen eine KI-Sicherheitsabfrage hinzu, damit deine KI dich fragt, bevor sie dein Tagebuch liest.</p>
+        <p>Der Connector nimmt keine deiner Daten. Er sagt deiner KI nur, wie sie den Bericht aufbaut und die Diagramme und Grafiken zeichnet. Deine eigene KI, Claude oder ChatGPT, liest deine Datei und erledigt die ganze Arbeit in deinem Chat. Nichts aus deiner Datei kommt zu uns oder läuft über unsere Server.</p>
+        <p style="margin-top:10px;">Deine KI schickt dem Connector höchstens den Namen einer Erkrankung, etwa Zwangsstörung oder Trauer, damit sie den richtigen Aufbau bekommt. Der Server speichert und protokolliert nichts.</p>
+        <p style="margin-top:10px;">Eine KI-JSON-Datei ist nicht verschlüsselt, also behalte sie für dich. Eine Backup-Datei ist mit deinem Passwort geschützt. Ab Version 1.6.34 haben beide eine KI-Sicherheitsabfrage, damit deine KI dich fragt, bevor sie dein Tagebuch liest.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

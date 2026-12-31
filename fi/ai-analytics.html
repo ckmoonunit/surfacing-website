@@ -245,18 +245,19 @@
       <div class="card">
         <h4>Näin teet sellaisen</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>Vie raporttisi Surfacingissa ja avaa se salasanallasi. Tallenna tiedosto napauttamalla <strong>AI JSON</strong>.</li>
-          <li>Avaa Claude. Lisää liitin vain ensimmäisellä kerralla: <strong>Settings</strong>, sitten <strong>Connectors</strong>, sitten <strong>Add custom connector</strong>. Anna nimeksi Surfacing ja liitä <code>https://mcp.surfacingapp.com/mcp</code>. Kirjautumista ei tarvita.</li>
-          <li>Aloita keskustelu ja liitä tiedosto mukaan.</li>
+          <li>Vie raporttisi Surfacingissa ja avaa se salasanallasi. Tallenna tiedosto napauttamalla <strong>Tekoäly-JSON</strong>. Versiossa 1.6.34 ja uudemmissa varmuuskopiotiedostosi (<strong>Asetukset</strong>, sitten <strong>Tallenna varmuuskopio</strong>) on sama tiedosto varmuuskopion salasanalla lukittuna, joten kumpi tahansa käy.</li>
+          <li>Avaa Claude tai ChatGPT. Lisää liitin vain ensimmäisellä kerralla. Claudessa: <strong>Settings</strong>, sitten <strong>Connectors</strong>, sitten <strong>Add custom connector</strong>. Anna nimeksi Surfacing ja liitä <code>https://mcp.surfacingapp.com/mcp</code>. ChatGPT:ssä: avaa <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing laajennushakemistossa</a> ja napsauta Connect. Kirjautumista ei tarvita.</li>
+          <li>Aloita keskustelu ja liitä tiedosto mukaan. Jos se on varmuuskopio, tekoälysi kysyy varmuuskopion salasanaa.</li>
           <li>Tekoälysi kysyy ensin kaksi asiaa: haluatko varmasti, että päiväkirjasi analysoidaan siellä, ja haluatko Surfacingin raportin vai sen oman tulkinnan. Vastaa molempiin.</li>
           <li>Odota 3 minuutista 5 minuuttiin. Raportti palaa yhtenä sivuna, jonka voit tallentaa.</li>
         </ol>
-        <p style="margin-top:12px;">Käytätkö ChatGPT:tä tai muuta tekoälyä? Surfacingin raporttityökalut ChatGPT:lle ovat vielä tarkastettavana. Siihen asti liitä tiedosto ja pyydä sitä noudattamaan ohjetta <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+        <p style="margin-top:12px;">Käytätkö muuta tekoälyä? Liitä tiedosto ja pyydä sitä noudattamaan ohjetta <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
       </div>
       <div class="card">
         <h4>Se ei koskaan saa tietojasi</h4>
-        <p>Tekoälysi pyytää liittimeltä sairauden rakenteen, esimerkiksi OCD:n tai surun, ja täyttää luvut tiedostostasi omassa keskustelussasi. Palvelimellemme päätyy vain sairauden nimi. Palvelin ei tallenna eikä kirjaa mitään.</p>
-        <p style="margin-top:10px;">Tiedostoa ei ole salattu. Kuka tahansa, jolla on kopio, voi lukea sen, joten pidä se omana tietonasi. Sovelluksen uudemmat versiot lisäävät tekoälyn turvatarkistuksen, joten tekoälysi kysyy sinulta ennen kuin lukee päiväkirjasi.</p>
+        <p>Liitin ei ota mitään tietojasi. Se vain kertoo tekoälyllesi, miten raportti asetellaan ja kaaviot ja kuvaajat piirretään. Oma tekoälysi, Claude tai ChatGPT, lukee tiedostosi ja tekee kaiken työn keskustelussasi. Mikään tiedostostasi ei tule meille eikä kulje palvelimiemme kautta.</p>
+        <p style="margin-top:10px;">Tekoälysi lähettää liittimelle enintään sairauden nimen, esimerkiksi OCD tai suru, jotta se saa oikean rakenteen. Palvelin ei tallenna eikä kirjaa mitään.</p>
+        <p style="margin-top:10px;">Tekoäly-JSON-tiedostoa ei ole salattu, joten pidä se omana tietonasi. Varmuuskopiotiedosto on lukittu salasanallasi. Versiosta 1.6.34 alkaen kummassakin on tekoälyn turvatarkistus, joten tekoälysi kysyy sinulta ennen kuin lukee päiväkirjasi.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

@@ -245,18 +245,19 @@
       <div class="card">
         <h4>Zo maak je er een</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>Exporteer in Surfacing je rapport en open het met je wachtwoord. Tik op <strong>AI JSON</strong> om het bestand op te slaan.</li>
-          <li>Open Claude. Alleen de eerste keer voeg je de connector toe: <strong>Settings</strong>, dan <strong>Connectors</strong>, dan <strong>Add custom connector</strong>. Noem hem Surfacing en plak <code>https://mcp.surfacingapp.com/mcp</code>. Inloggen is niet nodig.</li>
-          <li>Begin een chat en voeg het bestand toe.</li>
+          <li>Exporteer in Surfacing je rapport en open het met je wachtwoord. Tik op <strong>AI JSON</strong> om het bestand op te slaan. Vanaf versie 1.6.34 is je back-upbestand (<strong>Instellingen</strong>, dan <strong>Back-upbestand opslaan</strong>) hetzelfde bestand, vergrendeld met je back-upwachtwoord, dus beide werken.</li>
+          <li>Open Claude of ChatGPT. Alleen de eerste keer voeg je de connector toe. In Claude: <strong>Settings</strong>, dan <strong>Connectors</strong>, dan <strong>Add custom connector</strong>. Noem hem Surfacing en plak <code>https://mcp.surfacingapp.com/mcp</code>. In ChatGPT: open <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing in het pluginoverzicht</a> en klik op Connect. Inloggen is niet nodig.</li>
+          <li>Begin een chat en voeg het bestand toe. Is het een back-up, dan vraagt je AI om het back-upwachtwoord.</li>
           <li>Je AI vraagt eerst twee dingen: weet je zeker dat je je dagboek daar wilt laten analyseren, en wil je het rapport van Surfacing of een eigen lezing van de AI. Beantwoord ze allebei.</li>
           <li>Wacht 3 tot 5 minuten. Het rapport komt terug als één pagina die je kunt opslaan.</li>
         </ol>
-        <p style="margin-top:12px;">Gebruik je ChatGPT of een andere AI? De rapporthulpmiddelen van Surfacing voor ChatGPT worden nog beoordeeld. Voeg tot die tijd het bestand toe en vraag de AI om <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a> te volgen.</p>
+        <p style="margin-top:12px;">Gebruik je een andere AI? Voeg het bestand toe en vraag de AI om <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a> te volgen.</p>
       </div>
       <div class="card">
         <h4>Het krijgt je gegevens nooit</h4>
-        <p>Je AI vraagt de connector om de indeling voor een aandoening, zoals OCS of rouw, en vult de getallen uit je bestand in binnen je eigen chat. Het enige dat onze server bereikt, is de naam van de aandoening. De server slaat niets op en logt niets.</p>
-        <p style="margin-top:10px;">Het bestand is niet versleuteld. Iedereen met een kopie kan het lezen, dus houd het privé. Nieuwere versies van de app voegen een Safety AI-controle toe, zodat je AI het je vraagt voordat hij je dagboek leest.</p>
+        <p>De connector neemt geen van je gegevens. Hij vertelt je AI alleen hoe het rapport moet worden opgemaakt en hoe de grafieken en diagrammen moeten worden getekend. Je eigen AI, Claude of ChatGPT, leest je bestand en doet al het werk binnen je chat. Niets uit je bestand komt bij ons terecht of gaat via onze servers.</p>
+        <p style="margin-top:10px;">Het meeste dat je AI ooit naar de connector stuurt, is de naam van een aandoening, zoals OCS of rouw, zodat hij de juiste indeling krijgt. De server slaat niets op en logt niets.</p>
+        <p style="margin-top:10px;">Een AI JSON-bestand is niet versleuteld, dus houd het privé. Een back-upbestand is vergrendeld met je wachtwoord. Vanaf versie 1.6.34 hebben ze allebei een Safety AI-controle, zodat je AI het je vraagt voordat hij je dagboek leest.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

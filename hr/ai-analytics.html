@@ -245,18 +245,19 @@
       <div class="card">
         <h4>Kako ga napraviti</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>U aplikaciji Surfacing izvezi svoj izvještaj i otvori ga svojom lozinkom. Dodirni <strong>AI JSON</strong> da spremiš datoteku.</li>
-          <li>Otvori Claude. Samo prvi put dodaj konektor: <strong>Settings</strong>, zatim <strong>Connectors</strong>, zatim <strong>Add custom connector</strong>. Nazovi ga Surfacing i zalijepi <code>https://mcp.surfacingapp.com/mcp</code>. Prijava nije potrebna.</li>
-          <li>Započni razgovor i priloži datoteku.</li>
+          <li>U aplikaciji Surfacing izvezi svoj izvještaj i otvori ga svojom lozinkom. Dodirni <strong>AI JSON</strong> da spremiš datoteku. U verziji 1.6.34 i novijima tvoja datoteka sigurnosne kopije (<strong>Postavke</strong>, zatim <strong>Spremi sig. kopiju</strong>) ista je datoteka, zaključana lozinkom sigurnosne kopije, pa radi bilo koja od njih.</li>
+          <li>Otvori Claude ili ChatGPT. Samo prvi put dodaj konektor. U aplikaciji Claude: <strong>Settings</strong>, zatim <strong>Connectors</strong>, zatim <strong>Add custom connector</strong>. Nazovi ga Surfacing i zalijepi <code>https://mcp.surfacingapp.com/mcp</code>. U aplikaciji ChatGPT: otvori <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing u direktoriju dodataka</a> i klikni Connect. Prijava nije potrebna.</li>
+          <li>Započni razgovor i priloži datoteku. Ako je to sigurnosna kopija, tvoj AI tražit će lozinku sigurnosne kopije.</li>
           <li>Tvoj AI prvo pita dvije stvari: jesi li siguran da želiš da se tvoj dnevnik ondje analizira i želiš li izvještaj Surfacinga ili njegovo vlastito tumačenje. Odgovori na oba pitanja.</li>
           <li>Pričekaj 3 do 5 minuta. Izvještaj se vraća kao jedna stranica koju možeš spremiti.</li>
         </ol>
-        <p style="margin-top:12px;">Koristiš ChatGPT ili neki drugi AI? Alati za izvještaj Surfacinga za ChatGPT još su na pregledu. Do tada priloži datoteku i zamoli ga da slijedi <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+        <p style="margin-top:12px;">Koristiš neki drugi AI? Priloži datoteku i zamoli ga da slijedi <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
       </div>
       <div class="card">
         <h4>Alat nikad ne dobiva tvoje podatke</h4>
-        <p>Tvoj AI od konektora traži raspored za neko stanje, poput OKP-a ili tugovanja, i popunjava brojke iz tvoje datoteke unutar tvog vlastitog razgovora. Jedino što stiže do našeg poslužitelja jest naziv stanja. Poslužitelj ništa ne sprema i ništa ne bilježi.</p>
-        <p style="margin-top:10px;">Datoteka nije šifrirana. Svatko tko ima kopiju može je pročitati, pa je čuvaj privatnom. Novije verzije aplikacije dodaju sigurnosnu provjeru za AI, pa te tvoj AI pita prije nego što pročita tvoj dnevnik.</p>
+        <p>Konektor ne uzima nikakve tvoje podatke. Samo govori tvom AI-ju kako složiti izvještaj i nacrtati grafikone i dijagrame. Tvoj vlastiti AI, Claude ili ChatGPT, čita tvoju datoteku i sav posao obavlja unutar tvog razgovora. Ništa iz tvoje datoteke ne dolazi do nas niti prolazi kroz naše poslužitelje.</p>
+        <p style="margin-top:10px;">Najviše što tvoj AI ikad pošalje konektoru jest naziv stanja, poput OKP-a ili tugovanja, kako bi dobio pravi raspored. Poslužitelj ništa ne sprema i ništa ne bilježi.</p>
+        <p style="margin-top:10px;">Datoteka AI JSON nije šifrirana, pa je čuvaj privatnom. Sigurnosna kopija zaključana je tvojom lozinkom. Od verzije 1.6.34 obje imaju sigurnosnu provjeru za AI, pa te tvoj AI pita prije nego što pročita tvoj dnevnik.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

@@ -245,18 +245,19 @@
       <div class="card">
         <h4>Kako ga narediti</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>V aplikaciji Surfacing izvozi svoje poročilo in ga odpri s svojim geslom. Tapni <strong>AI JSON</strong>, da shraniš datoteko.</li>
-          <li>Odpri Claude. Samo prvič dodaj povezovalnik: <strong>Settings</strong>, nato <strong>Connectors</strong>, nato <strong>Add custom connector</strong>. Poimenuj ga Surfacing in prilepi <code>https://mcp.surfacingapp.com/mcp</code>. Prijava ni potrebna.</li>
-          <li>Začni klepet in priloži datoteko.</li>
+          <li>V aplikaciji Surfacing izvozi svoje poročilo in ga odpri s svojim geslom. Tapni <strong>AI JSON</strong>, da shraniš datoteko. Od različice 1.6.34 naprej je tvoja varnostna kopija (<strong>Nastavitve</strong>, nato <strong>Shrani var. kopijo</strong>) ista datoteka, le zaklenjena z geslom varnostne kopije, zato deluje katera koli od obeh.</li>
+          <li>Odpri Claude ali ChatGPT. Samo prvič dodaj povezovalnik. V Claude: <strong>Settings</strong>, nato <strong>Connectors</strong>, nato <strong>Add custom connector</strong>. Poimenuj ga Surfacing in prilepi <code>https://mcp.surfacingapp.com/mcp</code>. V ChatGPT: odpri <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing v imeniku vtičnikov</a> in klikni Connect. Prijava ni potrebna.</li>
+          <li>Začni klepet in priloži datoteko. Če gre za varnostno kopijo, te bo tvoja UI vprašala za geslo varnostne kopije.</li>
           <li>Tvoja UI najprej vpraša dve stvari: ali si prepričan, da želiš, da tam analizira tvoj dnevnik, in ali želiš poročilo Surfacing ali njeno lastno branje. Odgovori na obe.</li>
           <li>Počakaj 3 do 5 minut. Poročilo se vrne kot ena stran, ki jo lahko shraniš.</li>
         </ol>
-        <p style="margin-top:12px;">Uporabljaš ChatGPT ali drugo UI? Orodja Surfacing za poročila v ChatGPT so še v pregledu. Do takrat priloži datoteko in jo prosi, naj sledi <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+        <p style="margin-top:12px;">Uporabljaš drugo UI? Priloži datoteko in jo prosi, naj sledi <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
       </div>
       <div class="card">
         <h4>Tvojih podatkov nikoli ne dobi</h4>
-        <p>Tvoja UI od povezovalnika zahteva postavitev za neko stanje, na primer OKM ali žalovanje, in v tvojem lastnem klepetu izpolni številke iz tvoje datoteke. Do našega strežnika pride samo ime stanja. Strežnik ničesar ne shranjuje in ničesar ne beleži.</p>
-        <p style="margin-top:10px;">Datoteka ni šifrirana. Vsak, ki ima kopijo, jo lahko prebere, zato jo hrani zase. Novejše različice aplikacije dodajo varnostno preverjanje za UI, tako da te tvoja UI vpraša, preden prebere tvoj dnevnik.</p>
+        <p>Povezovalnik ne vzame nobenih tvojih podatkov. Tvoji UI samo pove, kako postaviti poročilo in narisati grafikone in diagrame. Tvoja lastna UI, Claude ali ChatGPT, prebere tvojo datoteko in vse delo opravi v tvojem klepetu. Nič iz tvoje datoteke ne pride do nas in ne gre skozi naše strežnike.</p>
+        <p style="margin-top:10px;">Največ, kar tvoja UI kdaj pošlje povezovalniku, je ime stanja, na primer OKM ali žalovanje, da dobi pravo postavitev. Strežnik ničesar ne shranjuje in ničesar ne beleži.</p>
+        <p style="margin-top:10px;">Datoteka AI JSON ni šifrirana, zato jo hrani zase. Varnostna kopija je zaklenjena s tvojim geslom. Od različice 1.6.34 imata obe varnostno preverjanje za UI, tako da te tvoja UI vpraša, preden prebere tvoj dnevnik.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

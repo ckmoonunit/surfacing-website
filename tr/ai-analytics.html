@@ -245,18 +245,19 @@
       <div class="card">
         <h4>Nasıl hazırlanır</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>Surfacing'de raporunu dışa aktar ve şifrenle aç. Dosyayı kaydetmek için <strong>AI JSON</strong>'a dokun.</li>
-          <li>Claude'u aç. Yalnızca ilk seferde bağlayıcıyı ekle: <strong>Settings</strong> (Ayarlar), ardından <strong>Connectors</strong> (Bağlayıcılar), ardından <strong>Add custom connector</strong> (Özel bağlayıcı ekle). Adını Surfacing koy ve <code>https://mcp.surfacingapp.com/mcp</code> adresini yapıştır. Oturum açmak gerekmez.</li>
-          <li>Bir sohbet başlat ve dosyayı ekle.</li>
+          <li>Surfacing'de raporunu dışa aktar ve şifrenle aç. Dosyayı kaydetmek için <strong>Yapay Zeka JSON</strong>'a dokun. 1.6.34 ve sonraki sürümlerde yedek dosyan (<strong>Ayarlar</strong>, ardından <strong>Yedek Dosyasını Kaydet</strong>) yedek şifrenle kilitlenmiş aynı dosyadır, bu yüzden ikisi de işe yarar.</li>
+          <li>Claude'u ya da ChatGPT'yi aç. Yalnızca ilk seferde bağlayıcıyı ekle. Claude'da: <strong>Settings</strong> (Ayarlar), ardından <strong>Connectors</strong> (Bağlayıcılar), ardından <strong>Add custom connector</strong> (Özel bağlayıcı ekle). Adını Surfacing koy ve <code>https://mcp.surfacingapp.com/mcp</code> adresini yapıştır. ChatGPT'de: <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">eklenti dizinindeki Surfacing'i</a> aç ve Connect'e (Bağlan) tıkla. Oturum açmak gerekmez.</li>
+          <li>Bir sohbet başlat ve dosyayı ekle. Bu bir yedekse yapay zekan yedek şifresini soracak.</li>
           <li>Yapay zekan önce iki şey sorar: günlüğünün orada analiz edilmesini istediğinden emin misin ve Surfacing'in raporunu mu yoksa kendi yorumunu mu istiyorsun. İkisini de yanıtla.</li>
           <li>3 ila 5 dakika bekle. Rapor, kaydedebileceğin tek bir sayfa olarak gelir.</li>
         </ol>
-        <p style="margin-top:12px;">ChatGPT ya da başka bir yapay zeka mı kullanıyorsun? Surfacing'in ChatGPT için rapor araçları hâlâ incelemede. O zamana kadar dosyayı ekle ve <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a> adresindeki adımları izlemesini iste.</p>
+        <p style="margin-top:12px;">Başka bir yapay zeka mı kullanıyorsun? Dosyayı ekle ve <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a> adresindeki adımları izlemesini iste.</p>
       </div>
       <div class="card">
         <h4>Verilerin araca asla ulaşmaz</h4>
-        <p>Yapay zekan, OKB ya da yas gibi bir sağlık durumunun düzenini bağlayıcıdan ister ve sayıları kendi sohbetinin içinde dosyandan doldurur. Sunucumuza ulaşan tek şey sağlık durumunun adıdır. Sunucu hiçbir şey saklamaz ve kaydetmez.</p>
-        <p style="margin-top:10px;">Dosya şifreli değildir. Kopyası olan herkes okuyabilir, bu yüzden gizli tut. Uygulamanın yeni sürümleri bir yapay zeka güvenlik kontrolü ekler, böylece yapay zekan günlüğünü okumadan önce sana sorar.</p>
+        <p>Bağlayıcı verilerinin hiçbirini almaz. Yapay zekana yalnızca raporu nasıl düzenleyeceğini ve çizelgeleri, grafikleri nasıl çizeceğini söyler. Kendi yapay zekan, Claude ya da ChatGPT, dosyanı okur ve tüm işi sohbetinin içinde yapar. Dosyandan hiçbir şey bize gelmez ya da sunucularımızdan geçmez.</p>
+        <p style="margin-top:10px;">Yapay zekanın bağlayıcıya gönderdiği en fazla şey, doğru düzeni alabilmesi için OKB ya da yas gibi bir sağlık durumunun adıdır. Sunucu hiçbir şey saklamaz ve kaydetmez.</p>
+        <p style="margin-top:10px;">Yapay Zeka JSON dosyası şifreli değildir, bu yüzden gizli tut. Yedek dosyası şifrenle kilitlidir. 1.6.34 sürümünden itibaren ikisinde de bir yapay zeka güvenlik kontrolü var, böylece yapay zekan günlüğünü okumadan önce sana sorar.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

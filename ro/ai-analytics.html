@@ -245,18 +245,19 @@
       <div class="card">
         <h4>Cum îl faci</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>În Surfacing, exportă raportul și deschide-l cu parola ta. Atinge <strong>AI JSON</strong> ca să salvezi fișierul.</li>
-          <li>Deschide Claude. Doar prima dată, adaugă conectorul: <strong>Settings</strong>, apoi <strong>Connectors</strong>, apoi <strong>Add custom connector</strong>. Numește-l Surfacing și lipește <code>https://mcp.surfacingapp.com/mcp</code>. Nu e nevoie să te autentifici.</li>
-          <li>Începe o conversație și atașează fișierul.</li>
+          <li>În Surfacing, exportă raportul și deschide-l cu parola ta. Atinge <strong>AI JSON</strong> ca să salvezi fișierul. În versiunea 1.6.34 și mai noi, fișierul tău de backup (<strong>Setări</strong>, apoi <strong>Salvează backup-ul</strong>) este același fișier, protejat cu parola de backup, așa că oricare dintre ele merge.</li>
+          <li>Deschide Claude sau ChatGPT. Doar prima dată, adaugă conectorul. În Claude: <strong>Settings</strong>, apoi <strong>Connectors</strong>, apoi <strong>Add custom connector</strong>. Numește-l Surfacing și lipește <code>https://mcp.surfacingapp.com/mcp</code>. În ChatGPT: deschide <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing în directorul de pluginuri</a> și apasă Connect. Nu e nevoie să te autentifici.</li>
+          <li>Începe o conversație și atașează fișierul. Dacă e un backup, AI-ul tău îți va cere parola backup-ului.</li>
           <li>AI-ul tău te întreabă întâi două lucruri: dacă sigur vrei ca jurnalul tău să fie analizat acolo și dacă vrei raportul Surfacing sau propria lui interpretare. Răspunde la amândouă.</li>
           <li>Așteaptă între 3 și 5 minute. Raportul vine înapoi ca o singură pagină pe care o poți salva.</li>
         </ol>
-        <p style="margin-top:12px;">Folosești ChatGPT sau alt AI? Instrumentele de rapoarte Surfacing pentru ChatGPT sunt încă în curs de verificare. Până atunci, atașează fișierul și cere-i să urmeze <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+        <p style="margin-top:12px;">Folosești alt AI? Atașează fișierul și cere-i să urmeze <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
       </div>
       <div class="card">
         <h4>Nu primește niciodată datele tale</h4>
-        <p>AI-ul tău cere conectorului structura pentru o afecțiune, de exemplu TOC sau doliu, și completează cifrele din fișierul tău în propria ta conversație. Singurul lucru care ajunge la serverul nostru este numele afecțiunii. Serverul nu stochează și nu înregistrează nimic.</p>
-        <p style="margin-top:10px;">Fișierul nu este criptat. Oricine are o copie îl poate citi, așa că păstrează-l privat. Versiunile mai noi ale aplicației adaugă o verificare de siguranță pentru AI, așa că AI-ul tău te întreabă înainte să-ți citească jurnalul.</p>
+        <p>Conectorul nu preia niciuna dintre datele tale. Îi spune AI-ului tău doar cum să aranjeze raportul și cum să deseneze graficele și diagramele. Propriul tău AI, Claude sau ChatGPT, îți citește fișierul și face toată treaba în conversația ta. Nimic din fișierul tău nu ajunge la noi și nu trece prin serverele noastre.</p>
+        <p style="margin-top:10px;">Cel mult, AI-ul tău trimite conectorului numele unei afecțiuni, de exemplu TOC sau doliu, ca să primească structura potrivită. Serverul nu stochează și nu înregistrează nimic.</p>
+        <p style="margin-top:10px;">Un fișier AI JSON nu este criptat, așa că păstrează-l privat. Un fișier de backup este protejat cu parola ta. Începând cu versiunea 1.6.34, amândouă au o verificare de siguranță pentru AI, așa că AI-ul tău te întreabă înainte să-ți citească jurnalul.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

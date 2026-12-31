@@ -245,18 +245,19 @@
       <div class="card">
         <h4>如何製作</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>在 Surfacing 中匯出報告，並用你的密碼開啟。點選 <strong>AI JSON</strong> 儲存檔案。</li>
-          <li>開啟 Claude。僅第一次需要新增連接器：<strong>Settings</strong>（設定），然後 <strong>Connectors</strong>（連接器），再點 <strong>Add custom connector</strong>（新增自訂連接器）。命名為 Surfacing，並貼上 <code>https://mcp.surfacingapp.com/mcp</code>。不需要登入。</li>
-          <li>開始一個對話，並附上檔案。</li>
+          <li>在 Surfacing 中匯出報告，並用你的密碼開啟。點選 <strong>AI JSON</strong> 儲存檔案。在 1.6.34 及更新版本中，你的備份檔（<strong>設定</strong>，然後 <strong>儲存備份檔</strong>）就是用備份密碼鎖住的同一個檔案，所以用哪個都可以。</li>
+          <li>開啟 Claude 或 ChatGPT。僅第一次需要新增連接器。在 Claude 中：<strong>Settings</strong>（設定），然後 <strong>Connectors</strong>（連接器），再點 <strong>Add custom connector</strong>（新增自訂連接器）。命名為 Surfacing，並貼上 <code>https://mcp.surfacingapp.com/mcp</code>。在 ChatGPT 中：開啟<a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">外掛目錄中的 Surfacing</a>，然後點選 Connect（連結）。不需要登入。</li>
+          <li>開始一個對話，並附上檔案。如果是備份檔，你的 AI 會向你詢問備份密碼。</li>
           <li>你的 AI 會先問兩件事：你確定要在那裡分析你的日記嗎？你想要 Surfacing 的報告，還是 AI 自己的解讀？兩題都請回答。</li>
           <li>等待 3 到 5 分鐘。報告會以一個可以儲存的頁面傳回。</li>
         </ol>
-        <p style="margin-top:12px;">使用 ChatGPT 或其他 AI？給 ChatGPT 的 Surfacing 報告工具仍在審核中。在那之前，請附上檔案，並請它依照 <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a> 進行。</p>
+        <p style="margin-top:12px;">使用其他 AI？請附上檔案，並請它依照 <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a> 進行。</p>
       </div>
       <div class="card">
         <h4>它永遠拿不到你的資料</h4>
-        <p>你的 AI 會向連接器索取某個健康狀況的版面，例如強迫症或哀傷，然後在你自己的對話中填入檔案裡的數字。傳到我們伺服器的只有健康狀況的名稱。伺服器不儲存也不記錄任何內容。</p>
-        <p style="margin-top:10px;">這個檔案沒有加密。任何拿到副本的人都能讀取，所以請妥善保管。較新版本的應用程式加入了 AI 安全檢查，你的 AI 會在讀取日記前先詢問你。</p>
+        <p>連接器不會拿走你的任何資料。它只告訴你的 AI 如何編排報告、如何繪製圖表和圖形。由你自己的 AI，也就是 Claude 或 ChatGPT，讀取你的檔案，並在你的對話中完成所有工作。你檔案中的任何內容都不會傳給我們，也不會經過我們的伺服器。</p>
+        <p style="margin-top:10px;">你的 AI 最多只會把某個健康狀況的名稱傳給連接器，例如強迫症或哀傷，以取得正確的版面。伺服器不儲存也不記錄任何內容。</p>
+        <p style="margin-top:10px;">AI JSON 檔案沒有加密，所以請妥善保管。備份檔用你的密碼鎖住。從 1.6.34 版開始，兩者都有 AI 安全檢查，你的 AI 會在讀取日記前先詢問你。</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

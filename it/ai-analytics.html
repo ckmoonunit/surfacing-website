@@ -245,18 +245,19 @@
       <div class="card">
         <h4>Come crearne uno</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>In Surfacing, esporta il tuo resoconto e aprilo con la tua password. Tocca <strong>AI JSON</strong> per salvare il file.</li>
-          <li>Apri Claude. Solo la prima volta, aggiungi il connettore: <strong>Impostazioni</strong>, poi <strong>Connettori</strong>, poi <strong>Aggiungi connettore personalizzato</strong>. Chiamalo Surfacing e incolla <code>https://mcp.surfacingapp.com/mcp</code>. Non serve accedere.</li>
-          <li>Avvia una chat e allega il file.</li>
+          <li>In Surfacing, esporta il tuo resoconto e aprilo con la tua password. Tocca <strong>JSON per IA</strong> per salvare il file. Dalla versione 1.6.34 in poi, il tuo file di backup (<strong>Impostazioni</strong>, poi <strong>Salva file di backup</strong>) è lo stesso file protetto dalla password del backup, quindi va bene l'uno o l'altro.</li>
+          <li>Apri Claude o ChatGPT. Solo la prima volta, aggiungi il connettore. In Claude: <strong>Impostazioni</strong>, poi <strong>Connettori</strong>, poi <strong>Aggiungi connettore personalizzato</strong>. Chiamalo Surfacing e incolla <code>https://mcp.surfacingapp.com/mcp</code>. In ChatGPT: apri <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing nella directory dei plugin</a> e fai clic su Connetti. Non serve accedere.</li>
+          <li>Avvia una chat e allega il file. Se è un backup, la tua IA ti chiederà la password del backup.</li>
           <li>La tua IA ti chiede prima due cose: se vuoi davvero che il tuo diario venga analizzato lì, e se preferisci il resoconto di Surfacing o la sua lettura personale. Rispondi a entrambe.</li>
           <li>Aspetta da 3 a 5 minuti. Il resoconto arriva come un'unica pagina che puoi salvare.</li>
         </ol>
-        <p style="margin-top:12px;">Usi ChatGPT o un'altra IA? Gli strumenti per i resoconti di Surfacing per ChatGPT sono ancora in revisione. Nel frattempo, allega il file e chiedile di seguire <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+        <p style="margin-top:12px;">Usi un'altra IA? Allega il file e chiedile di seguire <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
       </div>
       <div class="card">
         <h4>Non riceve mai i tuoi dati</h4>
-        <p>La tua IA chiede al connettore lo schema per una condizione, per esempio DOC o lutto, e lo riempie con i numeri del tuo file dentro la tua chat. L'unica cosa che arriva al nostro server è il nome della condizione. Il server non conserva né registra nulla.</p>
-        <p style="margin-top:10px;">Il file non è cifrato. Chiunque ne abbia una copia può leggerlo, quindi tienilo per te. Le versioni più recenti dell'app aggiungono un controllo di sicurezza per l'IA, così la tua IA ti chiede il permesso prima di leggere il tuo diario.</p>
+        <p>Il connettore non prende nessuno dei tuoi dati. Dice soltanto alla tua IA come impaginare il resoconto e come disegnare i grafici e i diagrammi. La tua IA, Claude o ChatGPT, legge il tuo file e fa tutto il lavoro dentro la tua chat. Niente del tuo file arriva a noi o passa dai nostri server.</p>
+        <p style="margin-top:10px;">Al massimo, la tua IA invia al connettore il nome di una condizione, per esempio DOC o lutto, così riceve lo schema giusto. Il server non conserva né registra nulla.</p>
+        <p style="margin-top:10px;">Un file JSON per IA non è cifrato, quindi tienilo per te. Un file di backup è protetto dalla tua password. Dalla versione 1.6.34, entrambi hanno un controllo di sicurezza per l'IA, così la tua IA ti chiede il permesso prima di leggere il tuo diario.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

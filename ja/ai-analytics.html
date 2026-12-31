@@ -245,18 +245,19 @@
       <div class="card">
         <h4>作り方</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>Surfacingでレポートをエクスポートし、パスワードで開きます。<strong>AI JSON</strong>をタップしてファイルを保存します。</li>
-          <li>Claudeを開きます。最初の1回だけ、コネクタを追加します：<strong>Settings</strong>(設定)、<strong>Connectors</strong>(コネクタ)、<strong>Add custom connector</strong>(カスタムコネクタを追加)の順に進みます。名前をSurfacingにして、<code>https://mcp.surfacingapp.com/mcp</code>を貼り付けます。サインインは不要です。</li>
-          <li>チャットを始めて、ファイルを添付します。</li>
+          <li>Surfacingでレポートをエクスポートし、パスワードで開きます。<strong>AI向けJSON</strong>をタップしてファイルを保存します。バージョン1.6.34以降では、バックアップファイル(<strong>設定</strong>、<strong>バックアップファイルを保存</strong>)も中身は同じファイルで、バックアップのパスワードで保護されているだけなので、どちらを使ってもかまいません。</li>
+          <li>ClaudeまたはChatGPTを開きます。最初の1回だけ、コネクタを追加します。Claudeの場合：<strong>Settings</strong>(設定)、<strong>Connectors</strong>(コネクタ)、<strong>Add custom connector</strong>(カスタムコネクタを追加)の順に進みます。名前をSurfacingにして、<code>https://mcp.surfacingapp.com/mcp</code>を貼り付けます。ChatGPTの場合：<a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">プラグインディレクトリのSurfacing</a>を開いて、Connect(接続)をクリックします。サインインは不要です。</li>
+          <li>チャットを始めて、ファイルを添付します。バックアップファイルの場合は、AIがバックアップのパスワードを尋ねます。</li>
           <li>AIはまず2つのことを聞きます。そこで日記を分析してよいか、そしてSurfacingのレポートとAI自身の見立てのどちらがよいか。両方に答えてください。</li>
           <li>3分から5分ほど待ちます。レポートは、保存できる1つのページとして返ってきます。</li>
         </ol>
-        <p style="margin-top:12px;">ChatGPTやほかのAIを使っていますか？ChatGPT向けのSurfacingレポートツールはまだ審査中です。それまでは、ファイルを添付して、<a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>に従うよう頼んでください。</p>
+        <p style="margin-top:12px;">ほかのAIを使っていますか？ファイルを添付して、<a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>に従うよう頼んでください。</p>
       </div>
       <div class="card">
         <h4>あなたのデータを受け取ることはありません</h4>
-        <p>AIはコネクタに、強迫症(OCD)や悲嘆など、病気ごとのレイアウトを問い合わせ、あなた自身のチャットの中でファイルの数字を埋めていきます。こちらのサーバーに届くのは病気の名前だけです。サーバーは何も保存せず、ログも残しません。</p>
-        <p style="margin-top:10px;">このファイルは暗号化されていません。コピーを持っている人なら誰でも読めるので、人に渡さないようにしてください。新しいバージョンのアプリにはAI安全チェックが加わり、AIが日記を読む前にあなたに確認します。</p>
+        <p>コネクタはあなたのデータを一切受け取りません。AIに、レポートのレイアウトと、チャートやグラフの描き方を伝えるだけです。ファイルを読むのはあなた自身のAI(ClaudeまたはChatGPT)で、作業はすべてあなたのチャットの中で行われます。ファイルの中身がこちらに届くことも、こちらのサーバーを通ることもありません。</p>
+        <p style="margin-top:10px;">AIがコネクタに送るのは、多くても強迫症(OCD)や悲嘆といった病気の名前だけで、それで正しいレイアウトを受け取ります。サーバーは何も保存せず、ログも残しません。</p>
+        <p style="margin-top:10px;">AI向けJSONファイルは暗号化されていないので、人に渡さないようにしてください。バックアップファイルはパスワードで保護されています。バージョン1.6.34からは、どちらにもAI安全チェックがあり、AIが日記を読む前にあなたに確認します。</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

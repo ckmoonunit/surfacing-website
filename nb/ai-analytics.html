@@ -245,18 +245,19 @@
       <div class="card">
         <h4>Slik lager du en</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>I Surfacing eksporterer du rapporten din og åpner den med passordet ditt. Trykk på <strong>AI JSON</strong> for å lagre filen.</li>
-          <li>Åpne Claude. Bare første gang legger du til connectoren: <strong>Settings</strong>, deretter <strong>Connectors</strong>, deretter <strong>Add custom connector</strong>. Kall den Surfacing og lim inn <code>https://mcp.surfacingapp.com/mcp</code>. Det trengs ingen innlogging.</li>
-          <li>Start en chat og legg ved filen.</li>
+          <li>I Surfacing eksporterer du rapporten din og åpner den med passordet ditt. Trykk på <strong>AI JSON</strong> for å lagre filen. I versjon 1.6.34 og nyere er sikkerhetskopifilen din (<strong>Innstillinger</strong>, deretter <strong>Lagre sikkerhetskopifil</strong>) den samme filen, låst med passordet for sikkerhetskopien, så begge fungerer.</li>
+          <li>Åpne Claude eller ChatGPT. Bare første gang legger du til connectoren. I Claude: <strong>Settings</strong>, deretter <strong>Connectors</strong>, deretter <strong>Add custom connector</strong>. Kall den Surfacing og lim inn <code>https://mcp.surfacingapp.com/mcp</code>. I ChatGPT: åpne <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing i plugin-katalogen</a> og klikk på Connect. Det trengs ingen innlogging.</li>
+          <li>Start en chat og legg ved filen. Hvis det er en sikkerhetskopi, ber AI-en din om passordet for sikkerhetskopien.</li>
           <li>AI-en din spør om to ting først: om du er sikker på at du vil ha dagboken din analysert der, og om du vil ha Surfacings rapport eller dens egen tolkning. Svar på begge.</li>
           <li>Vent 3 til 5 minutter. Rapporten kommer tilbake som én side du kan lagre.</li>
         </ol>
-        <p style="margin-top:12px;">Bruker du ChatGPT eller en annen AI? Surfacings rapportverktøy for ChatGPT er fortsatt til gjennomgang. Inntil da kan du legge ved filen og be den følge <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+        <p style="margin-top:12px;">Bruker du en annen AI? Legg ved filen og be den følge <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
       </div>
       <div class="card">
         <h4>Det får aldri dataene dine</h4>
-        <p>AI-en din ber connectoren om oppsettet for en tilstand, for eksempel OCD eller sorg, og fyller inn tallene fra filen din inne i din egen chat. Det eneste som når serveren vår, er navnet på tilstanden. Serveren lagrer og logger ingenting.</p>
-        <p style="margin-top:10px;">Filen er ikke kryptert. Alle som har en kopi, kan lese den, så hold den privat. Nyere versjoner av appen legger til en sikkerhetssjekk for AI, så AI-en din spør deg før den leser dagboken din.</p>
+        <p>Connectoren tar ikke noe av dataene dine. Den forteller bare AI-en din hvordan rapporten skal settes opp og hvordan diagrammene og grafene skal tegnes. Din egen AI, Claude eller ChatGPT, leser filen din og gjør alt arbeidet inne i chatten din. Ingenting fra filen din kommer til oss eller går gjennom serverne våre.</p>
+        <p style="margin-top:10px;">Det meste AI-en din noen gang sender til connectoren, er navnet på en tilstand, for eksempel OCD eller sorg, slik at den får riktig oppsett. Serveren lagrer og logger ingenting.</p>
+        <p style="margin-top:10px;">En AI JSON-fil er ikke kryptert, så hold den privat. En sikkerhetskopifil er låst med passordet ditt. Fra og med versjon 1.6.34 har begge en sikkerhetssjekk for AI, så AI-en din spør deg før den leser dagboken din.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

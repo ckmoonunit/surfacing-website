@@ -245,18 +245,19 @@
       <div class="card">
         <h4>Ako ho vytvoriť</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>V Surfacing exportuj prehľad a otvor ho svojím heslom. Ťuknutím na <strong>AI JSON</strong> súbor uložíš.</li>
-          <li>Otvor Claude. Len prvýkrát pridaj konektor: <strong>Settings</strong> (Nastavenia), potom <strong>Connectors</strong> (Konektory), potom <strong>Add custom connector</strong> (Pridať vlastný konektor). Pomenuj ho Surfacing a vlož <code>https://mcp.surfacingapp.com/mcp</code>. Prihlásenie netreba.</li>
-          <li>Začni chat a prilož súbor.</li>
+          <li>V Surfacing exportuj prehľad a otvor ho svojím heslom. Ťuknutím na <strong>AI JSON</strong> súbor uložíš. Od verzie 1.6.34 je tvoj súbor zálohy (<strong>Nastavenia</strong>, potom <strong>Uložiť súbor zálohy</strong>) ten istý súbor, len zamknutý heslom zálohy, takže funguje ktorýkoľvek z nich.</li>
+          <li>Otvor Claude alebo ChatGPT. Len prvýkrát pridaj konektor. V Claude: <strong>Settings</strong> (Nastavenia), potom <strong>Connectors</strong> (Konektory), potom <strong>Add custom connector</strong> (Pridať vlastný konektor). Pomenuj ho Surfacing a vlož <code>https://mcp.surfacingapp.com/mcp</code>. V ChatGPT: otvor <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing v adresári pluginov</a> a klikni na Connect (Pripojiť). Prihlásenie netreba.</li>
+          <li>Začni chat a prilož súbor. Ak je to záloha, tvoja AI si vypýta heslo zálohy.</li>
           <li>Tvoja AI sa najprv opýta na dve veci: či naozaj chceš, aby tam tvoj denník analyzovala, a či chceš prehľad od Surfacing, alebo jej vlastný rozbor. Odpovedz na obe.</li>
           <li>Počkaj 3 až 5 minút. Prehľad sa vráti ako jedna stránka, ktorú si môžeš uložiť.</li>
         </ol>
-        <p style="margin-top:12px;">Používaš ChatGPT alebo inú AI? Nástroje Surfacing na prehľady pre ChatGPT sa ešte schvaľujú. Dovtedy prilož súbor a požiadaj ju, aby postupovala podľa <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+        <p style="margin-top:12px;">Používaš inú AI? Prilož súbor a požiadaj ju, aby postupovala podľa <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
       </div>
       <div class="card">
         <h4>Tvoje údaje nikdy nedostane</h4>
-        <p>Tvoja AI si od konektora vypýta rozloženie pre daný stav, napríklad OCD alebo smútok, a čísla zo súboru doplní priamo v tvojom chate. Na náš server sa dostane len názov stavu. Server nič neukladá ani nezaznamenáva.</p>
-        <p style="margin-top:10px;">Súbor nie je šifrovaný. Ktokoľvek s jeho kópiou si ho môže prečítať, tak si ho nechaj pre seba. Novšie verzie aplikácie pridávajú bezpečnostnú kontrolu AI, takže sa ťa AI opýta, skôr než si prečíta tvoj denník.</p>
+        <p>Konektor si neberie žiadne tvoje údaje. Len hovorí tvojej AI, ako usporiadať prehľad a nakresliť grafy a diagramy. Tvoja vlastná AI, Claude alebo ChatGPT, si prečíta tvoj súbor a celú prácu urobí v tvojom chate. Nič z tvojho súboru sa k nám nedostane ani neprejde cez naše servery.</p>
+        <p style="margin-top:10px;">Najviac, čo tvoja AI konektoru kedy pošle, je názov stavu, napríklad OCD alebo smútok, aby dostala správne rozloženie. Server nič neukladá ani nezaznamenáva.</p>
+        <p style="margin-top:10px;">Súbor AI JSON nie je šifrovaný, tak si ho nechaj pre seba. Súbor zálohy je zamknutý tvojím heslom. Od verzie 1.6.34 majú oba bezpečnostnú kontrolu AI, takže sa ťa AI opýta, skôr než si prečíta tvoj denník.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

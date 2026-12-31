@@ -245,18 +245,19 @@
       <div class="card">
         <h4>Cách tạo báo cáo</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>Trong Surfacing, hãy xuất báo cáo của bạn và mở nó bằng mật khẩu. Chạm <strong>AI JSON</strong> để lưu tệp.</li>
-          <li>Mở Claude. Chỉ lần đầu tiên, hãy thêm trình kết nối: <strong>Settings</strong> (Cài đặt), rồi <strong>Connectors</strong> (Trình kết nối), rồi <strong>Add custom connector</strong> (Thêm trình kết nối tùy chỉnh). Đặt tên là Surfacing và dán <code>https://mcp.surfacingapp.com/mcp</code>. Không cần đăng nhập.</li>
-          <li>Bắt đầu một cuộc trò chuyện và đính kèm tệp.</li>
+          <li>Trong Surfacing, hãy xuất báo cáo của bạn và mở nó bằng mật khẩu. Chạm <strong>AI JSON</strong> để lưu tệp. Từ phiên bản 1.6.34 trở đi, tệp sao lưu của bạn (<strong>Cài đặt</strong>, rồi <strong>Lưu tệp sao lưu</strong>) chính là tệp đó được khóa bằng mật khẩu sao lưu, nên dùng tệp nào cũng được.</li>
+          <li>Mở Claude hoặc ChatGPT. Chỉ lần đầu tiên, hãy thêm trình kết nối. Trong Claude: <strong>Settings</strong> (Cài đặt), rồi <strong>Connectors</strong> (Trình kết nối), rồi <strong>Add custom connector</strong> (Thêm trình kết nối tùy chỉnh). Đặt tên là Surfacing và dán <code>https://mcp.surfacingapp.com/mcp</code>. Trong ChatGPT: mở <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing trong thư mục plugin</a> và nhấn Connect (Kết nối). Không cần đăng nhập.</li>
+          <li>Bắt đầu một cuộc trò chuyện và đính kèm tệp. Nếu đó là tệp sao lưu, AI của bạn sẽ hỏi mật khẩu sao lưu.</li>
           <li>AI của bạn hỏi hai điều trước: bạn có chắc muốn nhật ký của mình được phân tích ở đó không, và bạn muốn báo cáo của Surfacing hay cách đọc riêng của nó. Hãy trả lời cả hai.</li>
           <li>Chờ 3 đến 5 phút. Báo cáo trả về dưới dạng một trang bạn có thể lưu.</li>
         </ol>
-        <p style="margin-top:12px;">Bạn dùng ChatGPT hoặc AI khác? Các công cụ báo cáo của Surfacing cho ChatGPT vẫn đang được xét duyệt. Trong lúc chờ, hãy đính kèm tệp và yêu cầu nó làm theo <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+        <p style="margin-top:12px;">Bạn dùng AI khác? Hãy đính kèm tệp và yêu cầu nó làm theo <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
       </div>
       <div class="card">
         <h4>Công cụ không bao giờ nhận dữ liệu của bạn</h4>
-        <p>AI của bạn hỏi trình kết nối cách bố cục cho một tình trạng, chẳng hạn OCD hay mất mát đau buồn, rồi điền số liệu từ tệp của bạn ngay trong cuộc trò chuyện của bạn. Thứ duy nhất đến máy chủ của chúng tôi là tên của tình trạng. Máy chủ không lưu trữ và không ghi nhật ký gì cả.</p>
-        <p style="margin-top:10px;">Tệp này không được mã hóa. Bất kỳ ai có bản sao đều đọc được, nên hãy giữ nó riêng tư. Các phiên bản mới hơn của ứng dụng thêm bước kiểm tra an toàn AI, để AI của bạn hỏi bạn trước khi đọc nhật ký.</p>
+        <p>Trình kết nối không lấy bất kỳ dữ liệu nào của bạn. Nó chỉ cho AI của bạn biết cách bố cục báo cáo và vẽ các biểu đồ, đồ thị. AI của chính bạn, Claude hoặc ChatGPT, đọc tệp của bạn và làm mọi việc ngay trong cuộc trò chuyện của bạn. Không có gì từ tệp của bạn đến với chúng tôi hay đi qua máy chủ của chúng tôi.</p>
+        <p style="margin-top:10px;">Nhiều nhất thì AI của bạn chỉ gửi cho trình kết nối tên của một tình trạng, chẳng hạn OCD hay mất mát đau buồn, để nhận đúng bố cục. Máy chủ không lưu trữ và không ghi nhật ký gì cả.</p>
+        <p style="margin-top:10px;">Tệp AI JSON không được mã hóa, nên hãy giữ nó riêng tư. Tệp sao lưu được khóa bằng mật khẩu của bạn. Từ phiên bản 1.6.34, cả hai đều có bước kiểm tra an toàn AI, để AI của bạn hỏi bạn trước khi đọc nhật ký.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

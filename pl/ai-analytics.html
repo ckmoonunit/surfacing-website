@@ -245,18 +245,19 @@
       <div class="card">
         <h4>Jak go przygotować</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>W Surfacing wyeksportuj raport i otwórz go swoim hasłem. Stuknij <strong>AI JSON</strong>, aby zapisać plik.</li>
-          <li>Otwórz Claude. Tylko za pierwszym razem dodaj konektor: <strong>Settings</strong> (Ustawienia), potem <strong>Connectors</strong> (Konektory), potem <strong>Add custom connector</strong> (Dodaj własny konektor). Nazwij go Surfacing i wklej <code>https://mcp.surfacingapp.com/mcp</code>. Nie trzeba się logować.</li>
-          <li>Rozpocznij czat i dołącz plik.</li>
+          <li>W Surfacing wyeksportuj raport i otwórz go swoim hasłem. Stuknij <strong>JSON dla AI</strong>, aby zapisać plik. W wersji 1.6.34 i nowszych twój plik kopii (<strong>Ustawienia</strong>, potem <strong>Zapisz plik kopii</strong>) to ten sam plik, zabezpieczony hasłem kopii, więc działa każdy z nich.</li>
+          <li>Otwórz Claude albo ChatGPT. Tylko za pierwszym razem dodaj konektor. W Claude: <strong>Settings</strong> (Ustawienia), potem <strong>Connectors</strong> (Konektory), potem <strong>Add custom connector</strong> (Dodaj własny konektor). Nazwij go Surfacing i wklej <code>https://mcp.surfacingapp.com/mcp</code>. W ChatGPT: otwórz <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing w katalogu wtyczek</a> i kliknij Connect. Nie trzeba się logować.</li>
+          <li>Rozpocznij czat i dołącz plik. Jeśli to kopia zapasowa, twoja AI poprosi o hasło kopii.</li>
           <li>Twoja AI najpierw zapyta o dwie rzeczy: czy na pewno chcesz, żeby tam analizowała twój dziennik, i czy chcesz raport Surfacing, czy jej własną interpretację. Odpowiedz na oba pytania.</li>
           <li>Poczekaj od 3 do 5 minut. Raport wróci jako jedna strona, którą możesz zapisać.</li>
         </ol>
-        <p style="margin-top:12px;">Używasz ChatGPT albo innej AI? Narzędzia raportów Surfacing dla ChatGPT są jeszcze w trakcie weryfikacji. Do tego czasu dołącz plik i poproś ją, żeby postępowała według <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+        <p style="margin-top:12px;">Używasz innej AI? Dołącz plik i poproś ją, żeby postępowała według <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
       </div>
       <div class="card">
         <h4>Nigdy nie dostaje twoich danych</h4>
-        <p>Twoja AI prosi konektor o układ dla danego schorzenia, na przykład OCD albo żałoby, i uzupełnia liczby z twojego pliku w twoim własnym czacie. Na nasz serwer trafia tylko nazwa schorzenia. Serwer niczego nie przechowuje ani nie zapisuje w logach.</p>
-        <p style="margin-top:10px;">Plik nie jest zaszyfrowany. Każdy, kto ma jego kopię, może go przeczytać, więc zachowaj go dla siebie. Nowsze wersje aplikacji dodają kontrolę bezpieczeństwa AI, więc twoja AI zapyta cię, zanim przeczyta twój dziennik.</p>
+        <p>Konektor nie pobiera żadnych twoich danych. Mówi twojej AI tylko, jak ułożyć raport i jak narysować wykresy i diagramy. Twoja własna AI, Claude albo ChatGPT, czyta twój plik i wykonuje całą pracę w twoim czacie. Nic z twojego pliku nie trafia do nas ani nie przechodzi przez nasze serwery.</p>
+        <p style="margin-top:10px;">Najwięcej, co twoja AI kiedykolwiek wysyła do konektora, to nazwa schorzenia, na przykład OCD albo żałoba, żeby dostać właściwy układ. Serwer niczego nie przechowuje ani nie zapisuje w logach.</p>
+        <p style="margin-top:10px;">Plik JSON dla AI nie jest zaszyfrowany, więc zachowaj go dla siebie. Plik kopii jest zabezpieczony twoim hasłem. Od wersji 1.6.34 oba mają kontrolę bezpieczeństwa AI, więc twoja AI zapyta cię, zanim przeczyta twój dziennik.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

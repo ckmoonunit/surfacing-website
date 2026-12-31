@@ -245,18 +245,19 @@
       <div class="card">
         <h4>如何生成报告</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>在 Surfacing 中导出你的报告，用你的密码打开。点 <strong>AI JSON</strong> 保存文件。</li>
-          <li>打开 Claude。仅第一次需要添加连接器：<strong>Settings</strong>，然后 <strong>Connectors</strong>，然后 <strong>Add custom connector</strong>。把它命名为 Surfacing，并粘贴 <code>https://mcp.surfacingapp.com/mcp</code>。无需登录。</li>
-          <li>开始一个对话并附上文件。</li>
+          <li>在 Surfacing 中导出你的报告，用你的密码打开。点 <strong>AI JSON</strong> 保存文件。在 1.6.34 及更新版本中，你的备份文件（<strong>设置</strong>，然后 <strong>保存备份文件</strong>）就是用备份密码锁住的同一个文件，所以用哪个都可以。</li>
+          <li>打开 Claude 或 ChatGPT。仅第一次需要添加连接器。在 Claude 中：<strong>Settings</strong>，然后 <strong>Connectors</strong>，然后 <strong>Add custom connector</strong>。把它命名为 Surfacing，并粘贴 <code>https://mcp.surfacingapp.com/mcp</code>。在 ChatGPT 中：打开<a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">插件目录中的 Surfacing</a>，然后点击 Connect。无需登录。</li>
+          <li>开始一个对话并附上文件。如果是备份文件，你的 AI 会向你要备份密码。</li>
           <li>你的 AI 会先问两件事：你确定要在那里分析你的日记吗，以及你想要 Surfacing 的报告还是它自己的解读。两个都回答即可。</li>
           <li>等待 3 到 5 分钟。报告会以一个可以保存的页面返回。</li>
         </ol>
-        <p style="margin-top:12px;">在用 ChatGPT 或其他 AI？适用于 ChatGPT 的 Surfacing 报告工具仍在审核中。在此之前，附上文件，并让它按照 <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a> 操作。</p>
+        <p style="margin-top:12px;">在用其他 AI？附上文件，并让它按照 <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a> 操作。</p>
       </div>
       <div class="card">
         <h4>它永远拿不到你的数据</h4>
-        <p>你的 AI 向连接器索取某种健康状况的版式，比如 OCD 或哀伤，然后在你自己的对话里用你文件中的数据填好。传到我们服务器的唯一信息，就是这种健康状况的名称。服务器不存储也不记录任何内容。</p>
-        <p style="margin-top:10px;">这个文件没有加密。任何拿到副本的人都能读取，所以请妥善保管。较新版本的应用加入了 AI 安全确认，你的 AI 在读取你的日记前会先问你。</p>
+        <p>连接器不会拿走你的任何数据。它只告诉你的 AI 如何排版报告、如何绘制图表和图形。由你自己的 AI，也就是 Claude 或 ChatGPT，读取你的文件，并在你的对话里完成所有工作。你文件中的任何内容都不会传给我们，也不会经过我们的服务器。</p>
+        <p style="margin-top:10px;">你的 AI 最多只会把一种健康状况的名称发给连接器，比如 OCD 或哀伤，以便拿到正确的版式。服务器不存储也不记录任何内容。</p>
+        <p style="margin-top:10px;">AI JSON 文件没有加密，所以请妥善保管。备份文件用你的密码锁住。从 1.6.34 版本开始，两者都有 AI 安全确认，你的 AI 在读取你的日记前会先问你。</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

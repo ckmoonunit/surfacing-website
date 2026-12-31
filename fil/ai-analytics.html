@@ -245,18 +245,19 @@
       <div class="card">
         <h4>Paano gumawa nito</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>Sa Surfacing, i-export ang ulat mo at buksan ito gamit ang password mo. I-tap ang <strong>AI JSON</strong> para i-save ang file.</li>
-          <li>Buksan ang Claude. Sa unang beses lang, idagdag ang connector: <strong>Settings</strong>, saka <strong>Connectors</strong>, saka <strong>Add custom connector</strong>. Pangalanan itong Surfacing at i-paste ang <code>https://mcp.surfacingapp.com/mcp</code>. Walang sign-in.</li>
-          <li>Magsimula ng chat at i-attach ang file.</li>
+          <li>Sa Surfacing, i-export ang ulat mo at buksan ito gamit ang password mo. I-tap ang <strong>AI JSON</strong> para i-save ang file. Sa bersyon 1.6.34 at mas bago, ang backup file mo (<strong>Mga Setting</strong>, saka <strong>I-save ang kopya</strong>) ay ang parehong file na naka-lock sa backup password mo, kaya alinman sa dalawa ay gagana.</li>
+          <li>Buksan ang Claude o ChatGPT. Sa unang beses lang, idagdag ang connector. Sa Claude: <strong>Settings</strong>, saka <strong>Connectors</strong>, saka <strong>Add custom connector</strong>. Pangalanan itong Surfacing at i-paste ang <code>https://mcp.surfacingapp.com/mcp</code>. Sa ChatGPT: buksan ang <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing sa plugin directory</a> at i-click ang Connect. Walang sign-in.</li>
+          <li>Magsimula ng chat at i-attach ang file. Kung backup ito, hihingin ng AI mo ang backup password.</li>
           <li>Dalawang bagay muna ang itatanong ng AI mo: sigurado ka bang gusto mong ma-analyze doon ang talaarawan mo, at gusto mo ba ang ulat ng Surfacing o ang sarili nitong pagbasa. Sagutin ang dalawa.</li>
           <li>Maghintay ng 3 hanggang 5 minuto. Babalik ang ulat bilang isang page na puwede mong i-save.</li>
         </ol>
-        <p style="margin-top:12px;">Gumagamit ng ChatGPT o ibang AI? Nire-review pa ang mga tool ng Surfacing para sa ulat sa ChatGPT. Hanggang doon, i-attach ang file at hilingin dito na sundin ang <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+        <p style="margin-top:12px;">Gumagamit ng ibang AI? I-attach ang file at hilingin dito na sundin ang <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
       </div>
       <div class="card">
         <h4>Hindi nito kailanman nakukuha ang data mo</h4>
-        <p>Hinihingi ng AI mo sa connector ang layout para sa isang kondisyon, gaya ng OCD o pagdadalamhati, at pinupunan nito ang mga numero mula sa file mo sa loob ng sarili mong chat. Ang tanging umaabot sa server namin ay ang pangalan ng kondisyon. Walang iniimbak o itinatala ang server.</p>
-        <p style="margin-top:10px;">Hindi naka-encrypt ang file. Mababasa ito ng sinumang may kopya, kaya panatilihin itong pribado. Sa mas bagong bersyon ng app, may dagdag na Safety AI check, kaya magtatanong muna sa iyo ang AI mo bago nito basahin ang talaarawan mo.</p>
+        <p>Walang kinukuhang anumang data mo ang connector. Sinasabi lang nito sa AI mo kung paano aayusin ang ulat at iguguhit ang mga chart at graph. Ang sarili mong AI, Claude o ChatGPT, ang nagbabasa ng file mo at gumagawa ng lahat ng trabaho sa loob ng chat mo. Walang anuman mula sa file mo ang napupunta sa amin o dumadaan sa mga server namin.</p>
+        <p style="margin-top:10px;">Ang pinakamarami na ipinapadala ng AI mo sa connector ay ang pangalan ng isang kondisyon, gaya ng OCD o pagdadalamhati, para makuha nito ang tamang layout. Walang iniimbak o itinatala ang server.</p>
+        <p style="margin-top:10px;">Hindi naka-encrypt ang AI JSON file, kaya panatilihin itong pribado. Naka-lock sa password mo ang backup file. Simula sa bersyon 1.6.34, parehong may Safety AI check, kaya magtatanong muna sa iyo ang AI mo bago nito basahin ang talaarawan mo.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

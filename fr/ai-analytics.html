@@ -245,18 +245,19 @@
       <div class="card">
         <h4>Comment en faire un</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>Dans Surfacing, exporte ton rapport et ouvre-le avec ton mot de passe. Touche <strong>AI JSON</strong> pour enregistrer le fichier.</li>
-          <li>Ouvre Claude. La première fois seulement, ajoute le connecteur : <strong>Settings</strong> (Paramètres), puis <strong>Connectors</strong> (Connecteurs), puis <strong>Add custom connector</strong> (Ajouter un connecteur personnalisé). Nomme-le Surfacing et colle <code>https://mcp.surfacingapp.com/mcp</code>. Aucune connexion n'est nécessaire.</li>
-          <li>Lance une conversation et joins le fichier.</li>
+          <li>Dans Surfacing, exporte ton rapport et ouvre-le avec ton mot de passe. Touche <strong>JSON pour IA</strong> pour enregistrer le fichier. À partir de la version 1.6.34, ton fichier de sauvegarde (<strong>Réglages</strong>, puis <strong>Enregistrer le fichier</strong>) est le même fichier, protégé par ton mot de passe de sauvegarde, donc l'un ou l'autre convient.</li>
+          <li>Ouvre Claude ou ChatGPT. La première fois seulement, ajoute le connecteur. Dans Claude : <strong>Settings</strong> (Paramètres), puis <strong>Connectors</strong> (Connecteurs), puis <strong>Add custom connector</strong> (Ajouter un connecteur personnalisé). Nomme-le Surfacing et colle <code>https://mcp.surfacingapp.com/mcp</code>. Dans ChatGPT : ouvre <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing dans l'annuaire des plugins</a> et clique sur Connect (Connecter). Aucune connexion n'est nécessaire.</li>
+          <li>Lance une conversation et joins le fichier. Si c'est une sauvegarde, ton IA te demandera le mot de passe de sauvegarde.</li>
           <li>Ton IA te pose d'abord deux questions : es-tu sûr·e de vouloir que ton journal y soit analysé, et veux-tu le rapport de Surfacing ou sa propre lecture. Réponds aux deux.</li>
           <li>Attends 3 à 5 minutes. Le rapport revient sous la forme d'une seule page que tu peux enregistrer.</li>
         </ol>
-        <p style="margin-top:12px;">Tu utilises ChatGPT ou une autre IA ? Les outils de rapport Surfacing pour ChatGPT sont encore en cours d'examen. En attendant, joins le fichier et demande-lui de suivre <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+        <p style="margin-top:12px;">Tu utilises une autre IA ? Joins le fichier et demande-lui de suivre <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
       </div>
       <div class="card">
         <h4>Il ne reçoit jamais tes données</h4>
-        <p>Ton IA demande au connecteur le modèle d'un problème de santé, comme le TOC ou le deuil, et remplit les chiffres à partir de ton fichier dans ta propre conversation. La seule chose qui arrive sur notre serveur, c'est le nom du problème de santé. Le serveur ne stocke et n'enregistre rien.</p>
-        <p style="margin-top:10px;">Le fichier n'est pas chiffré. Toute personne qui en a une copie peut le lire, alors garde-le pour toi. Les versions récentes de l'app ajoutent une vérification de sécurité IA, pour que ton IA te demande avant de lire ton journal.</p>
+        <p>Le connecteur ne prend aucune de tes données. Il indique seulement à ton IA comment mettre en page le rapport et tracer les graphiques et les courbes. Ton IA à toi, Claude ou ChatGPT, lit ton fichier et fait tout le travail dans ta conversation. Rien de ton fichier ne nous parvient ni ne passe par nos serveurs.</p>
+        <p style="margin-top:10px;">Le maximum que ton IA envoie au connecteur, c'est le nom d'un problème de santé, comme le TOC ou le deuil, pour obtenir le bon modèle. Le serveur ne stocke et n'enregistre rien.</p>
+        <p style="margin-top:10px;">Un fichier JSON pour IA n'est pas chiffré, alors garde-le pour toi. Un fichier de sauvegarde est verrouillé par ton mot de passe. À partir de la version 1.6.34, les deux ont une vérification de sécurité IA, pour que ton IA te demande avant de lire ton journal.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

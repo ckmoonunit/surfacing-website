@@ -245,18 +245,19 @@
       <div class="card">
         <h4>કેવી રીતે બનાવવો</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>Surfacing માં તમારો રિપોર્ટ એક્સપોર્ટ કરો અને તમારા પાસવર્ડથી ખોલો. ફાઇલ સેવ કરવા <strong>AI JSON</strong> પર ટૅપ કરો.</li>
-          <li>Claude ખોલો. ફક્ત પહેલી વાર connector ઉમેરો: <strong>Settings</strong>, પછી <strong>Connectors</strong>, પછી <strong>Add custom connector</strong>. તેનું નામ Surfacing રાખો અને <code>https://mcp.surfacingapp.com/mcp</code> પેસ્ટ કરો. સાઇન-ઇનની જરૂર નથી.</li>
-          <li>ચેટ શરૂ કરો અને ફાઇલ જોડો.</li>
+          <li>Surfacing માં તમારો રિપોર્ટ એક્સપોર્ટ કરો અને તમારા પાસવર્ડથી ખોલો. ફાઇલ સેવ કરવા <strong>AI JSON</strong> પર ટૅપ કરો. વર્ઝન 1.6.34 અને તેનાથી નવાં વર્ઝનમાં, તમારી બેકઅપ ફાઇલ (<strong>સેટિંગ્સ</strong>, પછી <strong>બેકઅપ ફાઇલ સેવ કરો</strong>) એ જ ફાઇલ છે, ફક્ત તમારા બેકઅપ પાસવર્ડથી લૉક કરેલી, એટલે બેમાંથી કોઈ પણ ચાલે.</li>
+          <li>Claude કે ChatGPT ખોલો. ફક્ત પહેલી વાર connector ઉમેરો. Claude માં: <strong>Settings</strong>, પછી <strong>Connectors</strong>, પછી <strong>Add custom connector</strong>. તેનું નામ Surfacing રાખો અને <code>https://mcp.surfacingapp.com/mcp</code> પેસ્ટ કરો. ChatGPT માં: <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">plugin ડિરેક્ટરીમાં Surfacing</a> ખોલો અને Connect પર ક્લિક કરો. સાઇન-ઇનની જરૂર નથી.</li>
+          <li>ચેટ શરૂ કરો અને ફાઇલ જોડો. જો તે બેકઅપ હોય, તો તમારું AI બેકઅપ પાસવર્ડ માંગશે.</li>
           <li>તમારું AI પહેલાં બે વાત પૂછે છે: શું તમે ખરેખર ઇચ્છો છો કે તમારી ડાયરીનું વિશ્લેષણ ત્યાં થાય, અને તમારે Surfacing નો રિપોર્ટ જોઈએ છે કે તેનું પોતાનું અર્થઘટન. બંનેના જવાબ આપો.</li>
           <li>3 થી 5 મિનિટ રાહ જુઓ. રિપોર્ટ એક પેજ તરીકે પાછો આવે છે, જે તમે સેવ કરી શકો.</li>
         </ol>
-        <p style="margin-top:12px;">ChatGPT કે બીજું કોઈ AI વાપરો છો? ChatGPT માટેનાં Surfacing રિપોર્ટ ટૂલ હજી સમીક્ષામાં છે. ત્યાં સુધી, ફાઇલ જોડો અને તેને <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a> અનુસરવા કહો.</p>
+        <p style="margin-top:12px;">બીજું કોઈ AI વાપરો છો? ફાઇલ જોડો અને તેને <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a> અનુસરવા કહો.</p>
       </div>
       <div class="card">
         <h4>તેને તમારો ડેટા ક્યારેય મળતો નથી</h4>
-        <p>તમારું AI connector પાસેથી કોઈ તકલીફ, જેમ કે OCD કે શોક, માટેનું માળખું માંગે છે અને તમારી પોતાની ચેટમાં જ તમારી ફાઇલમાંથી આંકડા ભરે છે. અમારા સર્વર સુધી ફક્ત તકલીફનું નામ પહોંચે છે. સર્વર કંઈ સ્ટોર કરતું નથી કે લૉગ કરતું નથી.</p>
-        <p style="margin-top:10px;">ફાઇલ એન્ક્રિપ્ટેડ નથી. જેની પાસે તેની કૉપી હોય તે તેને વાંચી શકે, એટલે તેને ખાનગી રાખો. app નાં નવાં વર્ઝન Safety AI ચેક ઉમેરે છે, જેથી તમારું AI તમારી ડાયરી વાંચતાં પહેલાં તમને પૂછે.</p>
+        <p>connector તમારો કોઈ પણ ડેટા લેતું નથી. તે ફક્ત તમારા AI ને કહે છે કે રિપોર્ટ કેવી રીતે ગોઠવવો અને ચાર્ટ અને ગ્રાફ કેવી રીતે દોરવા. તમારું પોતાનું AI, Claude કે ChatGPT, તમારી ફાઇલ વાંચે છે અને બધું કામ તમારી ચેટમાં જ કરે છે. તમારી ફાઇલમાંથી કંઈ પણ અમારી પાસે આવતું નથી કે અમારા સર્વરમાંથી પસાર થતું નથી.</p>
+        <p style="margin-top:10px;">તમારું AI connector ને વધુમાં વધુ કોઈ તકલીફનું નામ જ મોકલે છે, જેમ કે OCD કે શોક, જેથી તેને યોગ્ય માળખું મળે. સર્વર કંઈ સ્ટોર કરતું નથી કે લૉગ કરતું નથી.</p>
+        <p style="margin-top:10px;">AI JSON ફાઇલ એન્ક્રિપ્ટેડ નથી, એટલે તેને ખાનગી રાખો. બેકઅપ ફાઇલ તમારા પાસવર્ડથી લૉક હોય છે. વર્ઝન 1.6.34 થી, બંનેમાં Safety AI ચેક છે, જેથી તમારું AI તમારી ડાયરી વાંચતાં પહેલાં તમને પૂછે.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

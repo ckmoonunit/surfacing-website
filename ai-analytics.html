@@ -246,18 +246,19 @@
       <div class="card">
         <h4>How to make one</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>In Surfacing, export your report and open it with your password. Tap <strong>AI JSON</strong> to save the file.</li>
-          <li>Open Claude. The first time only, add the connector: <strong>Settings</strong>, then <strong>Connectors</strong>, then <strong>Add custom connector</strong>. Name it Surfacing and paste <code>https://mcp.surfacingapp.com/mcp</code>. There's no sign-in.</li>
-          <li>Start a chat and attach the file.</li>
+          <li>In Surfacing, export your report and open it with your password. Tap <strong>AI JSON</strong> to save the file. On version 1.6.34 and newer, your backup file (<strong>Settings</strong>, then <strong>Save Backup File</strong>) is the same file inside your backup password, so either one works.</li>
+          <li>Open Claude or ChatGPT. The first time only, add the connector. In Claude: <strong>Settings</strong>, then <strong>Connectors</strong>, then <strong>Add custom connector</strong>. Name it Surfacing and paste <code>https://mcp.surfacingapp.com/mcp</code>. In ChatGPT: open <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacing in the plugin directory</a> and click Connect. There's no sign-in.</li>
+          <li>Start a chat and attach the file. If it's a backup, your AI will ask for the backup password.</li>
           <li>Your AI asks two things first: are you sure you want your journal analyzed there, and do you want Surfacing's report or its own read. Answer both.</li>
           <li>Wait 3 to 5 minutes. The report comes back as one page you can save.</li>
         </ol>
-        <p style="margin-top:12px;">Using ChatGPT or another AI? The Surfacing report tools for ChatGPT are still in review. Until then, attach the file and ask it to follow <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+        <p style="margin-top:12px;">Using another AI? Attach the file and ask it to follow <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
       </div>
       <div class="card">
         <h4>It never gets your data</h4>
-        <p>Your AI asks the connector for the layout for a condition, like OCD or grief, and fills in the numbers from your file inside your own chat. The only thing that reaches our server is the name of the condition. The server stores and logs nothing.</p>
-        <p style="margin-top:10px;">The file isn't encrypted. Anyone with a copy can read it, so keep it private. Newer versions of the app add a Safety AI check, so your AI asks you before it reads your journal.</p>
+        <p>The connector doesn't take any of your data. It only tells your AI how to lay out the report and draw the charts and graphs. Your own AI, Claude or ChatGPT, reads your file and does all the work inside your chat. Nothing from your file comes to us or passes through our servers.</p>
+        <p style="margin-top:10px;">The most your AI ever sends the connector is the name of a condition, like OCD or grief, so it gets the right layout. The server stores and logs nothing.</p>
+        <p style="margin-top:10px;">An AI JSON file isn't encrypted, so keep it private. A backup file is locked with your password. Starting with version 1.6.34, both have a Safety AI check, so your AI asks you before it reads your journal.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>

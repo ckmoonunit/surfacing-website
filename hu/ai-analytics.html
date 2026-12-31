@@ -245,18 +245,19 @@
       <div class="card">
         <h4>Így készíthetsz egyet</h4>
         <ol style="margin:8px 0 0;padding-left:20px;color:var(--text2);font-size:14px;line-height:1.8;">
-          <li>A Surfacingben exportáld a jelentésedet, és nyisd meg a jelszavaddal. Koppints az <strong>AI JSON</strong> lehetőségre a fájl mentéséhez.</li>
-          <li>Nyisd meg a Claude-ot. Csak az első alkalommal add hozzá a csatlakozót: <strong>Settings</strong> (Beállítások), majd <strong>Connectors</strong> (Csatlakozók), majd <strong>Add custom connector</strong> (Egyéni csatlakozó hozzáadása). Nevezd el Surfacingnek, és illeszd be ezt: <code>https://mcp.surfacingapp.com/mcp</code>. Nem kell bejelentkezni.</li>
-          <li>Indíts egy csevegést, és csatold a fájlt.</li>
+          <li>A Surfacingben exportáld a jelentésedet, és nyisd meg a jelszavaddal. Koppints az <strong>AI JSON</strong> lehetőségre a fájl mentéséhez. Az 1.6.34-es és újabb verziókban a biztonsági mentés fájlja (<strong>Beállítások</strong>, majd <strong>Mentés fájlba</strong>) ugyanez a fájl, a mentési jelszavaddal lezárva, így bármelyik megfelel.</li>
+          <li>Nyisd meg a Claude-ot vagy a ChatGPT-t. Csak az első alkalommal add hozzá a csatlakozót. A Claude-ban: <strong>Settings</strong> (Beállítások), majd <strong>Connectors</strong> (Csatlakozók), majd <strong>Add custom connector</strong> (Egyéni csatlakozó hozzáadása). Nevezd el Surfacingnek, és illeszd be ezt: <code>https://mcp.surfacingapp.com/mcp</code>. A ChatGPT-ben: nyisd meg a <a href="https://chatgpt.com/plugins/plugin_asdk_app_6b1c40d76f2c81919ba6048668a614c2" rel="noopener">Surfacinget a bővítménykönyvtárban</a>, és kattints a Connect (Csatlakozás) gombra. Nem kell bejelentkezni.</li>
+          <li>Indíts egy csevegést, és csatold a fájlt. Ha biztonsági mentésről van szó, az AI-od elkéri a mentés jelszavát.</li>
           <li>Az AI-od először két dolgot kérdez: biztosan ott szeretnéd-e elemeztetni a naplódat, és a Surfacing jelentését kéred, vagy az AI saját értelmezését. Válaszolj mindkettőre.</li>
           <li>Várj 3-tól 5 percig. A jelentés egyetlen oldalként érkezik vissza, amelyet elmenthetsz.</li>
         </ol>
-        <p style="margin-top:12px;">ChatGPT-t vagy más AI-t használsz? A Surfacing ChatGPT-hez készült jelentéseszközei még ellenőrzés alatt állnak. Addig csatold a fájlt, és kérd meg, hogy kövesse ezt: <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
+        <p style="margin-top:12px;">Más AI-t használsz? Csatold a fájlt, és kérd meg, hogy kövesse ezt: <a href="https://mcp.surfacingapp.com/report" rel="noopener">mcp.surfacingapp.com/report</a>.</p>
       </div>
       <div class="card">
         <h4>Soha nem kapja meg az adataidat</h4>
-        <p>Az AI-od a csatlakozótól kéri le egy állapot, például a kényszerbetegség vagy a gyász felépítését, és a saját csevegésedben tölti ki a számokat a fájlodból. A szerverünkhöz csak az állapot neve jut el. A szerver semmit nem tárol és nem naplóz.</p>
-        <p style="margin-top:10px;">A fájl nincs titkosítva. Bárki elolvashatja, akinél van belőle egy példány, ezért tartsd bizalmasan. Az alkalmazás újabb verziói Safety AI ellenőrzést adnak hozzá, így az AI-od megkérdez, mielőtt elolvasná a naplódat.</p>
+        <p>A csatlakozó semmilyen adatodat nem veszi át. Csak azt mondja meg az AI-odnak, hogyan rendezze el a jelentést, és hogyan rajzolja meg a diagramokat és grafikonokat. A saját AI-od, a Claude vagy a ChatGPT, olvassa el a fájlodat, és minden munkát a csevegésedben végez el. A fájlodból semmi nem jut el hozzánk, és semmi nem halad át a szervereinken.</p>
+        <p style="margin-top:10px;">Az AI-od legfeljebb egy állapot nevét küldi el a csatlakozónak, például azt, hogy kényszerbetegség vagy gyász, hogy a megfelelő felépítést kapja. A szerver semmit nem tárol és nem naplóz.</p>
+        <p style="margin-top:10px;">Az AI JSON fájl nincs titkosítva, ezért tartsd bizalmasan. A biztonsági mentés fájlját a jelszavad zárja le. Az 1.6.34-es verziótól mindkettőben van Safety AI ellenőrzés, így az AI-od megkérdez, mielőtt elolvasná a naplódat.</p>
       </div>
       <div class="disclaimer-box">
         <span style="font-size:18px;flex-shrink:0;">🔒</span>
