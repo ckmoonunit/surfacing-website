@@ -187,7 +187,7 @@ const tile = (a, size = '') => TILE_IMG[a.key]
   : `<span class="bp-tile${size}" style="--h:${hue(a.key)}" aria-hidden="true">${esc(shortName(a).replace(/^The /, '')[0])}</span>`;
 const usTile = (size = '') => `<img class="bp-tile${size} bp-icon" src="../assets/icon-180.png?v=4" width="180" height="180" alt="">`;
 const ext = ' target="_blank" rel="noopener"';
-const BYLINE = () => `<p class="bp-by"><img src="../assets/icon-180.png?v=4" width="180" height="180" alt=""><span><strong>${h('By the Surfacing team')}</strong> · ${h('Updated {d}', { d: MONTH(NOW.toISOString().slice(0, 10)) })} · ${h('Prices checked {d}', { d: MONTH(CHECKED) })}</span></p>`;
+const BYLINE = () => `<p class="bp-by"><span><strong>${h('By the Surfacing team')}</strong> · ${h('Updated {d}', { d: MONTH(NOW.toISOString().slice(0, 10)) })} · ${h('Prices checked {d}', { d: MONTH(CHECKED) })}</span></p>`;
 const lists = (good, watch) => `<div class="bp-gw">
         <div><h4>${h('Good')}</h4><ul class="bp-good">${good.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
         <div><h4>${h('Watch out')}</h4><ul class="bp-watch">${watch.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
@@ -346,7 +346,6 @@ body:has(.bp-paper) nav { background: #050D1E; border-bottom-color: var(--border
 .bp-paper h1 { font-family: var(--serif); font-size: clamp(36px, 5vw, 50px); line-height: 1.08; letter-spacing: -0.02em; font-weight: 700; margin: 0; color: var(--p-ink); }
 .bp-dek { font-size: 19px; color: #3D444D; margin: 14px 0 0; max-width: 62ch; }
 .bp-by { display: flex; align-items: center; gap: 10px; margin: 20px 0 0; font-size: 14px; color: var(--p-mute); }
-.bp-by img { width: 32px; height: 32px; border-radius: 50%; }
 .bp-by strong { color: var(--p-ink); font-weight: 600; }
 .bp-by-dark { color: var(--text3); } .bp-by-dark strong { color: var(--text); }
 .bp-tile, .bp-tile-s { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 64px; height: 64px; border-radius: 22%; color: #fff; font-weight: 800; font-size: 28px; font-family: var(--serif);
