@@ -86,7 +86,7 @@
 <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
-<link rel="stylesheet" href="/css/style.css?v=22">
+<link rel="stylesheet" href="/css/style.css?v=23">
 <noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
 <style>
 .step-pill {
@@ -332,7 +332,7 @@
       <li><a href="/pl/reporting.html" class="active">Raporty</a></li>
       <li><a href="/pl/ai-analytics.html">Analiza AI</a></li>
       <li><a href="/hipaa.html">HIPAA</a></li>
-      <li><a href="/pl/feelings.html">Uczucia</a></li>
+      <li><a href="/demo/">Demo</a></li>
       <li><a href="/pl/download.html">Pobierz</a></li>
       <li><a href="#contact" class="nav-cta">Kontakt</a></li>
     </ul>
@@ -341,7 +341,7 @@
   </div>
 </nav>
 <div class="mobile-menu">
-  <a href="/pl/">Start</a><a href="/pl/patients.html">Pacjenci</a><a href="/pl/clinicians.html">Specjaliści</a> <a href="/pl/research.html">Badania</a><a href="/pl/reporting.html">Raporty</a><a href="/pl/ai-analytics.html">Analiza AI</a><a href="/hipaa.html">HIPAA</a><a href="/pl/feelings.html">Uczucia</a><a href="/pl/download.html">Pobierz</a><a href="#contact">Kontakt</a>
+  <a href="/pl/">Start</a><a href="/pl/patients.html">Pacjenci</a><a href="/pl/clinicians.html">Specjaliści</a> <a href="/pl/research.html">Badania</a><a href="/pl/reporting.html">Raporty</a><a href="/pl/ai-analytics.html">Analiza AI</a><a href="/hipaa.html">HIPAA</a><a href="/demo/">Demo</a><a href="/pl/download.html">Pobierz</a><a href="#contact">Kontakt</a>
 </div>
 
 <!-- ══════════════════════════════════════════════════════════════════════════════
@@ -354,7 +354,7 @@
     <h1 class="h1">Twoje dane w czytelnej formie. <br>Po twojemu.</h1>
     <p class="lead" style="margin-top:16px;">Surfacing zamienia twoje zapisy w całkowicie zaszyfrowany raport kliniczny - jeden plik, otwierany lokalnie, czytelny dla każdego specjalisty w dowolnej przeglądarce. Opcjonalnie wyeksportuj surowy JSON, aby badać swoje wzorce za pomocą narzędzi AI na własnych zasadach.</p>
     <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px;">
-      <span class="free-badge"><span class="check">✓</span> Do przeglądania nie trzeba internetu</span> <span class="free-badge"><span class="check">✓</span> Działa w każdej przeglądarce</span> <span class="free-badge"><span class="check">✓</span> Zaprojektowane z myślą o zgodności z HIPAA</span>
+      <span class="free-badge"><span class="check">✓</span> Do przeglądania nie trzeba internetu</span> <span class="free-badge"><span class="check">✓</span> Działa w każdej przeglądarce</span> <span class="free-badge"><span class="check">✓</span> Od początku projektowane z uwzględnieniem wymogów HIPAA</span>
     </div>
     <div style="margin-top:30px;">
       <a href="/pl/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Otwórz przykładowy raport na żywo →</a>
@@ -396,51 +396,51 @@
 <section id="send-a-report">
   <div class="container-sm">
     <div class="section-head fade-up">
-      <div class="label">Step by step</div>
-      <h2 class="h2">How to send a report to your therapist</h2>
-      <p class="lead">The same steps on iPhone and Android. You send the password first and the file second, in two separate messages.</p>
+      <div class="label">Krok po kroku</div>
+      <h2 class="h2">Jak wysłać raport terapeucie</h2>
+      <p class="lead">Te same kroki na iPhonie i Androidzie. Najpierw wysyłasz hasło, potem plik, w dwóch osobnych wiadomościach.</p>
     </div>
     <div class="howto fade-up">
       <figure class="howto-shot">
-        <img src="/assets/shots/report-howto/export-screen-iphone.webp" width="480" height="651" loading="lazy" alt="The Export tab in Surfacing on iPhone: a Date range card with All entries and a saved segment, an Include locations switch set to No, and the blue Export Encrypted Report button.">
-        <figcaption>The Export tab on iPhone. Android looks the same.</figcaption>
+        <img src="/assets/shots/report-howto/export-screen-iphone.webp" width="480" height="651" loading="lazy" alt="Karta Eksport w Surfacing na iPhonie: karta Zakres dat z opcjami Wszystkie wpisy i zapisanym segmentem, przełącznik Dołącz miejsca ustawiony na Nie i niebieski przycisk Eksportuj zaszyfrowany raport.">
+        <figcaption>Karta Eksport na iPhonie. Na Androidzie wygląda tak samo.</figcaption>
       </figure>
       <ol class="howto-steps">
-        <li><strong>Open the Export tab.</strong> In Surfacing, tap Export in the bottom bar, between Dashboard and Settings.</li>
-        <li><strong>Pick what goes in.</strong> Under Date range, choose All entries or one of your saved segments. Choose whether to include locations (off unless you turn it on). If you log caffeine, alcohol or other recreational use, choose whether to include it. If the app is in another language, choose English or your language.</li>
-        <li><strong>Tap Export Encrypted Report.</strong> Confirm with Face ID, your fingerprint or your passcode if the phone asks. The 2-Step Export window opens. It shows this report's password (21 letters and numbers) and its report ID, like R-X84N.</li>
-        <li><strong>Send the password first.</strong> Under 1. Share Password, tap via Text or via Email and send it to your therapist. To send it some other way, tap the password and copy it.</li>
-        <li><strong>Go back to Surfacing for step 2.</strong> This is the step people miss. On iPhone, Messages or Mail closes after you send and you land back in Surfacing. On Android, your texting or email app stays open after you send, so switch back to Surfacing yourself. The 2-Step Export window is still there. If the app locked while you were away, unlock it and the same window comes back.</li>
-        <li><strong>Tap 2. Send Report.</strong> It only works after step 1. Your email app opens with the report attached, a file named like Surfacing_Log_R-X84N.html. If no email app is set up, the share sheet opens instead, so you can pick Gmail, Messages, AirDrop, Files or Google Drive.</li>
+        <li><strong>Otwórz kartę Eksport.</strong> W Surfacing dotknij Eksport na dolnym pasku, między Pulpitem a Ustawieniami.</li>
+        <li><strong>Wybierz, co ma się znaleźć w raporcie.</strong> W sekcji Zakres dat wybierz Wszystkie wpisy albo jeden z zapisanych segmentów. Zdecyduj, czy dołączyć miejsca (domyślnie wyłączone, chyba że je włączysz). Jeśli zapisujesz kofeinę, alkohol lub inne używanie rekreacyjne, zdecyduj, czy je dołączyć. Jeśli aplikacja działa w innym języku, wybierz angielski albo swój język.</li>
+        <li><strong>Dotknij Eksportuj zaszyfrowany raport.</strong> Potwierdź za pomocą Face ID, odcisku palca lub kodu, jeśli telefon o to poprosi. Otworzy się okno Eksport dwuetapowy. Pokazuje hasło do tego raportu (21 liter i cyfr) oraz jego identyfikator, na przykład R-X84N.</li>
+        <li><strong>Najpierw wyślij hasło.</strong> W sekcji 1. Udostępnij hasło dotknij SMS-em lub E-mailem i wyślij je terapeucie. Aby wysłać je w inny sposób, dotknij hasła i je skopiuj.</li>
+        <li><strong>Wróć do Surfacing, aby wykonać krok 2.</strong> Ten krok ludzie najczęściej pomijają. Na iPhonie Wiadomości lub Mail zamykają się po wysłaniu i wracasz do Surfacing. Na Androidzie aplikacja do SMS-ów lub poczty zostaje otwarta po wysłaniu, więc przełącz się do Surfacing samodzielnie. Okno Eksport dwuetapowy nadal tam jest. Jeśli aplikacja zablokowała się w międzyczasie, odblokuj ją, a to samo okno wróci.</li>
+        <li><strong>Dotknij 2. Wyślij raport.</strong> Działa dopiero po kroku 1. Otworzy się aplikacja poczty z załączonym raportem, plikiem o nazwie w rodzaju Surfacing_Log_R-X84N.html. Jeśli nie masz skonfigurowanej poczty, otworzy się arkusz udostępniania, w którym możesz wybrać Gmail, Wiadomości, AirDrop, Pliki lub Dysk Google.</li>
       </ol>
     </div>
     <div class="howto-note fade-up">
-      <p><strong>Why the order matters:</strong> when you tap 2. Send Report, the window closes and the password is not shown again. Surfacing keeps no copy. If you want to keep the password, copy it before step 6.</p>
-      <p><strong>Sending the password separately:</strong> use a different channel from the file. Text the password and email the file, or read the password out in your next session. Never put the password in the same message as the file.</p>
+      <p><strong>Dlaczego kolejność ma znaczenie:</strong> po dotknięciu 2. Wyślij raport okno się zamyka, a hasło nie zostanie pokazane ponownie. Surfacing nie przechowuje jego kopii. Jeśli chcesz zachować hasło, skopiuj je przed krokiem 6.</p>
+      <p><strong>Wysyłanie hasła osobno:</strong> użyj innego kanału niż dla pliku. Wyślij hasło SMS-em, a plik e-mailem, albo przeczytaj hasło na głos na najbliższej sesji. Nigdy nie umieszczaj hasła w tej samej wiadomości co plik.</p>
     </div>
 
-    <h3 class="h3 howto-h3 fade-up">How your therapist opens it</h3>
+    <h3 class="h3 howto-h3 fade-up">Jak terapeuta go otwiera</h3>
     <div class="howto fade-up">
       <figure class="howto-shot">
-        <img src="/assets/shots/report-howto/report-unlock-screen.webp" width="440" height="540" loading="lazy" alt="The report's unlock screen in a web browser: the report ID and export date, a Decryption password field and an Unlock Report button.">
-        <figcaption>What the therapist sees first.</figcaption>
+        <img src="/assets/shots/report-howto/report-unlock-screen.webp" width="440" height="540" loading="lazy" alt="Ekran odblokowania raportu w przeglądarce: identyfikator raportu i data eksportu, pole Hasło do odszyfrowania i przycisk Odblokuj raport.">
+        <figcaption>Co terapeuta widzi najpierw.</figcaption>
       </figure>
       <div class="howto-open">
-        <p><strong>On a computer:</strong> save the attachment, then open it in Chrome, Safari, Edge or Firefox (double-click it or drag it into a browser window). Type or paste the password and click Unlock Report. Lowercase works, and pasting the whole password message works too. No internet, account or app is needed.</p>
-        <p><strong>On a phone:</strong> do not open it from the email preview. Save the file first, then open it in a web browser such as Safari or Chrome. A computer is easier for a full report.</p>
-        <p><strong>If it shows a red box that says "Open this file in a browser":</strong> it was opened in a preview (Mail, Gmail or the Files app), which cannot run the report. Download the file and open it in a browser.</p>
+        <p><strong>Na komputerze:</strong> zapisz załącznik, a potem otwórz go w Chrome, Safari, Edge lub Firefox (kliknij dwukrotnie albo przeciągnij do okna przeglądarki). Wpisz lub wklej hasło i kliknij Odblokuj raport. Małe litery też działają, podobnie jak wklejenie całej wiadomości z hasłem. Nie potrzeba internetu, konta ani aplikacji.</p>
+        <p><strong>Na telefonie:</strong> nie otwieraj go z podglądu e-maila. Najpierw zapisz plik, a potem otwórz go w przeglądarce, na przykład Safari lub Chrome. Pełny raport wygodniej przegląda się na komputerze.</p>
+        <p><strong>Jeśli pojawia się czerwona ramka z napisem „Otwórz ten plik w przeglądarce”:</strong> plik otwarto w podglądzie (Mail, Gmail lub aplikacja Pliki), który nie może uruchomić raportu. Pobierz plik i otwórz go w przeglądarce.</p>
       </div>
     </div>
 
-    <h3 class="h3 howto-h3 fade-up">If something goes wrong</h3>
+    <h3 class="h3 howto-h3 fade-up">Jeśli coś pójdzie nie tak</h3>
     <div class="howto-note fade-up">
-      <p><strong>"Incorrect password":</strong> each export has its own password. Check that the report ID in the password message matches the ID on the unlock screen. A password from an earlier or later export will not open this file.</p>
-      <p><strong>Lost the password:</strong> it cannot be recovered. Export a new report and send both again. Exports are free and unlimited.</p>
-      <p><strong>"This file was altered or damaged in transit":</strong> send the original file again as an attachment. Do not copy and paste its contents.</p>
-      <p><strong>"This report expired":</strong> a report opens for 30 days after it is made. Export a new one.</p>
-      <p><strong>A security program blocks it:</strong> some security programs warn about encrypted files. Try another computer or browser.</p>
+      <p><strong>„Nieprawidłowe hasło”:</strong> każdy eksport ma własne hasło. Sprawdź, czy identyfikator raportu w wiadomości z hasłem zgadza się z identyfikatorem na ekranie odblokowania. Hasło z wcześniejszego lub późniejszego eksportu nie otworzy tego pliku.</p>
+      <p><strong>Zgubione hasło:</strong> nie da się go odzyskać. Wyeksportuj nowy raport i wyślij oba ponownie. Eksporty są bezpłatne i bez limitu.</p>
+      <p><strong>„Ten plik został zmieniony lub uszkodzony podczas przesyłania”:</strong> wyślij ponownie oryginalny plik jako załącznik. Nie kopiuj i nie wklejaj jego zawartości.</p>
+      <p><strong>„Ten raport wygasł”:</strong> raport otwiera się przez 30 dni od utworzenia. Wyeksportuj nowy.</p>
+      <p><strong>Program zabezpieczający go blokuje:</strong> niektóre programy zabezpieczające ostrzegają przed zaszyfrowanymi plikami. Spróbuj na innym komputerze lub w innej przeglądarce.</p>
     </div>
-    <p class="howto-sample fade-up">Want to see the inside first? <a href="/pl/sample-report.html" target="_blank" rel="noopener">Open the sample report</a>. It uses invented data and needs no password.</p>
+    <p class="howto-sample fade-up">Chcesz najpierw zobaczyć, jak wygląda w środku? <a href="/pl/sample-report.html" target="_blank" rel="noopener">Otwórz przykładowy raport</a>. Zawiera wymyślone dane i nie wymaga hasła.</p>
   </div>
 </section>
 
@@ -698,7 +698,7 @@
   <div class="container">
     <div class="section-head fade-up">
       <div class="label">Prywatność &amp; zgodność</div>
-      <h2 class="h2">Tworzone z myślą o zgodności od pierwszego dnia</h2>
+      <h2 class="h2">Od pierwszego dnia projektowane z uwzględnieniem wymogów HIPAA</h2>
       <p class="lead">Raport kliniczny zaprojektowano tak, aby pasował do istniejących procesów pracy uwzględniających wymogi HIPAA. Bez nowej infrastruktury.</p>
     </div>
     <div class="grid-3">
@@ -734,16 +734,16 @@
     </div>
     <div class="accordion fade-up">
       <div class="accordion-item">
-        <div class="accordion-header">How do I send a Surfacing report to my therapist?<span class="icon">+</span></div>
-        <div class="accordion-body">In Surfacing, open the Export tab, pick what goes in and tap Export Encrypted Report. In the 2-Step Export window, send the password first with via Text or via Email. Then go back to Surfacing and tap 2. Send Report to attach the file to an email or share it. On Android your texting or email app stays open after you send the password, so switch back to Surfacing yourself.</div>
+        <div class="accordion-header">Jak wysłać raport z Surfacing terapeucie?<span class="icon">+</span></div>
+        <div class="accordion-body">W Surfacing otwórz kartę Eksport, wybierz, co ma się znaleźć w raporcie, i dotknij Eksportuj zaszyfrowany raport. W oknie Eksport dwuetapowy najpierw wyślij hasło przyciskiem SMS-em lub E-mailem. Potem wróć do Surfacing i dotknij 2. Wyślij raport, aby załączyć plik do e-maila lub go udostępnić. Na Androidzie aplikacja do SMS-ów lub poczty zostaje otwarta po wysłaniu hasła, więc przełącz się do Surfacing samodzielnie.</div>
       </div>
       <div class="accordion-item">
-        <div class="accordion-header">Why do I have to go back to the app after sending the password?<span class="icon">+</span></div>
-        <div class="accordion-body">The report goes out in two steps. Step 1 sends the password. Step 2, the 2. Send Report button, is in Surfacing and only turns on after step 1. On iPhone you land back in Surfacing by itself. On Android your texting or email app stays open, so switch back to Surfacing to finish.</div>
+        <div class="accordion-header">Dlaczego po wysłaniu hasła muszę wrócić do aplikacji?<span class="icon">+</span></div>
+        <div class="accordion-body">Raport wysyła się w dwóch krokach. Krok 1 wysyła hasło. Krok 2, przycisk 2. Wyślij raport, jest w Surfacing i włącza się dopiero po kroku 1. Na iPhonie wracasz do Surfacing automatycznie. Na Androidzie aplikacja do SMS-ów lub poczty zostaje otwarta, więc przełącz się do Surfacing, aby dokończyć.</div>
       </div>
       <div class="accordion-item">
-        <div class="accordion-header">How does my therapist open the report?<span class="icon">+</span></div>
-        <div class="accordion-body">Save the attachment and open it in a web browser (Chrome, Safari, Edge or Firefox), not in the email preview. Enter the password and click Unlock Report. It works offline, with no account or app.</div>
+        <div class="accordion-header">Jak terapeuta otwiera raport?<span class="icon">+</span></div>
+        <div class="accordion-body">Zapisz załącznik i otwórz go w przeglądarce (Chrome, Safari, Edge lub Firefox), a nie w podglądzie e-maila. Wpisz hasło i kliknij Odblokuj raport. Działa offline, bez konta i aplikacji.</div>
       </div>
       <div class="accordion-item">
         <div class="accordion-header">W jakim formacie jest raport kliniczny?<span class="icon">+</span></div>
@@ -762,8 +762,8 @@
         <div class="accordion-body">To zależy od twojej definicji słowa „bezpieczny”. Same dane JSON nie zawierają danych identyfikujących - Surfacing nigdy nie zbiera imienia, nazwiska, e-maila ani informacji demograficznych. Jednak przesłanie danych o zdrowiu psychicznym do dowolnej zewnętrznej usługi AI z natury wykracza poza ochronę HIPAA i podlega warunkom tej usługi. To, czy taki kompromis jest do przyjęcia, zależy wyłącznie od ciebie. Twój specjalista nie powinien brać w tym udziału.</div>
       </div>
       <div class="accordion-item">
-        <div class="accordion-header">Czy mogę udostępnić raport tylko z wybranego zakresu dat?<span class="icon">+</span></div>
-        <div class="accordion-body">Tak. Przy tworzeniu eksportu wybierasz zakres dat. Uwzględniane są tylko wpisy z tego zakresu. Dzięki temu możesz przekazać tylko dane od ostatniej sesji, a nie całą historię.</div>
+        <div class="accordion-header">Czy mogę udostępnić raport obejmujący tylko część mojej historii?<span class="icon">+</span></div>
+        <div class="accordion-body">Tak. Podczas eksportu wybierz Wszystkie wpisy albo jeden z zapisanych segmentów. Segment to okres ustawiony w aplikacji, z datą początkową i końcową, na przykład tygodnie od ostatniej sesji. Do raportu trafiają tylko wpisy z tego segmentu, więc możesz udostępnić tylko ten okres zamiast całej historii.</div>
       </div>
       <div class="accordion-item">
         <div class="accordion-header">Jak duży jest plik raportu?<span class="icon">+</span></div>
@@ -829,11 +829,28 @@
         <a href="/pl/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
         <p>Prywatny dziennik objawów i epizodów zdrowia psychicznego, działający przede wszystkim offline. Wszystkie dane zostają na urządzeniu.</p><div class="footer-social" aria-label="Surfacing w mediach społecznościowych"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing na Instagramie"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://www.threads.com/@surfacingapp" target="_blank" rel="me noopener" aria-label="Surfacing na Threads"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" transform="translate(1.2 1.2) scale(.9)" d="M12.19 24h-.01c-3.58-.02-6.33-1.2-8.18-3.51C2.35 18.44 1.5 15.59 1.47 12.01v-.02c.03-3.58.88-6.43 2.53-8.48C5.85 1.2 8.6.02 12.18 0h.01c2.75.02 5.04.73 6.83 2.1 1.68 1.29 2.86 3.13 3.51 5.47l-2.04.57c-1.1-3.96-3.9-5.98-8.3-6.02-2.91.02-5.11.94-6.54 2.72C4.31 6.5 3.62 8.91 3.59 12c.03 3.09.72 5.5 2.06 7.16 1.43 1.78 3.63 2.7 6.54 2.72 2.62-.02 4.36-.63 5.8-2.05 1.65-1.61 1.62-3.59 1.09-4.8-.31-.71-.87-1.3-1.63-1.75-.19 1.35-.62 2.45-1.28 3.27-.89 1.1-2.14 1.7-3.73 1.79-1.2.07-2.36-.22-3.26-.8-1.06-.69-1.69-1.74-1.75-2.96-.07-1.19.41-2.29 1.33-3.08.88-.76 2.12-1.21 3.58-1.29a13.85 13.85 0 0 1 3.02.14c-.13-.74-.38-1.33-.75-1.76-.51-.59-1.31-.88-2.36-.89h-.03c-.84 0-1.99.23-2.72 1.32L7.73 7.85c.98-1.45 2.57-2.26 4.48-2.26h.04c3.19.02 5.1 1.98 5.29 5.39.11.05.22.09.32.14 1.49.7 2.58 1.76 3.15 3.07.8 1.82.87 4.79-1.55 7.16-1.85 1.81-4.09 2.63-7.28 2.65zm1-11.69c-.24 0-.49.01-.74.02-1.84.1-2.98.95-2.92 2.14.07 1.26 1.45 1.84 2.78 1.77 1.22-.07 2.82-.54 3.09-3.71a10.5 10.5 0 0 0-2.22-.22z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing na X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.tiktok.com/@surfacingapp" target="_blank" rel="me noopener" aria-label="Surfacing na TikToku"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" transform="translate(1.2 1.2) scale(.9)" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing na Reddicie"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div><a class="footer-alt-badge" href="https://alternativeto.net/software/surfacing/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="/assets/alternativeto-badge.svg" alt="Surfacing on AlternativeTo" width="171" height="55" loading="lazy"></a><a class="footer-saashub-badge" href="https://www.saashub.com/surfacing?utm_source=badge&amp;utm_campaign=badge" target="_blank" rel="noopener"><img src="/assets/saashub-badge.png" alt="Surfacing na SaaSHubie" width="165" height="55" loading="lazy"></a>
       </div>
-      <div class="footer-col"><h5>Aplikacja</h5><ul><li><a href="/pl/patients.html">Dla pacjentów</a></li><li><a href="/pl/clinicians.html">Dla specjalistów</a></li><li><a href="/pl/research.html">Dla badaczy</a></li>
-          <li><a href="/pl/feelings.html">Uczucia</a></li>
+      <div class="footer-col"><h5>Aplikacja</h5><ul>
+          <li><a href="/pl/patients.html">Dla pacjentów</a></li>
+          <li><a href="/pl/clinicians.html">Dla specjalistów</a></li>
+          <li><a href="/pl/research.html">Dla badaczy</a></li>
           <li><a href="/pl/mcp.html">Dla asystentów AI</a></li>
+          <li><a href="/pl/download.html">Pobierz</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Odkrywaj</h5>
+        <ul>
+          <li><a href="/pl/best/">Najlepsze aplikacje</a></li>
           <li><a href="/compare.html">Porównaj aplikacje</a></li>
-          <li><a href="/press.html">Materiały prasowe</a></li></ul></div>
+          <li><a href="/demo/">Demo</a></li>
+          <li><a href="/pl/sample-report.html">Przykładowy raport</a></li>
+          <li><a href="/pl/conditions/">Schorzenia</a></li>
+          <li><a href="/pl/feelings.html">Uczucia</a></li>
+          <li><a href="/pl/feelings-wheel.html">Koło uczuć</a></li>
+          <li><a href="/choose-private-mental-health-app.html">Jak wybrać prywatną aplikację</a></li>
+          <li><a href="/press.html">Materiały prasowe</a></li>
+        </ul>
+      </div>
       <div class="footer-col"><h5>Raporty</h5><ul><li><a href="/pl/reporting.html">Jak to działa</a></li><li><a href="/pl/reporting.html#contact">Powiadom mnie</a></li><li><a href="/hipaa.html">HIPAA w skrócie</a></li></ul></div>
       <div class="footer-col"><h5>Kontakt</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/pl/#contact">Pytania ogólne</a></li><li><a href="/pl/clinicians.html#contact">Partnerzy kliniczni</a></li><li><a href="/pl/research.html#contact">Współpraca badawcza</a></li></ul></div>
     </div>
@@ -845,7 +862,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 Knight Developers LLC. Wszelkie prawa zastrzeżone.</span> <span>Surfacing nie jest wyrobem medycznym · Nie zastępuje profesjonalnej opieki</span>
+      <span>© 2026 Knight Developers LLC. Wszelkie prawa zastrzeżone.</span> <span>Surfacing nie jest wyrobem medycznym · Nie zastępuje profesjonalnej opieki</span> <span>Prywatność w założeniu · <a href="/privacy.html">Aplikacja Surfacing nie zbiera żadnych danych. Nigdy.</a></span>
     </div>
   </div>
 </footer>

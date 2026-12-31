@@ -86,7 +86,7 @@
 <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="assets/icon-180.png?v=4">
-<link rel="stylesheet" href="css/style.css?v=22">
+<link rel="stylesheet" href="css/style.css?v=23">
 <noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
 <style>
 .step-pill {
@@ -332,7 +332,7 @@
       <li><a href="reporting.html" class="active">Reports</a></li>
       <li><a href="ai-analytics.html">AI Analytics</a></li>
       <li><a href="hipaa.html">HIPAA</a></li>
-      <li><a href="feelings.html">Feelings List</a></li>
+      <li><a href="demo/">Demo</a></li>
       <li><a href="download.html">Download</a></li>
       <li><a href="#contact" class="nav-cta">Contact Us</a></li>
     </ul>
@@ -342,7 +342,7 @@
 </nav>
 <div class="mobile-menu">
   <a href="/">Home</a><a href="patients.html">Patients</a><a href="clinicians.html">Clinicians</a>
-  <a href="research.html">Research</a><a href="reporting.html">Reports</a><a href="ai-analytics.html">AI Analytics</a><a href="hipaa.html">HIPAA</a><a href="feelings.html">Feelings List</a><a href="download.html">Download</a><a href="#contact">Contact Us</a>
+  <a href="research.html">Research</a><a href="reporting.html">Reports</a><a href="ai-analytics.html">AI Analytics</a><a href="hipaa.html">HIPAA</a><a href="demo/">Demo</a><a href="download.html">Download</a><a href="#contact">Contact Us</a>
 </div>
 
 <!-- ══════════════════════════════════════════════════════════════════════════════
@@ -357,7 +357,7 @@
     <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px;">
       <span class="free-badge"><span class="check">✓</span> No internet required to view</span>
       <span class="free-badge"><span class="check">✓</span> Works in any browser</span>
-      <span class="free-badge"><span class="check">✓</span> Designed with HIPAA compliance in mind</span>
+      <span class="free-badge"><span class="check">✓</span> HIPAA-aligned by design</span>
     </div>
     <div style="margin-top:30px;">
       <a href="sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Open a live sample report →</a>
@@ -470,7 +470,7 @@
           <div class="rf"><span class="k">Total episodes logged</span><span class="v">42</span></div>
           <div class="rf"><span class="k">Reporting period</span><span class="v">6 weeks</span></div>
           <div class="rf"><span class="k">Peak episode day</span><span class="v w">Sunday</span></div>
-          <div class="rf"><span class="k">Peak episode time</span><span class="v w">4 – 7 PM</span></div>
+          <div class="rf"><span class="k">Peak episode time</span><span class="v w">4 to 7 PM</span></div>
           <div class="rf"><span class="k">Skills used</span><span class="v">18 entries</span></div>
           <div class="rf"><span class="k">Avg skill effectiveness</span><span class="v g">7.2 / 10</span></div>
         </div>
@@ -486,7 +486,7 @@
           <div class="rf"><span class="k">Intensity (avg)</span><span class="v w">6.8 / 10</span></div>
           <div class="rf"><span class="k">Top worry topic</span><span class="v">Work / performance</span></div>
           <div class="rf"><span class="k">Social context</span><span class="v">Alone: 61%</span></div>
-          <div class="rf"><span class="k">Duration range</span><span class="v">15 – 90 min</span></div>
+          <div class="rf"><span class="k">Duration range</span><span class="v">15 to 90 min</span></div>
           <div class="rf"><span class="k">Relief achieved</span><span class="v g">Partial: 48%</span></div>
         </div>
       </div>
@@ -705,7 +705,7 @@
   <div class="container">
     <div class="section-head fade-up">
       <div class="label">Privacy &amp; Compliance</div>
-      <h2 class="h2">Built with compliance in mind from day one</h2>
+      <h2 class="h2">Built HIPAA-aligned from day one</h2>
       <p class="lead">The clinical report was designed to fit into existing HIPAA-aligned workflows. No new infrastructure.</p>
     </div>
     <div class="grid-3">
@@ -769,12 +769,12 @@
         <div class="accordion-body">That depends on your definition of "safe." The JSON data itself contains no personal identifiers - Surfacing never collects your name, email, or demographic information. However, uploading mental health data to any third-party AI service is inherently outside HIPAA protection and subject to that service's terms. Whether that tradeoff is acceptable is entirely your decision. Your clinician should not be involved in this process.</div>
       </div>
       <div class="accordion-item">
-        <div class="accordion-header">Can I share a report covering only a specific date range?<span class="icon">+</span></div>
-        <div class="accordion-body">Yes. When generating an export, you select a date range. Only entries within that range are included. This lets you share only the data since your last session, rather than your full history.</div>
+        <div class="accordion-header">Can I share a report covering only part of my history?<span class="icon">+</span></div>
+        <div class="accordion-body">Yes. When you export, choose All entries or one of your saved segments. A segment is a stretch of time you set up in the app, with a start date and an end date, such as the weeks since your last session. Only the entries in that segment go into the report, so you can share just that stretch instead of your full history.</div>
       </div>
       <div class="accordion-item">
         <div class="accordion-header">How large is the report file?<span class="icon">+</span></div>
-        <div class="accordion-body">Typically 450–700 KB regardless of how many entries it contains, because the largest component is the inlined JavaScript (fixed overhead). Entry data itself is small. A 6-month report with daily entries is roughly the size of a high-resolution photo.</div>
+        <div class="accordion-body">Typically 450 to 700 KB regardless of how many entries it contains, because the largest component is the inlined JavaScript (fixed overhead). Entry data itself is small. A 6-month report with daily entries is roughly the size of a high-resolution photo.</div>
       </div>
     </div>
   </div>
@@ -836,11 +836,28 @@
         <a href="/" class="nav-logo" style="font-size:18px;"><img src="assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
         <p>A private, offline-first mental health symptom and episode tracker. All data stays on the device.</p><div class="footer-social" aria-label="Surfacing on social media"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://www.threads.com/@surfacingapp" target="_blank" rel="me noopener" aria-label="Surfacing on Threads"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" transform="translate(1.2 1.2) scale(.9)" d="M12.19 24h-.01c-3.58-.02-6.33-1.2-8.18-3.51C2.35 18.44 1.5 15.59 1.47 12.01v-.02c.03-3.58.88-6.43 2.53-8.48C5.85 1.2 8.6.02 12.18 0h.01c2.75.02 5.04.73 6.83 2.1 1.68 1.29 2.86 3.13 3.51 5.47l-2.04.57c-1.1-3.96-3.9-5.98-8.3-6.02-2.91.02-5.11.94-6.54 2.72C4.31 6.5 3.62 8.91 3.59 12c.03 3.09.72 5.5 2.06 7.16 1.43 1.78 3.63 2.7 6.54 2.72 2.62-.02 4.36-.63 5.8-2.05 1.65-1.61 1.62-3.59 1.09-4.8-.31-.71-.87-1.3-1.63-1.75-.19 1.35-.62 2.45-1.28 3.27-.89 1.1-2.14 1.7-3.73 1.79-1.2.07-2.36-.22-3.26-.8-1.06-.69-1.69-1.74-1.75-2.96-.07-1.19.41-2.29 1.33-3.08.88-.76 2.12-1.21 3.58-1.29a13.85 13.85 0 0 1 3.02.14c-.13-.74-.38-1.33-.75-1.76-.51-.59-1.31-.88-2.36-.89h-.03c-.84 0-1.99.23-2.72 1.32L7.73 7.85c.98-1.45 2.57-2.26 4.48-2.26h.04c3.19.02 5.1 1.98 5.29 5.39.11.05.22.09.32.14 1.49.7 2.58 1.76 3.15 3.07.8 1.82.87 4.79-1.55 7.16-1.85 1.81-4.09 2.63-7.28 2.65zm1-11.69c-.24 0-.49.01-.74.02-1.84.1-2.98.95-2.92 2.14.07 1.26 1.45 1.84 2.78 1.77 1.22-.07 2.82-.54 3.09-3.71a10.5 10.5 0 0 0-2.22-.22z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.tiktok.com/@surfacingapp" target="_blank" rel="me noopener" aria-label="Surfacing on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" transform="translate(1.2 1.2) scale(.9)" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing on Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div><a class="footer-alt-badge" href="https://alternativeto.net/software/surfacing/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="/assets/alternativeto-badge.svg" alt="Surfacing on AlternativeTo" width="171" height="55" loading="lazy"></a><a class="footer-saashub-badge" href="https://www.saashub.com/surfacing?utm_source=badge&amp;utm_campaign=badge" target="_blank" rel="noopener"><img src="/assets/saashub-badge.png" alt="Surfacing on SaaSHub" width="165" height="55" loading="lazy"></a>
       </div>
-      <div class="footer-col"><h5>App</h5><ul><li><a href="patients.html">For Patients</a></li><li><a href="clinicians.html">For Clinicians</a></li><li><a href="research.html">For Research</a></li>
-          <li><a href="feelings.html">Feelings List</a></li>
+      <div class="footer-col"><h5>App</h5><ul>
+          <li><a href="patients.html">For Patients</a></li>
+          <li><a href="clinicians.html">For Clinicians</a></li>
+          <li><a href="research.html">For Research</a></li>
           <li><a href="mcp.html">For AI Assistants</a></li>
+          <li><a href="download.html">Download</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="best/">Best apps</a></li>
           <li><a href="compare.html">Compare apps</a></li>
-          <li><a href="press.html">Press Kit</a></li></ul></div>
+          <li><a href="demo/">Demo</a></li>
+          <li><a href="sample-report.html">Sample report</a></li>
+          <li><a href="conditions/">Conditions</a></li>
+          <li><a href="feelings.html">Feelings List</a></li>
+          <li><a href="feelings-wheel.html">Feelings Wheel</a></li>
+          <li><a href="choose-private-mental-health-app.html">Choosing a private app</a></li>
+          <li><a href="press.html">Press Kit</a></li>
+        </ul>
+      </div>
       <div class="footer-col"><h5>Reports</h5><ul><li><a href="reporting.html">How It Works</a></li><li><a href="reporting.html#contact">Get Notified</a></li><li><a href="hipaa.html">HIPAA Overview</a></li></ul></div>
       <div class="footer-col"><h5>Contact</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/#contact">General Inquiry</a></li><li><a href="clinicians.html#contact">Clinical Partners</a></li><li><a href="research.html#contact">Research Collab</a></li></ul></div>
     </div>
@@ -854,6 +871,7 @@
     <div class="footer-bottom">
       <span>© 2026 Knight Developers LLC. All rights reserved.</span>
       <span>Surfacing is not a medical device · Not a substitute for professional care</span>
+      <span>Built with privacy by design · <a href="privacy.html">The Surfacing app collects no data. Ever.</a></span>
     </div>
   </div>
 </footer>

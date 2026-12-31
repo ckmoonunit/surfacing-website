@@ -86,7 +86,7 @@
 <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
-<link rel="stylesheet" href="/css/style.css?v=22">
+<link rel="stylesheet" href="/css/style.css?v=23">
 <noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
 <style>
 .step-pill {
@@ -332,7 +332,7 @@
       <li><a href="/hu/reporting.html" class="active">Jelentések</a></li>
       <li><a href="/hu/ai-analytics.html">AI-elemzés</a></li>
       <li><a href="/hipaa.html">HIPAA</a></li>
-      <li><a href="/hu/feelings.html">Érzések</a></li>
+      <li><a href="/demo/">Demó</a></li>
       <li><a href="/hu/download.html">Letöltés</a></li>
       <li><a href="#contact" class="nav-cta">Kapcsolat</a></li>
     </ul>
@@ -341,7 +341,7 @@
   </div>
 </nav>
 <div class="mobile-menu">
-  <a href="/hu/">Kezdőlap</a><a href="/hu/patients.html">Betegek</a><a href="/hu/clinicians.html">Szakemberek</a> <a href="/hu/research.html">Kutatás</a><a href="/hu/reporting.html">Jelentések</a><a href="/hu/ai-analytics.html">AI-elemzés</a><a href="/hipaa.html">HIPAA</a><a href="/hu/feelings.html">Érzések</a><a href="/hu/download.html">Letöltés</a><a href="#contact">Kapcsolat</a>
+  <a href="/hu/">Főoldal</a><a href="/hu/patients.html">Betegek</a><a href="/hu/clinicians.html">Szakemberek</a> <a href="/hu/research.html">Kutatás</a><a href="/hu/reporting.html">Jelentések</a><a href="/hu/ai-analytics.html">MI-elemzés</a><a href="/hipaa.html">HIPAA</a><a href="/demo/">Demó</a><a href="/hu/download.html">Letöltés</a><a href="#contact">Kapcsolat</a>
 </div>
 
 <!-- ══════════════════════════════════════════════════════════════════════════════
@@ -354,7 +354,7 @@
     <h1 class="h1">Az adataid, olvashatóan. <br>A te módodon.</h1>
     <p class="lead" style="margin-top:16px;">A Surfacing a bejegyzéseidből teljesen titkosított klinikai jelentést készít - egyetlen, helyben megnyitott fájlt, amelyet bármely szakember bármelyik böngészőben el tud olvasni. Ha szeretnéd, nyers JSON-t is exportálhatsz, hogy AI-eszközökkel, a saját feltételeid szerint vizsgáld a mintázataidat.</p>
     <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px;">
-      <span class="free-badge"><span class="check">✓</span> A megtekintéshez nem kell internet</span> <span class="free-badge"><span class="check">✓</span> Bármelyik böngészőben működik</span> <span class="free-badge"><span class="check">✓</span> A HIPAA-megfelelést szem előtt tartva tervezve</span>
+      <span class="free-badge"><span class="check">✓</span> A megtekintéshez nem kell internet</span> <span class="free-badge"><span class="check">✓</span> Bármelyik böngészőben működik</span> <span class="free-badge"><span class="check">✓</span> Eleve a HIPAA-irányelvekhez igazítva</span>
     </div>
     <div style="margin-top:30px;">
       <a href="/hu/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">Élő mintajelentés megnyitása →</a>
@@ -396,51 +396,51 @@
 <section id="send-a-report">
   <div class="container-sm">
     <div class="section-head fade-up">
-      <div class="label">Step by step</div>
-      <h2 class="h2">How to send a report to your therapist</h2>
-      <p class="lead">The same steps on iPhone and Android. You send the password first and the file second, in two separate messages.</p>
+      <div class="label">Lépésről lépésre</div>
+      <h2 class="h2">Hogyan küldj jelentést a terapeutádnak</h2>
+      <p class="lead">Ugyanazok a lépések iPhone-on és Androidon. Előbb a jelszót küldöd el, utána a fájlt, két külön üzenetben.</p>
     </div>
     <div class="howto fade-up">
       <figure class="howto-shot">
-        <img src="/assets/shots/report-howto/export-screen-iphone.webp" width="480" height="651" loading="lazy" alt="The Export tab in Surfacing on iPhone: a Date range card with All entries and a saved segment, an Include locations switch set to No, and the blue Export Encrypted Report button.">
-        <figcaption>The Export tab on iPhone. Android looks the same.</figcaption>
+        <img src="/assets/shots/report-howto/export-screen-iphone.webp" width="480" height="651" loading="lazy" alt="Az Exportálás lap a Surfacingben iPhone-on: egy Időszak kártya a Minden bejegyzés és egy mentett szakasz lehetőséggel, a Helyek belevétele kapcsoló Nem állásban és a kék Titkosított jelentés exportálása gomb.">
+        <figcaption>Az Exportálás lap iPhone-on. Androidon ugyanígy néz ki.</figcaption>
       </figure>
       <ol class="howto-steps">
-        <li><strong>Open the Export tab.</strong> In Surfacing, tap Export in the bottom bar, between Dashboard and Settings.</li>
-        <li><strong>Pick what goes in.</strong> Under Date range, choose All entries or one of your saved segments. Choose whether to include locations (off unless you turn it on). If you log caffeine, alcohol or other recreational use, choose whether to include it. If the app is in another language, choose English or your language.</li>
-        <li><strong>Tap Export Encrypted Report.</strong> Confirm with Face ID, your fingerprint or your passcode if the phone asks. The 2-Step Export window opens. It shows this report's password (21 letters and numbers) and its report ID, like R-X84N.</li>
-        <li><strong>Send the password first.</strong> Under 1. Share Password, tap via Text or via Email and send it to your therapist. To send it some other way, tap the password and copy it.</li>
-        <li><strong>Go back to Surfacing for step 2.</strong> This is the step people miss. On iPhone, Messages or Mail closes after you send and you land back in Surfacing. On Android, your texting or email app stays open after you send, so switch back to Surfacing yourself. The 2-Step Export window is still there. If the app locked while you were away, unlock it and the same window comes back.</li>
-        <li><strong>Tap 2. Send Report.</strong> It only works after step 1. Your email app opens with the report attached, a file named like Surfacing_Log_R-X84N.html. If no email app is set up, the share sheet opens instead, so you can pick Gmail, Messages, AirDrop, Files or Google Drive.</li>
+        <li><strong>Nyisd meg az Exportálás lapot.</strong> A Surfacingben koppints az alsó sávon az Exportálás elemre, az Áttekintés és a Beállítások között.</li>
+        <li><strong>Válaszd ki, mi kerüljön bele.</strong> Az Időszak alatt válaszd a Minden bejegyzés lehetőséget vagy valamelyik mentett szakaszodat. Döntsd el, belevegye-e a helyeket (ki van kapcsolva, amíg be nem kapcsolod). Ha koffeint, alkoholt vagy más rekreációs szerhasználatot is naplózol, döntsd el, belekerüljön-e. Ha az app más nyelven van, válaszd az angolt vagy a saját nyelvedet.</li>
+        <li><strong>Koppints a Titkosított jelentés exportálása gombra.</strong> Ha a telefon kéri, erősítsd meg Face ID-vel, ujjlenyomattal vagy a jelkódoddal. Megnyílik a Kétlépéses exportálás ablak. Megmutatja a jelentés jelszavát (21 betű és szám) és az azonosítóját, például R-X84N.</li>
+        <li><strong>Először a jelszót küldd el.</strong> Az 1. Jelszó megosztása alatt koppints az SMS-ben vagy az E-mailben lehetőségre, és küldd el a terapeutádnak. Ha másképp küldenéd, koppints a jelszóra, és másold ki.</li>
+        <li><strong>Menj vissza a Surfacingbe a 2. lépéshez.</strong> Ezt a lépést szokták kihagyni. iPhone-on az Üzenetek vagy a Mail küldés után bezárul, és visszakerülsz a Surfacingbe. Androidon az üzenetküldő vagy e-mail-app küldés után nyitva marad, ezért magadnak kell visszaváltanod a Surfacingre. A Kétlépéses exportálás ablak továbbra is ott van. Ha közben lezárult az app, oldd fel, és ugyanaz az ablak jön vissza.</li>
+        <li><strong>Koppints a 2. Jelentés küldése gombra.</strong> Csak az 1. lépés után működik. Megnyílik az e-mail-appod a csatolt jelentéssel, egy Surfacing_Log_R-X84N.html nevű fájllal. Ha nincs beállított e-mail-app, a megosztási menü nyílik meg, így választhatod a Gmailt, az Üzeneteket, az AirDropot, a Fájlokat vagy a Google Drive-ot.</li>
       </ol>
     </div>
     <div class="howto-note fade-up">
-      <p><strong>Why the order matters:</strong> when you tap 2. Send Report, the window closes and the password is not shown again. Surfacing keeps no copy. If you want to keep the password, copy it before step 6.</p>
-      <p><strong>Sending the password separately:</strong> use a different channel from the file. Text the password and email the file, or read the password out in your next session. Never put the password in the same message as the file.</p>
+      <p><strong>Miért számít a sorrend:</strong> amikor a 2. Jelentés küldése gombra koppintasz, az ablak bezárul, és a jelszó többé nem jelenik meg. A Surfacing nem őriz meg róla másolatot. Ha meg akarod tartani a jelszót, a 6. lépés előtt másold ki.</p>
+      <p><strong>A jelszó külön küldése:</strong> más csatornát használj, mint a fájlhoz. Küldd el a jelszót SMS-ben, a fájlt e-mailben, vagy mondd el a jelszót a következő ülésen. Soha ne tedd a jelszót ugyanabba az üzenetbe, mint a fájlt.</p>
     </div>
 
-    <h3 class="h3 howto-h3 fade-up">How your therapist opens it</h3>
+    <h3 class="h3 howto-h3 fade-up">Hogyan nyitja meg a terapeutád</h3>
     <div class="howto fade-up">
       <figure class="howto-shot">
-        <img src="/assets/shots/report-howto/report-unlock-screen.webp" width="440" height="540" loading="lazy" alt="The report's unlock screen in a web browser: the report ID and export date, a Decryption password field and an Unlock Report button.">
-        <figcaption>What the therapist sees first.</figcaption>
+        <img src="/assets/shots/report-howto/report-unlock-screen.webp" width="440" height="540" loading="lazy" alt="A jelentés feloldó képernyője webböngészőben: a jelentésazonosító és az exportálás dátuma, egy visszafejtési jelszómező és a Jelentés feloldása gomb.">
+        <figcaption>Amit a terapeuta először lát.</figcaption>
       </figure>
       <div class="howto-open">
-        <p><strong>On a computer:</strong> save the attachment, then open it in Chrome, Safari, Edge or Firefox (double-click it or drag it into a browser window). Type or paste the password and click Unlock Report. Lowercase works, and pasting the whole password message works too. No internet, account or app is needed.</p>
-        <p><strong>On a phone:</strong> do not open it from the email preview. Save the file first, then open it in a web browser such as Safari or Chrome. A computer is easier for a full report.</p>
-        <p><strong>If it shows a red box that says "Open this file in a browser":</strong> it was opened in a preview (Mail, Gmail or the Files app), which cannot run the report. Download the file and open it in a browser.</p>
+        <p><strong>Számítógépen:</strong> mentse a mellékletet, majd nyissa meg Chrome-ban, Safariban, Edge-ben vagy Firefoxban (dupla kattintással vagy a böngészőablakba húzva). Írja be vagy illessze be a jelszót, és kattintson a Jelentés feloldása gombra. Kisbetűvel is működik, és a teljes jelszóüzenet beillesztése is. Nem kell hozzá internet, fiók vagy app.</p>
+        <p><strong>Telefonon:</strong> ne az e-mail-előnézetből nyissa meg. Előbb mentse a fájlt, majd nyissa meg egy webböngészőben, például Safariban vagy Chrome-ban. Egy teljes jelentéshez kényelmesebb a számítógép.</p>
+        <p><strong>Ha egy piros mező jelenik meg ezzel a szöveggel: „Nyisd meg ezt a fájlt böngészőben”:</strong> előnézetben nyílt meg (Mail, Gmail vagy a Fájlok app), amely nem tudja futtatni a jelentést. Töltse le a fájlt, és nyissa meg böngészőben.</p>
       </div>
     </div>
 
-    <h3 class="h3 howto-h3 fade-up">If something goes wrong</h3>
+    <h3 class="h3 howto-h3 fade-up">Ha valami nem működik</h3>
     <div class="howto-note fade-up">
-      <p><strong>"Incorrect password":</strong> each export has its own password. Check that the report ID in the password message matches the ID on the unlock screen. A password from an earlier or later export will not open this file.</p>
-      <p><strong>Lost the password:</strong> it cannot be recovered. Export a new report and send both again. Exports are free and unlimited.</p>
-      <p><strong>"This file was altered or damaged in transit":</strong> send the original file again as an attachment. Do not copy and paste its contents.</p>
-      <p><strong>"This report expired":</strong> a report opens for 30 days after it is made. Export a new one.</p>
-      <p><strong>A security program blocks it:</strong> some security programs warn about encrypted files. Try another computer or browser.</p>
+      <p><strong>„Hibás jelszó”:</strong> minden exportnak saját jelszava van. Ellenőrizd, hogy a jelszóüzenetben lévő jelentésazonosító egyezik-e a feloldó képernyőn látható azonosítóval. Egy korábbi vagy későbbi export jelszava nem nyitja meg ezt a fájlt.</p>
+      <p><strong>Elveszett a jelszó:</strong> nem lehet visszaállítani. Exportálj új jelentést, és küldd el újra mindkettőt. Az exportálás ingyenes és korlátlan.</p>
+      <p><strong>„A fájl átvitel közben módosult vagy megsérült”:</strong> küldd el újra az eredeti fájlt mellékletként. Ne másold be a tartalmát.</p>
+      <p><strong>„A jelentés lejárt”:</strong> a jelentés a készítése után 30 napig nyitható meg. Exportálj egy újat.</p>
+      <p><strong>Egy biztonsági program letiltja:</strong> egyes biztonsági programok figyelmeztetnek a titkosított fájlokra. Próbáld meg másik számítógépen vagy böngészőben.</p>
     </div>
-    <p class="howto-sample fade-up">Want to see the inside first? <a href="/hu/sample-report.html" target="_blank" rel="noopener">Open the sample report</a>. It uses invented data and needs no password.</p>
+    <p class="howto-sample fade-up">Előbb belülről néznéd meg? <a href="/hu/sample-report.html" target="_blank" rel="noopener">Nyisd meg a mintajelentést</a>. Kitalált adatokat tartalmaz, és nem kell hozzá jelszó.</p>
   </div>
 </section>
 
@@ -698,7 +698,7 @@
   <div class="container">
     <div class="section-head fade-up">
       <div class="label">Adatvédelem &amp; megfelelőség</div>
-      <h2 class="h2">Az első naptól a megfelelőséget szem előtt tartva</h2>
+      <h2 class="h2">Az első naptól a HIPAA-irányelvekhez igazítva</h2>
       <p class="lead">A klinikai jelentést úgy terveztük, hogy illeszkedjen a meglévő, HIPAA-irányelvekhez igazított munkafolyamatokba. Nincs új infrastruktúra.</p>
     </div>
     <div class="grid-3">
@@ -734,16 +734,16 @@
     </div>
     <div class="accordion fade-up">
       <div class="accordion-item">
-        <div class="accordion-header">How do I send a Surfacing report to my therapist?<span class="icon">+</span></div>
-        <div class="accordion-body">In Surfacing, open the Export tab, pick what goes in and tap Export Encrypted Report. In the 2-Step Export window, send the password first with via Text or via Email. Then go back to Surfacing and tap 2. Send Report to attach the file to an email or share it. On Android your texting or email app stays open after you send the password, so switch back to Surfacing yourself.</div>
+        <div class="accordion-header">Hogyan küldhetek Surfacing-jelentést a terapeutámnak?<span class="icon">+</span></div>
+        <div class="accordion-body">A Surfacingben nyisd meg az Exportálás lapot, válaszd ki, mi kerüljön bele, és koppints a Titkosított jelentés exportálása gombra. A Kétlépéses exportálás ablakban először küldd el a jelszót az SMS-ben vagy az E-mailben lehetőséggel. Ezután menj vissza a Surfacingbe, és koppints a 2. Jelentés küldése gombra, hogy e-mailhez csatold vagy megoszd a fájlt. Androidon az üzenetküldő vagy e-mail-app nyitva marad a jelszó elküldése után, ezért magadnak kell visszaváltanod a Surfacingre.</div>
       </div>
       <div class="accordion-item">
-        <div class="accordion-header">Why do I have to go back to the app after sending the password?<span class="icon">+</span></div>
-        <div class="accordion-body">The report goes out in two steps. Step 1 sends the password. Step 2, the 2. Send Report button, is in Surfacing and only turns on after step 1. On iPhone you land back in Surfacing by itself. On Android your texting or email app stays open, so switch back to Surfacing to finish.</div>
+        <div class="accordion-header">Miért kell visszamennem az appba a jelszó elküldése után?<span class="icon">+</span></div>
+        <div class="accordion-body">A jelentés két lépésben megy ki. Az 1. lépés a jelszót küldi el. A 2. lépés, a 2. Jelentés küldése gomb, a Surfacingben van, és csak az 1. lépés után válik elérhetővé. iPhone-on magától visszakerülsz a Surfacingbe. Androidon az üzenetküldő vagy e-mail-app nyitva marad, ezért válts vissza a Surfacingre a befejezéshez.</div>
       </div>
       <div class="accordion-item">
-        <div class="accordion-header">How does my therapist open the report?<span class="icon">+</span></div>
-        <div class="accordion-body">Save the attachment and open it in a web browser (Chrome, Safari, Edge or Firefox), not in the email preview. Enter the password and click Unlock Report. It works offline, with no account or app.</div>
+        <div class="accordion-header">Hogyan nyitja meg a terapeutám a jelentést?<span class="icon">+</span></div>
+        <div class="accordion-body">Mentse a mellékletet, és nyissa meg webböngészőben (Chrome, Safari, Edge vagy Firefox), ne az e-mail-előnézetben. Írja be a jelszót, és kattintson a Jelentés feloldása gombra. Offline is működik, fiók és app nélkül.</div>
       </div>
       <div class="accordion-item">
         <div class="accordion-header">Milyen fájlformátumú a klinikai jelentés?<span class="icon">+</span></div>
@@ -762,8 +762,8 @@
         <div class="accordion-body">Attól függ, mit értesz „biztonságos” alatt. Maga a JSON adat nem tartalmaz személyes azonosítókat - a Surfacing soha nem gyűjti a nevedet, e-mail-címedet vagy demográfiai adataidat. Ugyanakkor a mentális egészségügyi adatok feltöltése bármely harmadik fél AI-szolgáltatásába eleve kívül esik a HIPAA védelmén, és az adott szolgáltatás feltételei vonatkoznak rá. Teljes egészében a te döntésed, hogy ez a kompromisszum elfogadható-e. A szakemberedet ebbe a folyamatba nem kell bevonni.</div>
       </div>
       <div class="accordion-item">
-        <div class="accordion-header">Megoszthatok csak egy adott időszakra vonatkozó jelentést?<span class="icon">+</span></div>
-        <div class="accordion-body">Igen. Exportáláskor kiválasztasz egy időszakot. Csak az abba eső bejegyzések kerülnek bele. Így megoszthatod csak a legutóbbi ülés óta keletkezett adatokat, a teljes előzmények helyett.</div>
+        <div class="accordion-header">Megoszthatok olyan jelentést, amely csak az előzményeim egy részét tartalmazza?<span class="icon">+</span></div>
+        <div class="accordion-body">Igen. Exportáláskor válaszd a Minden bejegyzés lehetőséget vagy valamelyik mentett szakaszodat. A szakasz egy időszak, amelyet az appban állítasz be kezdő és záró dátummal, például az utolsó ülés óta eltelt hetek. Csak az adott szakasz bejegyzései kerülnek a jelentésbe, így a teljes előzmények helyett csak azt az időszakot oszthatod meg.</div>
       </div>
       <div class="accordion-item">
         <div class="accordion-header">Mekkora a jelentésfájl?<span class="icon">+</span></div>
@@ -829,11 +829,28 @@
         <a href="/hu/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
         <p>Privát, elsősorban offline működő mentális tünet- és epizódkövető. Minden adat az eszközön marad.</p><div class="footer-social" aria-label="A Surfacing a közösségi médiában"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="A Surfacing az Instagramon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://www.threads.com/@surfacingapp" target="_blank" rel="me noopener" aria-label="A Surfacing a Threadsen"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" transform="translate(1.2 1.2) scale(.9)" d="M12.19 24h-.01c-3.58-.02-6.33-1.2-8.18-3.51C2.35 18.44 1.5 15.59 1.47 12.01v-.02c.03-3.58.88-6.43 2.53-8.48C5.85 1.2 8.6.02 12.18 0h.01c2.75.02 5.04.73 6.83 2.1 1.68 1.29 2.86 3.13 3.51 5.47l-2.04.57c-1.1-3.96-3.9-5.98-8.3-6.02-2.91.02-5.11.94-6.54 2.72C4.31 6.5 3.62 8.91 3.59 12c.03 3.09.72 5.5 2.06 7.16 1.43 1.78 3.63 2.7 6.54 2.72 2.62-.02 4.36-.63 5.8-2.05 1.65-1.61 1.62-3.59 1.09-4.8-.31-.71-.87-1.3-1.63-1.75-.19 1.35-.62 2.45-1.28 3.27-.89 1.1-2.14 1.7-3.73 1.79-1.2.07-2.36-.22-3.26-.8-1.06-.69-1.69-1.74-1.75-2.96-.07-1.19.41-2.29 1.33-3.08.88-.76 2.12-1.21 3.58-1.29a13.85 13.85 0 0 1 3.02.14c-.13-.74-.38-1.33-.75-1.76-.51-.59-1.31-.88-2.36-.89h-.03c-.84 0-1.99.23-2.72 1.32L7.73 7.85c.98-1.45 2.57-2.26 4.48-2.26h.04c3.19.02 5.1 1.98 5.29 5.39.11.05.22.09.32.14 1.49.7 2.58 1.76 3.15 3.07.8 1.82.87 4.79-1.55 7.16-1.85 1.81-4.09 2.63-7.28 2.65zm1-11.69c-.24 0-.49.01-.74.02-1.84.1-2.98.95-2.92 2.14.07 1.26 1.45 1.84 2.78 1.77 1.22-.07 2.82-.54 3.09-3.71a10.5 10.5 0 0 0-2.22-.22z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="A Surfacing az X-en"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.tiktok.com/@surfacingapp" target="_blank" rel="me noopener" aria-label="A Surfacing a TikTokon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" transform="translate(1.2 1.2) scale(.9)" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="A Surfacing a Redditen"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div><a class="footer-alt-badge" href="https://alternativeto.net/software/surfacing/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="/assets/alternativeto-badge.svg" alt="Surfacing on AlternativeTo" width="171" height="55" loading="lazy"></a><a class="footer-saashub-badge" href="https://www.saashub.com/surfacing?utm_source=badge&amp;utm_campaign=badge" target="_blank" rel="noopener"><img src="/assets/saashub-badge.png" alt="A Surfacing a SaaSHubon" width="165" height="55" loading="lazy"></a>
       </div>
-      <div class="footer-col"><h5>Alkalmazás</h5><ul><li><a href="/hu/patients.html">Betegeknek</a></li><li><a href="/hu/clinicians.html">Szakembereknek</a></li><li><a href="/hu/research.html">Kutatóknak</a></li>
-          <li><a href="/hu/feelings.html">Érzések</a></li>
+      <div class="footer-col"><h5>Alkalmazás</h5><ul>
+          <li><a href="/hu/patients.html">Betegeknek</a></li>
+          <li><a href="/hu/clinicians.html">Szakembereknek</a></li>
+          <li><a href="/hu/research.html">Kutatóknak</a></li>
           <li><a href="/hu/mcp.html">AI-asszisztensekhez</a></li>
+          <li><a href="/hu/download.html">Letöltés</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Felfedezés</h5>
+        <ul>
+          <li><a href="/hu/best/">Legjobb appok</a></li>
           <li><a href="/compare.html">Összehasonlítás</a></li>
-          <li><a href="/press.html">Sajtócsomag</a></li></ul></div>
+          <li><a href="/demo/">Demó</a></li>
+          <li><a href="/hu/sample-report.html">Mintajelentés</a></li>
+          <li><a href="/hu/conditions/">Állapotok</a></li>
+          <li><a href="/hu/feelings.html">Érzések</a></li>
+          <li><a href="/hu/feelings-wheel.html">Érzéskerék</a></li>
+          <li><a href="/choose-private-mental-health-app.html">Hogyan válassz privát appot</a></li>
+          <li><a href="/press.html">Sajtócsomag</a></li>
+        </ul>
+      </div>
       <div class="footer-col"><h5>Jelentések</h5><ul><li><a href="/hu/reporting.html">Így működik</a></li><li><a href="/hu/reporting.html#contact">Értesítést kérek</a></li><li><a href="/hipaa.html">HIPAA-áttekintés</a></li></ul></div>
       <div class="footer-col"><h5>Kapcsolat</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/hu/#contact">Általános kérdések</a></li><li><a href="/hu/clinicians.html#contact">Klinikai partnerek</a></li><li><a href="/hu/research.html#contact">Kutatási együttműködés</a></li></ul></div>
     </div>
@@ -845,7 +862,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 Knight Developers LLC. Minden jog fenntartva.</span> <span>A Surfacing nem orvostechnikai eszköz · Nem helyettesíti a szakszerű ellátást</span>
+      <span>© 2026 Knight Developers LLC. Minden jog fenntartva.</span> <span>A Surfacing nem orvostechnikai eszköz · Nem helyettesíti a szakszerű ellátást</span> <span>Beépített adatvédelemmel készült · <a href="/privacy.html">A Surfacing app nem gyűjt adatot. Soha.</a></span>
     </div>
   </div>
 </footer>

@@ -86,7 +86,7 @@
 <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="/assets/icon-180.png?v=4">
-<link rel="stylesheet" href="/css/style.css?v=22">
+<link rel="stylesheet" href="/css/style.css?v=23">
 <noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
 <style>
 .step-pill {
@@ -332,7 +332,7 @@
       <li><a href="/zh-Hans/reporting.html" class="active">报告</a></li>
       <li><a href="/zh-Hans/ai-analytics.html">AI 分析</a></li>
       <li><a href="/hipaa.html">HIPAA</a></li>
-      <li><a href="/zh-Hans/feelings.html">感受词表</a></li>
+      <li><a href="/demo/">演示</a></li>
       <li><a href="/zh-Hans/download.html">下载</a></li>
       <li><a href="#contact" class="nav-cta">联系我们</a></li>
     </ul>
@@ -341,7 +341,7 @@
   </div>
 </nav>
 <div class="mobile-menu">
-  <a href="/zh-Hans/">首页</a><a href="/zh-Hans/patients.html">患者</a><a href="/zh-Hans/clinicians.html">专业人员</a> <a href="/zh-Hans/research.html">研究</a><a href="/zh-Hans/reporting.html">报告</a><a href="/zh-Hans/ai-analytics.html">AI 分析</a><a href="/hipaa.html">HIPAA</a><a href="/zh-Hans/feelings.html">感受词表</a><a href="/zh-Hans/download.html">下载</a><a href="#contact">联系我们</a>
+  <a href="/zh-Hans/">首页</a><a href="/zh-Hans/patients.html">患者</a><a href="/zh-Hans/clinicians.html">医生</a> <a href="/zh-Hans/research.html">研究</a><a href="/zh-Hans/reporting.html">报告</a><a href="/zh-Hans/ai-analytics.html">AI 分析</a><a href="/hipaa.html">HIPAA</a><a href="/demo/">演示</a><a href="/zh-Hans/download.html">下载</a><a href="#contact">联系我们</a>
 </div>
 
 <!-- ══════════════════════════════════════════════════════════════════════════════
@@ -354,7 +354,7 @@
     <h1 class="h1">你的数据，清晰可读。<br>由你做主。</h1>
     <p class="lead" style="margin-top:16px;">Surfacing 把你的记录变成一份完全加密的临床报告 - 一个文件，在本地打开，任何医生或治疗师用任何浏览器都能阅读。你也可以选择导出原始 JSON，按自己的方式用 AI 工具探索规律。</p>
     <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px;">
-      <span class="free-badge"><span class="check">✓</span> 查看无需网络</span> <span class="free-badge"><span class="check">✓</span> 任何浏览器均可使用</span> <span class="free-badge"><span class="check">✓</span> 设计时考虑了 HIPAA 合规</span>
+      <span class="free-badge"><span class="check">✓</span> 查看无需联网</span> <span class="free-badge"><span class="check">✓</span> 任何浏览器都能用</span> <span class="free-badge"><span class="check">✓</span> 从设计上与 HIPAA 对齐</span>
     </div>
     <div style="margin-top:30px;">
       <a href="/zh-Hans/sample-report.html" target="_blank" rel="noopener" class="btn btn-bright btn-lg">打开在线示例报告 →</a>
@@ -396,51 +396,51 @@
 <section id="send-a-report">
   <div class="container-sm">
     <div class="section-head fade-up">
-      <div class="label">Step by step</div>
-      <h2 class="h2">How to send a report to your therapist</h2>
-      <p class="lead">The same steps on iPhone and Android. You send the password first and the file second, in two separate messages.</p>
+      <div class="label">详细步骤</div>
+      <h2 class="h2">如何把报告发给你的治疗师</h2>
+      <p class="lead">iPhone 和 Android 的步骤相同。先发密码，再发文件，分成两条消息。</p>
     </div>
     <div class="howto fade-up">
       <figure class="howto-shot">
-        <img src="/assets/shots/report-howto/export-screen-iphone.webp" width="480" height="651" loading="lazy" alt="The Export tab in Surfacing on iPhone: a Date range card with All entries and a saved segment, an Include locations switch set to No, and the blue Export Encrypted Report button.">
-        <figcaption>The Export tab on iPhone. Android looks the same.</figcaption>
+        <img src="/assets/shots/report-howto/export-screen-iphone.webp" width="480" height="651" loading="lazy" alt="iPhone 上 Surfacing 的"导出"标签页：显示"所有记录"和一个已保存时间段的"日期范围"卡片、设为"否"的"包含位置"开关，以及蓝色的"导出加密报告"按钮。">
+        <figcaption>iPhone 上的"导出"标签页。Android 上看起来一样。</figcaption>
       </figure>
       <ol class="howto-steps">
-        <li><strong>Open the Export tab.</strong> In Surfacing, tap Export in the bottom bar, between Dashboard and Settings.</li>
-        <li><strong>Pick what goes in.</strong> Under Date range, choose All entries or one of your saved segments. Choose whether to include locations (off unless you turn it on). If you log caffeine, alcohol or other recreational use, choose whether to include it. If the app is in another language, choose English or your language.</li>
-        <li><strong>Tap Export Encrypted Report.</strong> Confirm with Face ID, your fingerprint or your passcode if the phone asks. The 2-Step Export window opens. It shows this report's password (21 letters and numbers) and its report ID, like R-X84N.</li>
-        <li><strong>Send the password first.</strong> Under 1. Share Password, tap via Text or via Email and send it to your therapist. To send it some other way, tap the password and copy it.</li>
-        <li><strong>Go back to Surfacing for step 2.</strong> This is the step people miss. On iPhone, Messages or Mail closes after you send and you land back in Surfacing. On Android, your texting or email app stays open after you send, so switch back to Surfacing yourself. The 2-Step Export window is still there. If the app locked while you were away, unlock it and the same window comes back.</li>
-        <li><strong>Tap 2. Send Report.</strong> It only works after step 1. Your email app opens with the report attached, a file named like Surfacing_Log_R-X84N.html. If no email app is set up, the share sheet opens instead, so you can pick Gmail, Messages, AirDrop, Files or Google Drive.</li>
+        <li><strong>打开"导出"标签页。</strong>在 Surfacing 中，点按底部栏里"概览"和"设置"之间的"导出"。</li>
+        <li><strong>选择要包含的内容。</strong>在"日期范围"下，选择"所有记录"或一个已保存的时间段。选择是否包含位置（默认关闭，需要你手动打开）。如果你记录了咖啡因、酒精或其他娱乐性使用，选择是否包含。如果应用使用的是其他语言，选择英文或你的语言。</li>
+        <li><strong>点按"导出加密报告"。</strong>如果手机要求，用面容 ID、指纹或密码确认。"两步导出"窗口会打开，显示这份报告的密码（21 位字母和数字）和报告 ID，例如 R-X84N。</li>
+        <li><strong>先发送密码。</strong>在"1. 分享密码"下，点按"通过短信"或"通过邮件"，发给你的治疗师。想用其他方式发送，可以点按密码进行复制。</li>
+        <li><strong>回到 Surfacing 完成第 2 步。</strong>这一步最容易被漏掉。在 iPhone 上，发送后"信息"或"邮件"会关闭，你会回到 Surfacing。在 Android 上，发送后短信或邮件应用仍然开着，请自己切换回 Surfacing。"两步导出"窗口仍在。如果你离开期间应用已锁定，解锁后会回到同一个窗口。</li>
+        <li><strong>点按"2. 发送报告"。</strong>只有完成第 1 步后才能使用。邮件应用会打开，并附上报告，文件名类似 Surfacing_Log_R-X84N.html。如果没有设置邮件应用，会改为打开分享面板，你可以选择 Gmail、信息、隔空投送、文件或 Google 云端硬盘。</li>
       </ol>
     </div>
     <div class="howto-note fade-up">
-      <p><strong>Why the order matters:</strong> when you tap 2. Send Report, the window closes and the password is not shown again. Surfacing keeps no copy. If you want to keep the password, copy it before step 6.</p>
-      <p><strong>Sending the password separately:</strong> use a different channel from the file. Text the password and email the file, or read the password out in your next session. Never put the password in the same message as the file.</p>
+      <p><strong>为什么顺序很重要：</strong>点按"2. 发送报告"后，窗口会关闭，密码不会再显示。Surfacing 不保留副本。如果想保留密码，请在第 6 步之前复制。</p>
+      <p><strong>密码要单独发送：</strong>用与文件不同的渠道。比如用短信发密码、用邮件发文件，或在下次会谈时当面读出密码。切勿把密码和文件放在同一条消息里。</p>
     </div>
 
-    <h3 class="h3 howto-h3 fade-up">How your therapist opens it</h3>
+    <h3 class="h3 howto-h3 fade-up">治疗师如何打开</h3>
     <div class="howto fade-up">
       <figure class="howto-shot">
-        <img src="/assets/shots/report-howto/report-unlock-screen.webp" width="440" height="540" loading="lazy" alt="The report's unlock screen in a web browser: the report ID and export date, a Decryption password field and an Unlock Report button.">
-        <figcaption>What the therapist sees first.</figcaption>
+        <img src="/assets/shots/report-howto/report-unlock-screen.webp" width="440" height="540" loading="lazy" alt="网页浏览器中的报告解锁界面：报告 ID 和导出日期、解密密码输入框，以及"解锁报告"按钮。">
+        <figcaption>治疗师首先看到的界面。</figcaption>
       </figure>
       <div class="howto-open">
-        <p><strong>On a computer:</strong> save the attachment, then open it in Chrome, Safari, Edge or Firefox (double-click it or drag it into a browser window). Type or paste the password and click Unlock Report. Lowercase works, and pasting the whole password message works too. No internet, account or app is needed.</p>
-        <p><strong>On a phone:</strong> do not open it from the email preview. Save the file first, then open it in a web browser such as Safari or Chrome. A computer is easier for a full report.</p>
-        <p><strong>If it shows a red box that says "Open this file in a browser":</strong> it was opened in a preview (Mail, Gmail or the Files app), which cannot run the report. Download the file and open it in a browser.</p>
+        <p><strong>在电脑上：</strong>保存附件，然后用 Chrome、Safari、Edge 或 Firefox 打开（双击文件或把它拖进浏览器窗口）。输入或粘贴密码，点击"解锁报告"。小写也可以，粘贴整条密码消息也可以。不需要联网、账号或应用。</p>
+        <p><strong>在手机上：</strong>不要在邮件预览中打开。先保存文件，再用 Safari 或 Chrome 等网页浏览器打开。查看完整报告用电脑更方便。</p>
+        <p><strong>如果出现写着"Open this file in a browser"的红框：</strong>说明它是在预览中打开的（邮件、Gmail 或"文件"应用），预览无法运行报告。请下载文件，再用浏览器打开。</p>
       </div>
     </div>
 
-    <h3 class="h3 howto-h3 fade-up">If something goes wrong</h3>
+    <h3 class="h3 howto-h3 fade-up">遇到问题时</h3>
     <div class="howto-note fade-up">
-      <p><strong>"Incorrect password":</strong> each export has its own password. Check that the report ID in the password message matches the ID on the unlock screen. A password from an earlier or later export will not open this file.</p>
-      <p><strong>Lost the password:</strong> it cannot be recovered. Export a new report and send both again. Exports are free and unlimited.</p>
-      <p><strong>"This file was altered or damaged in transit":</strong> send the original file again as an attachment. Do not copy and paste its contents.</p>
-      <p><strong>"This report expired":</strong> a report opens for 30 days after it is made. Export a new one.</p>
-      <p><strong>A security program blocks it:</strong> some security programs warn about encrypted files. Try another computer or browser.</p>
+      <p><strong>"密码不正确"：</strong>每次导出都有自己的密码。请核对密码消息中的报告 ID 是否与解锁界面上的 ID 一致。之前或之后导出的密码打不开这个文件。</p>
+      <p><strong>密码丢了：</strong>无法找回。请重新导出一份报告，再把两样都发一次。导出免费且不限次数。</p>
+      <p><strong>"此文件在传输中被修改或损坏"：</strong>请把原始文件作为附件重新发送。不要复制粘贴文件内容。</p>
+      <p><strong>"此报告已过期"：</strong>报告生成后 30 天内可以打开。请重新导出一份。</p>
+      <p><strong>被安全软件拦截：</strong>有些安全软件会对加密文件发出警告。请换一台电脑或换个浏览器试试。</p>
     </div>
-    <p class="howto-sample fade-up">Want to see the inside first? <a href="/zh-Hans/sample-report.html" target="_blank" rel="noopener">Open the sample report</a>. It uses invented data and needs no password.</p>
+    <p class="howto-sample fade-up">想先看看里面是什么样？<a href="/zh-Hans/sample-report.html" target="_blank" rel="noopener">打开示例报告</a>。使用虚构数据，无需密码。</p>
   </div>
 </section>
 
@@ -698,7 +698,7 @@
   <div class="container">
     <div class="section-head fade-up">
       <div class="label">隐私 &amp; 合规</div>
-      <h2 class="h2">从第一天起就考虑合规</h2>
+      <h2 class="h2">从第一天起就与 HIPAA 对齐</h2>
       <p class="lead">临床报告旨在融入现有的与 HIPAA 对齐的工作流程。没有新的基础设施。</p>
     </div>
     <div class="grid-3">
@@ -734,16 +734,16 @@
     </div>
     <div class="accordion fade-up">
       <div class="accordion-item">
-        <div class="accordion-header">How do I send a Surfacing report to my therapist?<span class="icon">+</span></div>
-        <div class="accordion-body">In Surfacing, open the Export tab, pick what goes in and tap Export Encrypted Report. In the 2-Step Export window, send the password first with via Text or via Email. Then go back to Surfacing and tap 2. Send Report to attach the file to an email or share it. On Android your texting or email app stays open after you send the password, so switch back to Surfacing yourself.</div>
+        <div class="accordion-header">如何把 Surfacing 报告发给我的治疗师？<span class="icon">+</span></div>
+        <div class="accordion-body">在 Surfacing 中打开"导出"标签页，选择要包含的内容，点按"导出加密报告"。在"两步导出"窗口中，先用"通过短信"或"通过邮件"发送密码。然后回到 Surfacing，点按"2. 发送报告"，把文件附到邮件里或分享出去。在 Android 上，发送密码后短信或邮件应用仍然开着，请自己切换回 Surfacing。</div>
       </div>
       <div class="accordion-item">
-        <div class="accordion-header">Why do I have to go back to the app after sending the password?<span class="icon">+</span></div>
-        <div class="accordion-body">The report goes out in two steps. Step 1 sends the password. Step 2, the 2. Send Report button, is in Surfacing and only turns on after step 1. On iPhone you land back in Surfacing by itself. On Android your texting or email app stays open, so switch back to Surfacing to finish.</div>
+        <div class="accordion-header">发送密码后为什么还要回到应用？<span class="icon">+</span></div>
+        <div class="accordion-body">报告分两步发送。第 1 步发送密码。第 2 步的"2. 发送报告"按钮在 Surfacing 中，只有完成第 1 步后才会启用。在 iPhone 上会自动回到 Surfacing。在 Android 上短信或邮件应用仍然开着，请切换回 Surfacing 完成发送。</div>
       </div>
       <div class="accordion-item">
-        <div class="accordion-header">How does my therapist open the report?<span class="icon">+</span></div>
-        <div class="accordion-body">Save the attachment and open it in a web browser (Chrome, Safari, Edge or Firefox), not in the email preview. Enter the password and click Unlock Report. It works offline, with no account or app.</div>
+        <div class="accordion-header">我的治疗师如何打开报告？<span class="icon">+</span></div>
+        <div class="accordion-body">保存附件，用网页浏览器（Chrome、Safari、Edge 或 Firefox）打开，不要在邮件预览中打开。输入密码，点击"解锁报告"。离线也能用，不需要账号或应用。</div>
       </div>
       <div class="accordion-item">
         <div class="accordion-header">临床报告是什么文件格式？<span class="icon">+</span></div>
@@ -762,8 +762,8 @@
         <div class="accordion-body">这取决于你如何定义“安全”。JSON 数据本身不包含个人身份标识 - Surfacing 从不收集你的姓名、邮箱或人口统计信息。但是，把心理健康数据上传到任何第三方 AI 服务，本质上都不受 HIPAA 保护，并受该服务条款约束。是否接受这种取舍完全由你决定。你的医生或治疗师不应参与这一过程。</div>
       </div>
       <div class="accordion-item">
-        <div class="accordion-header">可以只分享特定日期范围的报告吗？<span class="icon">+</span></div>
-        <div class="accordion-body">可以。生成导出时由你选择日期范围，只包含该范围内的记录。这样你可以只分享上次治疗以来的数据，而不是全部历史。</div>
+        <div class="accordion-header">可以只分享部分记录的报告吗？<span class="icon">+</span></div>
+        <div class="accordion-body">可以。导出时，选择"所有记录"或一个已保存的时间段。时间段是你在应用中设置的一段时间，有开始日期和结束日期，比如上次会谈以来的几周。报告中只包含这段时间的记录，所以你可以只分享这一段，而不是全部历史。</div>
       </div>
       <div class="accordion-item">
         <div class="accordion-header">报告文件有多大？<span class="icon">+</span></div>
@@ -829,11 +829,28 @@
         <a href="/zh-Hans/" class="nav-logo" style="font-size:18px;"><img src="/assets/icon-180.png" alt="Surfacing" width="180" height="180" style="width:30px;height:30px;">Sur<span>facing</span></a>
         <p>一款私密、离线优先的心理健康症状与发作记录应用。所有数据都留在设备上。</p><div class="footer-social" aria-label="Surfacing 的社交媒体"><a href="https://www.instagram.com/surfacingapp/" target="_blank" rel="me noopener" aria-label="Surfacing 的 Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a><a href="https://www.threads.com/@surfacingapp" target="_blank" rel="me noopener" aria-label="Surfacing 的 Threads"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" transform="translate(1.2 1.2) scale(.9)" d="M12.19 24h-.01c-3.58-.02-6.33-1.2-8.18-3.51C2.35 18.44 1.5 15.59 1.47 12.01v-.02c.03-3.58.88-6.43 2.53-8.48C5.85 1.2 8.6.02 12.18 0h.01c2.75.02 5.04.73 6.83 2.1 1.68 1.29 2.86 3.13 3.51 5.47l-2.04.57c-1.1-3.96-3.9-5.98-8.3-6.02-2.91.02-5.11.94-6.54 2.72C4.31 6.5 3.62 8.91 3.59 12c.03 3.09.72 5.5 2.06 7.16 1.43 1.78 3.63 2.7 6.54 2.72 2.62-.02 4.36-.63 5.8-2.05 1.65-1.61 1.62-3.59 1.09-4.8-.31-.71-.87-1.3-1.63-1.75-.19 1.35-.62 2.45-1.28 3.27-.89 1.1-2.14 1.7-3.73 1.79-1.2.07-2.36-.22-3.26-.8-1.06-.69-1.69-1.74-1.75-2.96-.07-1.19.41-2.29 1.33-3.08.88-.76 2.12-1.21 3.58-1.29a13.85 13.85 0 0 1 3.02.14c-.13-.74-.38-1.33-.75-1.76-.51-.59-1.31-.88-2.36-.89h-.03c-.84 0-1.99.23-2.72 1.32L7.73 7.85c.98-1.45 2.57-2.26 4.48-2.26h.04c3.19.02 5.1 1.98 5.29 5.39.11.05.22.09.32.14 1.49.7 2.58 1.76 3.15 3.07.8 1.82.87 4.79-1.55 7.16-1.85 1.81-4.09 2.63-7.28 2.65zm1-11.69c-.24 0-.49.01-.74.02-1.84.1-2.98.95-2.92 2.14.07 1.26 1.45 1.84 2.78 1.77 1.22-.07 2.82-.54 3.09-3.71a10.5 10.5 0 0 0-2.22-.22z"/></svg></a><a href="https://x.com/SurfacingApp" target="_blank" rel="me noopener" aria-label="Surfacing 的 X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.7 8 10.3h-6.2l-4.9-6.3L5.4 21H2.3l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.3 4.7H5.5l11.2 14.5z"/></svg></a><a href="https://www.tiktok.com/@surfacingapp" target="_blank" rel="me noopener" aria-label="Surfacing 的 TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" transform="translate(1.2 1.2) scale(.9)" d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://www.reddit.com/user/SurfacingApp/" target="_blank" rel="me noopener" aria-label="Surfacing 的 Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22 12.1a2.2 2.2 0 0 0-3.7-1.6 10.8 10.8 0 0 0-5.7-1.8l1-4.6 3.2.7a1.6 1.6 0 1 0 .2-1l-3.6-.8a.5.5 0 0 0-.6.4l-1.1 5.2a10.9 10.9 0 0 0-5.8 1.8 2.2 2.2 0 1 0-2.4 3.6 4.4 4.4 0 0 0 0 .7c0 3.6 4.2 6.5 9.4 6.5s9.4-2.9 9.4-6.5a4.4 4.4 0 0 0 0-.7 2.2 2.2 0 0 0 1.3-2zM7.3 13.7a1.6 1.6 0 1 1 3.2 0 1.6 1.6 0 0 1-3.2 0zm8.9 4.2a5.9 5.9 0 0 1-4.2 1.3 5.9 5.9 0 0 1-4.2-1.3.4.4 0 0 1 .6-.6 5 5 0 0 0 3.6 1.1 5 5 0 0 0 3.6-1.1.4.4 0 1 1 .6.6zm-.3-2.6a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2z"/></svg></a></div><a class="footer-alt-badge" href="https://alternativeto.net/software/surfacing/about/?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="noopener"><img src="/assets/alternativeto-badge.svg" alt="Surfacing on AlternativeTo" width="171" height="55" loading="lazy"></a><a class="footer-saashub-badge" href="https://www.saashub.com/surfacing?utm_source=badge&amp;utm_campaign=badge" target="_blank" rel="noopener"><img src="/assets/saashub-badge.png" alt="Surfacing 的 SaaSHub" width="165" height="55" loading="lazy"></a>
       </div>
-      <div class="footer-col"><h5>应用</h5><ul><li><a href="/zh-Hans/patients.html">患者</a></li><li><a href="/zh-Hans/clinicians.html">专业人员</a></li><li><a href="/zh-Hans/research.html">研究</a></li>
-          <li><a href="/zh-Hans/feelings.html">感受词表</a></li>
+      <div class="footer-col"><h5>应用</h5><ul>
+          <li><a href="/zh-Hans/patients.html">患者</a></li>
+          <li><a href="/zh-Hans/clinicians.html">专业人员</a></li>
+          <li><a href="/zh-Hans/research.html">研究</a></li>
           <li><a href="/zh-Hans/mcp.html">AI 助手</a></li>
+          <li><a href="/zh-Hans/download.html">下载</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>更多内容</h5>
+        <ul>
+          <li><a href="/zh-Hans/best/">最佳应用</a></li>
           <li><a href="/compare.html">应用对比</a></li>
-          <li><a href="/press.html">媒体资料包</a></li></ul></div>
+          <li><a href="/demo/">演示</a></li>
+          <li><a href="/zh-Hans/sample-report.html">示例报告</a></li>
+          <li><a href="/zh-Hans/conditions/">病症</a></li>
+          <li><a href="/zh-Hans/feelings.html">感受词表</a></li>
+          <li><a href="/zh-Hans/feelings-wheel.html">感受轮</a></li>
+          <li><a href="/choose-private-mental-health-app.html">如何选择私密应用</a></li>
+          <li><a href="/press.html">媒体资料包</a></li>
+        </ul>
+      </div>
       <div class="footer-col"><h5>报告</h5><ul><li><a href="/zh-Hans/reporting.html">使用方式</a></li><li><a href="/zh-Hans/reporting.html#contact">获取通知</a></li><li><a href="/hipaa.html">HIPAA 概述</a></li></ul></div>
       <div class="footer-col"><h5>联系</h5><ul><li><a href="mailto:service@surfacingapp.com">service@surfacingapp.com</a></li><li><a href="/zh-Hans/#contact">一般咨询</a></li><li><a href="/zh-Hans/clinicians.html#contact">临床合作</a></li><li><a href="/zh-Hans/research.html#contact">研究合作</a></li></ul></div>
     </div>
@@ -845,7 +862,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 Knight Developers LLC。保留所有权利。</span> <span>Surfacing 不是医疗器械 · 不能替代专业照护</span>
+      <span>© 2026 Knight Developers LLC。保留所有权利。</span> <span>Surfacing 不是医疗器械 · 不能代替专业诊疗</span> <span>隐私融入设计 · <a href="/privacy.html">Surfacing 应用不收集任何数据。永远不会。</a></span>
     </div>
   </div>
 </footer>
