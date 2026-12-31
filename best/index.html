@@ -33,41 +33,106 @@
 <link rel="stylesheet" href="../css/style.css?v=22">
 <link rel="stylesheet" href="../css/conditions.css?v=ba2083d8">
 <style>
-.bp-disclose { margin: 10px 0 0; font-size: 14px; color: var(--text3); }
-.bp-picks { list-style: none; margin: 14px 0 0; padding: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; max-width: 680px; }
-.bp-picks li { border-top: 1px solid var(--border2); }
-.bp-picks li:first-child { border-top: 0; background: #07172c; }
-.bp-picks a { display: flex; gap: 14px; justify-content: space-between; align-items: baseline; padding: 10px 16px; color: var(--text); text-decoration: none; }
-.bp-picks a:hover { background: var(--surface2); }
-.bp-picks span { color: var(--text2); font-size: 14px; text-align: right; }
-.bp-cards { display: grid; gap: 16px; margin-top: 18px; max-width: 760px; }
-.bp-card { border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 20px; background: var(--surface); scroll-margin-top: calc(var(--nav-h) + 16px); }
-.bp-card.bp-us { background: #07172c; border-color: var(--teal); }
-.bp-card h3 { margin: 2px 0 8px; font-size: 22px; color: var(--text); display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
-.bp-for { margin: 0; font-size: 14px; font-weight: 700; color: var(--teal); }
-.bp-chip { display: inline-block; font-size: 12.5px; font-weight: 600; color: var(--text); background: var(--surface2); border: 1px solid var(--border); border-radius: 999px; padding: 2px 10px; }
-.bp-gen { margin: 0 0 6px; color: var(--text3); font-size: 13.5px; font-style: italic; }
-.bp-pts { margin: 0; padding-left: 18px; color: var(--text2); font-size: 15px; line-height: 1.6; }
-.bp-shots { display: flex; gap: 12px; margin: 6px 0 12px; }
-.bp-shots img { width: 150px; height: auto; border-radius: 14px; border: 1px solid var(--border); }
-.bp-links { margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14.5px; font-weight: 600; }
-.bp-links a::after { content: " \2192"; }
-.bp-look { margin: 10px 0 0; padding-left: 18px; color: var(--text2); font-size: 15px; line-height: 1.7; }
-.bp-gone { color: var(--text3); font-size: 13px; margin: 12px 0 0; }
-.bp-src { font-size: 10px; line-height: 0; white-space: nowrap; }
-.bp-src a { color: var(--text3); text-decoration: none; }
-.bp-nc { color: var(--text3); }
-.bp-srcbox { margin-top: 28px; font-size: 13px; color: var(--text3); }
-.bp-srcbox summary { cursor: pointer; font-weight: 600; color: var(--text2); }
-.bp-sources { margin: 10px 0 0; padding-left: 22px; line-height: 1.55; }
-.bp-sources li { margin-bottom: 6px; scroll-margin-top: calc(var(--nav-h) + 16px); }
-.bp-sources li:target { background: var(--blue-dim); border-radius: 6px; }
-.bp-sources a { overflow-wrap: anywhere; }
+/* Light article body inside the dark site chrome. Swap these variables for a dark variant. */
+.bp-paper { --p-bg: #FBFAF7; --p-ink: #1F2328; --p-mute: #5B6470; --p-line: #E4E1DA; --p-acc: #0E8A7E; --p-acc2: #1F6FEB; --p-soft: #F2F0EA; --p-warm: #FBF3EA;
+  --serif: "Iowan Old Style", "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
+  background: var(--p-bg); color: var(--p-ink); font-size: 17px; line-height: 1.6; padding: calc(var(--nav-h) + 28px) 20px 80px; }
+body:has(.bp-paper) nav { background: #050D1E; border-bottom-color: var(--border); }
+.bp-paper section { padding: 0; }
+.bp-paper a { color: var(--p-acc2); }
+.bp-col { max-width: 760px; margin: 0 auto; }
+.bp-wide { max-width: 960px; margin: 0 auto; }
+.bp-crumbs { font-size: 14px; color: var(--p-mute); }
+.bp-crumbs a { color: var(--p-mute); text-decoration: none; }
+.bp-crumbs span { margin: 0 6px; }
+.bp-eyebrow { margin: 28px 0 8px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--p-acc); }
+.bp-paper h1 { font-family: var(--serif); font-size: clamp(36px, 5vw, 50px); line-height: 1.08; letter-spacing: -0.02em; font-weight: 700; margin: 0; color: var(--p-ink); }
+.bp-dek { font-size: 19px; color: #3D444D; margin: 14px 0 0; max-width: 62ch; }
+.bp-by { display: flex; align-items: center; gap: 10px; margin: 20px 0 0; font-size: 14px; color: var(--p-mute); }
+.bp-by img { width: 32px; height: 32px; border-radius: 50%; }
+.bp-by strong { color: var(--p-ink); font-weight: 600; }
+.bp-disclose { display: flex; gap: 12px; align-items: flex-start; margin: 20px 0 0; padding: 14px 16px; background: #EEF4F3; border-radius: 12px; font-size: 15px; color: #2E3A3F; }
+.bp-disclose svg { flex: none; color: var(--p-acc); margin-top: 1px; }
+.bp-tiles { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 14px; margin: 40px auto 0; }
+.bp-qt { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 18px 16px 16px; background: #fff; border: 1px solid var(--p-line); border-radius: 14px; text-decoration: none; color: var(--p-ink) !important; }
+.bp-qt:hover { border-color: #C9C4B8; }
+.bp-qt.bp-us { border: 2px solid var(--p-acc); }
+.bp-qt .bp-num { position: absolute; top: 8px; right: 14px; font-family: var(--serif); font-size: 46px; font-weight: 300; line-height: 1; color: rgba(14,138,126,.35); }
+.bp-qt strong { font-size: 17px; font-weight: 700; line-height: 1.25; margin-top: 6px; }
+.bp-qt .bp-if { font-size: 14.5px; color: var(--p-mute); line-height: 1.45; flex: 1; }
+.bp-qt .bp-jump { font-size: 14px; font-weight: 600; color: var(--p-acc2); }
+.bp-tile, .bp-tile-s { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 64px; height: 64px; border-radius: 22%; color: #fff; font-weight: 800; font-size: 28px; font-family: var(--serif);
+  background: linear-gradient(145deg, hsl(var(--h) 28% 52%), hsl(var(--h) 30% 36%)); }
+.bp-tile-s { width: 40px; height: 40px; font-size: 18px; border-radius: 10px; }
+img.bp-icon { background: none; object-fit: cover; }
+.bp-ours { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 6px; background: var(--p-acc); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .06em; vertical-align: 2px; }
+.bp-qt .bp-ours { position: absolute; top: 12px; left: 66px; margin: 0; }
+.bp-crisis { margin: 32px 0 0; padding: 18px 20px; background: var(--p-warm); border-radius: 12px; font-size: 15.5px; color: #4A3B2A; }
+.bp-entry { padding: 56px 0 0; margin-top: 56px; border-top: 1px solid var(--p-line); scroll-margin-top: calc(var(--nav-h) + 12px); }
+.bp-entries > .bp-entry:first-child { border-top: 0; margin-top: 24px; padding-top: 0; }
+.bp-kick { margin: 0 0 14px; display: flex; align-items: baseline; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--p-acc); }
+.bp-rank { font-family: var(--serif); font-size: 44px; font-weight: 300; letter-spacing: 0; color: rgba(14,138,126,.45); line-height: 1; }
+.bp-name { display: flex; align-items: center; gap: 16px; font-family: var(--serif); font-size: 32px; line-height: 1.15; font-weight: 700; margin: 0; color: var(--p-ink); }
+.bp-gen { margin: 10px 0 0; font-size: 15px; color: var(--p-mute); font-style: italic; }
+.bp-verdict { font-size: 20px; line-height: 1.5; margin: 16px 0 0; color: #2B3138; }
+.bp-gw { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 24px 0 0; }
+.bp-gw h4 { margin: 0 0 6px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--p-mute); }
+.bp-gw ul { list-style: none; margin: 0; padding: 0; }
+.bp-gw li { position: relative; padding-left: 26px; margin: 0 0 6px; font-size: 16px; line-height: 1.45; }
+.bp-good li::before { content: "\2713"; position: absolute; left: 2px; top: 0; color: var(--p-acc); font-weight: 800; }
+.bp-watch li::before { content: "\2715"; position: absolute; left: 3px; top: 0; color: #B4542F; font-weight: 800; font-size: 14px; }
+.bp-spec { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; margin: 24px 0 0; border-top: 1px solid var(--p-line); }
+.bp-spec > div { display: grid; grid-template-columns: 110px 1fr; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--p-line); font-size: 15px; }
+.bp-spec dt { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--p-mute); padding-top: 2px; }
+.bp-spec dd { margin: 0; }
+.bp-act { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 24px 0 0; }
+.bp-btn { display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 8px; background: var(--p-acc2); color: #fff !important; font-weight: 700; font-size: 15.5px; text-decoration: none; }
+.bp-btn2 { background: #fff; color: var(--p-ink) !important; border: 1.5px solid #C9C4B8; }
+.bp-also { font-size: 14px; color: var(--p-mute); }
+.bp-esrc { margin: 16px 0 0; font-size: 14px; color: var(--p-mute); }
+.bp-esrc summary { cursor: pointer; }
+.bp-esrc ul { margin: 8px 0 0; padding-left: 18px; }
+.bp-esrc a { overflow-wrap: anywhere; }
+.bp-shots { position: relative; display: flex; justify-content: center; gap: 0; margin: 32px 0 8px; padding: 28px 0 8px; }
+.bp-shots::before { content: ""; position: absolute; inset: 0 8%; background: radial-gradient(closest-side, rgba(14,138,126,.16), transparent); z-index: 0; }
+.bp-shots figure { position: relative; z-index: 1; margin: 0 -8px; width: 260px; }
+.bp-shots figure:first-child { transform: rotate(-3deg); }
+.bp-shots figure:last-child { transform: rotate(3deg) translateY(14px); }
+.bp-shots img { display: block; width: 100%; height: auto; border-radius: 26px; border: 6px solid #fff; box-shadow: 0 18px 40px rgba(20,30,40,.18), 0 2px 6px rgba(20,30,40,.1); background: #fff; }
+.bp-shots figcaption { margin: 12px 8px 0; font-size: 14px; line-height: 1.4; color: var(--p-mute); text-align: center; }
+.bp-sec { margin-top: 64px; }
+.bp-paper h3.bp-h { font-family: var(--serif); font-size: 28px; line-height: 1.2; margin: 0 0 16px; color: var(--p-ink); }
+.bp-tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--p-line); border-radius: 12px; background: #fff; }
+.bp-table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 600px; }
+.bp-table th, .bp-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--p-line); vertical-align: top; }
+.bp-table thead th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--p-mute); background: var(--p-soft); }
+.bp-table tbody tr:nth-child(even) td, .bp-table tbody tr:nth-child(even) th { background: #FAF9F5; }
+.bp-table tbody th { position: sticky; left: 0; background: #fff; font-weight: 700; white-space: nowrap; }
+.bp-picked { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.bp-picked p { margin: 0; font-size: 15.5px; color: #3D444D; }
+.bp-picked strong { display: block; color: var(--p-ink); margin-bottom: 4px; }
+.bp-bottom { font-size: 18px; color: #2B3138; margin: 0; }
+.bp-cta { margin-top: 56px; padding: 32px; border-radius: 16px; background: #0B1A30; color: #E6EEF9; text-align: center; }
+.bp-cta h3 { font-family: var(--serif); font-size: 28px; margin: 0 0 6px; color: #fff; }
+.bp-cta p { margin: 0 0 18px; color: #B8C9E6; }
+.bp-cta .footer-badges-row { justify-content: center; }
+.bp-gsrc { margin-top: 40px; font-size: 14px; color: var(--p-mute); }
+.bp-gsrc summary { cursor: pointer; font-weight: 600; }
+.bp-gsrc ol { margin: 10px 0 0; padding-left: 22px; }
+.bp-gsrc li { margin: 0 0 6px; scroll-margin-top: calc(var(--nav-h) + 16px); }
+.bp-gsrc a { overflow-wrap: anywhere; }
 .bp-hub span { display: block; }
-@media (max-width: 560px) {
-  .bp-picks a { flex-direction: column; gap: 2px; }
-  .bp-picks span { text-align: left; }
-  .bp-shots img { width: calc(50% - 6px); }
+@media (max-width: 760px) {
+  .bp-paper { padding: calc(var(--nav-h) + 20px) 18px 64px; }
+  .bp-tiles { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin: 32px -18px 0; padding: 0 18px 6px; }
+  .bp-qt { flex: 0 0 72%; scroll-snap-align: start; }
+  .bp-gw, .bp-spec, .bp-picked { grid-template-columns: 1fr; }
+  .bp-gw { gap: 16px; }
+  .bp-name { font-size: 27px; }
+  .bp-tile { width: 52px; height: 52px; font-size: 23px; }
+  .bp-shots { justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; margin: 24px -18px 8px; padding: 20px 18px 8px; gap: 14px; }
+  .bp-shots figure { flex: 0 0 70vw; margin: 0; transform: none !important; scroll-snap-align: center; }
+  .bp-act .bp-btn { width: 100%; justify-content: center; }
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://surfacingapp.com/best/","url":"https://surfacingapp.com/best/","name":"Best Mental Health Tracker Apps for Every Condition (2027)","description":"Our picks of mental health tracker apps for 47 conditions, from OCD and PTSD to ADHD, depression and eating disorders. Price, account and privacy label for each, with sources. From the makers of Surfacing.","inLanguage":"en","dateModified":"2026-12-17","about":{"@id":"https://surfacingapp.com/#softwareapplication"},"publisher":{"@id":"https://knightdevelopers.com/#organization"},"isPartOf":{"@id":"https://surfacingapp.com/#website"},"breadcrumb":{"@id":"https://surfacingapp.com/best/#crumbs"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"url":"https://surfacingapp.com/best/ptsd.html","name":"Best PTSD Apps in 2027"},{"@type":"ListItem","position":2,"url":"https://surfacingapp.com/best/acute-stress.html","name":"Best Acute Stress Apps in 2027"},{"@type":"ListItem","position":3,"url":"https://surfacingapp.com/best/gad.html","name":"Best GAD Apps in 2027"},{"@type":"ListItem","position":4,"url":"https://surfacingapp.com/best/panic.html","name":"Best Panic Disorder Apps in 2027"},{"@type":"ListItem","position":5,"url":"https://surfacingapp.com/best/panic-attack.html","name":"Best Panic Attack Apps in 2027"},{"@type":"ListItem","position":6,"url":"https://surfacingapp.com/best/social-anxiety.html","name":"Best Social Anxiety Apps in 2027"},{"@type":"ListItem","position":7,"url":"https://surfacingapp.com/best/specific-phobia.html","name":"Best Phobia Apps in 2027"},{"@type":"ListItem","position":8,"url":"https://surfacingapp.com/best/agoraphobia.html","name":"Best Agoraphobia Apps in 2027"},{"@type":"ListItem","position":9,"url":"https://surfacingapp.com/best/dissociative.html","name":"Best Dissociation Apps in 2027"},{"@type":"ListItem","position":10,"url":"https://surfacingapp.com/best/mdd.html","name":"Best Depression Apps in 2027"},{"@type":"ListItem","position":11,"url":"https://surfacingapp.com/best/bipolar.html","name":"Best Bipolar Apps in 2027"},{"@type":"ListItem","position":12,"url":"https://surfacingapp.com/best/dysthymia.html","name":"Best Dysthymia Apps in 2027"},{"@type":"ListItem","position":13,"url":"https://surfacingapp.com/best/cyclothymia.html","name":"Best Cyclothymia Apps in 2027"},{"@type":"ListItem","position":14,"url":"https://surfacingapp.com/best/sad.html","name":"Best Seasonal Depression Apps in 2027"},{"@type":"ListItem","position":15,"url":"https://surfacingapp.com/best/pmdd.html","name":"Best PMDD Apps in 2027"},{"@type":"ListItem","position":16,"url":"https://surfacingapp.com/best/adjustment.html","name":"Best Adjustment Disorder Apps in 2027"},{"@type":"ListItem","position":17,"url":"https://surfacingapp.com/best/grief.html","name":"Best Grief Apps in 2027"},{"@type":"ListItem","position":18,"url":"https://surfacingapp.com/best/adhd.html","name":"Best ADHD Apps in 2027"},{"@type":"ListItem","position":19,"url":"https://surfacingapp.com/best/autism.html","name":"Best Autism Apps in 2027"},{"@type":"ListItem","position":20,"url":"https://surfacingapp.com/best/tourette.html","name":"Best Tic and Tourette Apps in 2027"},{"@type":"ListItem","position":21,"url":"https://surfacingapp.com/best/trich.html","name":"Best Trichotillomania Apps in 2027"},{"@type":"ListItem","position":22,"url":"https://surfacingapp.com/best/excoriation.html","name":"Best Skin Picking Apps in 2027"},{"@type":"ListItem","position":23,"url":"https://surfacingapp.com/best/nail-biting.html","name":"Best Nail Biting Apps in 2027"},{"@type":"ListItem","position":24,"url":"https://surfacingapp.com/best/bdd.html","name":"Best Body Dysmorphia Apps in 2027"},{"@type":"ListItem","position":25,"url":"https://surfacingapp.com/best/anorexia.html","name":"Best Anorexia Apps in 2027"},{"@type":"ListItem","position":26,"url":"https://surfacingapp.com/best/bulimia.html","name":"Best Bulimia Apps in 2027"},{"@type":"ListItem","position":27,"url":"https://surfacingapp.com/best/bed.html","name":"Best Binge Eating Apps in 2027"},{"@type":"ListItem","position":28,"url":"https://surfacingapp.com/best/arfid.html","name":"Best ARFID Apps in 2027"},{"@type":"ListItem","position":29,"url":"https://surfacingapp.com/best/ocd.html","name":"Best OCD Apps in 2027"},{"@type":"ListItem","position":30,"url":"https://surfacingapp.com/best/health-anxiety.html","name":"Best Health Anxiety Apps in 2027"},{"@type":"ListItem","position":31,"url":"https://surfacingapp.com/best/scrupulosity.html","name":"Best Scrupulosity Apps in 2027"},{"@type":"ListItem","position":32,"url":"https://surfacingapp.com/best/contamination-ocd.html","name":"Best Contamination OCD Apps in 2027"},{"@type":"ListItem","position":33,"url":"https://surfacingapp.com/best/harm-ocd.html","name":"Best Harm OCD Apps in 2027"},{"@type":"ListItem","position":34,"url":"https://surfacingapp.com/best/symmetry-ocd.html","name":"Best Symmetry OCD Apps in 2027"},{"@type":"ListItem","position":35,"url":"https://surfacingapp.com/best/relationship-ocd.html","name":"Best Relationship OCD Apps in 2027"},{"@type":"ListItem","position":36,"url":"https://surfacingapp.com/best/migraine.html","name":"Best Migraine Apps in 2027"},{"@type":"ListItem","position":37,"url":"https://surfacingapp.com/best/insomnia.html","name":"Best Insomnia Apps in 2027"},{"@type":"ListItem","position":38,"url":"https://surfacingapp.com/best/chronic-pain.html","name":"Best Chronic Pain Apps in 2027"},{"@type":"ListItem","position":39,"url":"https://surfacingapp.com/best/type-1-diabetes.html","name":"Best Type 1 Diabetes Mood and Distress Apps in 2027"},{"@type":"ListItem","position":40,"url":"https://surfacingapp.com/best/type-2-diabetes.html","name":"Best Type 2 Diabetes Mood and Distress Apps in 2027"},{"@type":"ListItem","position":41,"url":"https://surfacingapp.com/best/ied.html","name":"Best Anger and IED Apps in 2027"},{"@type":"ListItem","position":42,"url":"https://surfacingapp.com/best/odd.html","name":"Best ODD Apps in 2027"},{"@type":"ListItem","position":43,"url":"https://surfacingapp.com/best/substance-use.html","name":"Best Substance Use Recovery Apps in 2027"},{"@type":"ListItem","position":44,"url":"https://surfacingapp.com/best/gambling.html","name":"Best Gambling Recovery Apps in 2027"},{"@type":"ListItem","position":45,"url":"https://surfacingapp.com/best/schizophrenia.html","name":"Best Schizophrenia Apps in 2027"},{"@type":"ListItem","position":46,"url":"https://surfacingapp.com/best/bpd.html","name":"Best BPD Apps in 2027"},{"@type":"ListItem","position":47,"url":"https://surfacingapp.com/best/rsd.html","name":"Best RSD Apps in 2027"}]}},{"@type":"BreadcrumbList","@id":"https://surfacingapp.com/best/#crumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Surfacing","item":"https://surfacingapp.com/"},{"@type":"ListItem","position":2,"name":"Best apps","item":"https://surfacingapp.com/best/"}]},{"@type":"SoftwareApplication","@id":"https://surfacingapp.com/#softwareapplication","name":"Surfacing","alternateName":["Surfacing: Symptom Tracker","Surfacing mental health symptom tracker"],"url":"https://surfacingapp.com/","description":"Surfacing is a mental health symptom tracker by Knight Developers LLC for iPhone and Android. A person logs what happened, how intense it was, the trigger and the coping skill they used, keeps a mood and symptom journal and a medication tracker with every dose change dated, sees their patterns over time, and can share a password-protected report with their clinician. Free, no account, works offline, and the data stays on the phone.","applicationCategory":"HealthApplication","applicationSubCategory":"Mental health symptom tracker","operatingSystem":"iOS, Android","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://knightdevelopers.com/#organization"},"author":{"@id":"https://knightdevelopers.com/#organization"},"image":{"@type":"ImageObject","@id":"https://surfacingapp.com/#icon","caption":"Surfacing app icon","url":"https://surfacingapp.com/assets/surfacing-mental-health-symptom-tracker-icon-1024.png","contentUrl":"https://surfacingapp.com/assets/surfacing-mental-health-symptom-tracker-icon-1024.png","width":1024,"height":1024},"screenshot":[{"@type":"ImageObject","caption":"Journal entry: what happened, an intensity from 1 to 10, feelings, symptoms, location and the skills used.","url":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-journal-entry.webp","contentUrl":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-journal-entry.webp","width":720,"height":1045},{"@type":"ImageObject","caption":"Dashboard: average and highest intensity week by week, with an option to show when skills were used.","url":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-intensity-trend.webp","contentUrl":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-intensity-trend.webp","width":720,"height":1045},{"@type":"ImageObject","caption":"A chart turned sideways: slide the dates and group by anything from 1 hour to 1 year.","url":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-sideways-chart.webp","contentUrl":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-sideways-chart.webp","width":720,"height":1045},{"@type":"ImageObject","caption":"Charts for each condition the person tracks, such as PTSD and generalized anxiety disorder.","url":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-condition-charts.webp","contentUrl":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-condition-charts.webp","width":720,"height":1045},{"@type":"ImageObject","caption":"History: every entry in the person's own words, filtered by date, intensity, time or segment.","url":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-history.webp","contentUrl":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-history.webp","width":720,"height":1045},{"@type":"ImageObject","caption":"The clinician report: a password-protected file that opens offline in any browser, on a computer or a phone.","url":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-clinician-report.webp","contentUrl":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-clinician-report.webp","width":720,"height":1045},{"@type":"ImageObject","caption":"The app lock: a PIN, fingerprint or face unlock, and entries stay on the phone.","url":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-pin-lock.webp","contentUrl":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-pin-lock.webp","width":720,"height":1045},{"@type":"ImageObject","caption":"The journal entry form in Simplified Chinese, one of the app's languages.","url":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-languages.webp","contentUrl":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-languages.webp","width":720,"height":1045}],"installUrl":"https://surfacingapp.com/download.html","downloadUrl":["https://apps.apple.com/us/app/surfacing/id6764362634","https://play.google.com/store/apps/details?id=com.surfacing.app"],"thumbnailUrl":"https://surfacingapp.com/assets/surfacing-mental-health-symptom-tracker-icon-512.png","sameAs":["https://apps.apple.com/us/app/surfacing/id6764362634","https://play.google.com/store/apps/details?id=com.surfacing.app","https://www.wikidata.org/wiki/Q142555720","https://alternativeto.net/software/surfacing/about/","https://www.instagram.com/surfacingapp/","https://x.com/SurfacingApp","https://www.reddit.com/user/SurfacingApp/"],"featureList":["Quick check-ins: what happened, intensity from 1 to 10, the trigger, the coping skill used and whether it helped","Field sets for 40+ conditions (PTSD, anxiety, depression, OCD, ADHD, grief, period tracking and more), plus custom conditions","Mood log and medication tracker: medications with dose and schedule, every dose change dated on the charts and in the report, dose and refill reminders, as needed medications with \"Did it help?\"","Feelings library and body sensations, with writing prompts","Charts, filters and segments that show patterns over time","Password-protected, AES-256 encrypted HTML report for clinicians, with CSV and AI-readable JSON downloads","Encrypted on-device storage, no account, works offline, no data collected","Available in 60 languages"]},{"@type":"Organization","@id":"https://knightdevelopers.com/#organization","name":"Knight Developers LLC","url":"https://knightdevelopers.com/","contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"service@surfacingapp.com"}}]}</script>

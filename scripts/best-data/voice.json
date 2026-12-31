@@ -1,0 +1,789 @@
+{
+ "_about": "What the best/ pages say about each app, written once per app (scripts/build-best.mjs). Every line is a plain restatement of that app's sourced facts in compare-data/competitors.json (type, what, price, account, data, apple, platforms, export); Surfacing's lines come from the app itself. verdict: one sentence. good: 2 or 3, about 8 words max. watch: 1 or 2. price and platforms: short. No dashes, no hype, no ratings or user counts.",
+ "surfacing": {
+  "verdict": "A free, private log with questions made for {name}, and a report you can hand your clinician.",
+  "good": [
+   "{n} questions made for {name}",
+   "Nothing to buy, no ads, no account",
+   "Free clinician report with charts"
+  ],
+  "goodNone": [
+   "Trigger, intensity, feelings and skills on every entry",
+   "Nothing to buy, no ads, no account",
+   "Free clinician report with charts"
+  ],
+  "watch": [
+   "No cloud sync: entries live on this phone unless you save the backup file",
+   "No therapist chat, lessons or live coaching"
+  ],
+  "price": "Free. Nothing to buy.",
+  "platforms": "iPhone, Android"
+ },
+ "bearable": {
+  "verdict": "Build your own tracker from any symptoms and factors, as long as you are fine with an account.",
+  "good": [
+   "Track almost anything you choose",
+   "Most features free, per its pricing page"
+  ],
+  "watch": [
+   "Account required; entries live on its servers",
+   "App Store label lists data used to track you"
+  ],
+  "price": "Free; Premium $6.99 a month or $34.99 a year",
+  "platforms": "iPhone, Android"
+ },
+ "daylio": {
+  "verdict": "A fast mood diary: tap a mood, tag what you did, done in seconds.",
+  "good": [
+   "No online account at all",
+   "Entries stay on the device",
+   "Backup to your own Drive or iCloud"
+  ],
+  "watch": [
+   "Not built around any one condition",
+   "Premium pricing varies by plan"
+  ],
+  "price": "Free; Premium from $4.99",
+  "platforms": "iPhone, Android"
+ },
+ "emoods": {
+  "verdict": "A simple daily mood chart made for bipolar and other mood disorders, with a privacy label that says Data Not Collected.",
+  "good": [
+   "Mood highs and lows on one chart",
+   "App Store label: Data Not Collected",
+   "Entries stay on the device"
+  ],
+  "watch": [
+   "Account rules not confirmed",
+   "Some features in Pro"
+  ],
+  "price": "Free; Pro $1.99 a month or $9.99 a year",
+  "platforms": "iPhone, Android"
+ },
+ "how-we-feel": {
+  "verdict": "A free emotion check-in app from a nonprofit, good for learning to name what you feel.",
+  "good": [
+   "Free, nothing for sale",
+   "No account needed",
+   "Run by a nonprofit"
+  ],
+  "watch": [
+   "Not built around any one condition",
+   "App Store label lists some data linked to you"
+  ],
+  "price": "Free",
+  "platforms": "iPhone, Android"
+ },
+ "addictionstopper": {
+  "verdict": "A free Android recovery tracker with a craving log, a days-clean counter and coping tools.",
+  "good": [
+   "Free, no in-app purchases",
+   "No account",
+   "Entries kept on the device"
+  ],
+  "watch": [
+   "Android only",
+   "Says it is not therapy"
+  ],
+  "price": "Free",
+  "platforms": "Android"
+ },
+ "adhd-tracker": {
+  "verdict": "Symptoms, meds and mood in one place, plus CBT and DBT skills and a focus timer.",
+  "good": [
+   "Tracks medication next to symptoms",
+   "Focus timer and skills built in"
+  ],
+  "watch": [
+   "What the paid tiers unlock is not confirmed",
+   "App Store label lists sensitive info linked to you"
+  ],
+  "price": "Free; in-app purchases $4.95 to $49.99",
+  "platforms": "iPhone, iPad, Mac, Android"
+ },
+ "anandly-anxiety-tracker": {
+  "verdict": "An anxiety and panic log with CBT thought records, grounding and exposure tools.",
+  "good": [
+   "Exposure tools as well as a log",
+   "Works offline first"
+  ],
+  "watch": [
+   "What the paid tiers unlock is not confirmed",
+   "Lists email and health info linked to you"
+  ],
+  "price": "Free; in-app purchases $8.99 to $49.99",
+  "platforms": "iPhone, Android"
+ },
+ "anxiety-tracker": {
+  "verdict": "A panic log with breathing, grounding and a CBT journal, and an AI chat on top.",
+  "good": [
+   "Core tracking is free",
+   "Breathing and grounding for the moment"
+  ],
+  "watch": [
+   "App Store label lists data used to track you",
+   "Subscriptions run up to $49.99 a year"
+  ],
+  "price": "Free; subscriptions $7.99 a week to $49.99 a year",
+  "platforms": "iPhone, Android"
+ },
+ "balm": {
+  "verdict": "A CBT thought diary for self-help or therapy homework, with a one-time unlock instead of a subscription.",
+  "good": [
+   "No account; writing stays on the phone",
+   "Free CSV export",
+   "One-time price, no subscription"
+  ],
+  "watch": [
+   "Self-help tool, not therapy",
+   "Not built around a condition"
+  ],
+  "price": "Free; Premium $14.99 or $19.99 once",
+  "platforms": "iPhone, Android"
+ },
+ "behavior-tracker-abc": {
+  "verdict": "An ABC behavior log a parent fills in for a child, with a small one-time unlock for reports.",
+  "good": [
+   "No account, no subscription",
+   "Entries kept on the device"
+  ],
+  "watch": [
+   "Made for parents, not self-tracking",
+   "Reports cost $3.99"
+  ],
+  "price": "Free; Reports $3.99 once",
+  "platforms": "iPhone, iPad, Mac, Android"
+ },
+ "clarity-cbt": {
+  "verdict": "A CBT journal with mood check-ins, courses and an AI chat.",
+  "good": [
+   "No account; entries on the phone by default",
+   "Courses alongside the journal"
+  ],
+  "watch": [
+   "App Store label lists data used to track you",
+   "Pro Mode about $60 a year"
+  ],
+  "price": "Free; Pro Mode about $60 a year",
+  "platforms": "iPhone, Android"
+ },
+ "evive": {
+  "verdict": "A free gambling recovery app with check-ins, lessons, a peer community and local resources.",
+  "good": [
+   "Free, no in-app purchases listed",
+   "Peer community and lessons"
+  ],
+  "watch": [
+   "Where data is stored is not confirmed",
+   "Lists sensitive info and location linked to you"
+  ],
+  "price": "Free",
+  "platforms": "iPhone, Android"
+ },
+ "exclaim-recovery": {
+  "verdict": "A free gambling urge journal with a peer community and an AI assistant.",
+  "good": [
+   "Free, no in-app purchases listed",
+   "Peer community"
+  ],
+  "watch": [
+   "Where data is stored is not confirmed",
+   "Lists health and sensitive info linked to you"
+  ],
+  "price": "Free",
+  "platforms": "iPhone, Android"
+ },
+ "flare": {
+  "verdict": "A pain timeline built for appointments, with free logging and paid insights.",
+  "good": [
+   "No account",
+   "Entries on the device, iCloud optional",
+   "Nothing linked to you, per its label"
+  ],
+  "watch": [
+   "No Android",
+   "Insights and exports are in Pro"
+  ],
+  "price": "Free; Pro from $3.99, $39.99 lifetime",
+  "platforms": "iPhone, iPad, Mac"
+ },
+ "gamblingless": {
+  "verdict": "A research-based gambling program: three check-ins a day lead to CBT activities.",
+  "good": [
+   "Free, nothing for sale",
+   "Structured, research-based program"
+  ],
+  "watch": [
+   "Listed on the Australian App Store, not the US one",
+   "Where data is stored is not confirmed"
+  ],
+  "price": "Free",
+  "platforms": "iPhone (Australia), Android"
+ },
+ "gentleskin": {
+  "verdict": "A skin picking tracker with an urge screen and reports for therapy.",
+  "good": [
+   "Urge screen always free",
+   "No account needed; photos stay on the phone"
+  ],
+  "watch": [
+   "iPhone only",
+   "Membership after a 7-day trial"
+  ],
+  "price": "Free; $5.99 a month or $29.99 a year",
+  "platforms": "iPhone"
+ },
+ "ground-me": {
+  "verdict": "A dissociation log with a weekly DSS-B self-check and grounding tools.",
+  "good": [
+   "App Store label: Data Not Collected",
+   "Weekly self-check built in"
+  ],
+  "watch": [
+   "iPhone only for now",
+   "Sign-in with Google or Apple"
+  ],
+  "price": "Free; supporter packs $59.99 to $199.99",
+  "platforms": "iPhone"
+ },
+ "hair-pulling-tracker": {
+  "verdict": "A BFRB urge log with Habit Reversal Training tools for pulling, picking and biting.",
+  "good": [
+   "No account",
+   "Habit Reversal Training tools"
+  ],
+  "watch": [
+   "Free version has ads",
+   "App Store label lists data used to track you"
+  ],
+  "price": "Free with ads; Pro $5.99 a month or $19.99 a year",
+  "platforms": "iPhone, Android"
+ },
+ "manage-my-pain": {
+  "verdict": "A detailed pain and activity log with doctor reports, education programs and an AI companion.",
+  "good": [
+   "Works offline without an account",
+   "Doctor reports",
+   "Web app too"
+  ],
+  "watch": [
+   "Reports and sharing need an account",
+   "Free use limits insights to 30 days"
+  ],
+  "price": "Free; plans $4.99 a month to $199.99 a year",
+  "platforms": "iPhone, Android, web"
+ },
+ "migraine-insight": {
+  "verdict": "A migraine journal that pulls in weather and health data and looks for patterns.",
+  "good": [
+   "Free tracking and reports",
+   "Automatic weather and health data"
+  ],
+  "watch": [
+   "Pattern finding is paid",
+   "App Store label lists data used to track you"
+  ],
+  "price": "Free; Premium $7.99 to $119.99",
+  "platforms": "iPhone, Android"
+ },
+ "mindshift-cbt": {
+  "verdict": "A free CBT program for anxiety with a thought journal, fear ladder and check-ins.",
+  "good": [
+   "Free, no in-app purchases",
+   "Fear ladder for exposure work"
+  ],
+  "watch": [
+   "Account with name, email and birth year",
+   "Check-in answers go to an analytics service"
+  ],
+  "price": "Free",
+  "platforms": "iPhone, Android"
+ },
+ "moodfit": {
+  "verdict": "A general mood toolkit with CBT tools, breathwork and PHQ-9 and GAD-7 checks.",
+  "good": [
+   "PHQ-9 and GAD-7 over time",
+   "CBT and mindfulness tools"
+  ],
+  "watch": [
+   "Not made for one condition",
+   "Where data is stored is not confirmed"
+  ],
+  "price": "Free; Premium $9.99 to $39.99",
+  "platforms": "iPhone, Android"
+ },
+ "moodflow": {
+  "verdict": "A mood diary with habits, routines and an optional AI companion.",
+  "good": [
+   "No account",
+   "Entries on the phone"
+  ],
+  "watch": [
+   "Correlations are in the paid plan",
+   "Some optional features send data out"
+  ],
+  "price": "Free; Plus $3.49 to $14.99",
+  "platforms": "iPhone, Android"
+ },
+ "mypmdd": {
+  "verdict": "A PMDD and cycle tracker built on the DRSP daily rating form.",
+  "good": [
+   "Built on the DRSP",
+   "No account; nothing linked to you",
+   "One-time Pro, no subscription"
+  ],
+  "watch": [
+   "iPhone only",
+   "Unlimited reports need Pro"
+  ],
+  "price": "Free; Pro $7.99 once",
+  "platforms": "iPhone"
+ },
+ "nello": {
+  "verdict": "A meltdown and behavior log for parents, with an AAC board and a visual schedule.",
+  "good": [
+   "No account on the phone",
+   "AAC board built in"
+  ],
+  "watch": [
+   "Made mainly for parents",
+   "Shared records sync through its servers"
+  ],
+  "price": "Free; Nello+ $6.99 a month or $79.99 lifetime",
+  "platforms": "iPhone, Android, web"
+ },
+ "neurotrace": {
+  "verdict": "A free, no-frills daily ADHD log with the WHO ASRS screener.",
+  "good": [
+   "Free, no in-app purchases",
+   "No account; device only"
+  ],
+  "watch": [
+   "Android only",
+   "Not a diagnostic test, it says"
+  ],
+  "price": "Free",
+  "platforms": "Android"
+ },
+ "nocd": {
+  "verdict": "The pick if you want a licensed therapist: live video ERP sessions, with free tools in the app.",
+  "good": [
+   "Live ERP with licensed therapists",
+   "Takes insurance",
+   "Free 15-minute call to start"
+  ],
+  "watch": [
+   "Sessions cost $120 to $240 without insurance",
+   "Data lives in its cloud health record"
+  ],
+  "price": "App free; therapy paid per session",
+  "platforms": "iPhone, Android"
+ },
+ "nourish-arfid-support": {
+  "verdict": "A free ARFID app with a safe foods library and a log for trying new foods.",
+  "good": [
+   "Free, no in-app purchases",
+   "No account; App Store label Data Not Collected",
+   "Exposure log for new foods"
+  ],
+  "watch": [
+   "iPhone only",
+   "No therapy"
+  ],
+  "price": "Free",
+  "platforms": "iPhone"
+ },
+ "nourish-eating-disorder-help": {
+  "verdict": "A recovery journal with DBT diary cards, self-care practices and education.",
+  "good": [
+   "Sign-in is optional",
+   "DBT diary cards"
+  ],
+  "watch": [
+   "Backup and sync tied to Premium",
+   "No therapy"
+  ],
+  "price": "Free; Premium $4.99 a month or $39.99 a year",
+  "platforms": "iPhone, Android"
+ },
+ "nourishly": {
+  "verdict": "A meal and mood log with coping skills and care team linking.",
+  "good": [
+   "Free, no in-app purchases",
+   "Can link to a care team"
+  ],
+  "watch": [
+   "Does not name eating disorders",
+   "Where data is stored is not confirmed"
+  ],
+  "price": "Free",
+  "platforms": "iPhone, Android"
+ },
+ "ocd-app": {
+  "verdict": "CBT exercises and training games for intrusive thoughts, with mood check-ins.",
+  "good": [
+   "Short daily exercises",
+   "Optional therapist invite"
+  ],
+  "watch": [
+   "Plans up to $78.99 a year",
+   "App Store label lists data used to track you"
+  ],
+  "price": "Free; plans $9.99 a week to $78.99 a year",
+  "platforms": "iPhone, Android"
+ },
+ "ocd-tracker": {
+  "verdict": "A $1.99, fully offline Android tracker with self-guided ERP and CBT exercises.",
+  "good": [
+   "One-time $1.99, nothing else",
+   "100% offline, encrypted storage",
+   "No account"
+  ],
+  "watch": [
+   "Android only",
+   "Self-help, not treatment"
+  ],
+  "price": "$1.99 once",
+  "platforms": "Android"
+ },
+ "ocetra": {
+  "verdict": "A detailed OCD log: obsessions, compulsions and ERP exposures with distress before and after.",
+  "good": [
+   "Logs exposures and distress scores",
+   "PDF or CSV export for your therapist",
+   "Entries on the device first"
+  ],
+  "watch": [
+   "What the paid tiers unlock is not confirmed",
+   "Policy describes account sign-in; label lists sensitive info"
+  ],
+  "price": "Free; yearly access $39.99",
+  "platforms": "iPhone, Android"
+ },
+ "paniclog": {
+  "verdict": "A panic journal with CBT thought records, breathing and a Data Not Collected label.",
+  "good": [
+   "No account; developer has no servers",
+   "App Store label: Data Not Collected"
+  ],
+  "watch": [
+   "Free tier caps you at 5 episodes a month",
+   "iPhone and iPad only"
+  ],
+  "price": "Free; Pro $4.99 a month or $39.99 lifetime",
+  "platforms": "iPhone, iPad"
+ },
+ "patterns": {
+  "verdict": "An OCD journal with practice tools like compulsion delay and guided ERP, for a one-time price.",
+  "good": [
+   "No account; nothing syncs to its servers",
+   "One-time Pro, no subscription",
+   "Compulsion delay and guided ERP"
+  ],
+  "watch": [
+   "Exports are unencrypted",
+   "Some ERP tools are in Pro"
+  ],
+  "price": "Free; Pro $14.99 once",
+  "platforms": "iPhone, Mac, Android"
+ },
+ "pitaya": {
+  "verdict": "A free food checklist and journal for selective eaters.",
+  "good": [
+   "Free, no in-app purchases",
+   "No account; nothing linked to you"
+  ],
+  "watch": [
+   "Where data is stored is not confirmed",
+   "Not a therapy program"
+  ],
+  "price": "Free",
+  "platforms": "iPhone, Android"
+ },
+ "pmdd-tracker": {
+  "verdict": "A customizable cycle and symptom tracker with notes.",
+  "good": [
+   "Entries on the device",
+   "Nothing linked to you, per its label"
+  ],
+  "watch": [
+   "PDF reports are in Premium",
+   "Account rules not confirmed"
+  ],
+  "price": "Free; Premium $9.99 or $39.99",
+  "platforms": "iPhone, Android"
+ },
+ "ptsd-tracker": {
+  "verdict": "A PTSD symptom log with guided self-help plans and a PCL-5 self-test.",
+  "good": [
+   "PCL-5 self-test built in",
+   "Guided self-help plans"
+  ],
+  "watch": [
+   "What is free is not confirmed",
+   "Lists sensitive info linked to you"
+  ],
+  "price": "Free; in-app purchases $4.95 to $49.99",
+  "platforms": "iPhone, Android"
+ },
+ "pursuecare-reset": {
+  "verdict": "A 12-week CBT program for substance use that your clinician prescribes and follows.",
+  "good": [
+   "Structured 12-week program",
+   "Your care team sees progress"
+  ],
+  "watch": [
+   "Needs a prescription",
+   "Account required; entries go to the program"
+  ],
+  "price": "Needs a prescription",
+  "platforms": "iPhone, Android"
+ },
+ "rootd": {
+  "verdict": "Built for the minute a panic attack hits: an SOS button, breathing and short lessons.",
+  "good": [
+   "SOS panic tool",
+   "Included in Google Play Pass"
+  ],
+  "watch": [
+   "App Store label lists data used to track you",
+   "Full Access $59.99 to $79.99 a year"
+  ],
+  "price": "Free; Full Access $6.99 a month or $179.99 lifetime",
+  "platforms": "iPhone, Android"
+ },
+ "skinaware": {
+  "verdict": "A skin picking log with a Habit Reversal Training course and a peer community.",
+  "good": [
+   "Habit reversal course",
+   "Photos stay on the device"
+  ],
+  "watch": [
+   "What works without Premium is not confirmed",
+   "Lists health and messages linked to you"
+  ],
+  "price": "Free; Premium $7.99 a month or $39.99 a year",
+  "platforms": "iPhone, Android, web"
+ },
+ "sleep-diary-cbt4you": {
+  "verdict": "A free CBT-I sleep diary with charts and nothing collected.",
+  "good": [
+   "Free, no in-app purchases",
+   "No account; App Store label Data Not Collected"
+  ],
+  "watch": [
+   "A diary, not a treatment program"
+  ],
+  "price": "Free",
+  "platforms": "iPhone, Android"
+ },
+ "sobrietybuddy": {
+  "verdict": "A recovery journal for cravings, triggers and sobriety streaks.",
+  "good": [
+   "Tracks cravings and triggers",
+   "Sobriety streaks"
+  ],
+  "watch": [
+   "Making entries needs a subscription",
+   "Lists email and user IDs linked to you"
+  ],
+  "price": "Pro $2.99 a month or $29.99 a year",
+  "platforms": "iPhone, Android"
+ },
+ "solace": {
+  "verdict": "A grief journal with prompts and guided programs, and a Data Not Collected label.",
+  "good": [
+   "App Store label: Data Not Collected",
+   "Guided grief programs"
+  ],
+  "watch": [
+   "Free tier stops at 20 entries a month",
+   "iPhone and iPad only"
+  ],
+  "price": "Free; $5.99 a month or $39.99 a year",
+  "platforms": "iPhone, iPad"
+ },
+ "spectrum-unlocked-meltdown-tracker": {
+  "verdict": "A free meltdown and behavior log that runs in the browser, no login.",
+  "good": [
+   "Free, no login",
+   "Stays in your browser"
+  ],
+  "watch": [
+   "Not an app",
+   "Made for parents"
+  ],
+  "price": "Free",
+  "platforms": "Web"
+ },
+ "steady": {
+  "verdict": "A habit-change program for nail biting, with camera checks that stay on the device.",
+  "good": [
+   "App Store label: Data Not Collected",
+   "Camera analysis stays on the device"
+  ],
+  "watch": [
+   "No Android",
+   "Steady Plus after a 7-day trial"
+  ],
+  "price": "Free; Plus $29.99 a year or $49.99 lifetime",
+  "platforms": "iPhone"
+ },
+ "ticflow": {
+  "verdict": "A 15-second daily tic check-in that looks for triggers.",
+  "good": [
+   "Fast daily check-in",
+   "App Store label: Data Not Collected"
+  ],
+  "watch": [
+   "Free tier keeps 7 days of history",
+   "iPhone only"
+  ],
+  "price": "Free; $6.99 a month or $29.99 a year",
+  "platforms": "iPhone"
+ },
+ "tic-journal": {
+  "verdict": "A tic log with AI pattern analysis and periodic reports.",
+  "good": [
+   "Periodic reports",
+   "Nothing linked to you, per its label"
+  ],
+  "watch": [
+   "What is free is not confirmed",
+   "iPhone only"
+  ],
+  "price": "Free; Premium $9.99 a month or $39.99 a year",
+  "platforms": "iPhone"
+ },
+ "tictracker": {
+  "verdict": "A tic log for kids with calming exercises and no login.",
+  "good": [
+   "No account or login",
+   "App Store label: Data Not Collected"
+  ],
+  "watch": [
+   "iPhone and iPad only",
+   "Pro is $4.99 a month"
+  ],
+  "price": "Free; Pro $4.99 a month",
+  "platforms": "iPhone, iPad"
+ },
+ "trace-health": {
+  "verdict": "A general symptom tracker with ready-made forms for 39 conditions and free PDF reports.",
+  "good": [
+   "Free history and PDF reports",
+   "No account"
+  ],
+  "watch": [
+   "iPhone only",
+   "Analytics may get symptom names"
+  ],
+  "price": "Free; Premium $29.99 a year",
+  "platforms": "iPhone"
+ },
+ "trich-and-pick": {
+  "verdict": "A BFRB tracker with in-the-moment tools and no analytics at all.",
+  "good": [
+   "App Store label: Data Not Collected",
+   "No iCloud sync, no analytics"
+  ],
+  "watch": [
+   "What Premium unlocks is not confirmed",
+   "iPhone only"
+  ],
+  "price": "Free; Premium $4.99 a month or $34.99 a year",
+  "platforms": "iPhone"
+ },
+ "trichstop": {
+  "verdict": "The front door to a paid therapist-led CBT and ACT program for hair pulling.",
+  "good": [
+   "Therapist-led program",
+   "Nothing linked to you, per its label"
+  ],
+  "watch": [
+   "Program costs $60 to $90 a week",
+   "Free tracker use is not confirmed"
+  ],
+  "price": "App free; program $60 to $90 a week",
+  "platforms": "iPhone, Android, web"
+ },
+ "vindra": {
+  "verdict": "A parent-run behavior log with encrypted sharing for caregivers.",
+  "good": [
+   "No account; on the device by default",
+   "End-to-end encrypted sharing"
+  ],
+  "watch": [
+   "No Android",
+   "Made for parents"
+  ],
+  "price": "Free; Premium $4.99 a month or $44.99 a year",
+  "platforms": "iPhone"
+ },
+ "migraine-buddy": {
+  "verdict": "A migraine attack log with weather forecasts, community and doctor reports.",
+  "good": [
+   "Doctor reports",
+   "Weather forecast for attacks"
+  ],
+  "watch": [
+   "Entries live on cloud servers",
+   "Coaching programs are paid"
+  ],
+  "price": "Free; MBplus $9.99 to $89.99",
+  "platforms": "iPhone, Android"
+ },
+ "cbt-i-coach": {
+  "verdict": "A free, structured CBT-I program with a sleep diary, made to use with a provider.",
+  "good": [
+   "Free, no in-app purchases",
+   "Structured CBT-I program"
+  ],
+  "watch": [
+   "Built to support therapy with a provider",
+   "Where data is stored is not confirmed"
+  ],
+  "price": "Free",
+  "platforms": "iPhone, Android"
+ },
+ "recovery-record": {
+  "verdict": "A meal, thought and feeling log you can use alone or link to your treatment team's clinician app.",
+  "good": [
+   "Can link to your treatment team",
+   "Meal, thought and feeling log"
+  ],
+  "watch": [
+   "Entries live on company servers",
+   "Account needs an email"
+  ],
+  "price": "Free on iPhone; Play lists in-app items",
+  "platforms": "iPhone, Android",
+  "short": "Recovery Record"
+ },
+ "ptsd-coach": {
+  "verdict": "Free PTSD education, a checklist self-assessment and coping tools; not a daily journal.",
+  "good": [
+   "Free, no in-app purchases",
+   "Coping tools for hard moments"
+  ],
+  "watch": [
+   "Not a daily journal",
+   "Where data is stored is not confirmed"
+  ],
+  "price": "Free",
+  "platforms": "iPhone, Android"
+ },
+ "frida-neuro": {
+  "verdict": "A web app with check-ins, a journal and clinician sharing, which starts with your clinician's invitation.",
+  "good": [
+   "Built for sharing with a clinician",
+   "Family and clinicians never pay"
+  ],
+  "watch": [
+   "Needs a clinician's invitation",
+   "Nothing kept on the device"
+  ],
+  "price": "Free plan; Plus $19.99 a month",
+  "platforms": "Web"
+ }
+}

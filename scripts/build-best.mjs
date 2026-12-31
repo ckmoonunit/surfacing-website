@@ -153,79 +153,87 @@ const text = s => esc(s).replace(new RegExp(NC, 'g'), `<span class="bp-nc">${NC}
 /** A sourced value from competitors.json: its text plus its source numbers, dated by its own check date. */
 const fact = (v, name) => `${text(v.v)}${sup(v.src || [], name, v.checked || CHECKED)}`;
 
-// ── Short facts, read with exact tests on each sourced value (the build stops on a value no test reads) ──
-const DEVICE_FIRST = /^(On (the )?(device|phone|iPhone)|On device|In the browser's local storage|Listing says entries stay on device)/;
-const SERVER_FIRST = /^(Cloud|Company servers|Uploaded to the program|On Bearable's servers)/;
-const priceChip = (v, key) => /needs a prescription/.test(v) ? 'Needs a prescription'
-  : /need a subscription/.test(v) ? 'Subscription to log'
-  : /^Paid: (\$[\d.]+)/.test(v) ? v.match(/^Paid: (\$[\d.]+)/)[1]
-  : /Therapy paid|Therapist program/.test(v) ? 'App free, therapy paid'
-  : /\$\d/.test(v) ? 'Free, paid upgrades'
-  : /^Free\b/.test(v) ? 'Free'
-  : (() => { throw new Error(`${key}: no price chip for "${v}"`); })();
-const appleBullet = v => ({ 'Data Not Collected': 'App Store label: Data Not Collected', 'Some data used to track you': 'App Store label: some data used to track you',
-  'Some data linked to you': 'App Store label: some data linked to you', 'Data not linked to you': 'App Store label: data not linked to you', 'No App Store listing': 'Not on the App Store' })[appleShort(v)];
-/** 2 or 3 bullets: what it is (its own "what"), its App Store label, then where entries live or the account rule. */
-const bulletsFor = a => {
-  const out = [];
-  const what = a.what?.v?.replace(/^[^:]*:\s*/, '').replace(/\.$/, '');
-  if (what) out.push([what[0].toUpperCase() + what.slice(1), a.what]);
-  const ab = appleBullet(a.apple.v); if (ab) out.push([ab, a.apple]);
-  if (SERVER_FIRST.test(a.data.v)) out.push(['Entries stored on company servers', a.data]);
-  else if (DEVICE_FIRST.test(a.data.v)) out.push([/backup|sync|cloud|drive/i.test(a.data.v) ? 'Entries on the device, cloud optional' : 'Entries stay on the device', a.data]);
-  else if (/^No\b/.test(a.account.v)) out.push(['No account needed', a.account]);
-  else if (/^Yes\b/.test(a.account.v)) out.push(['Account required', a.account]);
-  return out.slice(0, 3);
-};
+// ── What the page says about each app: scripts/best-data/voice.json, written once per app ──
+const VOICE = JSON.parse(readFileSync(join(HERE, 'best-data/voice.json'), 'utf8'));
+for (const a of DATA.apps.filter(x => x.available)) {
+  const v = VOICE[a.key];
+  if (!v) throw new Error(`voice.json has no entry for ${a.key}`);
+  if (typeof v.verdict !== 'string' || !(v.good?.length >= 2 && v.good.length <= 3) || !(v.watch?.length >= 1 && v.watch.length <= 2) || !v.price || !v.platforms) throw new Error(`voice.json ${a.key}: needs verdict, 2 or 3 good, 1 or 2 watch, price, platforms`);
+}
+const accountShort = v => /^No\b/.test(v) ? 'No' : /^Yes\b/.test(v) ? 'Yes' : 'Not confirmed';
+const dataShort = v => ({ 'Data Not Collected': 'Data Not Collected', 'Some data used to track you': 'Some, used to track you', 'Some data linked to you': 'Some, linked to you',
+  'Data not linked to you': 'Some, not linked to you', 'No App Store listing': 'No App Store listing', 'Not confirmed': 'Not confirmed' })[appleShort(v)];
+const shortName = a => VOICE[a.key].short || (a.name.match(/\(([^)]+)\)$/)?.[1]) || a.name.replace(/:.*$/, '').replace(/ - .*$/, '');
 /** Store and website links, from the app's own source URLs in competitors.json. */
+const srcUrls = a => [...new Set(Object.values(a).flatMap(v => v && typeof v === 'object' ? [...(v.src || []), ...Object.values(v).flatMap(x => x?.src || [])] : []))];
 const linksFor = a => {
-  const urls = [...new Set(Object.values(a).flatMap(v => v && typeof v === 'object' ? [...(v.src || []), ...Object.values(v).flatMap(x => x?.src || [])] : []))];
+  const urls = srcUrls(a);
   const apple = urls.map(u => u.match(/^https:\/\/apps\.apple\.com\/.*?(id\d+)/)).find(Boolean);
   const play = urls.map(u => u.match(/^https:\/\/play\.google\.com\/store\/apps\/(?:details|datasafety)\?id=([\w.]+)/)).find(Boolean);
   const OTHER = /apple\.com|google\.com|wikipedia|healthify|ncbi|ftc\.gov|substack|reddit|youtube/;
   const site = urls.find(u => !OTHER.test(new URL(u).hostname));
-  return [apple && ['App Store', `https://apps.apple.com/us/app/${apple[1]}`], play && ['Google Play', `https://play.google.com/store/apps/details?id=${play[1]}`], site && ['Website', `${new URL(site).origin}/`]].filter(Boolean);
+  return { apple: apple && `https://apps.apple.com/us/app/${apple[1]}`, play: play && `https://play.google.com/store/apps/details?id=${play[1]}`, site: site && `${new URL(site).origin}/` };
 };
-const linkRow = xs => `<p class="bp-links">${xs.map(([l, u]) => `<a href="${esc(u)}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${h(l)}</a>`).join('')}</p>`;
-const chip = (s, refs, name, date) => `<span class="bp-chip">${esc(s)}</span>${sup(refs, name, date)}`;
-const ul = xs => `<ul class="bp-pts">${xs.map(x => `<li>${x}</li>`).join('')}</ul>`;
+// A monogram tile for each other app (we may not use their icons): a muted color from the app's key, its initial.
+const hue = k => [...k].reduce((x, ch) => (x * 31 + ch.charCodeAt(0)) % 360, 7);
+const tile = (a, size = '') => `<span class="bp-tile${size}" style="--h:${hue(a.key)}" aria-hidden="true">${esc(shortName(a).replace(/^The /, '')[0])}</span>`;
+const usTile = (size = '') => `<img class="bp-tile${size} bp-icon" src="../assets/icon-180.png?v=4" width="180" height="180" alt="">`;
+const ext = ' target="_blank" rel="noopener"';
+const SHIELD = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3zm0 2.2 6 2.2V11c0 3.9-2.5 7.5-6 8.9-3.5-1.4-6-5-6-8.9V6.4l6-2.2z"/></svg>';
+const lists = (good, watch) => `<div class="bp-gw">
+        <div><h4>${h('Good')}</h4><ul class="bp-good">${good.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+        <div><h4>${h('Watch out')}</h4><ul class="bp-watch">${watch.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+      </div>`;
+const specs = rows => `<dl class="bp-spec">${rows.map(([k, v]) => `<div><dt>${h(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>`;
+/** The per-entry sources toggle; each link also gets its number in the global list at the bottom. */
+const srcToggle = (items, name) => `<details class="bp-esrc"><summary>${h('Sources')}</summary><ul>${items.map(([url, date, label]) => { const n = num(url, name, date, label); return `<li><a href="${esc(url)}"${ext}>${esc(SRC[n - 1].label)}</a>, ${h('checked {d}', { d: date })}</li>`; }).join('')}</ul></details>`;
 
 // ── Surfacing ────────────────────────────────────────────────────────────────
 const SKIP = new Set(['social_context', 'medication_taken']); // asked by most conditions; the condition page lists them
 const nQuestions = id => (TRIGGER_CONDITIONS.has(id) ? 1 : 0) + builtInFieldsFor(id).filter(f => !SKIP.has(f.key)).length;
 // Real phone screenshots: the condition's own set (scripts/condition-shots.json, from build-condition-shots.py), the
-// 2nd and 3rd (the 1st is the title card); the store screenshots for a condition without a set.
+// 2nd and 3rd (the 1st is the title card), at full size; the store screenshots for a condition without a set.
 const COND_SHOTS = JSON.parse(readFileSync(join(HERE, 'condition-shots.json'), 'utf8')).en || {};
 const shotsFor = slug => {
   const xs = COND_SHOTS[slug];
-  if (xs?.length >= 3) return xs.slice(1, 3).map(x => ({ src: x.src, w: x.w, h: x.h, alt: x.alt }));
+  if (xs?.length >= 3) return xs.slice(1, 3).map(x => ({ src: x.full || x.src, w: x.w, h: x.h, alt: x.alt }));
   return STORE_SHOTS.filter(s => /journal-entry|condition-charts/.test(s.file)).map(s => ({ src: `/${s.file}`, w: s.width, h: s.height, alt: s.caption }));
 };
-const surfCard = c => {
-  const slug = slugOf(c), page = `${SITE}/conditions/${slug}.html`, short = copy[c.id].short, n = nQuestions(c.id);
-  num(page, 'Surfacing', CHECKED, `Surfacing: the ${short} page (its questions come from the app, version ${VERSION})`);
-  const pts = [
-    `${n ? h('{n} questions made for {name}', { n, name: short }) : h('Trigger, intensity, feelings and skills on every entry')}${sup([page])}`,
-    `${h('Free clinician report with charts')}${sup(['s-report'])}`,
-    `${h('No account. App Store label: Data Not Collected')}${sup(['s-hipaa', 's-as'])}`,
-  ];
-  return `    <article class="bp-card bp-us" id="app-surfacing">
-      <p class="bp-for">${h('Best free private tracker')}</p>
-      <h3>Surfacing ${chip(t('Free, nothing to buy'), ['s-as', 's-play'])}</h3>
-      <div class="bp-shots">${shotsFor(slug).map(s => `<img src="${esc(s.src)}" width="${s.w}" height="${s.h}" loading="lazy" decoding="async" alt="${esc(s.alt)}">`).join('')}</div>
-      ${ul(pts)}
-      ${linkRow([['App Store', APP_STORE], ['Google Play', PLAY_STORE], [t('What it tracks for {name}', { name: short }), `../conditions/${slug}.html`]])}
+const surfLines = c => {
+  const v = VOICE.surfacing, n = nQuestions(c.id), short = copy[c.id].short;
+  return { verdict: t(v.verdict, { name: short }), good: (n ? v.good : v.goodNone).map(x => t(x, { n, name: short })), watch: v.watch };
+};
+const surfEntry = (c, rank) => {
+  const slug = slugOf(c), short = copy[c.id].short, L = surfLines(c), page = `${SITE}/conditions/${slug}.html`;
+  return `    <article class="bp-entry bp-us" id="app-surfacing">
+      <p class="bp-kick"><span class="bp-rank">${String(rank).padStart(2, '0')}</span>${h('Best free private tracker')}<span class="bp-ours">${h('Ours')}</span></p>
+      <h2 class="bp-name">${usTile('')}Surfacing</h2>
+      <p class="bp-verdict">${esc(L.verdict)}</p>
+      <div class="bp-shots">${shotsFor(slug).map(s => `<figure><img src="${esc(s.src)}" width="${s.w}" height="${s.h}" loading="lazy" decoding="async" alt="${esc(s.alt)}"></figure>`).join('')}</div>
+      ${lists(L.good, L.watch)}
+      ${specs([['Price', VOICE.surfacing.price], ['Account', 'No'], ['Collects', 'Data Not Collected'], ['Platforms', VOICE.surfacing.platforms]])}
+      <p class="bp-act"><a class="bp-btn" href="../download.html">${h('Get Surfacing free')}</a><span class="bp-also"><a href="${APP_STORE}"${ext}>App Store</a> · <a href="${PLAY_STORE}"${ext}>Google Play</a> · <a href="../conditions/${slug}.html">${h('What it asks for {name}', { name: short })}</a></span></p>
+      ${srcToggle([[page, CHECKED, `Surfacing: the ${short} page (its questions come from the app, version ${VERSION})`], [SKEY['s-as'][1], CHECKED], [SKEY['s-play'][1], CHECKED], [SKEY['s-hipaa'][1], CHECKED], [SKEY['s-report'][1], CHECKED]], 'Surfacing')}
     </article>`;
 };
 
-// ── One app's card ───────────────────────────────────────────────────────────
+// ── One other app ────────────────────────────────────────────────────────────
 const anchor = a => `app-${a.key}`;
-const card = (a, general, c) => `    <article class="bp-card" id="${anchor(a)}">
-      <p class="bp-for">${h('Best for {x}', { x: BEST_FOR[a.key].replace(/^(A|An) /, m => m.toLowerCase()).replace(/^[A-Z](?![A-Z])/, m => m.toLowerCase()) })}${sup(a.type.src, a.name, a.type.checked)}</p>
-      <h3>${esc(a.name)} ${chip(priceChip(a.price.v, a.key), a.price.src, a.name, a.price.checked)}</h3>${general ? `\n      <p class="bp-gen">${h('A general tracker, not made for {name}.', { name: copy[c.id].short })}</p>` : ''}
-      ${ul(bulletsFor(a).map(([s, v]) => `${esc(s)}${sup(v.src || [], a.name, v.checked)}`))}
-      ${linkRow(linksFor(a))}
+const verdictFor = a => BEST_FOR[a.key].replace(/^(A|An) /, m => m.toLowerCase()).replace(/^[A-Z](?![A-Z])/, m => m.toLowerCase());
+const entry = (a, general, c, rank) => {
+  const v = VOICE[a.key], L = linksFor(a), main = L.site || L.apple || L.play;
+  const facts = ['type', 'what', 'price', 'account', 'data', 'apple', 'platforms'].map(k => a[k]).filter(x => x?.src);
+  const items = [...new Map(facts.flatMap(f => f.src.map(u => [u, [u, f.checked || CHECKED]]))).values()];
+  return `    <article class="bp-entry" id="${anchor(a)}">
+      <p class="bp-kick"><span class="bp-rank">${String(rank).padStart(2, '0')}</span>${h('Best for {x}', { x: verdictFor(a) })}</p>
+      <h2 class="bp-name">${tile(a)}${esc(a.name)}</h2>${general ? `\n      <p class="bp-gen">${h('A general tracker, not made for {name}.', { name: copy[c.id].short })}</p>` : ''}
+      <p class="bp-verdict">${esc(v.verdict)}</p>
+      ${lists(v.good.slice(0, 2), v.watch)}
+      ${specs([['Price', v.price], ['Account', accountShort(a.account.v)], ['Collects', dataShort(a.apple.v)], ['Platforms', v.platforms]])}
+      <p class="bp-act"><a class="bp-btn bp-btn2" href="${esc(main)}"${ext}>${h('Visit {name}', { name: shortName(a) })}</a>${L.apple || L.play ? `<span class="bp-also">${[L.apple && `<a href="${esc(L.apple)}"${ext}>App Store</a>`, L.play && `<a href="${esc(L.play)}"${ext}>Google Play</a>`].filter(Boolean).join(' · ')}</span>` : ''}</p>
+      ${srcToggle(items, a.name)}
     </article>`;
+};
 
 // ── Site chrome, copied from download.html (as compare.html and the condition pages do) ──
 const shell = readFileSync(join(ROOT, 'download.html'), 'utf8');
@@ -238,41 +246,106 @@ const css = readFileSync(join(ROOT, 'css/conditions.css'), 'utf8');
 const cssV = [...css].reduce((x, ch) => (x * 31 + ch.charCodeAt(0)) >>> 0, 7).toString(16);
 
 const STYLE = `<style>
-.bp-disclose { margin: 10px 0 0; font-size: 14px; color: var(--text3); }
-.bp-picks { list-style: none; margin: 14px 0 0; padding: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; max-width: 680px; }
-.bp-picks li { border-top: 1px solid var(--border2); }
-.bp-picks li:first-child { border-top: 0; background: #07172c; }
-.bp-picks a { display: flex; gap: 14px; justify-content: space-between; align-items: baseline; padding: 10px 16px; color: var(--text); text-decoration: none; }
-.bp-picks a:hover { background: var(--surface2); }
-.bp-picks span { color: var(--text2); font-size: 14px; text-align: right; }
-.bp-cards { display: grid; gap: 16px; margin-top: 18px; max-width: 760px; }
-.bp-card { border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 20px; background: var(--surface); scroll-margin-top: calc(var(--nav-h) + 16px); }
-.bp-card.bp-us { background: #07172c; border-color: var(--teal); }
-.bp-card h3 { margin: 2px 0 8px; font-size: 22px; color: var(--text); display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
-.bp-for { margin: 0; font-size: 14px; font-weight: 700; color: var(--teal); }
-.bp-chip { display: inline-block; font-size: 12.5px; font-weight: 600; color: var(--text); background: var(--surface2); border: 1px solid var(--border); border-radius: 999px; padding: 2px 10px; }
-.bp-gen { margin: 0 0 6px; color: var(--text3); font-size: 13.5px; font-style: italic; }
-.bp-pts { margin: 0; padding-left: 18px; color: var(--text2); font-size: 15px; line-height: 1.6; }
-.bp-shots { display: flex; gap: 12px; margin: 6px 0 12px; }
-.bp-shots img { width: 150px; height: auto; border-radius: 14px; border: 1px solid var(--border); }
-.bp-links { margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14.5px; font-weight: 600; }
-.bp-links a::after { content: " \\2192"; }
-.bp-look { margin: 10px 0 0; padding-left: 18px; color: var(--text2); font-size: 15px; line-height: 1.7; }
-.bp-gone { color: var(--text3); font-size: 13px; margin: 12px 0 0; }
-.bp-src { font-size: 10px; line-height: 0; white-space: nowrap; }
-.bp-src a { color: var(--text3); text-decoration: none; }
-.bp-nc { color: var(--text3); }
-.bp-srcbox { margin-top: 28px; font-size: 13px; color: var(--text3); }
-.bp-srcbox summary { cursor: pointer; font-weight: 600; color: var(--text2); }
-.bp-sources { margin: 10px 0 0; padding-left: 22px; line-height: 1.55; }
-.bp-sources li { margin-bottom: 6px; scroll-margin-top: calc(var(--nav-h) + 16px); }
-.bp-sources li:target { background: var(--blue-dim); border-radius: 6px; }
-.bp-sources a { overflow-wrap: anywhere; }
+/* Light article body inside the dark site chrome. Swap these variables for a dark variant. */
+.bp-paper { --p-bg: #FBFAF7; --p-ink: #1F2328; --p-mute: #5B6470; --p-line: #E4E1DA; --p-acc: #0E8A7E; --p-acc2: #1F6FEB; --p-soft: #F2F0EA; --p-warm: #FBF3EA;
+  --serif: "Iowan Old Style", "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
+  background: var(--p-bg); color: var(--p-ink); font-size: 17px; line-height: 1.6; padding: calc(var(--nav-h) + 28px) 20px 80px; }
+body:has(.bp-paper) nav { background: #050D1E; border-bottom-color: var(--border); }
+.bp-paper section { padding: 0; }
+.bp-paper a { color: var(--p-acc2); }
+.bp-col { max-width: 760px; margin: 0 auto; }
+.bp-wide { max-width: 960px; margin: 0 auto; }
+.bp-crumbs { font-size: 14px; color: var(--p-mute); }
+.bp-crumbs a { color: var(--p-mute); text-decoration: none; }
+.bp-crumbs span { margin: 0 6px; }
+.bp-eyebrow { margin: 28px 0 8px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--p-acc); }
+.bp-paper h1 { font-family: var(--serif); font-size: clamp(36px, 5vw, 50px); line-height: 1.08; letter-spacing: -0.02em; font-weight: 700; margin: 0; color: var(--p-ink); }
+.bp-dek { font-size: 19px; color: #3D444D; margin: 14px 0 0; max-width: 62ch; }
+.bp-by { display: flex; align-items: center; gap: 10px; margin: 20px 0 0; font-size: 14px; color: var(--p-mute); }
+.bp-by img { width: 32px; height: 32px; border-radius: 50%; }
+.bp-by strong { color: var(--p-ink); font-weight: 600; }
+.bp-disclose { display: flex; gap: 12px; align-items: flex-start; margin: 20px 0 0; padding: 14px 16px; background: #EEF4F3; border-radius: 12px; font-size: 15px; color: #2E3A3F; }
+.bp-disclose svg { flex: none; color: var(--p-acc); margin-top: 1px; }
+.bp-tiles { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 14px; margin: 40px auto 0; }
+.bp-qt { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 18px 16px 16px; background: #fff; border: 1px solid var(--p-line); border-radius: 14px; text-decoration: none; color: var(--p-ink) !important; }
+.bp-qt:hover { border-color: #C9C4B8; }
+.bp-qt.bp-us { border: 2px solid var(--p-acc); }
+.bp-qt .bp-num { position: absolute; top: 8px; right: 14px; font-family: var(--serif); font-size: 46px; font-weight: 300; line-height: 1; color: rgba(14,138,126,.35); }
+.bp-qt strong { font-size: 17px; font-weight: 700; line-height: 1.25; margin-top: 6px; }
+.bp-qt .bp-if { font-size: 14.5px; color: var(--p-mute); line-height: 1.45; flex: 1; }
+.bp-qt .bp-jump { font-size: 14px; font-weight: 600; color: var(--p-acc2); }
+.bp-tile, .bp-tile-s { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 64px; height: 64px; border-radius: 22%; color: #fff; font-weight: 800; font-size: 28px; font-family: var(--serif);
+  background: linear-gradient(145deg, hsl(var(--h) 28% 52%), hsl(var(--h) 30% 36%)); }
+.bp-tile-s { width: 40px; height: 40px; font-size: 18px; border-radius: 10px; }
+img.bp-icon { background: none; object-fit: cover; }
+.bp-ours { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 6px; background: var(--p-acc); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .06em; vertical-align: 2px; }
+.bp-qt .bp-ours { position: absolute; top: 12px; left: 66px; margin: 0; }
+.bp-crisis { margin: 32px 0 0; padding: 18px 20px; background: var(--p-warm); border-radius: 12px; font-size: 15.5px; color: #4A3B2A; }
+.bp-entry { padding: 56px 0 0; margin-top: 56px; border-top: 1px solid var(--p-line); scroll-margin-top: calc(var(--nav-h) + 12px); }
+.bp-entries > .bp-entry:first-child { border-top: 0; margin-top: 24px; padding-top: 0; }
+.bp-kick { margin: 0 0 14px; display: flex; align-items: baseline; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--p-acc); }
+.bp-rank { font-family: var(--serif); font-size: 44px; font-weight: 300; letter-spacing: 0; color: rgba(14,138,126,.45); line-height: 1; }
+.bp-name { display: flex; align-items: center; gap: 16px; font-family: var(--serif); font-size: 32px; line-height: 1.15; font-weight: 700; margin: 0; color: var(--p-ink); }
+.bp-gen { margin: 10px 0 0; font-size: 15px; color: var(--p-mute); font-style: italic; }
+.bp-verdict { font-size: 20px; line-height: 1.5; margin: 16px 0 0; color: #2B3138; }
+.bp-gw { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 24px 0 0; }
+.bp-gw h4 { margin: 0 0 6px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--p-mute); }
+.bp-gw ul { list-style: none; margin: 0; padding: 0; }
+.bp-gw li { position: relative; padding-left: 26px; margin: 0 0 6px; font-size: 16px; line-height: 1.45; }
+.bp-good li::before { content: "\\2713"; position: absolute; left: 2px; top: 0; color: var(--p-acc); font-weight: 800; }
+.bp-watch li::before { content: "\\2715"; position: absolute; left: 3px; top: 0; color: #B4542F; font-weight: 800; font-size: 14px; }
+.bp-spec { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; margin: 24px 0 0; border-top: 1px solid var(--p-line); }
+.bp-spec > div { display: grid; grid-template-columns: 110px 1fr; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--p-line); font-size: 15px; }
+.bp-spec dt { font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--p-mute); padding-top: 2px; }
+.bp-spec dd { margin: 0; }
+.bp-act { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 24px 0 0; }
+.bp-btn { display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 8px; background: var(--p-acc2); color: #fff !important; font-weight: 700; font-size: 15.5px; text-decoration: none; }
+.bp-btn2 { background: #fff; color: var(--p-ink) !important; border: 1.5px solid #C9C4B8; }
+.bp-also { font-size: 14px; color: var(--p-mute); }
+.bp-esrc { margin: 16px 0 0; font-size: 14px; color: var(--p-mute); }
+.bp-esrc summary { cursor: pointer; }
+.bp-esrc ul { margin: 8px 0 0; padding-left: 18px; }
+.bp-esrc a { overflow-wrap: anywhere; }
+.bp-shots { position: relative; display: flex; justify-content: center; gap: 0; margin: 32px 0 8px; padding: 28px 0 8px; }
+.bp-shots::before { content: ""; position: absolute; inset: 0 8%; background: radial-gradient(closest-side, rgba(14,138,126,.16), transparent); z-index: 0; }
+.bp-shots figure { position: relative; z-index: 1; margin: 0 -8px; width: 260px; }
+.bp-shots figure:first-child { transform: rotate(-3deg); }
+.bp-shots figure:last-child { transform: rotate(3deg) translateY(14px); }
+.bp-shots img { display: block; width: 100%; height: auto; border-radius: 26px; border: 6px solid #fff; box-shadow: 0 18px 40px rgba(20,30,40,.18), 0 2px 6px rgba(20,30,40,.1); background: #fff; }
+.bp-shots figcaption { margin: 12px 8px 0; font-size: 14px; line-height: 1.4; color: var(--p-mute); text-align: center; }
+.bp-sec { margin-top: 64px; }
+.bp-paper h3.bp-h { font-family: var(--serif); font-size: 28px; line-height: 1.2; margin: 0 0 16px; color: var(--p-ink); }
+.bp-tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--p-line); border-radius: 12px; background: #fff; }
+.bp-table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 600px; }
+.bp-table th, .bp-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--p-line); vertical-align: top; }
+.bp-table thead th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--p-mute); background: var(--p-soft); }
+.bp-table tbody tr:nth-child(even) td, .bp-table tbody tr:nth-child(even) th { background: #FAF9F5; }
+.bp-table tbody th { position: sticky; left: 0; background: #fff; font-weight: 700; white-space: nowrap; }
+.bp-picked { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.bp-picked p { margin: 0; font-size: 15.5px; color: #3D444D; }
+.bp-picked strong { display: block; color: var(--p-ink); margin-bottom: 4px; }
+.bp-bottom { font-size: 18px; color: #2B3138; margin: 0; }
+.bp-cta { margin-top: 56px; padding: 32px; border-radius: 16px; background: #0B1A30; color: #E6EEF9; text-align: center; }
+.bp-cta h3 { font-family: var(--serif); font-size: 28px; margin: 0 0 6px; color: #fff; }
+.bp-cta p { margin: 0 0 18px; color: #B8C9E6; }
+.bp-cta .footer-badges-row { justify-content: center; }
+.bp-gsrc { margin-top: 40px; font-size: 14px; color: var(--p-mute); }
+.bp-gsrc summary { cursor: pointer; font-weight: 600; }
+.bp-gsrc ol { margin: 10px 0 0; padding-left: 22px; }
+.bp-gsrc li { margin: 0 0 6px; scroll-margin-top: calc(var(--nav-h) + 16px); }
+.bp-gsrc a { overflow-wrap: anywhere; }
 .bp-hub span { display: block; }
-@media (max-width: 560px) {
-  .bp-picks a { flex-direction: column; gap: 2px; }
-  .bp-picks span { text-align: left; }
-  .bp-shots img { width: calc(50% - 6px); }
+@media (max-width: 760px) {
+  .bp-paper { padding: calc(var(--nav-h) + 20px) 18px 64px; }
+  .bp-tiles { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin: 32px -18px 0; padding: 0 18px 6px; }
+  .bp-qt { flex: 0 0 72%; scroll-snap-align: start; }
+  .bp-gw, .bp-spec, .bp-picked { grid-template-columns: 1fr; }
+  .bp-gw { gap: 16px; }
+  .bp-name { font-size: 27px; }
+  .bp-tile { width: 52px; height: 52px; font-size: 23px; }
+  .bp-shots { justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; margin: 24px -18px 8px; padding: 20px 18px 8px; gap: 14px; }
+  .bp-shots figure { flex: 0 0 70vw; margin: 0; transform: none !important; scroll-snap-align: center; }
+  .bp-act .bp-btn { width: 100%; justify-content: center; }
 }
 </style>`;
 
@@ -328,7 +401,7 @@ ${up(footer)}
 </html>
 `;
 
-const DISCLOSE = 'We make Surfacing. Facts about other apps are sourced below.';
+const DISCLOSE = 'We make Surfacing, so we\'re not neutral. Everything we say about other apps comes from their own store pages and websites, linked under each app.';
 const CARE = `  <aside class="cp-care">
     <p>${h('Surfacing is a tracking tool, not a medical device. In a crisis in the US, call or text 988; elsewhere, local emergency services.')}</p>
   </aside>`;
@@ -336,73 +409,100 @@ const HUB_URL = `${SITE}/best/`;
 const listNames = xs => xs.length < 3 ? xs.join(' and ') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`;
 
 // ── One condition page ───────────────────────────────────────────────────────
-// Short on purpose (operator 12/31: punchy, readable in under 30 seconds): verdict, 2 or 3 points, a price chip and
-// links per app; screenshots for Surfacing only (never another app's art); sources folded at the bottom.
+// Editorial layout (operator 12/31, from a study of Zapier, Wirecutter, CNET, Healthline, Forbes Health, Reflection and
+// Life Note): light article body, byline, one disclosure strip, quick-pick tiles, numbered entries that all share one
+// anatomy, Surfacing first with a real watch-out, an honest table, how we picked, bottom line. No inline footnotes:
+// each entry has its own Sources toggle, and the full numbered list sits folded at the bottom.
+const MONTH = d => new Date(`${d}T12:00:00Z`).toLocaleString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 function buildCondition(c) {
   resetSources();
   const name = nameOf(c), short = copy[c.id].short, slug = slugOf(c), url = `${SITE}/best/${slug}.html`;
   const { shown, gone } = appsFor(c.id);
-  // The search term twice ("best X apps", "X tracker apps") when it fits in a search result, the H1 alone when not
+  const named = shown.filter(x => !x.general).map(x => x.app);
   const long = t('Best {name} Apps in {y}: {name} Tracker Apps Compared', { name, y: YEAR });
   const title = long.length <= 65 ? long : t('Best {name} Apps in {y}', { name, y: YEAR });
-  const desc = t('{name} apps compared for {y}: {apps}. Price, account, privacy label and what each one is best for, with dated sources. From the makers of Surfacing.', { name, y: YEAR, apps: listNames(['Surfacing', ...shown.map(x => x.app.name.replace(/:.*$/, '').replace(/ - .*$/, ''))]) });
-  const verdict = a => BEST_FOR[a.key].replace(/^(A|An) /, m => m.toLowerCase()).replace(/^[A-Z](?![A-Z])/, m => m.toLowerCase());
-  const picks = [`      <li><a href="#app-surfacing"><strong>Surfacing</strong><span>${h('Best free private tracker')}</span></a></li>`,
-    ...shown.map(({ app: a }) => `      <li><a href="#${anchor(a)}"><strong>${esc(a.name.replace(/:.*$/, ''))}</strong><span>${h('Best for {x}', { x: verdict(a) })}</span></a></li>`)].join('\n');
-  // Render in page order so sources number from the top down
-  const cards = [surfCard(c), ...shown.map(({ app: a, general }) => card(a, general, c))].join('\n');
-  const goneLine = gone.length ? `\n    <p class="bp-gone">${h('No longer in the stores:')} ${gone.map(a => `${esc(a.name)}${sup(a.conditions[c.id].src, a.name, a.conditions[c.id].checked)}`).join(', ')}.</p>` : '';
-  const look = CHOOSE[c.id].slice(0, 3).map(([q]) => `      <li>${esc(q)}</li>`).join('\n');
-  const sources = SRC.map((s, i) => `      <li id="src-${i + 1}"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>. ${h('Checked {d}.', { d: [...s.dates].sort().join(' and ') })}</li>`).join('\n');
+  const desc = t('{name} apps compared for {y}: {apps}. Price, account, privacy label and what each one is best for, with sources. From the makers of Surfacing.', { name, y: YEAR, apps: listNames(['Surfacing', ...shown.map(x => shortName(x.app))]) });
+  const all = [{ us: true }, ...shown];
+  const tiles = all.map((x, i) => x.us
+    ? `      <a class="bp-qt bp-us" href="#app-surfacing"><span class="bp-num">1</span>${usTile('-s')}<span class="bp-ours">${h('Ours')}</span><strong>Surfacing</strong><span class="bp-if">${h('Best for a free, private log you can bring to your clinician')}</span><span class="bp-jump" aria-hidden="true">&darr;</span></a>`
+    : `      <a class="bp-qt" href="#${anchor(x.app)}"><span class="bp-num">${i + 1}</span>${tile(x.app, '-s')}<strong>${esc(shortName(x.app))}</strong><span class="bp-if">${h('Best for {x}', { x: verdictFor(x.app) })}</span><span class="bp-jump" aria-hidden="true">&darr;</span></a>`).join('\n');
+  // Render in page order so the global source numbers run from the top down
+  const entries = [surfEntry(c, 1), ...shown.map(({ app: a, general }, i) => entry(a, general, c, i + 2))].join('\n');
+  const goneLine = gone.length ? `\n    <p class="bp-gen">${h('Also suggested elsewhere, but no longer in the stores: {x}.', { x: gone.map(a => a.name).join(', ') })}</p>` : '';
+  const rows = [
+    ['Surfacing', 'Ours', VOICE.surfacing.price, 'No', 'Data Not Collected', VOICE.surfacing.platforms],
+    ...shown.map(({ app: a }) => [shortName(a), '', VOICE[a.key].price, accountShort(a.account.v), dataShort(a.apple.v), VOICE[a.key].platforms]),
+  ];
+  const [p1, p2] = named;
+  const bottom = p1
+    ? t('For {a}, look at {b}', { a: verdictFor(p1), b: shortName(p1) }) + (p2 ? t('; for {a}, {b}', { a: verdictFor(p2), b: shortName(p2) }) : '') + t('. For a free, private log you can hand your clinician, start with Surfacing.')
+    : t('None of the other apps here were made for {name}. Surfacing is the one with questions for it, free and private.', { name: short });
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'WebPage', '@id': url, url, name: title, description: desc, inLanguage: LANG, dateModified: CHECKED,
-      about: { '@id': APP_ID }, publisher: { '@id': ORG_ID }, isPartOf: { '@id': `${SITE}/#website` }, breadcrumb: { '@id': `${url}#crumbs` },
+      author: { '@id': ORG_ID }, about: { '@id': APP_ID }, publisher: { '@id': ORG_ID }, isPartOf: { '@id': `${SITE}/#website` }, breadcrumb: { '@id': `${url}#crumbs` },
       mainEntity: { '@type': 'ItemList', name: title, itemListElement: ['Surfacing', ...shown.map(x => x.app.name)].map((n, i) => ({ '@type': 'ListItem', position: i + 1, name: n, url: `${url}#${i ? anchor(shown[i - 1].app) : 'app-surfacing'}` })) } },
     { '@type': 'BreadcrumbList', '@id': `${url}#crumbs`, itemListElement: [['Surfacing', `${SITE}/`], [t('Best apps'), HUB_URL], [name, url]].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) },
     APP_LD, ORG,
   ] };
-  const main = `<main class="cp-wrap">
-  <div class="cp-crumbs" role="navigation" aria-label="${h('Breadcrumb')}"><a href="../">Surfacing</a><span aria-hidden="true">/</span><a href="./">${h('Best apps')}</a><span aria-hidden="true">/</span><span aria-current="page">${esc(short)}</span></div>
-
-  <header class="cp-top">
+  const sources = SRC.map((s, i) => `      <li id="src-${i + 1}"><a href="${esc(s.url)}"${ext}>${esc(s.label)}</a>, ${h('checked {d}', { d: [...s.dates].sort().join(' and ') })}</li>`).join('\n');
+  const main = `<main class="bp-paper">
+  <div class="bp-col">
+    <div class="bp-crumbs" role="navigation" aria-label="${h('Breadcrumb')}"><a href="../">Surfacing</a><span aria-hidden="true">/</span><a href="./">${h('Best apps')}</a><span aria-hidden="true">/</span>${esc(short)}</div>
+    <p class="bp-eyebrow">${h('Best apps {y}', { y: YEAR })}</p>
     <h1>${h('Best {name} Apps in {y}', { name, y: YEAR })}</h1>
-    <p class="bp-disclose">${h(DISCLOSE)}</p>
-    <ol class="bp-picks">
-${picks}
-    </ol>
-  </header>
-
-  <section class="cp-sec" id="apps">
-    <div class="bp-cards">
-${cards}
+    <p class="bp-dek">${h('{n} apps for {name}, picked for what they track, what they cost and what they collect.', { n: all.length, name: short })}</p>
+    <p class="bp-by"><img src="../assets/icon-180.png?v=4" width="180" height="180" alt=""><span><strong>${h('By the Surfacing team')}</strong> · ${h('Updated {d}', { d: MONTH(NOW.toISOString().slice(0, 10)) })} · ${h('Prices checked {d}', { d: MONTH(CHECKED) })}</span></p>
+    <p class="bp-disclose">${SHIELD}<span>${h(DISCLOSE)}</span></p>
+  </div>
+  <div class="bp-wide bp-tiles" style="--n:${all.length}">
+${tiles}
+  </div>
+  <div class="bp-col">
+    <p class="bp-crisis">${h('Apps are not a substitute for treatment. In a crisis in the US, call or text 988; elsewhere, contact local emergency services.')}</p>
+    <div class="bp-entries">
+${entries}
     </div>${goneLine}
-  </section>
-
-  <section class="cp-sec" id="look">
-    <h2>${h('What to look for')}</h2>
-    <ul class="bp-look">
-${look}
-    </ul>
-  </section>
-
-  <section class="cp-sec" id="get">
-    <h2>${h('Try Surfacing free')}</h2>
-    <div class="cp-get">
-      ${up(badges)}
+  </div>
+  <div class="bp-wide bp-sec">
+    <h3 class="bp-h">${h('Side by side')}</h3>
+    <div class="bp-tablewrap" tabindex="0" role="region" aria-label="${h('Comparison table, scrolls sideways')}">
+    <table class="bp-table">
+      <thead><tr><th scope="col">${h('App')}</th><th scope="col">${h('Price')}</th><th scope="col">${h('Account needed')}</th><th scope="col">${h('Data collected')}</th><th scope="col">${h('Platforms')}</th></tr></thead>
+      <tbody>
+${rows.map(([n, ours, ...r]) => `        <tr><th scope="row">${esc(n)}${ours ? `<span class="bp-ours">${h(ours)}</span>` : ''}</th>${r.map(x => `<td>${esc(x)}</td>`).join('')}</tr>`).join('\n')}
+      </tbody>
+    </table>
     </div>
-    <details class="bp-srcbox" id="sources">
-      <summary>${h('Sources ({n})', { n: SRC.length })}</summary>
-      <p>${h('US App Store and Google Play listings and each app\'s own site. Privacy labels are what each developer told the store. Surfacing version {v}. Full table:', { v: VERSION })} <a href="../compare.html#c-${c.id}">${h('Surfacing compared')}</a>.</p>
-      <ol class="bp-sources">
+  </div>
+  <div class="bp-col">
+    <section class="bp-sec">
+      <h3 class="bp-h">${h('How we picked')}</h3>
+      <div class="bp-picked">
+        <p><strong>${h('Made for {name}', { name: short })}</strong>${h('Apps people are pointed to for it.')}</p>
+        <p><strong>${h('Honest price')}</strong>${h('What is free, from each store listing.')}</p>
+        <p><strong>${h('What it collects')}</strong>${h('The privacy label and where entries live.')}</p>
+      </div>
+    </section>
+    <section class="bp-sec">
+      <h3 class="bp-h">${h('Bottom line')}</h3>
+      <p class="bp-bottom">${esc(bottom)}</p>
+    </section>
+    <section class="bp-cta">
+      <h3>${h('Try Surfacing free')}</h3>
+      <p>${h('No account, nothing to buy, and your entries stay on your phone.')}</p>
+      ${up(badges)}
+    </section>
+    <details class="bp-gsrc" id="sources">
+      <summary>${h('All sources ({n})', { n: SRC.length })}</summary>
+      <p>${h('US App Store and Google Play listings and each app\'s own site. Privacy labels are what each developer told the store. Surfacing version {v}. The long version:', { v: VERSION })} <a href="../compare.html#c-${c.id}">${h('Surfacing compared')}</a>.</p>
+      <ol>
 ${sources}
       </ol>
     </details>
-  </section>
-
-${CARE}
-  <script>addEventListener('click',e=>{if(e.target.closest('a[href^="#src-"]'))document.getElementById('sources').open=true});if(location.hash.startsWith('#src-'))document.getElementById('sources').open=true;</script>
+  </div>
+  <script>if(location.hash.startsWith('#src-'))document.getElementById('sources').open=true;</script>
 </main>`;
-  return page({ url, title, desc, ld, main, source: `the Surfacing app ${VERSION}, compare-data/competitors.json (checked ${CHECKED}) and best-data/choose.json` });
+  return page({ url, title, desc, ld, main, source: `the Surfacing app ${VERSION}, compare-data/competitors.json (checked ${CHECKED}), best-data/voice.json and best-data/choose.json` });
 }
 
 // ── The index, best/index.html ───────────────────────────────────────────────
