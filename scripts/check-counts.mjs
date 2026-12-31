@@ -2,7 +2,7 @@
 // Fails when a page states a count that differs from the real one (scripts/counts.mjs: the MCP data, made from the app).
 //   node scripts/check-counts.mjs
 // What it reads:
-//   - every English page (root, conditions/, feelings/, go/, compare, legal), llms.txt and .well-known/ai-catalog.json,
+//   - every English page (root, conditions/, feelings/, go/, compare, best/, legal), llms.txt and .well-known/ai-catalog.json,
 //     as text: "859 feeling words", "544 body sensations", "60 languages", "47 conditions" and their spellings below
 //   - every translated catalog (i18n/<lang>.json): a translation of an English sentence that states a count must carry
 //     the same number (in any digit system), so a count fixed in English can't stay stale in another language

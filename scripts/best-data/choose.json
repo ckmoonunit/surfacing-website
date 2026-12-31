@@ -1,0 +1,273 @@
+{
+ "_about": "How to choose, per condition, for best/<slug>.html (scripts/build-best.mjs). Hand-written advice: no facts about any other app here (those come from compare-data/competitors.json, sourced). 3 to 5 [question, answer] rows each. No dashes.",
+ "ptsd": [
+  ["Do you want lessons or a log?", "Some PTSD apps teach coping skills and give a checklist score. A tracker records each episode so you can see triggers and patterns over weeks."],
+  ["Does it log flashbacks and nightmares?", "Look for the flashback type, what set it off, and how often sleep was broken last night."],
+  ["Does it track avoidance?", "Avoiding reminders is part of PTSD. An app that asks about it shows whether it is shrinking."],
+  ["Who can read it?", "Trauma details are about as private as it gets. Check the store privacy label and whether you need an account."]
+ ],
+ "acute_stress": [
+  ["Is this the first month after the event?", "Acute stress is short term by definition. A simple daily log is enough to show your clinician how it changes."],
+  ["Does it track sleep and avoidance?", "Broken sleep and avoiding reminders are the two things worth watching week to week."],
+  ["Do you need coping tools right now?", "If you need guided exercises in the moment, pick an app built around them. If you need a record, pick a tracker."],
+  ["Account or not?", "Right after a hard event you may not want to make an account. Some apps need none."]
+ ],
+ "gad": [
+  ["CBT program or tracker?", "A CBT app walks you through exercises. A tracker shows what you worry about, how long, and whether you could set it aside."],
+  ["Does it log worry time?", "How much of the day went to worrying is one of the clearest numbers to bring to a session."],
+  ["Does it track avoidance?", "Avoiding things because of worry keeps anxiety going. Logging it makes it visible."],
+  ["What does it cost after the trial?", "Check the price on the store page, not the free download label."]
+ ],
+ "panic": [
+  ["Do you want an SOS tool or a record?", "Some apps are built for the minute a panic attack hits. Others record attacks so you can see patterns over time."],
+  ["Does it track worry between attacks?", "Panic disorder is also the fear of the next attack. Look for a question about that worry and what you avoided because of it."],
+  ["Does it log length and what set it off?", "Duration and triggers are what a clinician will ask about first."],
+  ["Will you get a report out of it?", "A report you can hand over saves you trying to remember every attack in a session."]
+ ],
+ "panic_attack": [
+  ["One-off attacks or a pattern?", "If attacks are rare, a simple log is enough. If they keep coming, look for one that charts context, length and recovery time."],
+  ["Does it track recovery time?", "How long it took to feel like yourself again often improves before the attacks stop."],
+  ["Is the free tier capped?", "Some panic apps limit how many episodes you can log for free each month. Check before you rely on it."],
+  ["Does it work offline?", "Attacks do not wait for good signal."]
+ ],
+ "social_anxiety": [
+  ["Thought diary or situation log?", "A CBT thought diary works on the thoughts. A situation log records what you feared, what you did to feel safer, and how it actually went."],
+  ["Does it compare fear with what happened?", "Seeing that things went better than feared, entry after entry, is the point of logging social anxiety."],
+  ["Does it track safety behaviors?", "Things you do to feel safer can keep the fear going. Logging them helps you and a therapist spot them."],
+  ["Account needed?", "If the worry is someone seeing it, an app with no account and no cloud copy is the simpler choice."]
+ ],
+ "specific_phobia": [
+  ["Exposure program or log?", "A CBT app can build you a fear ladder. A log records each time you faced it, on purpose or not, and how long the fear lasted."],
+  ["Does it record exposures?", "Look for whether you faced it, whether it was planned, and how long the fear lasted."],
+  ["Does it track avoidance?", "Avoiding the thing is the habit you are trying to break. An app should count it."]
+ ],
+ "agoraphobia": [
+  ["Does it track how far you got?", "Distance from home is a simple number that shows progress over weeks."],
+  ["Does it log safety people and things?", "Leaning on a safety person or object is worth tracking as you work on going without."],
+  ["Tracker or exposure tools?", "Some apps give exposure exercises. A tracker records what happened when you went out."],
+  ["Can you use it at home and out?", "It should work offline and log quickly when you are out and anxious."]
+ ],
+ "dissociative": [
+  ["Does it log missing time?", "Memory gaps are hard to report from memory. Logging them when you notice helps."],
+  ["Grounding tools or a log?", "Some apps are built around grounding exercises and a weekly self-assessment. A tracker records each episode and what helped."],
+  ["Does it record what brought you back?", "Whether you came back on your own, and which skill helped, is useful for you and a clinician."],
+  ["Is it private?", "Dissociation can come with trauma. Check the privacy label and account rules."]
+ ],
+ "mdd": [
+  ["Mood diary or depression tracker?", "A mood diary rates your mood. A depression tracker also asks about energy, enjoyment, sleep, appetite and self-care."],
+  ["Does it track isolation?", "Canceling plans and staying in is a sign worth watching."],
+  ["Does it show medication changes?", "If you are on or changing an antidepressant, charts that mark dose changes help you and your prescriber."],
+  ["Will you keep using it on bad days?", "Pick something quick. On a low day, a long form does not get filled in."]
+ ],
+ "bipolar": [
+  ["Does it chart mood up and down?", "Bipolar needs a scale that goes both ways, plus mixed states."],
+  ["Does it track sleep?", "Sleep changes often come before a mood shift. Hours slept should be on every day's log."],
+  ["Does it log impulsive spending and racing thoughts?", "These are early signs of a high that are easy to miss."],
+  ["Can you share it with your psychiatrist?", "Look for a report or export that shows mood next to medication changes."]
+ ],
+ "dysthymia": [
+  ["Built for the long haul?", "Dysthymia is low mood that lasts years. Pick something light enough to keep using."],
+  ["Does it track energy and enjoyment?", "Small shifts in energy and in enjoying things are easier to see in a chart than in your head."],
+  ["Mood diary or condition tracker?", "A general mood diary works. A tracker with questions for dysthymia asks the same things every day, which makes trends clearer."]
+ ],
+ "cyclothymia": [
+  ["Does it chart both highs and lows?", "Cyclothymia swings both ways, so the mood scale should too."],
+  ["Does it track sleep and daily functioning?", "How much a swing gets in the way of your day is what tells mild from serious."],
+  ["Does it catch mixed states?", "Feeling down and revved up at once is worth its own question."]
+ ],
+ "sad": [
+  ["Does it track light?", "Sunlight exposure each day is the thing most specific to seasonal depression."],
+  ["Does it track sleep and energy?", "Oversleeping and low energy are the usual winter pattern."],
+  ["Will it show the season?", "You want charts that run across months, not just this week."]
+ ],
+ "pmdd": [
+  ["Does it follow the cycle?", "PMDD is about timing. Pick something that ties symptoms to cycle phase."],
+  ["Is it based on the DRSP?", "The Daily Record of Severity of Problems is what clinicians often use to confirm PMDD. Some apps follow it closely."],
+  ["Does it track how much it gets in the way?", "Impact on work and relationships is part of a diagnosis, not only the symptoms."],
+  ["Free reports or paid?", "Check whether reports for your doctor are free or part of a paid tier."]
+ ],
+ "adjustment": [
+  ["Does it track the stressor?", "Adjustment disorder is tied to a specific change. Log whether it is still going and whether you dealt with it today."],
+  ["Does it track daily functioning?", "How much it gets in the way of your day shows whether things are settling."],
+  ["Mood app or condition tracker?", "A general mood app will do. One with questions about the stressor shows the link more clearly."]
+ ],
+ "grief": [
+  ["Guided program or journal?", "Some grief apps give guided programs and prompts. A tracker logs each wave: what brought it on and what it felt like."],
+  ["Does it notice what you are still doing?", "Grief is also about building a life around the loss. A question about that helps balance the hard entries."],
+  ["Is the free tier enough?", "Some grief journals limit free entries each month. Check before you start writing."],
+  ["Is it private?", "Grief writing is personal. Check where it is stored."]
+ ],
+ "adhd": [
+  ["Skills app or symptom log?", "Some ADHD apps offer focus timers and skill lessons. A symptom log shows focus, sleep and episodes over time."],
+  ["Does it track medication?", "If you take a stimulant, doses next to focus ratings is what your prescriber wants to see."],
+  ["Will you remember to use it?", "Pick something with reminders and a short form. ADHD and long forms do not mix."],
+  ["Does it track sleep?", "Sleep changes focus more than most people expect."]
+ ],
+ "autism": [
+  ["Who fills it in?", "Many autism apps are made for parents logging a child. If you are logging for yourself, check that it fits that."],
+  ["Does it log what led up to it?", "Warning signs and triggers before a meltdown or shutdown are the useful part."],
+  ["Does it track recovery time?", "How long you need to recover helps you plan your days."],
+  ["Does it share with others?", "If caregivers or a team need to see it, check how sharing works and what leaves the phone."]
+ ],
+ "tourette": [
+  ["Daily check-in or per-tic log?", "A daily check-in is quick. A per-tic log captures type, severity and the urge before."],
+  ["Does it track triggers?", "Stress, tiredness and screens often change tics. An app should help you see which."],
+  ["Is it for a child or for you?", "Some tic apps are made for kids and parents. Pick the one that fits who is logging."],
+  ["How much history is free?", "Some apps keep only a week of history on the free tier."]
+ ],
+ "trich": [
+  ["Habit reversal course or tracker?", "Some apps teach Habit Reversal Training. A tracker logs each episode: where, how long, how aware you were."],
+  ["Does it track awareness?", "Much pulling happens without noticing. Logging awareness shows that shift."],
+  ["Does it count urges you resisted?", "Resisted urges are progress, and worth recording."],
+  ["Is it private?", "Check the privacy label, especially if an app stores photos."]
+ ],
+ "excoriation": [
+  ["Urge tools or a log?", "Some apps are built around urge-coping screens. A log records each episode, body location and how you felt after."],
+  ["Does it track how you felt after?", "Relief then regret is a common pattern. Seeing it in your own entries helps."],
+  ["Does it make a report for your therapist?", "If you are in therapy, a report beats trying to remember."],
+  ["Where do photos go?", "If an app takes skin photos, check whether they stay on the phone."]
+ ],
+ "nail_biting": [
+  ["Habit program or simple log?", "Habit-change programs give you exercises. A simple log tracks when it happens and how aware you were."],
+  ["Does it record triggers?", "Boredom, stress and screens are common. Knowing yours is the start."],
+  ["Does it use the camera?", "Some apps watch for biting through the camera. Check that frames stay on the phone."]
+ ],
+ "bdd": [
+  ["Does it track time spent on appearance?", "Time on mirrors, photos and comparing is one of the clearest numbers for BDD."],
+  ["Does it log checking and avoidance?", "Checking and avoiding are the behaviors therapy works on. An app should count both."],
+  ["CBT journal or tracker?", "A CBT journal works on thoughts. A tracker shows the behaviors over weeks."],
+  ["No photos needed?", "For BDD, an app that does not ask for photos of yourself may be the better fit."]
+ ],
+ "anorexia": [
+  ["Alone or with a treatment team?", "Some apps link to your treatment team's clinician app. Others are for logging on your own."],
+  ["Does it avoid numbers you should not see?", "Calorie and weight counts can do harm in recovery. Look for meals and fear, not calories."],
+  ["Does it track restriction and compensating?", "Those are what your team needs to know about."],
+  ["Who can see it?", "Check where entries are stored and whether an account is needed."]
+ ],
+ "bulimia": [
+  ["Does it track urges, not only episodes?", "Urge strength before a binge or purge shows progress before the episodes stop."],
+  ["Does it record shame?", "Shame after an episode often feeds the next one. Logging it helps break the loop."],
+  ["Alone or with a team?", "Some apps link to a clinician's app; others are for you alone."],
+  ["No calorie counts?", "For eating disorder recovery, avoid apps built around calories."]
+ ],
+ "bed": [
+  ["Does it count resisted urges?", "Having an urge and not bingeing is a win worth logging."],
+  ["Does it track awareness?", "Some binges feel like autopilot. Logging awareness shows that change."],
+  ["Diet app or recovery app?", "Diet and calorie apps are a different thing. Pick one made for recovery."]
+ ],
+ "arfid": [
+  ["Exposure log or food checklist?", "Some ARFID apps keep a safe foods list and log food exposures. Others are checklists for selective eaters."],
+  ["Does it track trying a hard food, and how far you got?", "Small steps, like touching or tasting, count. An app should record them."],
+  ["Does it log the situation?", "Eating at home, with friends or out shows where it is hardest."],
+  ["For a child or yourself?", "Some apps are made for parents of picky eaters. Pick the one that fits who is using it."]
+ ],
+ "ocd": [
+  ["Do you want therapy or a tracker?", "Some OCD apps are therapy services with live ERP sessions. Others are self-help trackers you use on your own or between sessions."],
+  ["Does it log compulsions and time spent?", "Minutes spent on a compulsion, and whether you did it, waited or held off, are what ERP progress looks like."],
+  ["Does it track exposures with distress before and after?", "Distress at the start and end of a practice shows it dropping over time."],
+  ["Does it count reassurance seeking?", "Asking for reassurance is a compulsion too, and easy to miss."],
+  ["Where do your intrusive thoughts end up?", "OCD thoughts can be the most private thing you write down. Check the privacy label and whether an account is needed."]
+ ],
+ "health_anxiety": [
+  ["Does it track checking and reassurance?", "Googling symptoms, body checks and asking others are the behaviors to log."],
+  ["Does it record how long the relief lasted?", "Short relief after checking is the loop. Seeing it in numbers helps break it."],
+  ["Does it track avoidance of doctors?", "Some people check too much, some avoid care entirely. An app should catch both."],
+  ["SOS tool or tracker?", "A panic SOS app helps in the moment. A tracker shows the pattern."]
+ ],
+ "scrupulosity": [
+  ["Does it fit religious or moral OCD?", "Look for categories like religious thoughts, praying or confessing as a compulsion."],
+  ["Does it track shame and guilt?", "Shame levels are central to scrupulosity."],
+  ["Does it track avoidance?", "Avoiding places, people or acts because of the fear is worth logging."],
+  ["Is it private?", "Religious doubts can be sensitive with family or community. Check where entries go."]
+ ],
+ "contamination_ocd": [
+  ["Does it log washing and cleaning time?", "Minutes spent on a ritual is the number ERP works to bring down."],
+  ["Does it track exposures?", "Touching a feared object on purpose, with distress before and after, is the core of treatment."],
+  ["Does it track reassurance?", "Asking if something is clean counts as a compulsion."],
+  ["Therapy or tracker?", "If you want a therapist, look for a therapy service. If you already have one, a tracker fills in the days between sessions."]
+ ],
+ "harm_ocd": [
+  ["Is it private enough?", "Harm thoughts are frightening to write down. Pick an app where the entries stay with you."],
+  ["Does it log the compulsion, not only the thought?", "Checking, avoiding knives, or asking for reassurance are what treatment targets."],
+  ["Does it track exposures?", "Distress before and after an exposure shows ERP working."],
+  ["Therapy or tracker?", "A therapy service brings a therapist. A tracker helps you and your therapist see the week."]
+ ],
+ "symmetry_ocd": [
+  ["Does it log ordering and redoing time?", "Minutes spent arranging or repeating is the number to watch."],
+  ["Does it track whether you did it, waited or held off?", "That answer, entry after entry, is what progress looks like."],
+  ["Does it track exposures?", "Leaving something uneven on purpose, with distress before and after, is the practice."]
+ ],
+ "relationship_ocd": [
+  ["Does it fit relationship doubts?", "Look for a way to log the doubt, the checking, and asking for reassurance."],
+  ["Does it count reassurance seeking?", "Asking a partner or friends is common with ROCD, and it is a compulsion."],
+  ["Is it private from your partner?", "Check whether the app has an account, a cloud copy, or a lock."]
+ ],
+ "migraine": [
+  ["Does it track what came with it?", "Aura, nausea, light sensitivity and where it hurts help with diagnosis and treatment."],
+  ["Does it track sleep and triggers?", "Sleep, food, stress and weather are common migraine triggers."],
+  ["Does it make a doctor report?", "A report with attack counts and medication use is what a neurologist wants."],
+  ["What is free?", "Pattern finding and longer reports are often in a paid tier. Check."]
+ ],
+ "insomnia": [
+  ["Sleep diary or CBT-I program?", "CBT-I is the main treatment for insomnia. Some apps teach it; a sleep diary is the part every program needs."],
+  ["Does it log time in bed and time asleep?", "The gap between the two is what CBT-I works on."],
+  ["Does it track waking in the night?", "How often and how long you were awake matters as much as total sleep."],
+  ["Using it with a provider?", "Some apps are made to support therapy with a provider. Ask yours which they use."]
+ ],
+ "chronic_pain": [
+  ["Does it track function, not just pain?", "What pain stopped you doing today matters to doctors as much as the score."],
+  ["Does it make appointment reports?", "Short appointments go further with a report."],
+  ["Does it track mood with pain?", "Pain and low mood feed each other. Logging both shows it."],
+  ["What is paid?", "Some pain apps limit reports or history on the free tier."]
+ ],
+ "type1_diabetes": [
+  ["Glucose logger or mood tracker?", "Glucose apps and meters track numbers. This page is about the mental health side: diabetes distress, fear of lows, burnout."],
+  ["Does it track diabetes distress?", "How heavy diabetes felt today, and why, is what the research calls diabetes distress."],
+  ["Does it track worry about lows?", "Fear of hypoglycemia changes how people dose and eat. Logging it helps you and your care team."],
+  ["Does it keep both together?", "A reading next to how you felt shows links a glucose chart alone cannot."]
+ ],
+ "type2_diabetes": [
+  ["Glucose logger or mood tracker?", "Glucose apps and meters track numbers. This page is about the mental health side: diabetes distress and burnout."],
+  ["Does it track diabetes distress?", "How heavy diabetes felt today, and why, is worth logging next to readings."],
+  ["Does it track what you did because of it?", "Skipping meals or plans because of diabetes is worth knowing about."]
+ ],
+ "ied": [
+  ["Does it log the outburst and the recovery?", "How long it took to calm down shows progress before the outbursts stop."],
+  ["Does it track triggers?", "Knowing what sets it off is where change starts."],
+  ["Does it track regret?", "Regret after an outburst is often the reason people start tracking. Seeing it drop is the payoff."]
+ ],
+ "odd": [
+  ["Who is logging?", "Most ODD apps are made for parents logging a child's behavior. If that is you, look for an ABC log (antecedent, behavior, consequence)."],
+  ["Does it track who it was directed at?", "Parents, teachers or peers: the pattern matters."],
+  ["Does it share with a therapist or caregivers?", "If others are involved, check how sharing works and what leaves the phone."]
+ ],
+ "substance_use": [
+  ["Prescribed program or self-help?", "Some apps are prescription programs tied to treatment. Others are self-help journals and counters."],
+  ["Does it track cravings?", "Craving strength and how long it lasted show progress before use stops."],
+  ["Does it track triggers?", "People, places and feelings that lead to cravings are the core of relapse prevention."],
+  ["What does it cost to log?", "Some recovery journals need a subscription just to make entries."]
+ ],
+ "gambling": [
+  ["Program, community or tracker?", "Some gambling apps are research-based programs, some have peer communities, some are simple trackers."],
+  ["Does it track urges?", "Urge strength and whether you tried to stop are what change first."],
+  ["Who sees it?", "Check the store privacy label and whether you need an account. Gambling apps can know a lot about your money and habits."],
+  ["Does it track time spent?", "Time gambling is often a better measure than money."]
+ ],
+ "schizophrenia": [
+  ["Does a clinician need to invite you?", "Some apps for psychosis only work with a clinician's invitation."],
+  ["Does it track symptoms and side effects?", "Voices, unusual beliefs, sleep and medication side effects are what a psychiatrist will ask about."],
+  ["Does it ask about safety?", "Voices telling you to hurt someone or yourself need to reach your care team. Logging is not a substitute for telling them."],
+  ["Is it simple enough?", "Pick something you can use on a hard day."]
+ ],
+ "bpd": [
+  ["DBT diary card or tracker?", "DBT uses diary cards for urges and skills. Some apps copy that; a tracker logs urges, actions and regret."],
+  ["Does it track urges you did not act on?", "Not acting on an urge is the skill. It should be logged."],
+  ["Does it log skills and whether they helped?", "That is what you bring to a DBT session."],
+  ["Is it private?", "BPD entries often involve other people. Check where they are stored."]
+ ],
+ "rsd": [
+  ["Does it log the trigger and the reaction?", "A perceived rejection and how you reacted is the pattern to see."],
+  ["Does it track questioning the thought?", "Checking the story you told yourself is the skill to practice."],
+  ["Mood diary or tracker?", "A mood diary shows the dips. A tracker with RSD questions shows what set them off."]
+ ]
+}
