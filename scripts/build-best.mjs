@@ -146,12 +146,20 @@ const appleShort = v => /^No App Store listing/.test(v) ? 'No App Store listing'
   : 'Not confirmed';
 
 // ── Sources: numbered per page, in the order they first appear ───────────────
+// Surfacing's own claims cite Surfacing's own pages, the way every other app's facts cite theirs (operator 12/31:
+// "always source our sites"). Each label says which claim on the page the source backs. Only pages in this repo.
 const SKEY = {
-  's-as': ['Surfacing on the App Store (privacy label, price)', APP_STORE],
-  's-play': ['Surfacing on Google Play, Data safety', 'https://play.google.com/store/apps/datasafety?id=com.surfacing.app&hl=en_US'],
-  's-hipaa': ['Surfacing: privacy and data handling', `${SITE}/hipaa.html`],
-  's-report': ['Surfacing: the clinician report', `${SITE}/reporting.html`],
+  's-dl': ['Surfacing: download page (free, no subscriptions or paywalls, no account, iPhone and Android)', `${SITE}/download.html`],
+  's-home': ['Surfacing: home page (ad-free, paywall-free, no account)', `${SITE}/`],
+  's-priv': ['Surfacing: privacy policy (collects no data, no account, entries stay on the phone, no cloud backup, a tracking tool that does not replace care)', `${SITE}/privacy.html`],
+  's-as': ['Surfacing on the App Store (privacy label, price, rating)', APP_STORE],
+  's-play': ['Surfacing on Google Play, Data safety (no data collected or shared)', 'https://play.google.com/store/apps/datasafety?id=com.surfacing.app&hl=en_US'],
+  's-sample': ['Surfacing: a sample clinician report (charts, filters and a chart builder)', `${SITE}/sample-report.html`],
+  's-clin': ['Surfacing for clinicians (the report is free and opens in any browser, nothing to install; not a medical device)', `${SITE}/clinicians.html`],
+  's-hipaa': ['Surfacing: HIPAA-aligned design (AES-256 encryption on the phone, no servers)', `${SITE}/hipaa.html`],
 };
+// The order Surfacing's entry lists them, after its condition page
+const SURF_SRC = ['s-dl', 's-home', 's-priv', 's-as', 's-play', 's-sample', 's-clin', 's-hipaa'];
 const labelFor = (url, name) => {
   const k = Object.values(SKEY).find(([, u]) => u === url); if (k) return k[0];
   const u = new URL(url);
@@ -247,7 +255,7 @@ const surfEntry = (c, rank) => {
       ${lists(L.good, L.watch)}
       ${specs([['Price', VOICE.surfacing.price], ['Account', 'Not needed'], ['Collects', 'Data Not Collected'], ['Platforms', VOICE.surfacing.platforms]])}
       <p class="bp-act"><a class="bp-btn" href="../download.html">${h('Get Surfacing free')}</a><span class="bp-also"><a href="${APP_STORE}"${ext}>App Store</a> · <a href="${PLAY_STORE}"${ext}>Google Play</a> · <a href="../conditions/${slug}.html">${h('What it asks for {name}', { name: short })}</a></span></p>
-      ${srcToggle([[page, UPDATED, `Surfacing: the ${short} page (its questions come from the app, version ${VERSION})`], [SKEY['s-as'][1], UPDATED], [SKEY['s-play'][1], UPDATED], [SKEY['s-hipaa'][1], UPDATED], [SKEY['s-report'][1], UPDATED]], 'Surfacing')}
+      ${srcToggle([[page, UPDATED, `Surfacing: the ${short} page (the questions it asks, from the app, version ${VERSION})`], ...SURF_SRC.map(k => [SKEY[k][1], UPDATED])], 'Surfacing')}
     </article>`;
 };
 
@@ -289,34 +297,36 @@ const dataOf = a => {
 };
 const reportOf = a => FACTS.report[a.key]?.v || (v => /^Yes\b/.test(v) ? (/\bpaid\b/i.test(v) && !/\bfree\b/i.test(v) ? 'Yes, paid' : 'Yes') : /^Partly\b/.test(v) ? 'Partly' : NL)(a.report?.v || '');
 const rating = as => !as ? 'No App Store listing' : as.country !== 'us' ? 'No US listing' : as.ratingCount ? `${as.rating.toFixed(1)} (${as.ratingCount.toLocaleString('en-US')})` : 'No ratings yet';
+// The table's short wording (operator 12/31: "the table is a little wide"). Same facts as the cards, in fewer words;
+// the store each column comes from, and what each short value means, is in the notes at the bottom of the page.
+const SHORT_NL = 'Not listed';
+const tPrice = v => v.replace(/ a month\b/g, '/mo').replace(/ a year\b/g, '/yr').replace(/ a week\b/g, '/wk');
+const tData = v => v === NL ? SHORT_NL : v === 'No App Store listing' ? 'No listing' : (x => x[0] + x.slice(1).toLowerCase())(v.replace(/^Data /, ''));
+const tShort = v => v === NL ? SHORT_NL : v;
+const tRating = v => v === 'No App Store listing' ? 'No listing' : v === 'No ratings yet' ? 'No ratings' : v;
 // Every column: [header, cell for Surfacing, cell for another app]. Platforms is added per page (see glance).
 const COLS = [
-  ['Price', () => 'Free, nothing to buy', a => VOICE[a.key].price],
-  ['Account', () => 'Not needed', accountOf],
-  ['Ads (Google Play)', () => 'No', a => { const p = store(a.key).play; return p?.listed ? (p.containsAds ? 'Yes' : 'No') : 'No Play listing'; }],
-  ['Data collected (App Store)', () => 'Data Not Collected', dataOf],
-  ['Clinician report', () => 'Yes, free', reportOf],
-  ['Therapy or program', () => FACTS.program.surfacing, a => FACTS.program[a.key]],
-  ['App Store rating', () => rating(store('surfacing').appStore), a => rating(store(a.key).appStore)],
+  ['Price', () => 'Free, nothing to buy', a => tPrice(VOICE[a.key].price)],
+  ['Account', () => 'Not needed', a => tShort(accountOf(a))],
+  ['Ads', () => 'No', a => { const p = store(a.key).play; return p?.listed ? (p.containsAds ? 'Yes' : 'No') : 'No listing'; }],
+  ['Data', () => 'Not collected', a => tData(dataOf(a))],
+  ['Report', () => 'Yes, free', a => tShort(reportOf(a))],
+  ['Program', () => FACTS.program.surfacing, a => FACTS.program[a.key]],
+  ['Rating', () => rating(store('surfacing').appStore), a => tRating(rating(store(a.key).appStore))],
 ];
 // Both store columns said Yes in nearly every row, so the table shows platforms only when they differ on the page,
 // and then as one column with the card's own line (so the table and the card always agree).
 const onBoth = a => { const r = store(a.key); return r.appStore?.country === 'us' && !!r.play?.listed; };
-const GOOD = { Account: ['Not needed'], 'Ads (Google Play)': ['No'], 'Data collected (App Store)': ['Data Not Collected'] };
-const cellClass = (col, v) => v === NL ? ' class="bp-ns"'
-  : (col === 'Clinician report' && /^Yes/.test(v)) || (col === 'Therapy or program' && !['No', 'Self-help tools'].includes(v)) ? ' class="bp-y"'
+const GOOD = { Account: ['Not needed'], Ads: ['No'], Data: ['Not collected'] };
+const cellClass = (col, v) => v === SHORT_NL ? ' class="bp-ns"'
+  : (col === 'Report' && /^Yes/.test(v)) || (col === 'Program' && !['No', 'Self-help tools'].includes(v)) ? ' class="bp-y"'
   : GOOD[col]?.includes(v) ? ' class="bp-g"' : col === 'Price' ? ' class="bp-pr"' : col === 'Platforms' ? ' class="bp-pf"' : '';
 export let NOT_STATED = 0;
 const glance = shown => {
   const cols = shown.every(x => onBoth(x.app)) ? COLS : [...COLS.slice(0, 4), ['Platforms', () => VOICE.surfacing.platforms, a => VOICE[a.key].platforms], ...COLS.slice(4)];
   const rows = [['Surfacing', 'app-surfacing', true, cols.map(c => c[1]())], ...shown.map(({ app: a }) => [shortName(a), anchor(a), false, cols.map(c => c[2](a))])];
   for (const [n, , , cells] of rows) cells.forEach((x, i) => { if (!x) throw new Error(`${n}: empty ${cols[i][0]} cell`); });
-  NOT_STATED += rows.reduce((n, r) => n + r[3].filter(x => x === NL).length, 0);
-  const notes = [
-    t('Store details checked {d}. Prices and ratings change.', { d: LONG_DATE(UPDATED) }),
-    t('Data collected is the top heading of each App Store privacy label, what the developer told Apple. Ads is Google Play\'s "Contains ads" label, the only store that shows one; an app not on Google Play says No Play listing.'),
-    t('Has sign-in: the developer describes signing in but not whether you must. Therapy or program: what the listing says the app offers beyond tracking.'),
-  ];
+  NOT_STATED += rows.reduce((n, r) => n + r[3].filter(x => x === SHORT_NL).length, 0);
   return `  <div class="bp-wide bp-glance">
     <h2 class="bp-h">${h('Side by side')}</h2>
     <p class="bp-swipe" aria-hidden="true">${h('Swipe the table for more columns')} <span>\u2192</span></p>
@@ -330,8 +340,28 @@ ${rows.map(([n, id, ours, cells]) => `        <tr${ours ? ' class="bp-usrow"' : 
     </table>
     </div>
     </div>
-    ${notes.map(x => `<p class="bp-gnote">${esc(x)}</p>`).join('\n    ')}
+    <p class="bp-tmark"><a href="#notes">${h('* What each column means, and when it was checked: notes at the bottom')}</a></p>
   </div>`;
+};
+// The notes at the bottom of a condition page (operator 12/31: disclaimers and the data checked and data collected
+// labels go at the bottom): the table's column notes, then the treatment and crisis line.
+const notesFor = c => {
+  const cols = [
+    ['Checked', t('Store details checked {d}. Prices and ratings change.', { d: LONG_DATE(UPDATED) })],
+    ['Data', t('The top heading of each app\'s App Store privacy label, which is what the developer told Apple: Not collected, Not linked to you, Linked to you, or Used to track you. No listing: the app is not on the App Store.')],
+    ['Ads', t('Google Play\'s "Contains ads" label, the only store that shows one. No listing: the app is not on Google Play.')],
+    ['Rating', t('The US App Store rating, with the number of ratings in brackets.')],
+    ['Account', t('Has sign-in: the developer describes signing in but not whether you must.')],
+    ['Report', t('Partly: an export you can share, such as CSV or PDF, with no feature for a clinician stated.')],
+    ['Program', t('What the listing says the app offers beyond tracking: therapy, a link to a care team, a guided program or self-help tools.')],
+    ['Not listed', t('The developer\'s own documents do not say. Each app\'s Sources lists what was checked.')],
+    ['Surfacing', t('Each fact about Surfacing cites Surfacing\'s own pages and store listings, in its Sources and in the list below.')],
+  ];
+  return `    <section class="bp-notes" id="notes">
+      <h2 class="bp-h">${h('Notes')}</h2>
+      <dl class="bp-ndl">${cols.map(([k, v]) => `<div><dt>${h(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
+      <p class="bp-crisis">${h('Apps are not a substitute for treatment. In a crisis in the US, call or text 988; elsewhere, contact local emergency services.')}${ED.has(c.id) ? ` ${h('With an eating disorder, decide with your treatment team what, and whether, to track: for some people logging food works against recovery.')}` : ''}</p>
+    </section>`;
 };
 // Each other app's first two App Store listing screenshots (best/img/apps, from table.json), shown like Surfacing's.
 const shotFigs = (xs, cap = '') => `<div class="bp-shots">${xs.map(s => `<figure><button type="button" class="bp-zoom" data-full="${esc(s.full)}" aria-label="${h('Open full size')}"><img src="${esc(s.src)}"${s.full !== s.src ? ` srcset="${esc(s.src)} ${s.sw || 390}w, ${esc(s.full)} ${s.fw || 900}w" sizes="(max-width: 760px) 62vw, 260px"` : ''} width="${s.w}" height="${s.h}" loading="lazy" decoding="async" alt="${esc(s.alt)}"></button></figure>`).join('')}</div>${xs.length > 1 ? `<p class="bp-shotswipe" aria-hidden="true">${h('Swipe for the next screenshot')} \u2192</p>` : ''}${cap ? `<p class="bp-shotcap">${esc(cap)}</p>` : ''}`;
@@ -439,16 +469,16 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-table thead th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--p-mute); background: var(--p-soft); }
 .bp-table tbody tr:nth-child(even) td, .bp-table tbody tr:nth-child(even) th { background: #FAF9F5; }
 .bp-table tbody th { position: sticky; left: 0; background: #fff; font-weight: 700; white-space: nowrap; }
-.bp-glance { margin-top: 36px; max-width: 1200px; }
+.bp-glance { margin-top: 36px; max-width: 920px; }
 .bp-glance .bp-h { font-size: 24px; margin: 0 0 12px; }
 .bp-gt { font-size: 14px; min-width: 0; }
 .bp-gt td { white-space: nowrap; }
 .bp-gt td.bp-pr, .bp-gt td.bp-ns, .bp-gt td.bp-pf { white-space: normal; }
-.bp-gt td.bp-pf { min-width: 120px; }
-.bp-gt td.bp-pr { min-width: 150px; }
-.bp-gt td.bp-ns { min-width: 110px; }
+.bp-gt td.bp-pf { min-width: 100px; }
+.bp-gt td.bp-pr { min-width: 120px; max-width: 170px; }
+.bp-gt td.bp-ns { min-width: 0; }
 .bp-gt td.bp-g { color: #0B6F65; font-weight: 600; }
-.bp-gt th, .bp-gt td { padding: 10px 12px; }
+.bp-gt th, .bp-gt td { padding: 10px 10px; }
 .bp-gt thead th { font-size: 11px; line-height: 1.35; vertical-align: bottom; }
 .bp-gt thead th:first-child { position: sticky; left: 0; z-index: 2; }
 .bp-gt tbody th { z-index: 1; box-shadow: 1px 0 0 var(--p-line); white-space: normal; min-width: 110px; max-width: 170px; }
@@ -457,6 +487,15 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-gt td.bp-y::before { content: "\\2713"; margin-right: 5px; color: var(--p-acc); font-weight: 800; }
 .bp-gt td.bp-ns { color: var(--p-mute); font-style: italic; }
 .bp-gnote { margin: 10px 2px 0; font-size: 13.5px; color: var(--p-mute); }
+.bp-tmark { margin: 8px 2px 0; font-size: 13px; }
+.bp-tmark a { color: var(--p-mute) !important; text-decoration: underline; text-decoration-color: var(--p-line); text-underline-offset: 3px; }
+.bp-notes { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--p-line); scroll-margin-top: calc(var(--nav-h) + 16px); }
+.bp-notes .bp-h { font-size: 20px; margin-bottom: 12px; }
+.bp-ndl { margin: 0; font-size: 14px; line-height: 1.5; color: var(--p-mute); }
+.bp-ndl > div { display: grid; grid-template-columns: 96px 1fr; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--p-line); }
+.bp-ndl dt { font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--p-ink); padding-top: 2px; }
+.bp-ndl dd { margin: 0; }
+.bp-notes .bp-crisis { margin-top: 20px; font-size: 14.5px; }
 .bp-picked { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .bp-picked p { margin: 0; font-size: 15.5px; color: #3D444D; }
 .bp-picked strong { display: block; color: var(--p-ink); margin-bottom: 4px; }
@@ -488,7 +527,7 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-tscroll.bp-end::after { opacity: 0; }
 .bp-gt tr.bp-usrow th, .bp-gt tr.bp-usrow td { background: #F3FAF8 !important; }
 /* WCAG 2.5.8: every tap target at least 24px tall */
-.bp-crumbs a, .bp-also a, .bp-gt tbody th a, .bp-esrc li a, .bp-gsrc a, .bp-quote a, .bp-hubnote a, .bp-paper ~ footer a { display: inline-block; min-height: 24px; min-width: 24px; line-height: 24px; }
+.bp-crumbs a, .bp-also a, .bp-gt tbody th a, .bp-esrc li a, .bp-gsrc a, .bp-quote a, .bp-hubnote a, .bp-tmark a, .bp-ndl a, .bp-paper ~ footer a { display: inline-block; min-height: 24px; min-width: 24px; line-height: 24px; }
 .bp-paper ~ footer a:has(svg) { display: inline-flex; align-items: center; justify-content: center; }
 .bp-esrc summary, .bp-gsrc summary { min-height: 24px; line-height: 24px; padding: 2px 0; }
 .bp-shotswipe { display: none; }
@@ -502,15 +541,16 @@ img.bp-icon { background: none; object-fit: cover; }
   .bp-name { font-size: 27px; }
   .bp-tile { width: 52px; height: 52px; font-size: 23px; }
   .bp-gt tbody th { white-space: normal; min-width: 104px; max-width: 120px; }
-  .bp-gt td.bp-pr { min-width: 150px; }
+  .bp-gt td.bp-pr { min-width: 130px; }
   .bp-shots { justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; margin: 24px -18px 0; padding: 20px 18px 8px; gap: 14px; scroll-padding-inline: 18px; }
   .bp-shots figure { flex: 0 0 62vw; margin: 0; transform: none !important; scroll-snap-align: start; }
   .bp-shots figure:last-child { margin-right: 18px; }
   .bp-shotswipe { display: block; margin: 8px 0 0; font-size: 13.5px; font-weight: 600; color: var(--p-acc); text-align: center; }
   .bp-swipe { display: block; }
-  .bp-gt { min-width: 860px; }
+  .bp-gt { min-width: 720px; }
+  .bp-ndl > div { grid-template-columns: 84px 1fr; }
   .bp-glance { margin-inline: -18px; }
-  .bp-glance .bp-h, .bp-glance .bp-swipe, .bp-glance .bp-gnote { padding-inline: 18px; }
+  .bp-glance .bp-h, .bp-glance .bp-swipe, .bp-glance .bp-tmark { padding-inline: 18px; }
   .bp-tablewrap { border-radius: 0; border-left: 0; border-right: 0; }
   .bp-tscroll::after { border-radius: 0; }
   .bp-act .bp-btn { width: 100%; justify-content: center; }
@@ -614,7 +654,6 @@ function buildCondition(c) {
   </div>
 ${glance(shown)}
   <div class="bp-col">
-    <p class="bp-crisis">${h('Apps are not a substitute for treatment. In a crisis in the US, call or text 988; elsewhere, contact local emergency services.')}${ED.has(c.id) ? ` ${h('With an eating disorder, decide with your treatment team what, and whether, to track: for some people logging food works against recovery.')}` : ''}</p>
     <div class="bp-entries">
 ${entries}
     </div>${goneLine}
@@ -637,6 +676,7 @@ ${entries}
       <p>${h('No account, nothing to buy, and your entries stay on your phone.')}</p>
       ${up(badges)}
     </section>
+${notesFor(c)}
     <details class="bp-gsrc" id="sources">
       <summary>${h('All sources ({n})', { n: SRC.length })}</summary>
       <p>${h('US App Store and Google Play listings and each app\'s own site. Privacy labels are what each developer told the store. Store listings, ratings and privacy labels checked {d}; every other fact on the date beside its source. Surfacing version {v}. The long version:', { d: LONG_DATE(UPDATED), v: VERSION })} <a href="../compare.html#c-${c.id}">${h('Surfacing compared')}</a>.</p>
@@ -687,7 +727,17 @@ ${cs.map(c => `        <li><a href="${slugOf(c)}.html"><strong>${h('Best {name} 
       </ul>
     </section>`).join('\n')}
     <p class="bp-gnote bp-hubnote">${h('Want every row for every app?')} <a href="../compare.html">${h('The full comparison')}</a>. ${h('What Surfacing asks for each condition:')} <a href="../conditions/">${h('Conditions')}</a>.</p>
-    <p class="bp-crisis">${h('Surfacing is a tracking tool, not a medical device. In a crisis in the US, call or text 988; elsewhere, local emergency services.')}</p>
+  </div>
+  <div class="bp-col">
+    <section class="bp-notes" id="notes">
+      <h2 class="bp-h">${h('Notes')}</h2>
+      <dl class="bp-ndl">
+        <div><dt>${h('Checked')}</dt><dd>${h('Store details on every page checked {d}. Prices and ratings change.', { d: LONG_DATE(UPDATED) })}</dd></div>
+        <div><dt>${h('Data')}</dt><dd>${h('Each page\'s Data column is the top heading of the App Store privacy label, what the developer told Apple. Ads is Google Play\'s "Contains ads" label.')}</dd></div>
+        <div><dt>Surfacing</dt><dd>${h('Free with no account:')} <a href="../download.html">${h('download page')}</a>. ${h('Collects no data:')} <a href="../privacy.html">${h('privacy policy')}</a> ${h('and the')} <a href="${APP_STORE}"${ext}>App Store</a> ${h('and')} <a href="${SKEY['s-play'][1]}"${ext}>Google Play</a> ${h('labels. Not a medical device:')} <a href="../clinicians.html">${h('for clinicians')}</a>. ${h('Checked {d}.', { d: LONG_DATE(UPDATED) })}</dd></div>
+      </dl>
+      <p class="bp-crisis">${h('Surfacing is a tracking tool, not a medical device. In a crisis in the US, call or text 988; elsewhere, local emergency services.')}</p>
+    </section>
   </div>
 </main>`;
   return page({ url: HUB_URL, title, desc, ld, main, og: ogImage('index'), ogAlt: t('{t}, compared by the Surfacing team', { t: title }), source: `the Surfacing app ${VERSION}, compare-data/competitors.json (checked ${CHECKED}) and best-data/facts.json` });

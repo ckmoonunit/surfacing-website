@@ -15,6 +15,9 @@ const want = ['index.html', ...slugs.map(s => `${s}.html`)];
 const have = existsSync(join(ROOT, 'best')) ? readdirSync(join(ROOT, 'best')).filter(f => f.endsWith('.html')) : [];
 const sm = readFileSync(join(ROOT, 'sitemap.xml'), 'utf8');
 const bad = [];
+// Surfacing's own pages its entry must cite, and each must exist in this repo
+const OWN_SOURCES = ['download.html', 'privacy.html', 'sample-report.html', 'clinicians.html', 'hipaa.html'].map(f => `${SITE}/${f}`).concat(`${SITE}/`);
+for (const u of OWN_SOURCES) { const f = u.slice(SITE.length + 1) || 'index.html'; if (!existsSync(join(ROOT, f))) bad.push(`source page ${f} is not on the site`); }
 for (const f of want) if (!have.includes(f)) bad.push(`best/${f}: missing (run scripts/build-best.mjs)`);
 for (const f of have) {
   const p = `best/${f}`, h = readFileSync(join(ROOT, p), 'utf8');
@@ -34,10 +37,35 @@ for (const f of have) {
       const entryIds = [...h.matchAll(/<article class="bp-entry[^"]*" id="([\w-]+)"/g)].map(m => m[1]);
       if (rowIds.join() !== entryIds.join()) bad.push(`${p}: table rows (${rowIds.join(', ')}) do not match the entries (${entryIds.join(', ')})`);
       if (/Not confirmed|Not stated/.test(gt[1])) bad.push(`${p}: table says Not confirmed or Not stated (an unknown cell reads "Not listed by the developer")`);
-      if (!/Store details checked [A-Z][a-z]+ \d{1,2}, \d{4}/.test(h)) bad.push(`${p}: no "Store details checked" line under the table`);
+      if (!/Store details checked [A-Z][a-z]+ \d{1,2}, \d{4}/.test(h)) bad.push(`${p}: no "Store details checked" line`);
+      // Operator 12/31: the notes (check date, what the columns mean, the treatment and crisis line) sit at the bottom,
+      // after the entries and above the sources list; under the table only a marker that links down to them
+      const notes = h.indexOf('<section class="bp-notes" id="notes">'), srcs = h.indexOf('id="sources"');
+      if (notes < 0) bad.push(`${p}: no notes section`);
+      else {
+        if (notes < h.indexOf('class="bp-entries"') || notes > srcs) bad.push(`${p}: the notes are not between the entries and the sources list`);
+        const above = h.slice(h.indexOf('<main'), notes);
+        if (/Store details checked|class="bp-crisis"|class="bp-gnote"|Has sign-in:/.test(above)) bad.push(`${p}: a note or disclaimer above the notes section`);
+        if (!/class="bp-crisis"[^>]*>Apps are not a substitute for treatment[^<]*988/.test(h.slice(notes))) bad.push(`${p}: the treatment and 988 line is not in the notes`);
+      }
+      if (!/<p class="bp-tmark"><a href="#notes">/.test(h.slice(h.indexOf(gt[0])))) bad.push(`${p}: no marker under the table pointing to the notes`);
     }
+    // Operator 12/31: "always source our sites". Surfacing's entry cites Surfacing's own pages, and each is in the list
+    const us = h.match(/<article class="bp-entry bp-us" id="app-surfacing">([\s\S]*?)<\/article>/)?.[1] || '';
+    const list = h.slice(h.indexOf('id="sources"'));
+    for (const u of OWN_SOURCES) {
+      if (!us.includes(`href="${u}"`)) bad.push(`${p}: Surfacing's Sources does not cite ${u}`);
+      if (!new RegExp(`<li id="src-\\d+"><a href="${u.replace(/[.?]/g, '\\$&')}"[^>]*>[^<]+</a>, checked [A-Z]`).test(list)) bad.push(`${p}: sources list has no dated ${u}`);
+    }
+    if (!/href="https:\/\/surfacingapp\.com\/conditions\/[\w-]+\.html"/.test(us)) bad.push(`${p}: Surfacing's Sources does not cite its condition page`);
     for (const m of h.matchAll(/(?:src|data-full)="(img\/[^"]+)"/g)) if (!existsSync(join(ROOT, 'best', m[1]))) bad.push(`${p}: missing image best/${m[1]}`);
     for (const m of h.matchAll(/<img src="img\/apps\/[^"]+"[^>]*alt="([^"]*)"/g)) if (!/ App Store screenshot$/.test(m[1])) bad.push(`${p}: listing screenshot alt "${m[1]}"`);
+  }
+  if (f === 'index.html') {
+    const notes = h.indexOf('<section class="bp-notes" id="notes">');
+    if (notes < 0) bad.push(`${p}: no notes section`);
+    else if (/class="bp-crisis"/.test(h.slice(0, notes)) || notes < h.indexOf('class="bp-hub"')) bad.push(`${p}: the disclaimer is not in the notes at the bottom`);
+    for (const f2 of ['download.html', 'privacy.html', 'clinicians.html']) if (!h.slice(notes).includes(`href="../${f2}"`)) bad.push(`${p}: the notes do not cite ${f2}`);
   }
   // One date: the byline's Updated date is the JSON-LD dateModified
   const upd = h.match(/Updated <time datetime="(\d{4}-\d{2}-\d{2})">/)?.[1], mod = h.match(/"dateModified":"(\d{4}-\d{2}-\d{2})"/)?.[1];

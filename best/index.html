@@ -115,16 +115,16 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-table thead th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--p-mute); background: var(--p-soft); }
 .bp-table tbody tr:nth-child(even) td, .bp-table tbody tr:nth-child(even) th { background: #FAF9F5; }
 .bp-table tbody th { position: sticky; left: 0; background: #fff; font-weight: 700; white-space: nowrap; }
-.bp-glance { margin-top: 36px; max-width: 1200px; }
+.bp-glance { margin-top: 36px; max-width: 920px; }
 .bp-glance .bp-h { font-size: 24px; margin: 0 0 12px; }
 .bp-gt { font-size: 14px; min-width: 0; }
 .bp-gt td { white-space: nowrap; }
 .bp-gt td.bp-pr, .bp-gt td.bp-ns, .bp-gt td.bp-pf { white-space: normal; }
-.bp-gt td.bp-pf { min-width: 120px; }
-.bp-gt td.bp-pr { min-width: 150px; }
-.bp-gt td.bp-ns { min-width: 110px; }
+.bp-gt td.bp-pf { min-width: 100px; }
+.bp-gt td.bp-pr { min-width: 120px; max-width: 170px; }
+.bp-gt td.bp-ns { min-width: 0; }
 .bp-gt td.bp-g { color: #0B6F65; font-weight: 600; }
-.bp-gt th, .bp-gt td { padding: 10px 12px; }
+.bp-gt th, .bp-gt td { padding: 10px 10px; }
 .bp-gt thead th { font-size: 11px; line-height: 1.35; vertical-align: bottom; }
 .bp-gt thead th:first-child { position: sticky; left: 0; z-index: 2; }
 .bp-gt tbody th { z-index: 1; box-shadow: 1px 0 0 var(--p-line); white-space: normal; min-width: 110px; max-width: 170px; }
@@ -133,6 +133,15 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-gt td.bp-y::before { content: "\2713"; margin-right: 5px; color: var(--p-acc); font-weight: 800; }
 .bp-gt td.bp-ns { color: var(--p-mute); font-style: italic; }
 .bp-gnote { margin: 10px 2px 0; font-size: 13.5px; color: var(--p-mute); }
+.bp-tmark { margin: 8px 2px 0; font-size: 13px; }
+.bp-tmark a { color: var(--p-mute) !important; text-decoration: underline; text-decoration-color: var(--p-line); text-underline-offset: 3px; }
+.bp-notes { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--p-line); scroll-margin-top: calc(var(--nav-h) + 16px); }
+.bp-notes .bp-h { font-size: 20px; margin-bottom: 12px; }
+.bp-ndl { margin: 0; font-size: 14px; line-height: 1.5; color: var(--p-mute); }
+.bp-ndl > div { display: grid; grid-template-columns: 96px 1fr; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--p-line); }
+.bp-ndl dt { font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--p-ink); padding-top: 2px; }
+.bp-ndl dd { margin: 0; }
+.bp-notes .bp-crisis { margin-top: 20px; font-size: 14.5px; }
 .bp-picked { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .bp-picked p { margin: 0; font-size: 15.5px; color: #3D444D; }
 .bp-picked strong { display: block; color: var(--p-ink); margin-bottom: 4px; }
@@ -164,7 +173,7 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-tscroll.bp-end::after { opacity: 0; }
 .bp-gt tr.bp-usrow th, .bp-gt tr.bp-usrow td { background: #F3FAF8 !important; }
 /* WCAG 2.5.8: every tap target at least 24px tall */
-.bp-crumbs a, .bp-also a, .bp-gt tbody th a, .bp-esrc li a, .bp-gsrc a, .bp-quote a, .bp-hubnote a, .bp-paper ~ footer a { display: inline-block; min-height: 24px; min-width: 24px; line-height: 24px; }
+.bp-crumbs a, .bp-also a, .bp-gt tbody th a, .bp-esrc li a, .bp-gsrc a, .bp-quote a, .bp-hubnote a, .bp-tmark a, .bp-ndl a, .bp-paper ~ footer a { display: inline-block; min-height: 24px; min-width: 24px; line-height: 24px; }
 .bp-paper ~ footer a:has(svg) { display: inline-flex; align-items: center; justify-content: center; }
 .bp-esrc summary, .bp-gsrc summary { min-height: 24px; line-height: 24px; padding: 2px 0; }
 .bp-shotswipe { display: none; }
@@ -178,15 +187,16 @@ img.bp-icon { background: none; object-fit: cover; }
   .bp-name { font-size: 27px; }
   .bp-tile { width: 52px; height: 52px; font-size: 23px; }
   .bp-gt tbody th { white-space: normal; min-width: 104px; max-width: 120px; }
-  .bp-gt td.bp-pr { min-width: 150px; }
+  .bp-gt td.bp-pr { min-width: 130px; }
   .bp-shots { justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; margin: 24px -18px 0; padding: 20px 18px 8px; gap: 14px; scroll-padding-inline: 18px; }
   .bp-shots figure { flex: 0 0 62vw; margin: 0; transform: none !important; scroll-snap-align: start; }
   .bp-shots figure:last-child { margin-right: 18px; }
   .bp-shotswipe { display: block; margin: 8px 0 0; font-size: 13.5px; font-weight: 600; color: var(--p-acc); text-align: center; }
   .bp-swipe { display: block; }
-  .bp-gt { min-width: 860px; }
+  .bp-gt { min-width: 720px; }
+  .bp-ndl > div { grid-template-columns: 84px 1fr; }
   .bp-glance { margin-inline: -18px; }
-  .bp-glance .bp-h, .bp-glance .bp-swipe, .bp-glance .bp-gnote { padding-inline: 18px; }
+  .bp-glance .bp-h, .bp-glance .bp-swipe, .bp-glance .bp-tmark { padding-inline: 18px; }
   .bp-tablewrap { border-radius: 0; border-left: 0; border-right: 0; }
   .bp-tscroll::after { border-radius: 0; }
   .bp-act .bp-btn { width: 100%; justify-content: center; }
@@ -336,7 +346,17 @@ img.bp-icon { background: none; object-fit: cover; }
       </ul>
     </section>
     <p class="bp-gnote bp-hubnote">Want every row for every app? <a href="../compare.html">The full comparison</a>. What Surfacing asks for each condition: <a href="../conditions/">Conditions</a>.</p>
-    <p class="bp-crisis">Surfacing is a tracking tool, not a medical device. In a crisis in the US, call or text 988; elsewhere, local emergency services.</p>
+  </div>
+  <div class="bp-col">
+    <section class="bp-notes" id="notes">
+      <h2 class="bp-h">Notes</h2>
+      <dl class="bp-ndl">
+        <div><dt>Checked</dt><dd>Store details on every page checked December 31, 2026. Prices and ratings change.</dd></div>
+        <div><dt>Data</dt><dd>Each page's Data column is the top heading of the App Store privacy label, what the developer told Apple. Ads is Google Play's &quot;Contains ads&quot; label.</dd></div>
+        <div><dt>Surfacing</dt><dd>Free with no account: <a href="../download.html">download page</a>. Collects no data: <a href="../privacy.html">privacy policy</a> and the <a href="https://apps.apple.com/us/app/surfacing/id6764362634" target="_blank" rel="noopener">App Store</a> and <a href="https://play.google.com/store/apps/datasafety?id=com.surfacing.app&hl=en_US" target="_blank" rel="noopener">Google Play</a> labels. Not a medical device: <a href="../clinicians.html">for clinicians</a>. Checked December 31, 2026.</dd></div>
+      </dl>
+      <p class="bp-crisis">Surfacing is a tracking tool, not a medical device. In a crisis in the US, call or text 988; elsewhere, local emergency services.</p>
+    </section>
   </div>
 </main>
 

@@ -115,16 +115,16 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-table thead th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--p-mute); background: var(--p-soft); }
 .bp-table tbody tr:nth-child(even) td, .bp-table tbody tr:nth-child(even) th { background: #FAF9F5; }
 .bp-table tbody th { position: sticky; left: 0; background: #fff; font-weight: 700; white-space: nowrap; }
-.bp-glance { margin-top: 36px; max-width: 1200px; }
+.bp-glance { margin-top: 36px; max-width: 920px; }
 .bp-glance .bp-h { font-size: 24px; margin: 0 0 12px; }
 .bp-gt { font-size: 14px; min-width: 0; }
 .bp-gt td { white-space: nowrap; }
 .bp-gt td.bp-pr, .bp-gt td.bp-ns, .bp-gt td.bp-pf { white-space: normal; }
-.bp-gt td.bp-pf { min-width: 120px; }
-.bp-gt td.bp-pr { min-width: 150px; }
-.bp-gt td.bp-ns { min-width: 110px; }
+.bp-gt td.bp-pf { min-width: 100px; }
+.bp-gt td.bp-pr { min-width: 120px; max-width: 170px; }
+.bp-gt td.bp-ns { min-width: 0; }
 .bp-gt td.bp-g { color: #0B6F65; font-weight: 600; }
-.bp-gt th, .bp-gt td { padding: 10px 12px; }
+.bp-gt th, .bp-gt td { padding: 10px 10px; }
 .bp-gt thead th { font-size: 11px; line-height: 1.35; vertical-align: bottom; }
 .bp-gt thead th:first-child { position: sticky; left: 0; z-index: 2; }
 .bp-gt tbody th { z-index: 1; box-shadow: 1px 0 0 var(--p-line); white-space: normal; min-width: 110px; max-width: 170px; }
@@ -133,6 +133,15 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-gt td.bp-y::before { content: "\2713"; margin-right: 5px; color: var(--p-acc); font-weight: 800; }
 .bp-gt td.bp-ns { color: var(--p-mute); font-style: italic; }
 .bp-gnote { margin: 10px 2px 0; font-size: 13.5px; color: var(--p-mute); }
+.bp-tmark { margin: 8px 2px 0; font-size: 13px; }
+.bp-tmark a { color: var(--p-mute) !important; text-decoration: underline; text-decoration-color: var(--p-line); text-underline-offset: 3px; }
+.bp-notes { margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--p-line); scroll-margin-top: calc(var(--nav-h) + 16px); }
+.bp-notes .bp-h { font-size: 20px; margin-bottom: 12px; }
+.bp-ndl { margin: 0; font-size: 14px; line-height: 1.5; color: var(--p-mute); }
+.bp-ndl > div { display: grid; grid-template-columns: 96px 1fr; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--p-line); }
+.bp-ndl dt { font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--p-ink); padding-top: 2px; }
+.bp-ndl dd { margin: 0; }
+.bp-notes .bp-crisis { margin-top: 20px; font-size: 14.5px; }
 .bp-picked { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .bp-picked p { margin: 0; font-size: 15.5px; color: #3D444D; }
 .bp-picked strong { display: block; color: var(--p-ink); margin-bottom: 4px; }
@@ -164,7 +173,7 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-tscroll.bp-end::after { opacity: 0; }
 .bp-gt tr.bp-usrow th, .bp-gt tr.bp-usrow td { background: #F3FAF8 !important; }
 /* WCAG 2.5.8: every tap target at least 24px tall */
-.bp-crumbs a, .bp-also a, .bp-gt tbody th a, .bp-esrc li a, .bp-gsrc a, .bp-quote a, .bp-hubnote a, .bp-paper ~ footer a { display: inline-block; min-height: 24px; min-width: 24px; line-height: 24px; }
+.bp-crumbs a, .bp-also a, .bp-gt tbody th a, .bp-esrc li a, .bp-gsrc a, .bp-quote a, .bp-hubnote a, .bp-tmark a, .bp-ndl a, .bp-paper ~ footer a { display: inline-block; min-height: 24px; min-width: 24px; line-height: 24px; }
 .bp-paper ~ footer a:has(svg) { display: inline-flex; align-items: center; justify-content: center; }
 .bp-esrc summary, .bp-gsrc summary { min-height: 24px; line-height: 24px; padding: 2px 0; }
 .bp-shotswipe { display: none; }
@@ -178,15 +187,16 @@ img.bp-icon { background: none; object-fit: cover; }
   .bp-name { font-size: 27px; }
   .bp-tile { width: 52px; height: 52px; font-size: 23px; }
   .bp-gt tbody th { white-space: normal; min-width: 104px; max-width: 120px; }
-  .bp-gt td.bp-pr { min-width: 150px; }
+  .bp-gt td.bp-pr { min-width: 130px; }
   .bp-shots { justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; margin: 24px -18px 0; padding: 20px 18px 8px; gap: 14px; scroll-padding-inline: 18px; }
   .bp-shots figure { flex: 0 0 62vw; margin: 0; transform: none !important; scroll-snap-align: start; }
   .bp-shots figure:last-child { margin-right: 18px; }
   .bp-shotswipe { display: block; margin: 8px 0 0; font-size: 13.5px; font-weight: 600; color: var(--p-acc); text-align: center; }
   .bp-swipe { display: block; }
-  .bp-gt { min-width: 860px; }
+  .bp-gt { min-width: 720px; }
+  .bp-ndl > div { grid-template-columns: 84px 1fr; }
   .bp-glance { margin-inline: -18px; }
-  .bp-glance .bp-h, .bp-glance .bp-swipe, .bp-glance .bp-gnote { padding-inline: 18px; }
+  .bp-glance .bp-h, .bp-glance .bp-swipe, .bp-glance .bp-tmark { padding-inline: 18px; }
   .bp-tablewrap { border-radius: 0; border-left: 0; border-right: 0; }
   .bp-tscroll::after { border-radius: 0; }
   .bp-act .bp-btn { width: 100%; justify-content: center; }
@@ -243,22 +253,19 @@ img.bp-icon { background: none; object-fit: cover; }
     <div class="bp-tscroll">
     <div class="bp-tablewrap" tabindex="0" role="region" aria-label="Comparison table, scrolls sideways">
     <table class="bp-table bp-gt">
-      <thead><tr><th scope="col">App</th><th scope="col">Price</th><th scope="col">Account</th><th scope="col">Ads (Google Play)</th><th scope="col">Data collected (App Store)</th><th scope="col">Clinician report</th><th scope="col">Therapy or program</th><th scope="col">App Store rating</th></tr></thead>
+      <thead><tr><th scope="col">App</th><th scope="col">Price</th><th scope="col">Account</th><th scope="col">Ads</th><th scope="col">Data</th><th scope="col">Report</th><th scope="col">Program</th><th scope="col">Rating</th></tr></thead>
       <tbody>
-        <tr class="bp-usrow"><th scope="row"><a href="#app-surfacing">Surfacing</a><span class="bp-ours">Ours</span></th><td class="bp-pr">Free, nothing to buy</td><td class="bp-g">Not needed</td><td class="bp-g">No</td><td class="bp-g">Data Not Collected</td><td class="bp-y">Yes, free</td><td>No</td><td>5.0 (6)</td></tr>
-        <tr><th scope="row"><a href="#app-bearable">Bearable</a></th><td class="bp-pr">Free; Premium $6.99 a month or $34.99 a year</td><td>Required</td><td class="bp-g">No</td><td>Data Used to Track You</td><td>Partly</td><td>No</td><td>4.8 (7,016)</td></tr>
-        <tr><th scope="row"><a href="#app-daylio">Daylio</a></th><td class="bp-pr">Free; Premium from $4.99</td><td class="bp-g">Not needed</td><td>Yes</td><td>Data Not Linked to You</td><td>Partly</td><td>No</td><td>4.8 (63,408)</td></tr>
-        <tr><th scope="row"><a href="#app-how-we-feel">How We Feel</a></th><td class="bp-pr">Free</td><td>Optional</td><td class="bp-g">No</td><td>Data Linked to You</td><td>Partly</td><td>No</td><td>4.9 (30,814)</td></tr>
+        <tr class="bp-usrow"><th scope="row"><a href="#app-surfacing">Surfacing</a><span class="bp-ours">Ours</span></th><td class="bp-pr">Free, nothing to buy</td><td class="bp-g">Not needed</td><td class="bp-g">No</td><td class="bp-g">Not collected</td><td class="bp-y">Yes, free</td><td>No</td><td>5.0 (6)</td></tr>
+        <tr><th scope="row"><a href="#app-bearable">Bearable</a></th><td class="bp-pr">Free; Premium $6.99/mo or $34.99/yr</td><td>Required</td><td class="bp-g">No</td><td>Used to track you</td><td>Partly</td><td>No</td><td>4.8 (7,016)</td></tr>
+        <tr><th scope="row"><a href="#app-daylio">Daylio</a></th><td class="bp-pr">Free; Premium from $4.99</td><td class="bp-g">Not needed</td><td>Yes</td><td>Not linked to you</td><td>Partly</td><td>No</td><td>4.8 (63,408)</td></tr>
+        <tr><th scope="row"><a href="#app-how-we-feel">How We Feel</a></th><td class="bp-pr">Free</td><td>Optional</td><td class="bp-g">No</td><td>Linked to you</td><td>Partly</td><td>No</td><td>4.9 (30,814)</td></tr>
       </tbody>
     </table>
     </div>
     </div>
-    <p class="bp-gnote">Store details checked December 31, 2026. Prices and ratings change.</p>
-    <p class="bp-gnote">Data collected is the top heading of each App Store privacy label, what the developer told Apple. Ads is Google Play's &quot;Contains ads&quot; label, the only store that shows one; an app not on Google Play says No Play listing.</p>
-    <p class="bp-gnote">Has sign-in: the developer describes signing in but not whether you must. Therapy or program: what the listing says the app offers beyond tracking.</p>
+    <p class="bp-tmark"><a href="#notes">* What each column means, and when it was checked: notes at the bottom</a></p>
   </div>
   <div class="bp-col">
-    <p class="bp-crisis">Apps are not a substitute for treatment. In a crisis in the US, call or text 988; elsewhere, contact local emergency services.</p>
     <div class="bp-entries">
     <article class="bp-entry bp-us" id="app-surfacing">
       <p class="bp-kick"><span class="bp-rank">01</span>Best free private tracker<span class="bp-ours">Ours</span></p>
@@ -271,7 +278,7 @@ img.bp-icon { background: none; object-fit: cover; }
       </div>
       <dl class="bp-spec"><div><dt>Price</dt><dd>Free. Nothing to buy.</dd></div><div><dt>Account</dt><dd>Not needed</dd></div><div><dt>Collects</dt><dd>Data Not Collected</dd></div><div><dt>Platforms</dt><dd>iPhone, Android</dd></div></dl>
       <p class="bp-act"><a class="bp-btn" href="../download.html">Get Surfacing free</a><span class="bp-also"><a href="https://apps.apple.com/us/app/surfacing/id6764362634" target="_blank" rel="noopener">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" target="_blank" rel="noopener">Google Play</a> · <a href="../conditions/bpd.html">What it asks for BPD</a></span></p>
-      <details class="bp-esrc"><summary>Sources</summary><ul><li><a href="https://surfacingapp.com/conditions/bpd.html" target="_blank" rel="noopener">Surfacing: the BPD page (its questions come from the app, version 1.6.34)</a>, checked December 31, 2026</li><li><a href="https://apps.apple.com/us/app/surfacing/id6764362634" target="_blank" rel="noopener">Surfacing on the App Store (privacy label, price)</a>, checked December 31, 2026</li><li><a href="https://play.google.com/store/apps/datasafety?id=com.surfacing.app&amp;hl=en_US" target="_blank" rel="noopener">Surfacing on Google Play, Data safety</a>, checked December 31, 2026</li><li><a href="https://surfacingapp.com/hipaa.html" target="_blank" rel="noopener">Surfacing: privacy and data handling</a>, checked December 31, 2026</li><li><a href="https://surfacingapp.com/reporting.html" target="_blank" rel="noopener">Surfacing: the clinician report</a>, checked December 31, 2026</li></ul></details>
+      <details class="bp-esrc"><summary>Sources</summary><ul><li><a href="https://surfacingapp.com/conditions/bpd.html" target="_blank" rel="noopener">Surfacing: the BPD page (the questions it asks, from the app, version 1.6.34)</a>, checked December 31, 2026</li><li><a href="https://surfacingapp.com/download.html" target="_blank" rel="noopener">Surfacing: download page (free, no subscriptions or paywalls, no account, iPhone and Android)</a>, checked December 31, 2026</li><li><a href="https://surfacingapp.com/" target="_blank" rel="noopener">Surfacing: home page (ad-free, paywall-free, no account)</a>, checked December 31, 2026</li><li><a href="https://surfacingapp.com/privacy.html" target="_blank" rel="noopener">Surfacing: privacy policy (collects no data, no account, entries stay on the phone, no cloud backup, a tracking tool that does not replace care)</a>, checked December 31, 2026</li><li><a href="https://apps.apple.com/us/app/surfacing/id6764362634" target="_blank" rel="noopener">Surfacing on the App Store (privacy label, price, rating)</a>, checked December 31, 2026</li><li><a href="https://play.google.com/store/apps/datasafety?id=com.surfacing.app&amp;hl=en_US" target="_blank" rel="noopener">Surfacing on Google Play, Data safety (no data collected or shared)</a>, checked December 31, 2026</li><li><a href="https://surfacingapp.com/sample-report.html" target="_blank" rel="noopener">Surfacing: a sample clinician report (charts, filters and a chart builder)</a>, checked December 31, 2026</li><li><a href="https://surfacingapp.com/clinicians.html" target="_blank" rel="noopener">Surfacing for clinicians (the report is free and opens in any browser, nothing to install; not a medical device)</a>, checked December 31, 2026</li><li><a href="https://surfacingapp.com/hipaa.html" target="_blank" rel="noopener">Surfacing: HIPAA-aligned design (AES-256 encryption on the phone, no servers)</a>, checked December 31, 2026</li></ul></details>
     </article>
     <article class="bp-entry" id="app-bearable">
       <p class="bp-kick"><span class="bp-rank">02</span>Best for customizing what you track</p>
@@ -335,29 +342,38 @@ img.bp-icon { background: none; object-fit: cover; }
         <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge-official" target="_blank" rel="noopener"><img class="sb-img sb-google" src="../assets/badges/google-play-en.png" alt="Get it on Google Play" width="154" height="60" style="--s:1.4881;--t:0.244;--r:0.244;--b:0.244;--l:0.244"></a>
       </div>
     </section>
+    <section class="bp-notes" id="notes">
+      <h2 class="bp-h">Notes</h2>
+      <dl class="bp-ndl"><div><dt>Checked</dt><dd>Store details checked December 31, 2026. Prices and ratings change.</dd></div><div><dt>Data</dt><dd>The top heading of each app's App Store privacy label, which is what the developer told Apple: Not collected, Not linked to you, Linked to you, or Used to track you. No listing: the app is not on the App Store.</dd></div><div><dt>Ads</dt><dd>Google Play's &quot;Contains ads&quot; label, the only store that shows one. No listing: the app is not on Google Play.</dd></div><div><dt>Rating</dt><dd>The US App Store rating, with the number of ratings in brackets.</dd></div><div><dt>Account</dt><dd>Has sign-in: the developer describes signing in but not whether you must.</dd></div><div><dt>Report</dt><dd>Partly: an export you can share, such as CSV or PDF, with no feature for a clinician stated.</dd></div><div><dt>Program</dt><dd>What the listing says the app offers beyond tracking: therapy, a link to a care team, a guided program or self-help tools.</dd></div><div><dt>Not listed</dt><dd>The developer's own documents do not say. Each app's Sources lists what was checked.</dd></div><div><dt>Surfacing</dt><dd>Each fact about Surfacing cites Surfacing's own pages and store listings, in its Sources and in the list below.</dd></div></dl>
+      <p class="bp-crisis">Apps are not a substitute for treatment. In a crisis in the US, call or text 988; elsewhere, contact local emergency services.</p>
+    </section>
     <details class="bp-gsrc" id="sources">
-      <summary>All sources (19)</summary>
+      <summary>All sources (23)</summary>
       <p>US App Store and Google Play listings and each app's own site. Privacy labels are what each developer told the store. Store listings, ratings and privacy labels checked December 31, 2026; every other fact on the date beside its source. Surfacing version 1.6.34. The long version: <a href="../compare.html#c-bpd">Surfacing compared</a>.</p>
       <ol>
-      <li id="src-1"><a href="https://surfacingapp.com/conditions/bpd.html" target="_blank" rel="noopener">Surfacing: the BPD page (its questions come from the app, version 1.6.34)</a>, checked December 31, 2026</li>
-      <li id="src-2"><a href="https://apps.apple.com/us/app/surfacing/id6764362634" target="_blank" rel="noopener">Surfacing on the App Store (privacy label, price)</a>, checked December 31, 2026</li>
-      <li id="src-3"><a href="https://play.google.com/store/apps/datasafety?id=com.surfacing.app&amp;hl=en_US" target="_blank" rel="noopener">Surfacing on Google Play, Data safety</a>, checked December 31, 2026</li>
-      <li id="src-4"><a href="https://surfacingapp.com/hipaa.html" target="_blank" rel="noopener">Surfacing: privacy and data handling</a>, checked December 31, 2026</li>
-      <li id="src-5"><a href="https://surfacingapp.com/reporting.html" target="_blank" rel="noopener">Surfacing: the clinician report</a>, checked December 31, 2026</li>
-      <li id="src-6"><a href="https://apps.apple.com/us/app/id1482581097" target="_blank" rel="noopener">Bearable on the App Store</a>, checked December 17, 2026</li>
-      <li id="src-7"><a href="https://bearable.app/pricing" target="_blank" rel="noopener">Bearable: bearable.app/pricing</a>, checked December 17, 2026</li>
-      <li id="src-8"><a href="https://bearable.app/support/common-questions/why-do-i-need-to-create-an-account/" target="_blank" rel="noopener">Bearable: bearable.app/support/common-questions/why-do-i-need-to-create-an-account</a>, checked December 17, 2026</li>
-      <li id="src-9"><a href="https://play.google.com/store/apps/details?id=com.bearable&amp;hl=en_US" target="_blank" rel="noopener">Bearable on Google Play</a>, checked December 17, 2026</li>
-      <li id="src-10"><a href="https://bearable.app/support-archive/page/4/" target="_blank" rel="noopener">Bearable: bearable.app/support-archive/page/4</a>, checked December 17, 2026</li>
-      <li id="src-11"><a href="https://daylio.net/faq/docs/daylio-faq/tutorials/create-and-manage-moods/" target="_blank" rel="noopener">Daylio: daylio.net/faq/docs/daylio-faq/tutorials/create-and-manage-moods</a>, checked December 17, 2026</li>
-      <li id="src-12"><a href="https://play.google.com/store/apps/details?id=net.daylio&amp;hl=en_US" target="_blank" rel="noopener">Daylio on Google Play</a>, checked December 17, 2026</li>
-      <li id="src-13"><a href="https://apps.apple.com/us/app/id1194023242" target="_blank" rel="noopener">Daylio on the App Store</a>, checked December 17, 2026</li>
-      <li id="src-14"><a href="https://daylio.net/faq/docs/daylio-faq/about/how-secure-is-my-data/" target="_blank" rel="noopener">Daylio: daylio.net/faq/docs/daylio-faq/about/how-secure-is-my-data</a>, checked December 17, 2026</li>
-      <li id="src-15"><a href="https://daylio.net/privacy-policy" target="_blank" rel="noopener">Daylio: daylio.net/privacy-policy</a>, checked December 17, 2026</li>
-      <li id="src-16"><a href="https://healthify.nz/apps/h/how-we-feel-app" target="_blank" rel="noopener">How We Feel: healthify.nz/apps/h/how-we-feel-app</a>, checked December 17, 2026</li>
-      <li id="src-17"><a href="https://apps.apple.com/us/app/id1562706384" target="_blank" rel="noopener">How We Feel on the App Store</a>, checked December 17, 2026</li>
-      <li id="src-18"><a href="https://play.google.com/store/apps/details?id=org.howwefeel.moodmeter&amp;hl=en_US" target="_blank" rel="noopener">How We Feel on Google Play</a>, checked December 17, 2026</li>
-      <li id="src-19"><a href="https://howwefeel.org/privacy-policy/" target="_blank" rel="noopener">How We Feel: howwefeel.org/privacy-policy</a>, checked December 17, 2026</li>
+      <li id="src-1"><a href="https://surfacingapp.com/conditions/bpd.html" target="_blank" rel="noopener">Surfacing: the BPD page (the questions it asks, from the app, version 1.6.34)</a>, checked December 31, 2026</li>
+      <li id="src-2"><a href="https://surfacingapp.com/download.html" target="_blank" rel="noopener">Surfacing: download page (free, no subscriptions or paywalls, no account, iPhone and Android)</a>, checked December 31, 2026</li>
+      <li id="src-3"><a href="https://surfacingapp.com/" target="_blank" rel="noopener">Surfacing: home page (ad-free, paywall-free, no account)</a>, checked December 31, 2026</li>
+      <li id="src-4"><a href="https://surfacingapp.com/privacy.html" target="_blank" rel="noopener">Surfacing: privacy policy (collects no data, no account, entries stay on the phone, no cloud backup, a tracking tool that does not replace care)</a>, checked December 31, 2026</li>
+      <li id="src-5"><a href="https://apps.apple.com/us/app/surfacing/id6764362634" target="_blank" rel="noopener">Surfacing on the App Store (privacy label, price, rating)</a>, checked December 31, 2026</li>
+      <li id="src-6"><a href="https://play.google.com/store/apps/datasafety?id=com.surfacing.app&amp;hl=en_US" target="_blank" rel="noopener">Surfacing on Google Play, Data safety (no data collected or shared)</a>, checked December 31, 2026</li>
+      <li id="src-7"><a href="https://surfacingapp.com/sample-report.html" target="_blank" rel="noopener">Surfacing: a sample clinician report (charts, filters and a chart builder)</a>, checked December 31, 2026</li>
+      <li id="src-8"><a href="https://surfacingapp.com/clinicians.html" target="_blank" rel="noopener">Surfacing for clinicians (the report is free and opens in any browser, nothing to install; not a medical device)</a>, checked December 31, 2026</li>
+      <li id="src-9"><a href="https://surfacingapp.com/hipaa.html" target="_blank" rel="noopener">Surfacing: HIPAA-aligned design (AES-256 encryption on the phone, no servers)</a>, checked December 31, 2026</li>
+      <li id="src-10"><a href="https://apps.apple.com/us/app/id1482581097" target="_blank" rel="noopener">Bearable on the App Store</a>, checked December 17, 2026</li>
+      <li id="src-11"><a href="https://bearable.app/pricing" target="_blank" rel="noopener">Bearable: bearable.app/pricing</a>, checked December 17, 2026</li>
+      <li id="src-12"><a href="https://bearable.app/support/common-questions/why-do-i-need-to-create-an-account/" target="_blank" rel="noopener">Bearable: bearable.app/support/common-questions/why-do-i-need-to-create-an-account</a>, checked December 17, 2026</li>
+      <li id="src-13"><a href="https://play.google.com/store/apps/details?id=com.bearable&amp;hl=en_US" target="_blank" rel="noopener">Bearable on Google Play</a>, checked December 17, 2026</li>
+      <li id="src-14"><a href="https://bearable.app/support-archive/page/4/" target="_blank" rel="noopener">Bearable: bearable.app/support-archive/page/4</a>, checked December 17, 2026</li>
+      <li id="src-15"><a href="https://daylio.net/faq/docs/daylio-faq/tutorials/create-and-manage-moods/" target="_blank" rel="noopener">Daylio: daylio.net/faq/docs/daylio-faq/tutorials/create-and-manage-moods</a>, checked December 17, 2026</li>
+      <li id="src-16"><a href="https://play.google.com/store/apps/details?id=net.daylio&amp;hl=en_US" target="_blank" rel="noopener">Daylio on Google Play</a>, checked December 17, 2026</li>
+      <li id="src-17"><a href="https://apps.apple.com/us/app/id1194023242" target="_blank" rel="noopener">Daylio on the App Store</a>, checked December 17, 2026</li>
+      <li id="src-18"><a href="https://daylio.net/faq/docs/daylio-faq/about/how-secure-is-my-data/" target="_blank" rel="noopener">Daylio: daylio.net/faq/docs/daylio-faq/about/how-secure-is-my-data</a>, checked December 17, 2026</li>
+      <li id="src-19"><a href="https://daylio.net/privacy-policy" target="_blank" rel="noopener">Daylio: daylio.net/privacy-policy</a>, checked December 17, 2026</li>
+      <li id="src-20"><a href="https://healthify.nz/apps/h/how-we-feel-app" target="_blank" rel="noopener">How We Feel: healthify.nz/apps/h/how-we-feel-app</a>, checked December 17, 2026</li>
+      <li id="src-21"><a href="https://apps.apple.com/us/app/id1562706384" target="_blank" rel="noopener">How We Feel on the App Store</a>, checked December 17, 2026</li>
+      <li id="src-22"><a href="https://play.google.com/store/apps/details?id=org.howwefeel.moodmeter&amp;hl=en_US" target="_blank" rel="noopener">How We Feel on Google Play</a>, checked December 17, 2026</li>
+      <li id="src-23"><a href="https://howwefeel.org/privacy-policy/" target="_blank" rel="noopener">How We Feel: howwefeel.org/privacy-policy</a>, checked December 17, 2026</li>
       </ol>
     </details>
   </div>
