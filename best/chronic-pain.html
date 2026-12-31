@@ -36,7 +36,7 @@
 /* Light article body inside the dark site chrome. Swap these variables for a dark variant. */
 .bp-paper { --p-bg: #FBFAF7; --p-ink: #1F2328; --p-mute: #5B6470; --p-line: #E4E1DA; --p-acc: #0E8A7E; --p-acc2: #1F6FEB; --p-soft: #F2F0EA; --p-warm: #FBF3EA;
   --serif: "Iowan Old Style", "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .035 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"), var(--p-bg); color: var(--p-ink); font-size: 17px; line-height: 1.6; padding: calc(var(--nav-h) + 28px) 20px 80px; }
+  background: radial-gradient(1100px 520px at 12% 0, rgba(78,205,196,.10), transparent 70%), radial-gradient(900px 480px at 92% 6%, rgba(31,111,235,.06), transparent 70%), linear-gradient(180deg, #F4F7F6 0, var(--p-bg) 900px), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .035 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"), var(--p-bg); color: var(--p-ink); font-size: 17px; line-height: 1.6; padding: calc(var(--nav-h) + 28px) 20px 80px; }
 body:has(.bp-paper) nav { background: #050D1E; border-bottom-color: var(--border); }
 .bp-paper section { padding: 0; }
 .bp-paper a { color: var(--p-acc2); }
@@ -47,7 +47,8 @@ body:has(.bp-paper) nav { background: #050D1E; border-bottom-color: var(--border
 .bp-head > * { position: relative; }
 .bp-name a { display: inline-flex; align-items: center; gap: 16px; color: inherit !important; text-decoration: none; }
 .bp-name a:hover span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
-.bp-entries > .bp-entry:nth-child(even) { background: radial-gradient(70% 420px at 50% 0, rgba(14,138,126,.045), transparent); }
+/* Each app is its own card on the paper (operator 12/31: make it easy to tell when one app ends and the next begins) */
+.bp-entries > .bp-entry:nth-child(even) { background: #FDFDFB; }
 .bp-zoom { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 26px; }
 .bp-zoom:focus-visible { outline: 3px solid var(--p-acc2); outline-offset: 4px; }
 .bp-lb { position: fixed; inset: 0; margin: auto; padding: 0; border: 0; background: transparent; max-width: 96vw; max-height: 96vh; overflow: visible; }
@@ -73,8 +74,17 @@ body:has(.bp-paper) nav { background: #050D1E; border-bottom-color: var(--border
 img.bp-icon { background: none; object-fit: cover; }
 .bp-ours { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 6px; background: var(--p-acc); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .06em; vertical-align: 2px; }
 .bp-crisis { margin: 32px 0 0; padding: 18px 20px; background: var(--p-warm); border-radius: 12px; font-size: 15.5px; color: #4A3B2A; }
-.bp-entry { padding: 56px 0 0; margin-top: 56px; border-top: 1px solid var(--p-line); scroll-margin-top: calc(var(--nav-h) + 12px); }
-.bp-entries > .bp-entry:first-child { border-top: 0; margin-top: 24px; padding-top: 0; }
+.bp-entry { position: relative; padding: 0 40px 32px; margin: 40px -40px 0; background: #fff; border: 1px solid var(--p-line); border-radius: 18px; box-shadow: 0 1px 2px rgba(20,30,40,.04), 0 10px 30px rgba(20,30,40,.06); scroll-margin-top: calc(var(--nav-h) + 12px); overflow: hidden; }
+.bp-entries > .bp-entry:first-child { margin-top: 32px; }
+.bp-entry > .bp-kick { margin: 0 -40px 24px; padding: 14px 40px; background: var(--p-soft); border-bottom: 1px solid var(--p-line); }
+.bp-entry.bp-us { border-color: rgba(14,138,126,.45); box-shadow: 0 1px 2px rgba(20,30,40,.04), 0 12px 34px rgba(14,138,126,.12); }
+.bp-entry.bp-us > .bp-kick { background: linear-gradient(90deg, rgba(14,138,126,.14), rgba(14,138,126,.05)); border-bottom-color: rgba(14,138,126,.25); }
+.bp-entry .bp-rank { font-size: 34px; font-weight: 600; color: var(--p-acc); }
+.bp-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; padding: 0; list-style: none; }
+.bp-jump a { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 4px 12px 4px 5px; border-radius: 999px; background: #fff; border: 1px solid var(--p-line); color: var(--p-ink) !important; font-size: 14px; font-weight: 600; text-decoration: none; }
+.bp-jump a:hover { border-color: var(--p-acc); }
+.bp-jump b { font-family: var(--serif); font-weight: 600; color: var(--p-acc); font-size: 14px; min-width: 18px; text-align: right; }
+.bp-jump img, .bp-jump .bp-tile-s { width: 26px; height: 26px; border-radius: 7px; font-size: 13px; }
 .bp-kick { margin: 0 0 14px; display: flex; align-items: baseline; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--p-acc); }
 .bp-rank { font-family: var(--serif); font-size: 44px; font-weight: 300; letter-spacing: 0; color: rgba(14,138,126,.45); line-height: 1; }
 .bp-name { display: flex; align-items: center; gap: 16px; font-family: var(--serif); font-size: 32px; line-height: 1.15; font-weight: 700; margin: 0; color: var(--p-ink); }
@@ -187,6 +197,11 @@ img.bp-icon { background: none; object-fit: cover; }
   .bp-paper { padding: calc(var(--nav-h) + 20px) 18px 64px; }
   .bp-gw, .bp-spec, .bp-picked { grid-template-columns: 1fr; }
   .bp-gw { gap: 16px; }
+  .bp-entry { padding: 0 18px 24px; margin: 28px -4px 0; border-radius: 14px; }
+  .bp-entry > .bp-kick { margin: 0 -18px 18px; padding: 12px 18px; }
+  .bp-entry .bp-rank { font-size: 28px; }
+  .bp-jump { padding-inline: 18px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .bp-jump a { flex: none; }
   .bp-name { font-size: 27px; }
   .bp-tile { width: 52px; height: 52px; font-size: 23px; }
   .bp-gt tbody th { white-space: normal; min-width: 104px; max-width: 120px; }
@@ -267,6 +282,7 @@ img.bp-icon { background: none; object-fit: cover; }
     </div>
     </div>
     <p class="bp-tmark"><a href="#notes">* What each column means, and when it was checked: notes at the bottom</a></p>
+    <ul class="bp-jump" aria-label="Jump to an app"><li><a href="#app-surfacing"><b>1</b><img class="bp-tile-s bp-icon" src="../assets/icon-180.png?v=4" width="180" height="180" alt="">Surfacing</a></li><li><a href="#app-bearable"><b>2</b><img class="bp-tile-s bp-icon" src="img/icons/bearable.webp" width="64" height="64" alt="" loading="lazy" decoding="async">Bearable</a></li><li><a href="#app-manage-my-pain"><b>3</b><img class="bp-tile-s bp-icon" src="img/icons/manage-my-pain.webp" width="64" height="64" alt="" loading="lazy" decoding="async">Manage My Pain</a></li><li><a href="#app-flare"><b>4</b><img class="bp-tile-s bp-icon" src="img/icons/flare.webp" width="64" height="64" alt="" loading="lazy" decoding="async">Flare</a></li></ul>
   </div>
   <div class="bp-col">
     <div class="bp-entries">
