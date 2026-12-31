@@ -1,0 +1,183 @@
+{
+ "_about": "Which of each condition's screenshots (scripts/condition-shots.json, en) is the journal entry and which is the dashboard, by position, read from the store set's file keys (NN-entry.png, NN-charts.png) on 2026-12-31. Used by scripts/build-best.mjs. A condition missing here falls back to the generic store shots.",
+ "acute-stress": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "adhd": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "adjustment": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "agoraphobia": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "anorexia": {
+  "entry": 0,
+  "dashboard": 2
+ },
+ "arfid": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "autism": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "bdd": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "bed": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "bipolar": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "bulimia": {
+  "entry": 0,
+  "dashboard": 2
+ },
+ "chronic-pain": {
+  "entry": 0,
+  "dashboard": 2
+ },
+ "contamination-ocd": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "cyclothymia": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "dissociative": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "dysthymia": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "excoriation": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "gad": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "gambling": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "grief": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "harm-ocd": {
+  "entry": 0,
+  "dashboard": 2
+ },
+ "health-anxiety": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "ied": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "insomnia": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "mdd": {
+  "entry": 0,
+  "dashboard": 2
+ },
+ "migraine": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "nail-biting": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "ocd": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "odd": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "panic": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "panic-attack": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "pmdd": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "ptsd": {
+  "entry": 0,
+  "dashboard": 2
+ },
+ "relationship-ocd": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "rsd": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "sad": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "scrupulosity": {
+  "entry": 0,
+  "dashboard": 2
+ },
+ "social-anxiety": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "specific-phobia": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "substance-use": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "symmetry-ocd": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "tourette": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "trich": {
+  "entry": 0,
+  "dashboard": 1
+ },
+ "type-1-diabetes": {
+  "entry": 0,
+  "dashboard": 2
+ },
+ "type-2-diabetes": {
+  "entry": 0,
+  "dashboard": 2
+ }
+}

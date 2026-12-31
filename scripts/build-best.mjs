@@ -196,13 +196,18 @@ const srcToggle = (items, name) => `<details class="bp-esrc"><summary>${h('Sourc
 // ── Surfacing ────────────────────────────────────────────────────────────────
 const SKIP = new Set(['social_context', 'medication_taken']); // asked by most conditions; the condition page lists them
 const nQuestions = id => (TRIGGER_CONDITIONS.has(id) ? 1 : 0) + builtInFieldsFor(id).filter(f => !SKIP.has(f.key)).length;
-// Real phone screenshots: the condition's own set (scripts/condition-shots.json, from build-condition-shots.py), the
-// 2nd and 3rd (the 1st is the title card), at full size; the store screenshots for a condition without a set.
+// Real phone screenshots, operator's rule (12/31): 1 = the condition's journal entry, 2 = its dashboard. From the
+// condition's own set (scripts/condition-shots.json, built by build-condition-shots.py); best-data/shots.json says
+// which position is which. A condition without its own set gets the generic store entry and dashboard shots
+// (SHOT_GAPS lists them; capture theirs, then rerun build-condition-shots.py).
 const COND_SHOTS = JSON.parse(readFileSync(join(HERE, 'condition-shots.json'), 'utf8')).en || {};
+const SHOT_KEYS = JSON.parse(readFileSync(join(HERE, 'best-data/shots.json'), 'utf8'));
+export const SHOT_GAPS = [];
 const shotsFor = slug => {
-  const xs = COND_SHOTS[slug];
-  if (xs?.length >= 3) return xs.slice(1, 3).map(x => ({ src: x.full || x.src, w: x.w, h: x.h, alt: x.alt }));
-  return STORE_SHOTS.filter(s => /journal-entry|condition-charts/.test(s.file)).map(s => ({ src: `/${s.file}`, w: s.width, h: s.height, alt: s.caption }));
+  const xs = COND_SHOTS[slug], k = SHOT_KEYS[slug];
+  if (xs && k && xs[k.entry] && xs[k.dashboard]) return [xs[k.entry], xs[k.dashboard]].map(x => ({ src: x.src, full: x.full || x.src, w: x.w, h: x.h, alt: x.alt }));
+  if (!SHOT_GAPS.includes(slug)) SHOT_GAPS.push(slug);
+  return ['journal-entry', 'intensity-trend'].map(key => STORE_SHOTS.find(s => s.file.includes(`-${key}.`))).map(s => ({ src: `/${s.file}`, full: `/${s.file}`, w: s.width, h: s.height, alt: s.caption }));
 };
 const surfLines = c => {
   const v = VOICE.surfacing, n = nQuestions(c.id), short = copy[c.id].short;
@@ -212,9 +217,9 @@ const surfEntry = (c, rank) => {
   const slug = slugOf(c), short = copy[c.id].short, L = surfLines(c), page = `${SITE}/conditions/${slug}.html`;
   return `    <article class="bp-entry bp-us" id="app-surfacing">
       <p class="bp-kick"><span class="bp-rank">${String(rank).padStart(2, '0')}</span>${h('Best free private tracker')}<span class="bp-ours">${h('Ours')}</span></p>
-      <h2 class="bp-name">${usTile('')}Surfacing</h2>
+      <h2 class="bp-name"><a href="../download.html">${usTile('')}<span>Surfacing</span></a></h2>
       <p class="bp-verdict">${esc(L.verdict)}</p>
-      <div class="bp-shots">${shotsFor(slug).map(s => `<figure><img src="${esc(s.src)}" width="${s.w}" height="${s.h}" loading="lazy" decoding="async" alt="${esc(s.alt)}"></figure>`).join('')}</div>
+      <div class="bp-shots">${shotsFor(slug).map(s => `<figure><button type="button" class="bp-zoom" data-full="${esc(s.full)}" aria-label="${h('Open full size')}"><img src="${esc(s.src)}"${s.full !== s.src ? ` srcset="${esc(s.src)} 390w, ${esc(s.full)} 900w" sizes="(max-width: 760px) 70vw, 260px"` : ''} width="${s.w}" height="${s.h}" loading="lazy" decoding="async" alt="${esc(s.alt)}"></button></figure>`).join('')}</div>
       ${lists(L.good, L.watch)}
       ${specs([['Price', VOICE.surfacing.price], ['Account', 'No'], ['Collects', 'Data Not Collected'], ['Platforms', VOICE.surfacing.platforms]])}
       <p class="bp-act"><a class="bp-btn" href="../download.html">${h('Get Surfacing free')}</a><span class="bp-also"><a href="${APP_STORE}"${ext}>App Store</a> · <a href="${PLAY_STORE}"${ext}>Google Play</a> · <a href="../conditions/${slug}.html">${h('What it asks for {name}', { name: short })}</a></span></p>
@@ -231,7 +236,7 @@ const entry = (a, general, c, rank) => {
   const items = [...new Map(facts.flatMap(f => f.src.map(u => [u, [u, f.checked || CHECKED]]))).values()];
   return `    <article class="bp-entry" id="${anchor(a)}">
       <p class="bp-kick"><span class="bp-rank">${String(rank).padStart(2, '0')}</span>${h('Best for {x}', { x: verdictFor(a) })}</p>
-      <h2 class="bp-name">${tile(a)}${esc(a.name)}</h2>${general ? `\n      <p class="bp-gen">${h('A general tracker, not made for {name}.', { name: copy[c.id].short })}</p>` : ''}
+      <h2 class="bp-name"><a href="${esc(main)}"${ext}>${tile(a)}<span>${esc(a.name)}</span></a></h2>${general ? `\n      <p class="bp-gen">${h('A general tracker, not made for {name}.', { name: copy[c.id].short })}</p>` : ''}
       <p class="bp-verdict">${esc(v.verdict)}</p>
       ${lists(v.good.slice(0, 2), v.watch)}
       ${specs([['Price', v.price], ['Account', accountShort(a.account.v)], ['Collects', dataShort(a.apple.v)], ['Platforms', v.platforms]])}
@@ -254,11 +259,26 @@ const STYLE = `<style>
 /* Light article body inside the dark site chrome. Swap these variables for a dark variant. */
 .bp-paper { --p-bg: #FBFAF7; --p-ink: #1F2328; --p-mute: #5B6470; --p-line: #E4E1DA; --p-acc: #0E8A7E; --p-acc2: #1F6FEB; --p-soft: #F2F0EA; --p-warm: #FBF3EA;
   --serif: "Iowan Old Style", "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
-  background: var(--p-bg); color: var(--p-ink); font-size: 17px; line-height: 1.6; padding: calc(var(--nav-h) + 28px) 20px 80px; }
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .035 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"), var(--p-bg); color: var(--p-ink); font-size: 17px; line-height: 1.6; padding: calc(var(--nav-h) + 28px) 20px 80px; }
 body:has(.bp-paper) nav { background: #050D1E; border-bottom-color: var(--border); }
 .bp-paper section { padding: 0; }
 .bp-paper a { color: var(--p-acc2); }
 .bp-col { max-width: 760px; margin: 0 auto; }
+.bp-head { position: relative; }
+.bp-head::before { content: ""; position: absolute; z-index: 0; inset: -60px -18% -30px; pointer-events: none;
+  background: radial-gradient(30% 60% at 30% 50%, rgba(14,138,126,.11), transparent 70%), radial-gradient(26% 55% at 70% 40%, rgba(31,111,235,.07), transparent 70%); }
+.bp-head > * { position: relative; }
+.bp-name a { display: inline-flex; align-items: center; gap: 16px; color: inherit !important; text-decoration: none; }
+.bp-name a:hover span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.bp-entries > .bp-entry:nth-child(even) { background: radial-gradient(70% 420px at 50% 0, rgba(14,138,126,.045), transparent); }
+.bp-zoom { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 26px; }
+.bp-zoom:focus-visible { outline: 3px solid var(--p-acc2); outline-offset: 4px; }
+.bp-lb { position: fixed; inset: 0; margin: auto; padding: 0; border: 0; background: transparent; max-width: 96vw; max-height: 96vh; overflow: visible; }
+.bp-lb::backdrop { background: rgba(5,13,30,.86); }
+.bp-lb img { display: block; max-width: 96vw; max-height: 92vh; width: auto; height: auto; border-radius: 18px; cursor: zoom-out; }
+.bp-lbx { position: absolute; top: -14px; right: -14px; width: 40px; height: 40px; border-radius: 50%; border: 0; background: #fff; color: #1F2328; font-size: 26px; line-height: 1; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,.3); }
+@media (prefers-reduced-motion: no-preference) { .bp-lb[open] { animation: bp-in .18s ease-out; } }
+@keyframes bp-in { from { opacity: 0; transform: scale(.97); } }
 .bp-wide { max-width: 960px; margin: 0 auto; }
 .bp-crumbs { font-size: 14px; color: var(--p-mute); }
 .bp-crumbs a { color: var(--p-mute); text-decoration: none; }
@@ -270,20 +290,11 @@ body:has(.bp-paper) nav { background: #050D1E; border-bottom-color: var(--border
 .bp-by img { width: 32px; height: 32px; border-radius: 50%; }
 .bp-by strong { color: var(--p-ink); font-weight: 600; }
 .bp-by-dark { color: var(--text3); } .bp-by-dark strong { color: var(--text); }
-.bp-tiles { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 14px; margin: 40px auto 0; }
-.bp-qt { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 18px 16px 16px; background: #fff; border: 1px solid var(--p-line); border-radius: 14px; text-decoration: none; color: var(--p-ink) !important; }
-.bp-qt:hover { border-color: #C9C4B8; }
-.bp-qt.bp-us { border: 2px solid var(--p-acc); }
-.bp-qt .bp-num { position: absolute; top: 8px; right: 14px; font-family: var(--serif); font-size: 46px; font-weight: 300; line-height: 1; color: rgba(14,138,126,.35); }
-.bp-qt strong { font-size: 17px; font-weight: 700; line-height: 1.25; margin-top: 6px; }
-.bp-qt .bp-if { font-size: 14.5px; color: var(--p-mute); line-height: 1.45; flex: 1; }
-.bp-qt .bp-jump { font-size: 14px; font-weight: 600; color: var(--p-acc2); }
 .bp-tile, .bp-tile-s { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 64px; height: 64px; border-radius: 22%; color: #fff; font-weight: 800; font-size: 28px; font-family: var(--serif);
   background: linear-gradient(145deg, hsl(var(--h) 28% 52%), hsl(var(--h) 30% 36%)); }
 .bp-tile-s { width: 40px; height: 40px; font-size: 18px; border-radius: 10px; }
 img.bp-icon { background: none; object-fit: cover; }
 .bp-ours { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 6px; background: var(--p-acc); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .06em; vertical-align: 2px; }
-.bp-qt .bp-ours { position: absolute; top: 12px; left: 66px; margin: 0; }
 .bp-crisis { margin: 32px 0 0; padding: 18px 20px; background: var(--p-warm); border-radius: 12px; font-size: 15.5px; color: #4A3B2A; }
 .bp-entry { padding: 56px 0 0; margin-top: 56px; border-top: 1px solid var(--p-line); scroll-margin-top: calc(var(--nav-h) + 12px); }
 .bp-entries > .bp-entry:first-child { border-top: 0; margin-top: 24px; padding-top: 0; }
@@ -311,7 +322,8 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-esrc ul { margin: 8px 0 0; padding-left: 18px; }
 .bp-esrc a { overflow-wrap: anywhere; }
 .bp-shots { position: relative; display: flex; justify-content: center; gap: 0; margin: 32px 0 8px; padding: 28px 0 8px; }
-.bp-shots::before { content: ""; position: absolute; inset: 0 8%; background: radial-gradient(closest-side, rgba(14,138,126,.16), transparent); z-index: 0; }
+.bp-shots::before { content: ""; position: absolute; inset: 0 6%; z-index: 0; background: radial-gradient(closest-side, rgba(14,138,126,.16), transparent), radial-gradient(rgba(31,35,40,.16) 1px, transparent 1.5px) 0 0 / 18px 18px;
+  -webkit-mask: radial-gradient(closest-side, #000 50%, transparent); mask: radial-gradient(closest-side, #000 50%, transparent); }
 .bp-shots figure { position: relative; z-index: 1; margin: 0 -8px; width: 260px; }
 .bp-shots figure:first-child { transform: rotate(-3deg); }
 .bp-shots figure:last-child { transform: rotate(3deg) translateY(14px); }
@@ -340,9 +352,8 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-gsrc a { overflow-wrap: anywhere; }
 .bp-hub span { display: block; }
 @media (max-width: 760px) {
+  .bp-head::before { inset: -40px -20px -20px; }
   .bp-paper { padding: calc(var(--nav-h) + 20px) 18px 64px; }
-  .bp-tiles { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin: 32px -18px 0; padding: 0 18px 6px; }
-  .bp-qt { flex: 0 0 72%; scroll-snap-align: start; }
   .bp-gw, .bp-spec, .bp-picked { grid-template-columns: 1fr; }
   .bp-gw { gap: 16px; }
   .bp-name { font-size: 27px; }
@@ -413,7 +424,7 @@ const listNames = xs => xs.length < 3 ? xs.join(' and ') : `${xs.slice(0, -1).jo
 
 // ── One condition page ───────────────────────────────────────────────────────
 // Editorial layout (operator 12/31, from a study of Zapier, Wirecutter, CNET, Healthline, Forbes Health, Reflection and
-// Life Note): light article body, byline, quick-pick tiles, numbered entries that all share one
+// Life Note): light article body, byline, numbered entries that all share one
 // anatomy, Surfacing first with a real watch-out, an honest table, how we picked, bottom line. No inline footnotes:
 // each entry has its own Sources toggle, and the full numbered list sits folded at the bottom.
 const MONTH = d => new Date(`${d}T12:00:00Z`).toLocaleString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
@@ -426,9 +437,6 @@ function buildCondition(c) {
   const title = long.length <= 65 ? long : t('Best {name} Apps in {y}', { name, y: YEAR });
   const desc = t('{name} apps compared for {y}: {apps}. Price, account, privacy label and what each one is best for, with sources. From the makers of Surfacing.', { name, y: YEAR, apps: listNames(['Surfacing', ...shown.map(x => shortName(x.app))]) });
   const all = [{ us: true }, ...shown];
-  const tiles = all.map((x, i) => x.us
-    ? `      <a class="bp-qt bp-us" href="#app-surfacing"><span class="bp-num">1</span>${usTile('-s')}<span class="bp-ours">${h('Ours')}</span><strong>Surfacing</strong><span class="bp-if">${h('Best for a free, private log you can bring to your clinician')}</span><span class="bp-jump" aria-hidden="true">&darr;</span></a>`
-    : `      <a class="bp-qt" href="#${anchor(x.app)}"><span class="bp-num">${i + 1}</span>${tile(x.app, '-s')}<strong>${esc(shortName(x.app))}</strong><span class="bp-if">${h('Best for {x}', { x: verdictFor(x.app) })}</span><span class="bp-jump" aria-hidden="true">&darr;</span></a>`).join('\n');
   // Render in page order so the global source numbers run from the top down
   const entries = [surfEntry(c, 1), ...shown.map(({ app: a, general }, i) => entry(a, general, c, i + 2))].join('\n');
   const goneLine = gone.length ? `\n    <p class="bp-gen">${h('Also suggested elsewhere, but no longer in the stores: {x}.', { x: gone.map(a => a.name).join(', ') })}</p>` : '';
@@ -449,15 +457,12 @@ function buildCondition(c) {
   ] };
   const sources = SRC.map((s, i) => `      <li id="src-${i + 1}"><a href="${esc(s.url)}"${ext}>${esc(s.label)}</a>, ${h('checked {d}', { d: [...s.dates].sort().join(' and ') })}</li>`).join('\n');
   const main = `<main class="bp-paper">
-  <div class="bp-col">
+  <div class="bp-col bp-head">
     <div class="bp-crumbs" role="navigation" aria-label="${h('Breadcrumb')}"><a href="../">Surfacing</a><span aria-hidden="true">/</span><a href="./">${h('Best apps')}</a><span aria-hidden="true">/</span>${esc(short)}</div>
     <p class="bp-eyebrow">${h('Best apps {y}', { y: YEAR })}</p>
     <h1>${h('Best {name} Apps in {y}', { name, y: YEAR })}</h1>
     <p class="bp-dek">${h('{n} apps for {name}, picked for what they track, what they cost and what they collect.', { n: all.length, name: short })}</p>
     ${BYLINE()}
-  </div>
-  <div class="bp-wide bp-tiles" style="--n:${all.length}">
-${tiles}
   </div>
   <div class="bp-col">
     <p class="bp-crisis">${h('Apps are not a substitute for treatment. In a crisis in the US, call or text 988; elsewhere, contact local emergency services.')}</p>
@@ -502,7 +507,14 @@ ${sources}
       </ol>
     </details>
   </div>
-  <script>if(location.hash.startsWith('#src-'))document.getElementById('sources').open=true;</script>
+  <dialog class="bp-lb" id="bp-lb" aria-label="${h('Screenshot, full size')}"><button type="button" class="bp-lbx" aria-label="${h('Close')}">&times;</button><img alt=""></dialog>
+  <script>
+if(location.hash.startsWith('#src-'))document.getElementById('sources').open=true;
+(()=>{const d=document.getElementById('bp-lb'),im=d.querySelector('img');let from=null;
+document.querySelectorAll('.bp-zoom').forEach(b=>b.addEventListener('click',()=>{from=b;const t=b.querySelector('img');im.src=b.dataset.full;im.alt=t.alt;d.showModal();}));
+d.addEventListener('click',e=>{if(e.target===d||e.target===im||e.target.closest('.bp-lbx'))d.close();});
+d.addEventListener('close',()=>{im.removeAttribute('src');if(from)from.focus();});})();
+  </script>
 </main>`;
   return page({ url, title, desc, ld, main, source: `the Surfacing app ${VERSION}, compare-data/competitors.json (checked ${CHECKED}), best-data/voice.json and best-data/choose.json` });
 }
@@ -578,5 +590,6 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const re = /  <!-- best:start[^\n]*-->\n[\s\S]*?<!-- best:end -->\n/;
   sm = re.test(sm) ? sm.replace(re, () => block) : sm.includes('  <!-- lang -->') ? sm.replace('  <!-- lang -->', () => block + '  <!-- lang -->') : sm.replace('</urlset>', () => block + '</urlset>');
   writeFileSync(f, sm);
+  if (SHOT_GAPS.length) console.log(`best/: generic store screenshots (no own entry + dashboard set): ${SHOT_GAPS.join(', ')}`);
   console.log(`best/: ${Object.keys(pages).length} pages (${conds.length} conditions + index), year ${YEAR}, Surfacing ${VERSION}, facts of ${CHECKED}`);
 }

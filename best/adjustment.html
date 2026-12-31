@@ -36,11 +36,26 @@
 /* Light article body inside the dark site chrome. Swap these variables for a dark variant. */
 .bp-paper { --p-bg: #FBFAF7; --p-ink: #1F2328; --p-mute: #5B6470; --p-line: #E4E1DA; --p-acc: #0E8A7E; --p-acc2: #1F6FEB; --p-soft: #F2F0EA; --p-warm: #FBF3EA;
   --serif: "Iowan Old Style", "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
-  background: var(--p-bg); color: var(--p-ink); font-size: 17px; line-height: 1.6; padding: calc(var(--nav-h) + 28px) 20px 80px; }
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .035 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"), var(--p-bg); color: var(--p-ink); font-size: 17px; line-height: 1.6; padding: calc(var(--nav-h) + 28px) 20px 80px; }
 body:has(.bp-paper) nav { background: #050D1E; border-bottom-color: var(--border); }
 .bp-paper section { padding: 0; }
 .bp-paper a { color: var(--p-acc2); }
 .bp-col { max-width: 760px; margin: 0 auto; }
+.bp-head { position: relative; }
+.bp-head::before { content: ""; position: absolute; z-index: 0; inset: -60px -18% -30px; pointer-events: none;
+  background: radial-gradient(30% 60% at 30% 50%, rgba(14,138,126,.11), transparent 70%), radial-gradient(26% 55% at 70% 40%, rgba(31,111,235,.07), transparent 70%); }
+.bp-head > * { position: relative; }
+.bp-name a { display: inline-flex; align-items: center; gap: 16px; color: inherit !important; text-decoration: none; }
+.bp-name a:hover span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.bp-entries > .bp-entry:nth-child(even) { background: radial-gradient(70% 420px at 50% 0, rgba(14,138,126,.045), transparent); }
+.bp-zoom { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 26px; }
+.bp-zoom:focus-visible { outline: 3px solid var(--p-acc2); outline-offset: 4px; }
+.bp-lb { position: fixed; inset: 0; margin: auto; padding: 0; border: 0; background: transparent; max-width: 96vw; max-height: 96vh; overflow: visible; }
+.bp-lb::backdrop { background: rgba(5,13,30,.86); }
+.bp-lb img { display: block; max-width: 96vw; max-height: 92vh; width: auto; height: auto; border-radius: 18px; cursor: zoom-out; }
+.bp-lbx { position: absolute; top: -14px; right: -14px; width: 40px; height: 40px; border-radius: 50%; border: 0; background: #fff; color: #1F2328; font-size: 26px; line-height: 1; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,.3); }
+@media (prefers-reduced-motion: no-preference) { .bp-lb[open] { animation: bp-in .18s ease-out; } }
+@keyframes bp-in { from { opacity: 0; transform: scale(.97); } }
 .bp-wide { max-width: 960px; margin: 0 auto; }
 .bp-crumbs { font-size: 14px; color: var(--p-mute); }
 .bp-crumbs a { color: var(--p-mute); text-decoration: none; }
@@ -52,20 +67,11 @@ body:has(.bp-paper) nav { background: #050D1E; border-bottom-color: var(--border
 .bp-by img { width: 32px; height: 32px; border-radius: 50%; }
 .bp-by strong { color: var(--p-ink); font-weight: 600; }
 .bp-by-dark { color: var(--text3); } .bp-by-dark strong { color: var(--text); }
-.bp-tiles { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 14px; margin: 40px auto 0; }
-.bp-qt { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 18px 16px 16px; background: #fff; border: 1px solid var(--p-line); border-radius: 14px; text-decoration: none; color: var(--p-ink) !important; }
-.bp-qt:hover { border-color: #C9C4B8; }
-.bp-qt.bp-us { border: 2px solid var(--p-acc); }
-.bp-qt .bp-num { position: absolute; top: 8px; right: 14px; font-family: var(--serif); font-size: 46px; font-weight: 300; line-height: 1; color: rgba(14,138,126,.35); }
-.bp-qt strong { font-size: 17px; font-weight: 700; line-height: 1.25; margin-top: 6px; }
-.bp-qt .bp-if { font-size: 14.5px; color: var(--p-mute); line-height: 1.45; flex: 1; }
-.bp-qt .bp-jump { font-size: 14px; font-weight: 600; color: var(--p-acc2); }
 .bp-tile, .bp-tile-s { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 64px; height: 64px; border-radius: 22%; color: #fff; font-weight: 800; font-size: 28px; font-family: var(--serif);
   background: linear-gradient(145deg, hsl(var(--h) 28% 52%), hsl(var(--h) 30% 36%)); }
 .bp-tile-s { width: 40px; height: 40px; font-size: 18px; border-radius: 10px; }
 img.bp-icon { background: none; object-fit: cover; }
 .bp-ours { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 6px; background: var(--p-acc); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: .06em; vertical-align: 2px; }
-.bp-qt .bp-ours { position: absolute; top: 12px; left: 66px; margin: 0; }
 .bp-crisis { margin: 32px 0 0; padding: 18px 20px; background: var(--p-warm); border-radius: 12px; font-size: 15.5px; color: #4A3B2A; }
 .bp-entry { padding: 56px 0 0; margin-top: 56px; border-top: 1px solid var(--p-line); scroll-margin-top: calc(var(--nav-h) + 12px); }
 .bp-entries > .bp-entry:first-child { border-top: 0; margin-top: 24px; padding-top: 0; }
@@ -93,7 +99,8 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-esrc ul { margin: 8px 0 0; padding-left: 18px; }
 .bp-esrc a { overflow-wrap: anywhere; }
 .bp-shots { position: relative; display: flex; justify-content: center; gap: 0; margin: 32px 0 8px; padding: 28px 0 8px; }
-.bp-shots::before { content: ""; position: absolute; inset: 0 8%; background: radial-gradient(closest-side, rgba(14,138,126,.16), transparent); z-index: 0; }
+.bp-shots::before { content: ""; position: absolute; inset: 0 6%; z-index: 0; background: radial-gradient(closest-side, rgba(14,138,126,.16), transparent), radial-gradient(rgba(31,35,40,.16) 1px, transparent 1.5px) 0 0 / 18px 18px;
+  -webkit-mask: radial-gradient(closest-side, #000 50%, transparent); mask: radial-gradient(closest-side, #000 50%, transparent); }
 .bp-shots figure { position: relative; z-index: 1; margin: 0 -8px; width: 260px; }
 .bp-shots figure:first-child { transform: rotate(-3deg); }
 .bp-shots figure:last-child { transform: rotate(3deg) translateY(14px); }
@@ -122,9 +129,8 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-gsrc a { overflow-wrap: anywhere; }
 .bp-hub span { display: block; }
 @media (max-width: 760px) {
+  .bp-head::before { inset: -40px -20px -20px; }
   .bp-paper { padding: calc(var(--nav-h) + 20px) 18px 64px; }
-  .bp-tiles { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin: 32px -18px 0; padding: 0 18px 6px; }
-  .bp-qt { flex: 0 0 72%; scroll-snap-align: start; }
   .bp-gw, .bp-spec, .bp-picked { grid-template-columns: 1fr; }
   .bp-gw { gap: 16px; }
   .bp-name { font-size: 27px; }
@@ -172,27 +178,21 @@ img.bp-icon { background: none; object-fit: cover; }
 </div>
 
 <main class="bp-paper">
-  <div class="bp-col">
+  <div class="bp-col bp-head">
     <div class="bp-crumbs" role="navigation" aria-label="Breadcrumb"><a href="../">Surfacing</a><span aria-hidden="true">/</span><a href="./">Best apps</a><span aria-hidden="true">/</span>Adjustment disorder</div>
     <p class="bp-eyebrow">Best apps 2027</p>
     <h1>Best Adjustment Disorder Apps in 2027</h1>
     <p class="bp-dek">4 apps for Adjustment disorder, picked for what they track, what they cost and what they collect.</p>
     <p class="bp-by"><img src="../assets/icon-180.png?v=4" width="180" height="180" alt=""><span><strong>By the Surfacing team</strong> · Updated Dec 2026 · Prices checked Dec 2026</span></p>
   </div>
-  <div class="bp-wide bp-tiles" style="--n:4">
-      <a class="bp-qt bp-us" href="#app-surfacing"><span class="bp-num">1</span><img class="bp-tile-s bp-icon" src="../assets/icon-180.png?v=4" width="180" height="180" alt=""><span class="bp-ours">Ours</span><strong>Surfacing</strong><span class="bp-if">Best for a free, private log you can bring to your clinician</span><span class="bp-jump" aria-hidden="true">&darr;</span></a>
-      <a class="bp-qt" href="#app-bearable"><span class="bp-num">2</span><span class="bp-tile-s" style="--h:221" aria-hidden="true">B</span><strong>Bearable</strong><span class="bp-if">Best for customizing what you track</span><span class="bp-jump" aria-hidden="true">&darr;</span></a>
-      <a class="bp-qt" href="#app-daylio"><span class="bp-num">3</span><span class="bp-tile-s" style="--h:109" aria-hidden="true">D</span><strong>Daylio</strong><span class="bp-if">Best for a quick mood and activity diary</span><span class="bp-jump" aria-hidden="true">&darr;</span></a>
-      <a class="bp-qt" href="#app-moodfit"><span class="bp-num">4</span><span class="bp-tile-s" style="--h:251" aria-hidden="true">M</span><strong>Moodfit</strong><span class="bp-if">Best for mood tools and PHQ-9, GAD-7 checks</span><span class="bp-jump" aria-hidden="true">&darr;</span></a>
-  </div>
   <div class="bp-col">
     <p class="bp-crisis">Apps are not a substitute for treatment. In a crisis in the US, call or text 988; elsewhere, contact local emergency services.</p>
     <div class="bp-entries">
     <article class="bp-entry bp-us" id="app-surfacing">
       <p class="bp-kick"><span class="bp-rank">01</span>Best free private tracker<span class="bp-ours">Ours</span></p>
-      <h2 class="bp-name"><img class="bp-tile bp-icon" src="../assets/icon-180.png?v=4" width="180" height="180" alt="">Surfacing</h2>
+      <h2 class="bp-name"><a href="../download.html"><img class="bp-tile bp-icon" src="../assets/icon-180.png?v=4" width="180" height="180" alt=""><span>Surfacing</span></a></h2>
       <p class="bp-verdict">A free, private log with questions made for Adjustment disorder, and a report you can hand your clinician.</p>
-      <div class="bp-shots"><figure><img src="/assets/shots/en/adjustment/02-full.webp" width="390" height="847" loading="lazy" decoding="async" alt="Putting it off, or taking a step. How you dealt with it, week by week."></figure><figure><img src="/assets/shots/en/adjustment/03-full.webp" width="390" height="847" loading="lazy" decoding="async" alt="Which stressor weighs the most. Intensity by stressor type, from your entries."></figure></div>
+      <div class="bp-shots"><figure><button type="button" class="bp-zoom" data-full="/assets/shots/en/adjustment/01-full.webp" aria-label="Open full size"><img src="/assets/shots/en/adjustment/01.webp" srcset="/assets/shots/en/adjustment/01.webp 390w, /assets/shots/en/adjustment/01-full.webp 900w" sizes="(max-width: 760px) 70vw, 260px" width="390" height="847" loading="lazy" decoding="async" alt="A private adjustment disorder journal. No account. No data collected."></button></figure><figure><button type="button" class="bp-zoom" data-full="/assets/shots/en/adjustment/02-full.webp" aria-label="Open full size"><img src="/assets/shots/en/adjustment/02.webp" srcset="/assets/shots/en/adjustment/02.webp 390w, /assets/shots/en/adjustment/02-full.webp 900w" sizes="(max-width: 760px) 70vw, 260px" width="390" height="847" loading="lazy" decoding="async" alt="Putting it off, or taking a step. How you dealt with it, week by week."></button></figure></div>
       <div class="bp-gw">
         <div><h4>Good</h4><ul class="bp-good"><li>5 questions made for Adjustment disorder</li><li>Nothing to buy, no ads, no account</li><li>Free clinician report with charts</li></ul></div>
         <div><h4>Watch out</h4><ul class="bp-watch"><li>No cloud sync: entries live on this phone unless you save the backup file</li><li>No therapist chat, lessons or live coaching</li></ul></div>
@@ -203,7 +203,7 @@ img.bp-icon { background: none; object-fit: cover; }
     </article>
     <article class="bp-entry" id="app-bearable">
       <p class="bp-kick"><span class="bp-rank">02</span>Best for customizing what you track</p>
-      <h2 class="bp-name"><span class="bp-tile" style="--h:221" aria-hidden="true">B</span>Bearable</h2>
+      <h2 class="bp-name"><a href="https://bearable.app/" target="_blank" rel="noopener"><span class="bp-tile" style="--h:221" aria-hidden="true">B</span><span>Bearable</span></a></h2>
       <p class="bp-verdict">Build your own tracker from any symptoms and factors, as long as you are fine with an account.</p>
       <div class="bp-gw">
         <div><h4>Good</h4><ul class="bp-good"><li>Track almost anything you choose</li><li>Most features free, per its pricing page</li></ul></div>
@@ -215,7 +215,7 @@ img.bp-icon { background: none; object-fit: cover; }
     </article>
     <article class="bp-entry" id="app-daylio">
       <p class="bp-kick"><span class="bp-rank">03</span>Best for a quick mood and activity diary</p>
-      <h2 class="bp-name"><span class="bp-tile" style="--h:109" aria-hidden="true">D</span>Daylio</h2>
+      <h2 class="bp-name"><a href="https://daylio.net/" target="_blank" rel="noopener"><span class="bp-tile" style="--h:109" aria-hidden="true">D</span><span>Daylio</span></a></h2>
       <p class="bp-verdict">A fast mood diary: tap a mood, tag what you did, done in seconds.</p>
       <div class="bp-gw">
         <div><h4>Good</h4><ul class="bp-good"><li>No online account at all</li><li>Entries stay on the device</li></ul></div>
@@ -227,7 +227,7 @@ img.bp-icon { background: none; object-fit: cover; }
     </article>
     <article class="bp-entry" id="app-moodfit">
       <p class="bp-kick"><span class="bp-rank">04</span>Best for mood tools and PHQ-9, GAD-7 checks</p>
-      <h2 class="bp-name"><span class="bp-tile" style="--h:251" aria-hidden="true">M</span>Moodfit: Mental Health Tools</h2>
+      <h2 class="bp-name"><a href="https://www.getmoodfit.com/" target="_blank" rel="noopener"><span class="bp-tile" style="--h:251" aria-hidden="true">M</span><span>Moodfit: Mental Health Tools</span></a></h2>
       <p class="bp-verdict">A general mood toolkit with CBT tools, breathwork and PHQ-9 and GAD-7 checks.</p>
       <div class="bp-gw">
         <div><h4>Good</h4><ul class="bp-good"><li>PHQ-9 and GAD-7 over time</li><li>CBT and mindfulness tools</li></ul></div>
@@ -300,7 +300,14 @@ img.bp-icon { background: none; object-fit: cover; }
       </ol>
     </details>
   </div>
-  <script>if(location.hash.startsWith('#src-'))document.getElementById('sources').open=true;</script>
+  <dialog class="bp-lb" id="bp-lb" aria-label="Screenshot, full size"><button type="button" class="bp-lbx" aria-label="Close">&times;</button><img alt=""></dialog>
+  <script>
+if(location.hash.startsWith('#src-'))document.getElementById('sources').open=true;
+(()=>{const d=document.getElementById('bp-lb'),im=d.querySelector('img');let from=null;
+document.querySelectorAll('.bp-zoom').forEach(b=>b.addEventListener('click',()=>{from=b;const t=b.querySelector('img');im.src=b.dataset.full;im.alt=t.alt;d.showModal();}));
+d.addEventListener('click',e=>{if(e.target===d||e.target===im||e.target.closest('.bp-lbx'))d.close();});
+d.addEventListener('close',()=>{im.removeAttribute('src');if(from)from.focus();});})();
+  </script>
 </main>
 
 <footer>
