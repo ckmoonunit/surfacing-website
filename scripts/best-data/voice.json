@@ -50,15 +50,21 @@
   "verdict": "A simple daily mood chart made for bipolar and other mood disorders, with a privacy label that says Data Not Collected.",
   "good": [
    "Mood highs and lows on one chart",
-   "App Store label: Data Not Collected",
+   "No sign-up or login, per its privacy policy",
    "Entries stay on the device"
   ],
   "watch": [
-   "Account rules not confirmed",
    "Some features in Pro"
   ],
   "price": "Free; Pro $1.99 a month or $9.99 a year",
-  "platforms": "iPhone, Android"
+  "platforms": "iPhone, Android",
+  "src": [
+   [
+    "https://emoodtracker.com/privacy-policy",
+    "eMoods: privacy policy",
+    "2026-12-31"
+   ]
+  ]
  },
  "how-we-feel": {
   "verdict": "A free emotion check-in app from a nonprofit, good for learning to name what you feel.",
@@ -294,10 +300,17 @@
   ],
   "watch": [
    "Account with name, email and birth year",
-   "Check-in answers go to an analytics service"
+   "Check-in moods and symptoms go to Mixpanel analytics"
   ],
   "price": "Free",
-  "platforms": "iPhone, Android"
+  "platforms": "iPhone, Android",
+  "quote": {
+   "lead": "From its privacy policy:",
+   "text": "The mood, anxiety level and symptoms from your check-ins (never your written notes), and the categories and labels you choose in other tools (such as thinking traps, experiment results and challenge categories), are also sent to our analytics provider Mixpanel to understand how the app is used.",
+   "url": "https://www.mindshiftcbt.com/privacy",
+   "label": "MindShift CBT privacy policy",
+   "checked": "2026-12-31"
+  }
  },
  "moodfit": {
   "verdict": "A general mood toolkit with CBT tools, breathwork and PHQ-9 and GAD-7 checks.",
@@ -369,11 +382,11 @@
   "verdict": "The pick if you want a licensed therapist: live video ERP sessions, with free tools in the app.",
   "good": [
    "Live ERP with licensed therapists",
-   "Takes insurance",
+   "Takes insurance; average copay $50 or less, per NOCD",
    "Free 15-minute call to start"
   ],
   "watch": [
-   "Sessions cost $120 to $240 without insurance",
+   "Sessions $120 to $240 without insurance, per NOCD (checked Dec 2026)",
    "Data lives in its cloud health record"
   ],
   "price": "App free; therapy paid per session",
@@ -455,7 +468,7 @@
   ],
   "watch": [
    "What the paid tiers unlock is not confirmed",
-   "Policy describes account sign-in; label lists sensitive info"
+   "Policy describes sign-in; label lists sensitive info"
   ],
   "price": "Free; yearly access $39.99",
   "platforms": "iPhone, Android"
@@ -476,7 +489,7 @@
  "patterns": {
   "verdict": "An OCD journal with practice tools like compulsion delay and guided ERP, for a one-time price.",
   "good": [
-   "No account; nothing syncs to its servers",
+   "No account; per its website, nothing syncs to its servers",
    "One-time Pro, no subscription",
    "Compulsion delay and guided ERP"
   ],
@@ -754,24 +767,32 @@
   ],
   "watch": [
    "Entries live on company servers",
-   "Account needs an email"
+   "Without an account, deleting the app loses your logs"
   ],
   "price": "Free on iPhone; Play lists in-app items",
   "platforms": "iPhone, Android",
   "short": "Recovery Record"
  },
  "ptsd-coach": {
-  "verdict": "Free PTSD education, a checklist self-assessment and coping tools; not a daily journal.",
+  "verdict": "Made by the US Department of Veterans Affairs (VA's National Center for PTSD): free PTSD education, a checklist self-assessment and coping tools; not a daily journal.",
   "good": [
-   "Free, no in-app purchases",
+   "Free, from the VA, no in-app purchases",
+   "VA says it cannot access, store or share what you enter",
    "Coping tools for hard moments"
   ],
   "watch": [
    "Not a daily journal",
-   "Where data is stored is not confirmed"
+   "Anonymous usage data is on until you switch it off"
   ],
   "price": "Free",
-  "platforms": "iPhone, Android"
+  "platforms": "iPhone, Android",
+  "src": [
+   [
+    "https://ptsd.va.gov/appvid/mobile/privacy_policy_apps.asp",
+    "VA: privacy policy for mobile mental health apps",
+    "2026-12-31"
+   ]
+  ]
  },
  "frida-neuro": {
   "verdict": "A web app with check-ins, a journal and clinician sharing, which starts with your clinician's invitation.",

@@ -1,0 +1,437 @@
+{
+ "_about": "Facts the best/ pages use beyond compare-data/competitors.json (scripts/build-best.mjs), checked 2026-12-31. account and report fill cells competitors.json leaves Not confirmed; each has its source and the line it rests on (quote, kept for audit, not printed). v 'Not listed by the developer' means nothing in docs settles it; docs lists what was checked, and the page says so in Sources. account values: Required, Required for therapy, Optional, Not needed, Has sign-in (the developer describes signing in but not whether it is required). program: what the app offers beyond tracking, a restatement of its sourced type in competitors.json (cited to type.src). names: the display name where the store name is long or clashes with another app's.",
+ "account": {
+  "emoods": {
+   "v": "Not needed",
+   "src": "https://emoodtracker.com/privacy-policy",
+   "quote": "The App has no registration process or logins.",
+   "checked": "2026-12-31"
+  },
+  "nocd": {
+   "v": "Required for therapy",
+   "src": "https://www.treatmyocd.com/privacy-policy",
+   "quote": "Members may log into our site using an email and password they create or via Google login.",
+   "checked": "2026-12-31"
+  },
+  "ocetra": {
+   "v": "Has sign-in",
+   "src": "https://claritydtx.com/privacy-policy/",
+   "quote": "Register an account or sign in to our app",
+   "checked": "2026-12-31"
+  },
+  "adhd-tracker": {
+   "v": "Has sign-in",
+   "src": "https://claritydtx.com/privacy-policy/",
+   "quote": "Register an account or sign in to our app",
+   "checked": "2026-12-31"
+  },
+  "anandly-anxiety-tracker": {
+   "v": "Has sign-in",
+   "src": "https://claritydtx.com/privacy-policy/",
+   "quote": "Register an account or sign in to our app",
+   "checked": "2026-12-31"
+  },
+  "exclaim-recovery": {
+   "v": "Has sign-in",
+   "src": "https://exclaimrecovery.com/privacy-policy",
+   "quote": "Sign in with Apple, Google, or your email and password",
+   "checked": "2026-12-31"
+  },
+  "migraine-insight": {
+   "v": "Has sign-in",
+   "src": "https://www.migraineinsight.com/privacy-statement/",
+   "quote": "when you register an account",
+   "checked": "2026-12-31"
+  },
+  "skinaware": {
+   "v": "Has sign-in",
+   "src": "https://www.skinawareapp.com/privacy",
+   "quote": "Email address and display name (required for account login)",
+   "checked": "2026-12-31"
+  },
+  "moodfit": {
+   "v": "Has sign-in",
+   "src": "https://www.getmoodfit.com/how-it-works",
+   "quote": "When you first create your account you'll be given a set of default daily goals.",
+   "checked": "2026-12-31"
+  },
+  "migraine-buddy": {
+   "v": "Required",
+   "src": "https://migrainebuddy.com/terms-of-use",
+   "quote": "You are required to register for the App, Websites and Services",
+   "checked": "2026-12-31"
+  },
+  "gamblingless": {
+   "v": "Required",
+   "src": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9449828",
+   "quote": "the requisite details for the app platform (username, email address, password, and display name)",
+   "checked": "2026-12-31"
+  },
+  "trichstop": {
+   "v": "Required",
+   "src": "https://www.trichstop.com/faq",
+   "quote": "After you sign up, we'll match you with an expert therapist",
+   "checked": "2026-12-31"
+  },
+  "ocd-app": {
+   "v": "Optional",
+   "src": "https://ocd.app/privacy-policy/",
+   "quote": "Registration is not mandatory.",
+   "checked": "2026-12-31"
+  },
+  "nourishly": {
+   "v": "Optional",
+   "src": "https://recoveryrecord.helpjuice.com/en_US/nourishly-account-management/nourishly-if-i-delete-the-app-will-i-lose-access-to-all-my-historic-logs",
+   "quote": "If you haven't created an account or aren't signed into an account",
+   "checked": "2026-12-31"
+  },
+  "recovery-record": {
+   "v": "Optional",
+   "src": "https://recoveryrecord.helpjuice.com/en_US/patient-account-management/if-i-delete-the-app-will-i-lose-access-to-all-my-historic-logs",
+   "quote": "If you haven't created an account or aren't signed into an account",
+   "checked": "2026-12-31"
+  },
+  "ptsd-tracker": {
+   "v": "Optional",
+   "src": "https://play.google.com/store/apps/details?id=ptsd.trauma.stress.disorder.coach.tracker.therapy.symptom.tracker.journal&hl=en_US",
+   "quote": "No account required to start",
+   "checked": "2026-12-31"
+  },
+  "rootd": {
+   "v": "Optional",
+   "src": "https://www.rootd.io/terms-conditions",
+   "quote": "You may sign up as a registered user of the Products free of charge",
+   "checked": "2026-12-31"
+  },
+  "sobrietybuddy": {
+   "v": "Not needed",
+   "src": "https://getbuddyapps.com/privacy/",
+   "quote": "There is no email/password or social login.",
+   "checked": "2026-12-31"
+  },
+  "solace": {
+   "v": "Not needed",
+   "src": "https://solace.sourcesoftware.net/privacy",
+   "quote": "The App operates entirely on your device with no data transmitted to our servers or any third party.",
+   "checked": "2026-12-31"
+  },
+  "ptsd-coach": {
+   "v": "Not listed by the developer",
+   "docs": [
+    [
+     "https://apps.apple.com/us/app/id430646302",
+     "PTSD Coach on the App Store"
+    ],
+    [
+     "https://www.ptsd.va.gov/appvid/mobile/ptsdcoach_app.asp",
+     "VA: the PTSD Coach page"
+    ],
+    [
+     "https://ptsd.va.gov/appvid/mobile/privacy_policy_apps.asp",
+     "VA: privacy policy for mobile mental health apps"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  "cbt-i-coach": {
+   "v": "Not listed by the developer",
+   "docs": [
+    [
+     "https://apps.apple.com/us/app/id655918660",
+     "CBT-i Coach on the App Store"
+    ],
+    [
+     "https://www.ptsd.va.gov/appvid/mobile/cbticoach_app_public.asp",
+     "VA: the CBT-i Coach page"
+    ],
+    [
+     "https://ptsd.va.gov/appvid/mobile/privacy_policy_apps.asp",
+     "VA: privacy policy for mobile mental health apps"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  "tic-journal": {
+   "v": "Not listed by the developer",
+   "docs": [
+    [
+     "https://apps.apple.com/us/app/id6739474061",
+     "Tic Journal on the App Store"
+    ],
+    [
+     "https://ticjournal.com/privacy-policy",
+     "Tic Journal: privacy policy"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  "pmdd-tracker": {
+   "v": "Not listed by the developer",
+   "docs": [
+    [
+     "https://apps.apple.com/us/app/pmdd-tracker/id6443989675",
+     "PMDD Tracker on the App Store"
+    ],
+    [
+     "https://pmddtracker.com/",
+     "PMDD Tracker: its site"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  "anxiety-tracker": {
+   "v": "Not listed by the developer",
+   "docs": [
+    [
+     "https://apps.apple.com/us/app/anxiety-tracker-mood-journal/id6503705366",
+     "Anxiety Tracker on the App Store"
+    ],
+    [
+     "https://luxgreat.group/anxiety-tracker-privacy-policy",
+     "LuxGreat: privacy policy"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  "evive": {
+   "v": "Not listed by the developer",
+   "docs": [
+    [
+     "https://apps.apple.com/us/app/evive-gambling-support/id6450926060",
+     "Evive on the App Store"
+    ],
+    [
+     "https://www.getevive.com/evive-app",
+     "Evive: the app page"
+    ]
+   ],
+   "checked": "2026-12-31"
+  }
+ },
+ "report": {
+  "nocd": {
+   "v": "Partly",
+   "src": "https://www.treatmyocd.com/privacy-policy",
+   "quote": "A member may also request a release of information in order to work with their own clinician",
+   "checked": "2026-12-31"
+  },
+  "trichstop": {
+   "v": "Yes",
+   "src": "https://www.trichstop.com/provider-tools",
+   "quote": "Progress reports can be exported and shared with treating professionals.",
+   "checked": "2026-12-31"
+  },
+  "moodfit": {
+   "v": "Yes",
+   "src": "https://www.getmoodfit.com/therapy-use-case",
+   "quote": "Generate summaries of your activities between sessions that you can easily share with your therapist via SMS or email",
+   "checked": "2026-12-31"
+  },
+  "cbt-i-coach": {
+   "v": "Partly",
+   "src": "https://www.ptsd.va.gov/professional/tech-care/docs/HowtoExportAppData508.pdf",
+   "quote": "Tap Export Data",
+   "checked": "2026-12-31"
+  },
+  "addictionstopper": {
+   "v": "Partly",
+   "src": "https://addictionstopper.com/support/",
+   "quote": "You can export everything as a JSON file or erase it all.",
+   "checked": "2026-12-31"
+  },
+  "pursuecare-reset": {
+   "v": "Partly",
+   "src": "https://www.reachforreset.com/reset-privacy-policy/",
+   "quote": "will be viewed by your Health Care Provider and Clinical Partner on the Site",
+   "checked": "2026-12-31"
+  },
+  "ptsd-coach": {
+   "v": "Not listed by the developer",
+   "docs": [
+    [
+     "https://www.ptsd.va.gov/appvid/mobile/ptsdcoach_app.asp",
+     "VA: the PTSD Coach page"
+    ],
+    [
+     "https://ptsd.va.gov/appvid/mobile/privacy_policy_apps.asp",
+     "VA: privacy policy for mobile mental health apps"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  "pitaya": {
+   "v": "Not listed by the developer",
+   "docs": [
+    [
+     "https://apps.apple.com/us/app/arfid-picky-eaters-pitaya/id6448952961",
+     "Pitaya on the App Store"
+    ],
+    [
+     "https://arfid.app",
+     "Pitaya: its site"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  "ground-me": {
+   "v": "Not listed by the developer",
+   "docs": [
+    [
+     "https://groundme.app",
+     "Ground Me: its site"
+    ],
+    [
+     "https://groundme.app/privacy-policy",
+     "Ground Me: privacy policy"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  "evive": {
+   "v": "Not listed by the developer",
+   "docs": [
+    [
+     "https://www.getevive.com/evive-app",
+     "Evive: the app page"
+    ],
+    [
+     "https://providers.getevive.com/portals/nevada/guides/privacy-data-and-what-your-clients-need-to-know",
+     "Evive: provider guide on privacy"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  "exclaim-recovery": {
+   "v": "Not listed by the developer",
+   "docs": [
+    [
+     "https://apps.apple.com/us/app/exclaim-recovery/id6776317963",
+     "Exclaim Recovery on the App Store"
+    ],
+    [
+     "https://exclaimrecovery.com/privacy-policy",
+     "Exclaim Recovery: privacy policy"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  "gamblingless": {
+   "v": "Not listed by the developer",
+   "docs": [
+    [
+     "https://apps.apple.com/au/app/gl-in-the-moment/id1569561071",
+     "GL: In-The-Moment on the App Store (Australia)"
+    ],
+    [
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC9449828",
+     "GamblingLess trial protocol (JMIR, 2022)"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  "ocd-app": {
+   "v": "Not listed by the developer",
+   "docs": [
+    [
+     "https://ocd.app/for-therapists/",
+     "OCD.app: for therapists"
+    ],
+    [
+     "https://ocd.app/privacy-policy/",
+     "OCD.app: privacy policy"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  "rootd": {
+   "v": "Not listed by the developer",
+   "docs": [
+    [
+     "https://www.rootd.io/contact/",
+     "Rootd: FAQ"
+    ],
+    [
+     "https://www.rootd.io/privacy-policy",
+     "Rootd: privacy policy"
+    ]
+   ],
+   "checked": "2026-12-31"
+  }
+ },
+ "program": {
+  "surfacing": "No",
+  "nocd": "Therapy",
+  "trichstop": "Therapy",
+  "pursuecare-reset": "Therapy",
+  "recovery-record": "Care team link",
+  "nourishly": "Care team link",
+  "frida-neuro": "Care team link",
+  "mindshift-cbt": "Guided program",
+  "gamblingless": "Guided program",
+  "ptsd-coach": "Guided program",
+  "ptsd-tracker": "Guided program",
+  "rootd": "Guided program",
+  "skinaware": "Guided program",
+  "steady": "Guided program",
+  "evive": "Guided program",
+  "solace": "Guided program",
+  "ocetra": "Guided program",
+  "patterns": "Guided program",
+  "manage-my-pain": "Guided program",
+  "migraine-buddy": "Guided program",
+  "clarity-cbt": "Guided program",
+  "cbt-i-coach": "Guided program",
+  "ocd-app": "Guided program",
+  "addictionstopper": "Self-help tools",
+  "adhd-tracker": "Self-help tools",
+  "anandly-anxiety-tracker": "Self-help tools",
+  "anxiety-tracker": "Self-help tools",
+  "balm": "Self-help tools",
+  "gentleskin": "Self-help tools",
+  "ground-me": "Self-help tools",
+  "hair-pulling-tracker": "Self-help tools",
+  "moodfit": "Self-help tools",
+  "moodflow": "Self-help tools",
+  "nourish-arfid-support": "Self-help tools",
+  "nourish-eating-disorder-help": "Self-help tools",
+  "ocd-tracker": "Self-help tools",
+  "paniclog": "Self-help tools",
+  "trich-and-pick": "Self-help tools",
+  "tictracker": "Self-help tools",
+  "bearable": "No",
+  "daylio": "No",
+  "emoods": "No",
+  "how-we-feel": "No",
+  "behavior-tracker-abc": "No",
+  "flare": "No",
+  "migraine-insight": "No",
+  "mypmdd": "No",
+  "nello": "No",
+  "neurotrace": "No",
+  "pitaya": "No",
+  "pmdd-tracker": "No",
+  "sleep-diary-cbt4you": "No",
+  "sobrietybuddy": "No",
+  "spectrum-unlocked-meltdown-tracker": "No",
+  "ticflow": "No",
+  "tic-journal": "No",
+  "trace-health": "No",
+  "vindra": "No",
+  "exclaim-recovery": "No"
+ },
+ "names": {
+  "anandly-anxiety-tracker": "Anandly",
+  "anxiety-tracker": "Anxiety Tracker: Mood Journal",
+  "gamblingless": "GamblingLess: In-The-Moment",
+  "recovery-record": "Recovery Record",
+  "vindra": "Vindra",
+  "spectrum-unlocked-meltdown-tracker": "Spectrum Unlocked Meltdown Tracker",
+  "ocetra": "Ocetra",
+  "pitaya": "Pitaya",
+  "nourish-arfid-support": "Nourish: ARFID Support",
+  "nourish-eating-disorder-help": "Nourish: Eating Disorder Help",
+  "trichstop": "TrichStop",
+  "sobrietybuddy": "SobrietyBuddy",
+  "ocd-tracker": "OCD Tracker: ERP and CBT"
+ }
+}

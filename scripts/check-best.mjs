@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// The best/ pages (scripts/build-best.mjs): one per condition page plus the index, each with the byline, in the
-// sitemap, English only, and clean of house-rule breaks. Condition pages: no inline footnotes, a Surfacing entry with
+// The best/ pages (scripts/build-best.mjs): one per condition page plus the index, each with the byline, one Updated
+// date, its own share image, a clean heading outline, in the sitemap, English only, and clean of house-rule breaks. Condition pages: no inline footnotes, a Surfacing entry with
 // a real watch-out, and the sources list. Fix a miss in the generator, never in the page.
 //   node scripts/check-best.mjs        exits 1 and lists what is wrong
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
@@ -33,12 +33,22 @@ for (const f of have) {
       const rowIds = [...gt[1].matchAll(/<th scope="row"><a href="#([\w-]+)"/g)].map(m => m[1]);
       const entryIds = [...h.matchAll(/<article class="bp-entry[^"]*" id="([\w-]+)"/g)].map(m => m[1]);
       if (rowIds.join() !== entryIds.join()) bad.push(`${p}: table rows (${rowIds.join(', ')}) do not match the entries (${entryIds.join(', ')})`);
-      if (/Not confirmed/.test(gt[1])) bad.push(`${p}: table says Not confirmed (unknown cells read Not stated)`);
+      if (/Not confirmed|Not stated/.test(gt[1])) bad.push(`${p}: table says Not confirmed or Not stated (an unknown cell reads "Not listed by the developer")`);
       if (!/Store details checked [A-Z][a-z]+ \d{1,2}, \d{4}/.test(h)) bad.push(`${p}: no "Store details checked" line under the table`);
     }
     for (const m of h.matchAll(/(?:src|data-full)="(img\/[^"]+)"/g)) if (!existsSync(join(ROOT, 'best', m[1]))) bad.push(`${p}: missing image best/${m[1]}`);
     for (const m of h.matchAll(/<img src="img\/apps\/[^"]+"[^>]*alt="([^"]*)"/g)) if (!/ App Store screenshot$/.test(m[1])) bad.push(`${p}: listing screenshot alt "${m[1]}"`);
   }
+  // One date: the byline's Updated date is the JSON-LD dateModified
+  const upd = h.match(/Updated <time datetime="(\d{4}-\d{2}-\d{2})">/)?.[1], mod = h.match(/"dateModified":"(\d{4}-\d{2}-\d{2})"/)?.[1];
+  if (!upd || upd !== mod) bad.push(`${p}: byline Updated (${upd}) and dateModified (${mod}) differ`);
+  // Heading outline: no h4, nothing skips a level after the h1
+  const hs = [...h.slice(h.indexOf('<main')).matchAll(/<h([1-6])\b/g)].map(m => +m[1]);
+  if (hs.some((x, i) => i && x > hs[i - 1] + 1)) bad.push(`${p}: a heading skips a level (${hs.join(',')})`);
+  if (/<img(?![^>]*\bsrc=)[^>]*>/.test(h)) bad.push(`${p}: an <img> with no src`);
+  const og = h.match(/<meta property="og:image" content="https:\/\/surfacingapp\.com\/best\/(img\/og\/[\w-]+\.jpg)">/);
+  if (!og) bad.push(`${p}: og:image is not its own share image`); else if (!existsSync(join(ROOT, 'best', og[1]))) bad.push(`${p}: missing best/${og[1]} (run scripts/build-best-og.py)`);
+  if (/No data collected · Ever\./.test(h)) bad.push(`${p}: footer says No data collected without saying it is the app`);
   if (/hreflang=/.test(h)) bad.push(`${p}: has hreflang (English only for now)`);
   if (h.split('\n').some(l => DASH.test(l) && !l.includes('<svg') && !l.includes('<path'))) bad.push(`${p}: a dash`);
   if (/HIPAA[ -]complian/i.test(h)) bad.push(`${p}: says HIPAA compliant`);
