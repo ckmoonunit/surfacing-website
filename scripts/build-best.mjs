@@ -320,7 +320,7 @@ const onBoth = a => { const r = store(a.key); return r.appStore?.country === 'us
 const GOOD = { Account: ['Not needed'], Ads: ['No'], Data: ['Not collected'] };
 const cellClass = (col, v) => v === SHORT_NL ? ' class="bp-ns"'
   : (col === 'Report' && /^Yes/.test(v)) || (col === 'Program' && !['No', 'Self-help tools'].includes(v)) ? ' class="bp-y"'
-  : GOOD[col]?.includes(v) ? ' class="bp-g"' : col === 'Price' ? ' class="bp-pr"' : col === 'Platforms' ? ' class="bp-pf"' : '';
+  : GOOD[col]?.includes(v) ? ' class="bp-g"' : col === 'Price' ? ' class="bp-pr"' : col === 'Platforms' ? ' class="bp-pf"' : col === 'Rating' ? ' class="bp-rt"' : '';
 export let NOT_STATED = 0;
 const glance = shown => {
   const cols = shown.every(x => onBoth(x.app)) ? COLS : [...COLS.slice(0, 4), ['Platforms', () => VOICE.surfacing.platforms, a => VOICE[a.key].platforms], ...COLS.slice(4)];
@@ -332,7 +332,7 @@ const glance = shown => {
     <p class="bp-swipe" aria-hidden="true">${h('Swipe the table for more columns')} <span>\u2192</span></p>
     <div class="bp-tscroll">
     <div class="bp-tablewrap" tabindex="0" role="region" aria-label="${h('Comparison table, scrolls sideways')}">
-    <table class="bp-table bp-gt">
+    <table class="bp-table bp-gt${cols.length > COLS.length ? ' bp-gt9' : ''}">
       <thead><tr><th scope="col">${h('App')}</th>${cols.map(c => `<th scope="col">${h(c[0])}</th>`).join('')}</tr></thead>
       <tbody>
 ${rows.map(([n, id, ours, cells]) => `        <tr${ours ? ' class="bp-usrow"' : ''}><th scope="row"><a href="#${id}">${esc(n)}</a>${ours ? `<span class="bp-ours">${h('Ours')}</span>` : ''}</th>${cells.map((x, i) => `<td${cellClass(cols[i][0], x)}>${esc(x)}</td>`).join('')}</tr>`).join('\n')}
@@ -473,8 +473,11 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-glance .bp-h { font-size: 24px; margin: 0 0 12px; }
 .bp-gt { font-size: 14px; min-width: 0; }
 .bp-gt td { white-space: nowrap; }
+/* With a Platforms column (nine columns) the short cells may wrap so the table still fits the 920px column */
+.bp-gt.bp-gt9 td { white-space: normal; min-width: 72px; }
+.bp-gt td.bp-rt { white-space: nowrap; }
 .bp-gt td.bp-pr, .bp-gt td.bp-ns, .bp-gt td.bp-pf { white-space: normal; }
-.bp-gt td.bp-pf { min-width: 100px; }
+.bp-gt td.bp-pf { min-width: 80px; }
 .bp-gt td.bp-pr { min-width: 120px; max-width: 170px; }
 .bp-gt td.bp-ns { min-width: 0; }
 .bp-gt td.bp-g { color: #0B6F65; font-weight: 600; }

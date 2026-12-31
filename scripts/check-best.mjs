@@ -29,7 +29,7 @@ for (const f of have) {
     if (!h.includes('id="app-surfacing"') || !/<ul class="bp-watch"><li>/.test(h)) bad.push(`${p}: Surfacing entry or its watch-out missing`);
     if (!h.includes('id="sources"')) bad.push(`${p}: no sources list`);
     // The side-by-side table sits at the top, above the entries, with one linked row per entry in the same order
-    const gt = h.match(/<table class="bp-table bp-gt">([\s\S]*?)<\/table>/);
+    const gt = h.match(/<table class="bp-table bp-gt[^"]*">([\s\S]*?)<\/table>/);
     if (!gt) bad.push(`${p}: no side-by-side table`);
     else {
       if (h.indexOf(gt[0]) > h.indexOf('class="bp-entries"')) bad.push(`${p}: the side-by-side table is not above the entries`);

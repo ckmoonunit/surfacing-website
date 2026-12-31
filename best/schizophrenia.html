@@ -119,8 +119,11 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-glance .bp-h { font-size: 24px; margin: 0 0 12px; }
 .bp-gt { font-size: 14px; min-width: 0; }
 .bp-gt td { white-space: nowrap; }
+/* With a Platforms column (nine columns) the short cells may wrap so the table still fits the 920px column */
+.bp-gt.bp-gt9 td { white-space: normal; min-width: 72px; }
+.bp-gt td.bp-rt { white-space: nowrap; }
 .bp-gt td.bp-pr, .bp-gt td.bp-ns, .bp-gt td.bp-pf { white-space: normal; }
-.bp-gt td.bp-pf { min-width: 100px; }
+.bp-gt td.bp-pf { min-width: 80px; }
 .bp-gt td.bp-pr { min-width: 120px; max-width: 170px; }
 .bp-gt td.bp-ns { min-width: 0; }
 .bp-gt td.bp-g { color: #0B6F65; font-weight: 600; }
@@ -252,12 +255,12 @@ img.bp-icon { background: none; object-fit: cover; }
     <p class="bp-swipe" aria-hidden="true">Swipe the table for more columns <span>→</span></p>
     <div class="bp-tscroll">
     <div class="bp-tablewrap" tabindex="0" role="region" aria-label="Comparison table, scrolls sideways">
-    <table class="bp-table bp-gt">
+    <table class="bp-table bp-gt bp-gt9">
       <thead><tr><th scope="col">App</th><th scope="col">Price</th><th scope="col">Account</th><th scope="col">Ads</th><th scope="col">Data</th><th scope="col">Platforms</th><th scope="col">Report</th><th scope="col">Program</th><th scope="col">Rating</th></tr></thead>
       <tbody>
-        <tr class="bp-usrow"><th scope="row"><a href="#app-surfacing">Surfacing</a><span class="bp-ours">Ours</span></th><td class="bp-pr">Free, nothing to buy</td><td class="bp-g">Not needed</td><td class="bp-g">No</td><td class="bp-g">Not collected</td><td class="bp-pf">iPhone, Android</td><td class="bp-y">Yes, free</td><td>No</td><td>5.0 (6)</td></tr>
-        <tr><th scope="row"><a href="#app-frida-neuro">Frida Neuro</a></th><td class="bp-pr">Free plan; Plus $19.99/mo</td><td>Required</td><td>No listing</td><td>No listing</td><td class="bp-pf">Web</td><td class="bp-y">Yes</td><td class="bp-y">Care team link</td><td>No listing</td></tr>
-        <tr><th scope="row"><a href="#app-bearable">Bearable</a></th><td class="bp-pr">Free; Premium $6.99/mo or $34.99/yr</td><td>Required</td><td class="bp-g">No</td><td>Used to track you</td><td class="bp-pf">iPhone, Android</td><td>Partly</td><td>No</td><td>4.8 (7,016)</td></tr>
+        <tr class="bp-usrow"><th scope="row"><a href="#app-surfacing">Surfacing</a><span class="bp-ours">Ours</span></th><td class="bp-pr">Free, nothing to buy</td><td class="bp-g">Not needed</td><td class="bp-g">No</td><td class="bp-g">Not collected</td><td class="bp-pf">iPhone, Android</td><td class="bp-y">Yes, free</td><td>No</td><td class="bp-rt">5.0 (6)</td></tr>
+        <tr><th scope="row"><a href="#app-frida-neuro">Frida Neuro</a></th><td class="bp-pr">Free plan; Plus $19.99/mo</td><td>Required</td><td>No listing</td><td>No listing</td><td class="bp-pf">Web</td><td class="bp-y">Yes</td><td class="bp-y">Care team link</td><td class="bp-rt">No listing</td></tr>
+        <tr><th scope="row"><a href="#app-bearable">Bearable</a></th><td class="bp-pr">Free; Premium $6.99/mo or $34.99/yr</td><td>Required</td><td class="bp-g">No</td><td>Used to track you</td><td class="bp-pf">iPhone, Android</td><td>Partly</td><td>No</td><td class="bp-rt">4.8 (7,016)</td></tr>
       </tbody>
     </table>
     </div>

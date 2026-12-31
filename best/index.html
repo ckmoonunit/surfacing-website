@@ -119,8 +119,11 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-glance .bp-h { font-size: 24px; margin: 0 0 12px; }
 .bp-gt { font-size: 14px; min-width: 0; }
 .bp-gt td { white-space: nowrap; }
+/* With a Platforms column (nine columns) the short cells may wrap so the table still fits the 920px column */
+.bp-gt.bp-gt9 td { white-space: normal; min-width: 72px; }
+.bp-gt td.bp-rt { white-space: nowrap; }
 .bp-gt td.bp-pr, .bp-gt td.bp-ns, .bp-gt td.bp-pf { white-space: normal; }
-.bp-gt td.bp-pf { min-width: 100px; }
+.bp-gt td.bp-pf { min-width: 80px; }
 .bp-gt td.bp-pr { min-width: 120px; max-width: 170px; }
 .bp-gt td.bp-ns { min-width: 0; }
 .bp-gt td.bp-g { color: #0B6F65; font-weight: 600; }
