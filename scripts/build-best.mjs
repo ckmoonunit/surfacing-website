@@ -79,7 +79,12 @@ const h = (s, v) => esc(t(s, v));
 /** Page text with HTML in its placeholders: the template is escaped, then each {x} gets the HTML given for it. */
 const hx = (s, html = {}, v = {}) => esc(t(s, v)).replace(/\{(\w+)\}/g, (m, k) => (k in html ? html[k] : m));
 /** Text kept in English on purpose (source titles, quotes, app names inside translated pages). */
-const en = s => (LANG === 'en' ? esc(s) : `<span lang="en">${esc(s)}</span>`);
+const en = s => (LANG === 'en' ? esc(s) : `<span lang="en"${RTL.has(LANG) ? ' dir="ltr"' : ''}>${esc(s)}</span>`);
+// The comma before "checked {d}" after a source title: the Arabic-script comma where the page uses one
+// Sentence-case languages: a title-form name inside a sentence starts lowercase (acronyms stay)
+const MIDCASE = new Set(['es', 'pt', 'ca', 'it']);
+const inName = s => (MIDCASE.has(LANG) && !/^\p{Lu}{2}/u.test(s) ? s.charAt(0).toLocaleLowerCase(LANG) + s.slice(1) : s);
+const COMMA = () => (SEP[LANG] === '، ' ? '، ' : ', ');
 // Lists ("A, B and C"): the joiner from the catalog, the comma by script
 const SEP = { ja: '、', 'zh-Hans': '、', 'zh-Hant': '、', ar: '، ', fa: '، ', ur: '، ', prs: '، ', ps: '، ' };
 const listNames = xs => xs.length < 2 ? (xs[0] || '') : t('{a} and {b}', { a: xs.slice(0, -1).join(SEP[LANG] || ', '), b: xs[xs.length - 1] });
@@ -280,7 +285,7 @@ const lists = (good, watch) => `<div class="bp-gw">
 const specs = rows => `<dl class="bp-spec">${rows.map(([k, v]) => `<div><dt>${h(k)}</dt><dd>${h(v)}</dd></div>`).join('')}</dl>`;
 /** The per-entry sources toggle; each link also gets its number in the global list at the bottom. */
 // Source titles stay English (lang="en"); notes are HTML already
-const srcToggle = (items, name, notes = []) => `<details class="bp-esrc"><summary>${h('Sources')}</summary><ul>${items.map(([url, date, label]) => { const n = num(url, name, date, label); return `<li><a href="${esc(url)}"${ext}>${en(SRC[n - 1].label)}</a>, ${h('checked {d}', { d: LONG_DATE(date) })}</li>`; }).join('')}</ul>${notes.map(x => `<p>${x}</p>`).join('')}</details>`;
+const srcToggle = (items, name, notes = []) => `<details class="bp-esrc"><summary>${h('Sources')}</summary><ul>${items.map(([url, date, label]) => { const n = num(url, name, date, label); return `<li><a href="${esc(url)}"${ext}>${en(SRC[n - 1].label)}</a>${COMMA()}${h('checked {d}', { d: LONG_DATE(date) })}</li>`; }).join('')}</ul>${notes.map(x => `<p>${x}</p>`).join('')}</details>`;
 
 // ── Surfacing ────────────────────────────────────────────────────────────────
 const SKIP = new Set(['social_context', 'medication_taken']); // asked by most conditions; the condition page lists them
@@ -293,11 +298,13 @@ const ALL_SHOTS = JSON.parse(readFileSync(join(HERE, 'condition-shots.json'), 'u
 // A language with its own captured set (de, es, fr, it, ja) shows its own screens; the rest show the English set, alt translated
 const SHOT_KEYS = JSON.parse(readFileSync(join(HERE, 'best-data/shots.json'), 'utf8'));
 export const SHOT_GAPS = [];
-const shotsFor = slug => {
+const shotsFor = (slug, c0) => {
   const own = ALL_SHOTS[LANG]?.[slug], xs = own || ALL_SHOTS.en?.[slug], k = SHOT_KEYS[slug];
-  if (xs && k && xs[k.entry] && xs[k.dashboard]) return [xs[k.entry], xs[k.dashboard]].map(x => ({ src: x.src, full: x.full || x.src, w: x.w, h: x.h, alt: own || LANG === 'en' ? x.alt : t(x.alt) }));
+  // Alt text: the captured set's own caption in English and in a language with its own set; elsewhere what the shot shows
+  const alts = [t('Surfacing journal entry for {name}', { name: midOf(c0) }), t('Surfacing dashboard for {name}', { name: midOf(c0) })];
+  if (xs && k && xs[k.entry] && xs[k.dashboard]) return [xs[k.entry], xs[k.dashboard]].map((x, i) => ({ src: x.src, full: x.full || x.src, w: x.w, h: x.h, alt: own || LANG === 'en' ? x.alt : alts[i] }));
   if (!SHOT_GAPS.includes(slug)) SHOT_GAPS.push(slug);
-  return ['journal-entry', 'intensity-trend'].map(key => STORE_SHOTS.find(s => s.file.includes(`-${key}.`))).map(s => ({ src: `/${s.file}`, full: `/${s.file}`, w: s.width, h: s.height, alt: t(s.caption) }));
+  return ['journal-entry', 'intensity-trend'].map(key => STORE_SHOTS.find(s => s.file.includes(`-${key}.`))).map((s, i) => ({ src: `/${s.file}`, full: `/${s.file}`, w: s.width, h: s.height, alt: LANG === 'en' ? s.caption : alts[i] }));
 };
 const surfLines = c => {
   const v = VOICE.surfacing, n = nQuestions(c.id), short = midOf(c);
@@ -309,7 +316,7 @@ const surfEntry = (c, rank) => {
       <p class="bp-kick"><span class="bp-rank">${String(rank).padStart(2, '0')}</span>${h('Best free private tracker')}<span class="bp-ours">${h('Ours')}</span></p>
       <h2 class="bp-name"><a href="${L('download.html')}">${usTile('')}<span>Surfacing</span></a></h2>
       <p class="bp-verdict">${esc(LN.verdict)}</p>
-      ${shotFigs(shotsFor(slug))}
+      ${shotFigs(shotsFor(slug, c))}
       ${lists(LN.good, LN.watch)}
       ${specs([['Price', VOICE.surfacing.price], ['Account', 'Not needed'], ['Collects', 'Data Not Collected'], ['Platforms', VOICE.surfacing.platforms]])}
       <p class="bp-act"><a class="bp-btn" href="${L('download.html')}">${h('Get Surfacing free')}</a><span class="bp-also"><a href="${APP_STORE}"${ext}>App Store</a> · <a href="${PLAY_STORE}"${ext}>Google Play</a> · <a href="${L(`conditions/${slug}.html`)}">${h('What it asks for {name}', { name: short })}</a></span></p>
@@ -334,7 +341,7 @@ const entry = (a, general, c, rank) => {
       <h2 class="bp-name"><a href="${esc(main)}"${ext}>${tile(a)}<span>${esc(shortName(a))}</span></a></h2>${general ? `\n      <p class="bp-gen">${h('A general tracker, not made for {name}.', { name: midOf(c) })}</p>` : ''}
       <p class="bp-verdict">${h(v.verdict)}</p>${appShots(a)}
       ${lists(v.good.slice(0, 2).map(x => t(x)), v.watch.map(x => t(x)))}
-      ${specs([['Price', v.price], ['Account', accountOf(a)], ['Collects', dataOf(a)], ['Platforms', v.platforms]])}${v.quote ? `\n      <blockquote class="bp-quote"><p>${h(v.quote.lead)} ${LANG === 'en' ? '' : '<span lang="en">'}\u201c${esc(v.quote.text)}\u201d${LANG === 'en' ? '' : '</span>'}</p><cite><a href="${esc(v.quote.url)}"${ext}>${en(v.quote.label)}</a>, ${h('checked {d}', { d: LONG_DATE(v.quote.checked) })}</cite></blockquote>` : ''}
+      ${specs([['Price', v.price], ['Account', accountOf(a)], ['Collects', dataOf(a)], ['Platforms', v.platforms]])}${v.quote ? `\n      <blockquote class="bp-quote"><p>${h(v.quote.lead)} ${LANG === 'en' ? '' : `<span lang="en"${RTL.has(LANG) ? ' dir="ltr"' : ''}>`}\u201c${esc(v.quote.text)}\u201d${LANG === 'en' ? '' : '</span>'}</p><cite><a href="${esc(v.quote.url)}"${ext}>${en(v.quote.label)}</a>${COMMA()}${h('checked {d}', { d: LONG_DATE(v.quote.checked) })}</cite></blockquote>` : ''}
       <p class="bp-act"><a class="bp-btn bp-btn2" href="${esc(main)}"${ext}>${h('Visit {name}', { name: shortName(a) })}</a>${L.apple || L.play ? `<span class="bp-also">${[L.apple && `<a href="${esc(L.apple)}"${ext}>App Store</a>`, L.play && `<a href="${esc(L.play)}"${ext}>Google Play</a>`].filter(Boolean).join(' · ')}</span>` : ''}</p>
       ${srcToggle(items, a.name, unlisted.map(([k, x]) => hx('{k}: not listed by the developer. Checked {d}: {docs}.', { docs: en(x.docs.map(d => d[1]).join('; ')) }, { k: t(k), d: LONG_DATE(x.checked) })))}
     </article>`;
@@ -428,7 +435,7 @@ export const SHOTLESS = new Set();
 const appShots = a => {
   const xs = (TABLE.apps[a.key]?.shots || []).filter(s => existsSync(join(ROOT, 'best', s.src)) && existsSync(join(ROOT, 'best', s.full)));
   if (xs.length < 2) { SHOTLESS.add(a.key); return ''; }
-  return `\n      ${shotFigs(xs.slice(0, 2).map(s => ({ ...s, sw: 360, fw: 720, alt: t('{app} App Store screenshot', { app: shortName(a) }) })), t('Screenshot from the App Store listing'))}`;
+  return `\n      ${shotFigs(xs.slice(0, 2).map(s => ({ ...s, src: `/best/${s.src}`, full: `/best/${s.full}`, sw: 360, fw: 720, alt: t('{app} App Store screenshot', { app: shortName(a) }) })), t('Screenshot from the App Store listing'))}`;
 };
 
 // ── Site chrome, copied from download.html (as compare.html and the condition pages do) ──
@@ -729,8 +736,8 @@ function buildCondition(c) {
   const { shown, gone } = appsFor(c.id);
   const named = shown.filter(x => !x.general).map(x => x.app);
   // Title: the full name when it fits in 60 characters (search intent), else the short one
-  const full = t('Best {name} Apps in {y}', { name: fullTitleOf(c), y: YEAR });
-  const title = full.length <= 60 ? full : t('Best {name} Apps in {y}', { name, y: YEAR });
+  const full = t('Best {name} Apps in {y}', { name: inName(fullTitleOf(c)), y: YEAR });
+  const title = full.length <= 60 ? full : t('Best {name} Apps in {y}', { name: inName(name), y: YEAR });
   const desc = t('{name} apps compared for {y}: {apps}. Price, account, privacy label and what each one is best for, with sources. From the makers of Surfacing.', { name: fullOf(c), y: YEAR, apps: listNames(['Surfacing', ...shown.map(x => shortName(x.app))]) });
   const all = [{ us: true }, ...shown];
   // Render in page order so the global source numbers run from the top down
@@ -747,12 +754,12 @@ function buildCondition(c) {
     { '@type': 'BreadcrumbList', '@id': `${url}#crumbs`, itemListElement: [['Surfacing', `${SITE}${HOME().replace(/^\.\.\//, '/')}`], [t('Best apps'), pageUrl('best/index.html')], [name, url]].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) },
     APP_LD, ORG,
   ] };
-  const sources = SRC.map((s, i) => `      <li id="src-${i + 1}"><a href="${esc(s.url)}"${ext}>${en(s.label)}</a>, ${h('checked {d}', { d: listNames([...s.dates].sort().map(LONG_DATE)) })}</li>`).join('\n');
+  const sources = SRC.map((s, i) => `      <li id="src-${i + 1}"><a href="${esc(s.url)}"${ext}>${en(s.label)}</a>${COMMA()}${h('checked {d}', { d: listNames([...s.dates].sort().map(LONG_DATE)) })}</li>`).join('\n');
   const main = `<main class="bp-paper${SANS.has(LANG) ? ' bp-sans' : ''}">
   <div class="bp-col bp-head">
     <div class="bp-crumbs" role="navigation" aria-label="${h('Breadcrumb')}"><a href="${HOME()}">Surfacing</a><span aria-hidden="true">/</span><a href="./">${h('Best apps')}</a><span aria-hidden="true">/</span>${esc(name)}</div>
     <p class="bp-eyebrow">${h('Best apps {y}', { y: YEAR })}</p>
-    <h1>${h('Best {name} Apps in {y}', { name, y: YEAR })}</h1>
+    <h1>${h('Best {name} Apps in {y}', { name: inName(name), y: YEAR })}</h1>
     <p class="bp-dek">${h('{n} apps for {name}, picked for what they track, what they cost and what they collect.', { n: all.length, name: fullMidOf(c) })}</p>
     ${BYLINE()}
   </div>
@@ -811,7 +818,7 @@ function buildHub() {
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'CollectionPage', '@id': HUB, url: HUB, name: title, description: desc, inLanguage: LANG, dateModified: UPDATED, primaryImageOfPage: { '@type': 'ImageObject', url: ogImage('index'), width: 1200, height: 630 },
       about: { '@id': APP_ID }, publisher: { '@id': ORG_ID }, isPartOf: { '@id': `${SITE}/#website` }, breadcrumb: { '@id': `${HUB}#crumbs` },
-      mainEntity: { '@type': 'ItemList', itemListElement: conds.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: `${HUB}${slugOf(c)}.html`, name: t('Best {name} Apps in {y}', { name: nameOf(c), y: YEAR }) })) } },
+      mainEntity: { '@type': 'ItemList', itemListElement: conds.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: `${HUB}${slugOf(c)}.html`, name: t('Best {name} Apps in {y}', { name: inName(nameOf(c)), y: YEAR }) })) } },
     { '@type': 'BreadcrumbList', '@id': `${HUB}#crumbs`, itemListElement: [['Surfacing', `${SITE}${HOME().replace(/^\.\.\//, '/')}`], [t('Best apps'), HUB]].map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item: u })) },
     APP_LD, ORG,
   ] };
@@ -829,7 +836,7 @@ function buildHub() {
 ${groups.map(({ g, cs }) => `    <section class="bp-sec bp-hubsec">
       <h2 class="bp-h">${h(g.name)}</h2>
       <ul class="bp-hub">
-${cs.map(c => `        <li><a href="${slugOf(c)}.html"><strong>${h('Best {name} apps', { name: nameOf(c) })}</strong><span>${esc(listNames(['Surfacing', ...appsFor(c.id).shown.map(x => shortName(x.app))]))}</span></a></li>`).join('\n')}
+${cs.map(c => `        <li><a href="${slugOf(c)}.html"><strong>${h('Best {name} apps', { name: inName(nameOf(c)) })}</strong><span>${esc(listNames(['Surfacing', ...appsFor(c.id).shown.map(x => shortName(x.app))]))}</span></a></li>`).join('\n')}
       </ul>
     </section>`).join('\n')}
     <p class="bp-gnote bp-hubnote">${h('Want every row for every app?')} <a href="${L('compare.html')}">${h('The full comparison')}</a>. ${h('What Surfacing asks for each condition:')} <a href="${L('conditions/')}">${h('Conditions')}</a>.</p>
@@ -911,3 +918,5 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   if (SHOT_GAPS.length) console.log(`best/: generic store screenshots (no own entry + dashboard set): ${SHOT_GAPS.join(', ')}`);
   console.log(`best/: ${bestPages.length} pages (${conds.length} conditions + index) in ${langs.length + 1} languages, year ${YEAR}, Surfacing ${VERSION}, facts of ${CHECKED}`);
 }
+/** The English catalog keys of each condition's names (for translators and catalog fixes). */
+export const conditionKeys = () => conds.map(c => ({ id: c.id, name: nameEn(c), mid: midEn(c), full: fullEn(c), fullMid: fullMidEn(c), fullTitle: fullTitleEn(c) }));

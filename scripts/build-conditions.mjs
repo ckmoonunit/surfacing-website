@@ -240,7 +240,7 @@ function build(c) {
 <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="../assets/icon-180.png?v=4">
-<link rel="stylesheet" href="../css/style.css?v=22">
+<link rel="stylesheet" href="../css/style.css?v=23">
 <link rel="stylesheet" href="../css/conditions.css?v=${cssV}">
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>
 </head>

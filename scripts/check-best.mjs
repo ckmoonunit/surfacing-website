@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 // The best/ pages (scripts/build-best.mjs): one per condition page plus the index, each with the byline, one Updated
-// date, its own share image, a clean heading outline, in the sitemap, English only, and clean of house-rule breaks. Condition pages: no inline footnotes, a Surfacing entry with
+// date, its own share image, a clean heading outline, in the sitemap, and clean of house-rule breaks. Every language
+// copy (/<lang>/best/, see the end): every page there, html lang and dir right, hreflang to every copy, no English left
+// outside lang="en" (names, quotes, source titles), every link and image on the site. Condition pages: no inline footnotes, a Surfacing entry with
 // a real watch-out, and the sources list. Fix a miss in the generator, never in the page.
 //   node scripts/check-best.mjs        exits 1 and lists what is wrong
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
@@ -58,8 +60,8 @@ for (const f of have) {
       if (!new RegExp(`<li id="src-\\d+"><a href="${u.replace(/[.?]/g, '\\$&')}"[^>]*>[^<]+</a>, checked [A-Z]`).test(list)) bad.push(`${p}: sources list has no dated ${u}`);
     }
     if (!/href="https:\/\/surfacingapp\.com\/conditions\/[\w-]+\.html"/.test(us)) bad.push(`${p}: Surfacing's Sources does not cite its condition page`);
-    for (const m of h.matchAll(/(?:src|data-full)="(img\/[^"]+)"/g)) if (!existsSync(join(ROOT, 'best', m[1]))) bad.push(`${p}: missing image best/${m[1]}`);
-    for (const m of h.matchAll(/<img src="img\/apps\/[^"]+"[^>]*alt="([^"]*)"/g)) if (!/ App Store screenshot$/.test(m[1])) bad.push(`${p}: listing screenshot alt "${m[1]}"`);
+    for (const m of h.matchAll(/(?:src|data-full)="\/best\/(img\/[^"]+)"/g)) if (!existsSync(join(ROOT, 'best', m[1]))) bad.push(`${p}: missing image best/${m[1]}`);
+    for (const m of h.matchAll(/<img src="\/best\/img\/apps\/[^"]+"[^>]*alt="([^"]*)"/g)) if (!/ App Store screenshot$/.test(m[1])) bad.push(`${p}: listing screenshot alt "${m[1]}"`);
   }
   if (f === 'index.html') {
     const notes = h.indexOf('<section class="bp-notes" id="notes">');
@@ -77,12 +79,62 @@ for (const f of have) {
   const og = h.match(/<meta property="og:image" content="https:\/\/surfacingapp\.com\/best\/(img\/og\/[\w-]+\.jpg)">/);
   if (!og) bad.push(`${p}: og:image is not its own share image`); else if (!existsSync(join(ROOT, 'best', og[1]))) bad.push(`${p}: missing best/${og[1]} (run scripts/build-best-og.py)`);
   if (/No data collected · Ever\./.test(h)) bad.push(`${p}: footer says No data collected without saying it is the app`);
-  if (/hreflang=/.test(h)) bad.push(`${p}: has hreflang (English only for now)`);
   if (h.split('\n').some(l => DASH.test(l) && !l.includes('<svg') && !l.includes('<path'))) bad.push(`${p}: a dash`);
   if (/HIPAA[ -]complian/i.test(h)) bad.push(`${p}: says HIPAA compliant`);
   if (/corrick|@gmail\.com/i.test(h)) bad.push(`${p}: names the operator or a personal gmail`);
   const loc = `${SITE}/best/${f.replace(/index\.html$/, '')}`;
   if (!sm.includes(`<loc>${loc}</loc>`)) bad.push(`${p}: not in sitemap.xml`);
 }
-if (bad.length) { console.error(`check-best: ${bad.length} problem(s):\n${bad.join('\n')}`); process.exit(1); }
-console.log(`check-best: all ${have.length} best/ pages present, with the byline, in the sitemap, English only`);
+// ── Every language copy ──────────────────────────────────────────────────────
+const RTL = new Set(['ar', 'ur', 'fa', 'he', 'prs', 'ps']);
+const LANGS = Object.keys(JSON.parse(readFileSync(join(ROOT, 'i18n/languages.json'), 'utf8'))).filter(l => l !== 'en' && existsSync(join(ROOT, l, 'best')));
+const HREF = { prs: 'fa-AF' };
+const unesc = x => x.replace(/&quot;/g, '"').replace(/&gt;/g, '>').replace(/&lt;/g, '<').replace(/&amp;/g, '&');
+/** A site path (/x, ../x, x) from page p resolves to a file in the repo. */
+const resolves = (p, u) => {
+  if (/^(https?:|mailto:|tel:|data:|#)/.test(u)) return true;
+  let f = u.split(/[#?]/)[0]; if (!f) return true;
+  f = f.startsWith('/') ? f.slice(1) : join(dirname(p), f);
+  if (f === '' || f.endsWith('/')) f += 'index.html';
+  return existsSync(join(ROOT, f)) || existsSync(join(ROOT, f, 'index.html'));
+};
+const hreflangs = h => [...h.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)].map(m => [m[1], m[2]]);
+for (const f of want) {
+  const h = readFileSync(join(ROOT, 'best', f), 'utf8');
+  const hl = hreflangs(h);
+  if (LANGS.length && hl.length !== LANGS.length + 2) bad.push(`best/${f}: ${hl.length} hreflang links, want ${LANGS.length + 2}`);
+  for (const m of h.matchAll(/\b(?:href|src|data-full)="([^"]+)"/g)) if (!resolves(`best/${f}`, unesc(m[1]))) { bad.push(`best/${f}: link to ${m[1]} goes nowhere`); break; }
+}
+let langPages = 0;
+for (const l of LANGS) {
+  const cat = existsSync(join(ROOT, `i18n/best/${l}.json`)) ? JSON.parse(readFileSync(join(ROOT, `i18n/best/${l}.json`), 'utf8')) : {};
+  // English that must not show: every catalog string of 2+ words whose translation differs from it
+  const english = Object.entries(cat).filter(([k, v]) => v && v !== k && /\p{L}{2,}\s+\p{L}{2,}/u.test(k.replace(/\{\w+\}/g, ''))).map(([k]) => k);
+  for (const f of want) {
+    const p = `${l}/best/${f}`;
+    if (!existsSync(join(ROOT, p))) { bad.push(`${p}: missing`); continue; }
+    langPages++;
+    const h = readFileSync(join(ROOT, p), 'utf8');
+    if (!h.includes(`<html lang="${l}"${RTL.has(l) ? ' dir="rtl"' : ''}>`)) bad.push(`${p}: html lang/dir is not ${l}${RTL.has(l) ? ' rtl' : ''}`);
+    const url = `${SITE}/${l}/best/${f.replace(/index\.html$/, '')}`;
+    if (!h.includes(`<link rel="canonical" href="${url}">`)) bad.push(`${p}: canonical is not ${url}`);
+    const hl = hreflangs(h);
+    if (hl.length !== LANGS.length + 2 || !hl.some(([x, u]) => x === (HREF[l] || l) && u === url) || !hl.some(([x]) => x === 'x-default')) bad.push(`${p}: hreflang block incomplete (${hl.length})`);
+    if (!new RegExp(`"inLanguage":"${l}"`).test(h)) bad.push(`${p}: JSON-LD inLanguage is not ${l}`);
+    if (!sm.includes(`<loc>${url}</loc>`)) bad.push(`${p}: not in sitemap.xml`);
+    if (h.split('\n').some(x => DASH.test(x) && !x.includes('<svg') && !x.includes('<path'))) bad.push(`${p}: a dash`);
+    if (/HIPAA[ -]complian/i.test(h)) bad.push(`${p}: says HIPAA compliant`);
+    if (/corrick|@gmail\.com/i.test(h)) bad.push(`${p}: names the operator or a personal gmail`);
+    // Visible text of the article, minus what stays English on purpose
+    const main = unesc(h.slice(h.indexOf('<main'), h.indexOf('</main>')).replace(/<script[\s\S]*?<\/script>/g, '').replace(/<span lang="en">[\s\S]*?<\/span>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' '));
+    const left = english.filter(k => { const plain = k.replace(/\{\w+\}/g, '\u0000').split('\u0000').sort((a, b) => b.length - a.length)[0].trim(); return plain.split(/\s+/).length >= 3 && main.includes(plain); });
+    if (left.length) bad.push(`${p}: English left: ${left.slice(0, 3).map(x => JSON.stringify(x.slice(0, 60))).join(', ')}`);
+    const head = h.slice(0, h.indexOf('</head>'));
+    const title = unesc(head.match(/<title>([^<]*)<\/title>/)?.[1] || '');
+    if (english.some(k => k.length > 20 && title.includes(k.replace(/\{\w+\}.*$/, '').trim()) && k.replace(/\{\w+\}.*$/, '').trim().length > 12)) bad.push(`${p}: title looks English: ${title}`);
+    for (const m of h.matchAll(/\b(?:href|src|data-full)="([^"]+)"/g)) if (!resolves(p, unesc(m[1]))) { bad.push(`${p}: link to ${m[1]} goes nowhere`); break; }
+    if ((h.match(/<html/g) || []).length !== 1 || (h.match(/<main/g) || []).length !== 1 || !h.trimEnd().endsWith('</html>')) bad.push(`${p}: broken HTML shell`);
+  }
+}
+if (bad.length) { console.error(`check-best: ${bad.length} problem(s):\n${bad.slice(0, 80).join('\n')}`); process.exit(1); }
+console.log(`check-best: all ${have.length} best/ pages present, with the byline, in the sitemap; ${langPages} pages in ${LANGS.length} other languages, each with lang, dir, canonical, hreflang, no English left, links that resolve`);

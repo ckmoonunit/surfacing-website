@@ -438,7 +438,7 @@ const html = `<!DOCTYPE html>
 <link rel="icon" href="/assets/icon-192.png" sizes="192x192" type="image/png">
 <meta name="theme-color" content="#050D1E">
 <link rel="apple-touch-icon" href="assets/icon-180.png?v=4">
-<link rel="stylesheet" href="css/style.css?v=22">
+<link rel="stylesheet" href="css/style.css?v=23">
 <noscript><style>.fade-up{opacity:1!important;transform:none!important}</style></noscript>
 <style>
 .cmp-stamp { margin-top: 18px; font-size: 14px; color: var(--text3); }
@@ -593,7 +593,7 @@ if (bad.length) throw new Error(`a dash in: ${bad[0].slice(0, 160)}`);
 if (/side[ -]by[ -]side/i.test(html)) throw new Error('"side by side" (house style: say what the page does)');
 if (/chatgpt|openai/i.test(html)) throw new Error('names ChatGPT (the page never says where the app list came from)');
 if (/HIPAA[ -]complian/i.test(html)) throw new Error('says HIPAA compliant (house rule: HIPAA-aligned only)');
-if (/\b(best|superior)\b/i.test(html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<svg[\s\S]*?<\/svg>/g, '').replace(/href="best\/[^"]*"/g, ''))) throw new Error('a superlative crept in');
+if (/\b(best|superior)\b/i.test(html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<svg[\s\S]*?<\/svg>/g, '').replace(/href="best\/[^"]*"/g, '').replace(/<footer>[\s\S]*?<\/footer>/g, ''))) throw new Error('a superlative crept in'); // the site footer links "Best apps" (the best/ pages), not a claim
 writeFileSync(join(ROOT, 'compare.html'), html);
 
 // ── sitemap.xml: compare.html's lastmod is the date the facts were checked ──

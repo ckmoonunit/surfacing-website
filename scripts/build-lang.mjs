@@ -69,6 +69,8 @@ if (ex > 0) { writeFileSync(1, JSON.stringify(Object.fromEntries(segments(proces
 // The condition pages read the app (SURFACING_APP); without it this script stops before it deletes anything.
 if (!process.env.SURFACING_APP) { console.error('Set SURFACING_APP to the app repo (the condition pages read it).'); process.exit(2); }
 const { conditionPages, conditionLangs, writeConditions } = await import('./build-conditions.mjs');
+// The best/ pages (scripts/build-best.mjs): text from i18n/best/<lang>.json, nav and footer from /<lang>/download.html
+const { bestPages, bestLangs, writeBest } = await import('./build-best.mjs');
 // The app identity JSON-LD (scripts/identity.mjs) goes into the English pages first, so every language copies the same one.
 (await import('./identity.mjs')).writeIdentity();
 const url = (l, p) => `${SITE}/${l === 'en' ? '' : l + '/'}${p.replace(/(^|\/)index\.html$/, '$1')}`;
@@ -99,7 +101,9 @@ for (const p of feelingPages) have[p] = ['en', ...feelLangs];
 // condition pages also borrow /<lang>/download.html's nav and footer
 const condHave = conditionLangs(Object.keys(cats).filter(l => have['download.html'].includes(l)));
 for (const p of conditionPages) have[p] = ['en', ...condHave[p]];
-const ALL = [...PAGES, ...feelingPages, ...conditionPages];
+const bestHave = bestLangs(Object.keys(cats).filter(l => have['download.html'].includes(l)));
+for (const p of bestPages) have[p] = ['en', ...bestHave];
+const ALL = [...PAGES, ...feelingPages, ...conditionPages, ...bestPages];
 // hreflang wants ISO 639-1 where one exists: Dari is Persian as written in Afghanistan (12/23)
 const HREFLANG = { prs: 'fa-AF' };
 const block = p => `<!-- lang -->\n${have[p].map(l => `<link rel="alternate" hreflang="${HREFLANG[l] || l}" href="${url(l, p)}">`).join('\n')}\n<link rel="alternate" hreflang="x-default" href="${url('en', p)}">\n<!-- /lang -->\n`;
@@ -125,13 +129,15 @@ for (const p of PAGES) {
 }
 writeFeelings(feelLangs);
 writeConditions(condHave);
+writeBest(bestHave); // after the condition pages, so its links find /<lang>/conditions/
 writeFileSync(join(ROOT, 'js/languages.js'), `// Written by scripts/build-lang.mjs: the languages each page exists in (the globe in js/main.js lists these).\nwindow.SURFACING_LANGS = ${JSON.stringify({ names: LANGS, pages: have })};\n`);
 let sm = readFileSync(join(ROOT, 'sitemap.xml'), 'utf8').replace(/\s*<!-- lang -->[\s\S]*?<!-- \/lang -->/g, '');
 const extra = ALL.flatMap(p => have[p].slice(1).map(l => `  <url>\n    <loc>${url(l, p)}</loc>\n  </url>`));
 if (extra.length) sm = sm.replace('</urlset>', `  <!-- lang -->\n${extra.join('\n')}\n  <!-- /lang -->\n</urlset>`);
 writeFileSync(join(ROOT, 'sitemap.xml'), sm);
 console.log(`conditions/: ${conditionPages.map(p => have[p].length - 1).join(' ').replace(/^(\d+)( \1)*$/, (m, n) => `${n} languages on every page`)}`);
-console.log(Object.entries(have).filter(([p]) => !p.startsWith('feelings/') && !p.startsWith('conditions/')).map(([p, l]) => `${p}: ${l.join(' ')}`).join('\n'));
+console.log(`best/: ${bestHave.length} languages on every page`);
+console.log(Object.entries(have).filter(([p]) => !p.startsWith('feelings/') && !p.startsWith('conditions/') && !p.startsWith('best/')).map(([p, l]) => `${p}: ${l.join(' ')}`).join('\n'));
 // The AI catalog for MCP directories, then the site checks: icon and preview tags on every page, and every stated count
 await import('./build-ai-catalog.mjs');
 await import('./check-site.mjs');
