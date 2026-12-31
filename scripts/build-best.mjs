@@ -19,7 +19,7 @@
 //   "Best for": BEST_FOR below, two to five words per app, each one a restatement of that app's own sourced "type"
 //     (what it is), and cited to the same sources. Never a rating, user count or price that is not in the JSON.
 //   How to choose: scripts/best-data/choose.json, hand-written advice with no facts about other apps.
-// Disclosure: every page says right under the H1 that we make Surfacing (FTC rules on company-run review content).
+// Byline: every page says under the H1 that the Surfacing team wrote it (operator 12/31: no separate disclosure strip).
 // Never edit best/*.html by hand.
 import { readFileSync, writeFileSync, existsSync, readdirSync, mkdirSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
@@ -176,10 +176,15 @@ const linksFor = a => {
 };
 // A monogram tile for each other app (we may not use their icons): a muted color from the app's key, its initial.
 const hue = k => [...k].reduce((x, ch) => (x * 31 + ch.charCodeAt(0)) % 360, 7);
-const tile = (a, size = '') => `<span class="bp-tile${size}" style="--h:${hue(a.key)}" aria-hidden="true">${esc(shortName(a).replace(/^The /, '')[0])}</span>`;
+// One component for every other app's tile: a monogram now; set TILE_IMG[key] = path to show that image instead
+// (only once the operator approves using other apps' icons).
+const TILE_IMG = {};
+const tile = (a, size = '') => TILE_IMG[a.key]
+  ? `<img class="bp-tile${size} bp-icon" src="${esc(TILE_IMG[a.key])}" width="64" height="64" alt="" loading="lazy">`
+  : `<span class="bp-tile${size}" style="--h:${hue(a.key)}" aria-hidden="true">${esc(shortName(a).replace(/^The /, '')[0])}</span>`;
 const usTile = (size = '') => `<img class="bp-tile${size} bp-icon" src="../assets/icon-180.png?v=4" width="180" height="180" alt="">`;
 const ext = ' target="_blank" rel="noopener"';
-const SHIELD = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3zm0 2.2 6 2.2V11c0 3.9-2.5 7.5-6 8.9-3.5-1.4-6-5-6-8.9V6.4l6-2.2z"/></svg>';
+const BYLINE = () => `<p class="bp-by"><img src="../assets/icon-180.png?v=4" width="180" height="180" alt=""><span><strong>${h('By the Surfacing team')}</strong> · ${h('Updated {d}', { d: MONTH(NOW.toISOString().slice(0, 10)) })} · ${h('Prices checked {d}', { d: MONTH(CHECKED) })}</span></p>`;
 const lists = (good, watch) => `<div class="bp-gw">
         <div><h4>${h('Good')}</h4><ul class="bp-good">${good.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
         <div><h4>${h('Watch out')}</h4><ul class="bp-watch">${watch.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
@@ -264,8 +269,7 @@ body:has(.bp-paper) nav { background: #050D1E; border-bottom-color: var(--border
 .bp-by { display: flex; align-items: center; gap: 10px; margin: 20px 0 0; font-size: 14px; color: var(--p-mute); }
 .bp-by img { width: 32px; height: 32px; border-radius: 50%; }
 .bp-by strong { color: var(--p-ink); font-weight: 600; }
-.bp-disclose { display: flex; gap: 12px; align-items: flex-start; margin: 20px 0 0; padding: 14px 16px; background: #EEF4F3; border-radius: 12px; font-size: 15px; color: #2E3A3F; }
-.bp-disclose svg { flex: none; color: var(--p-acc); margin-top: 1px; }
+.bp-by-dark { color: var(--text3); } .bp-by-dark strong { color: var(--text); }
 .bp-tiles { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 14px; margin: 40px auto 0; }
 .bp-qt { position: relative; display: flex; flex-direction: column; gap: 6px; padding: 18px 16px 16px; background: #fff; border: 1px solid var(--p-line); border-radius: 14px; text-decoration: none; color: var(--p-ink) !important; }
 .bp-qt:hover { border-color: #C9C4B8; }
@@ -401,7 +405,6 @@ ${up(footer)}
 </html>
 `;
 
-const DISCLOSE = 'We make Surfacing, so we\'re not neutral. Everything we say about other apps comes from their own store pages and websites, linked under each app.';
 const CARE = `  <aside class="cp-care">
     <p>${h('Surfacing is a tracking tool, not a medical device. In a crisis in the US, call or text 988; elsewhere, local emergency services.')}</p>
   </aside>`;
@@ -410,7 +413,7 @@ const listNames = xs => xs.length < 3 ? xs.join(' and ') : `${xs.slice(0, -1).jo
 
 // ── One condition page ───────────────────────────────────────────────────────
 // Editorial layout (operator 12/31, from a study of Zapier, Wirecutter, CNET, Healthline, Forbes Health, Reflection and
-// Life Note): light article body, byline, one disclosure strip, quick-pick tiles, numbered entries that all share one
+// Life Note): light article body, byline, quick-pick tiles, numbered entries that all share one
 // anatomy, Surfacing first with a real watch-out, an honest table, how we picked, bottom line. No inline footnotes:
 // each entry has its own Sources toggle, and the full numbered list sits folded at the bottom.
 const MONTH = d => new Date(`${d}T12:00:00Z`).toLocaleString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
@@ -451,8 +454,7 @@ function buildCondition(c) {
     <p class="bp-eyebrow">${h('Best apps {y}', { y: YEAR })}</p>
     <h1>${h('Best {name} Apps in {y}', { name, y: YEAR })}</h1>
     <p class="bp-dek">${h('{n} apps for {name}, picked for what they track, what they cost and what they collect.', { n: all.length, name: short })}</p>
-    <p class="bp-by"><img src="../assets/icon-180.png?v=4" width="180" height="180" alt=""><span><strong>${h('By the Surfacing team')}</strong> · ${h('Updated {d}', { d: MONTH(NOW.toISOString().slice(0, 10)) })} · ${h('Prices checked {d}', { d: MONTH(CHECKED) })}</span></p>
-    <p class="bp-disclose">${SHIELD}<span>${h(DISCLOSE)}</span></p>
+    ${BYLINE()}
   </div>
   <div class="bp-wide bp-tiles" style="--n:${all.length}">
 ${tiles}
@@ -521,7 +523,7 @@ function buildHub() {
   <div class="cp-crumbs" role="navigation" aria-label="${h('Breadcrumb')}"><a href="../">Surfacing</a><span aria-hidden="true">/</span><span aria-current="page">${h('Best apps')}</span></div>
   <header class="cp-top">
     <h1>${h('Best mental health tracker apps for every condition')}</h1>
-    <p class="bp-disclose">${h('We make Surfacing. Facts about other apps are sourced on each page.')}</p>
+    ${BYLINE().replace('class="bp-by"', 'class="bp-by bp-by-dark"')}
     <p class="cp-lede">${h('Our quick picks for {n} conditions: price, privacy and links.', { n: conds.length })}</p>
   </header>
 ${groups.map(({ g, cs }) => `  <section class="cp-sec">
@@ -560,7 +562,8 @@ const lint = (path, html) => {
   const bad = html.split('\n').filter(l => DASH.test(l) && !l.includes('<svg') && !l.includes('<path'));
   if (bad.length) throw new Error(`${path}: a dash in: ${bad[0].slice(0, 160)}`);
   for (const [re, why] of BAN) if (re.test(html)) throw new Error(`${path}: ${why}`);
-  if (!html.includes('We make Surfacing')) throw new Error(`${path}: no disclosure`);
+  // Operator 12/31: no disclosure strip; the byline says who wrote the page, on every page
+  if (!html.includes('<p class="bp-by') || !html.includes('By the Surfacing team')) throw new Error(`${path}: no byline`);
 };
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
