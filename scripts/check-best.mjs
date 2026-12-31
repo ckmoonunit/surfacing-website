@@ -25,6 +25,19 @@ for (const f of have) {
     if (/<sup\b/.test(h)) bad.push(`${p}: inline footnotes (sources live in each entry's toggle and the list at the bottom)`);
     if (!h.includes('id="app-surfacing"') || !/<ul class="bp-watch"><li>/.test(h)) bad.push(`${p}: Surfacing entry or its watch-out missing`);
     if (!h.includes('id="sources"')) bad.push(`${p}: no sources list`);
+    // The side-by-side table sits at the top, above the entries, with one linked row per entry in the same order
+    const gt = h.match(/<table class="bp-table bp-gt">([\s\S]*?)<\/table>/);
+    if (!gt) bad.push(`${p}: no side-by-side table`);
+    else {
+      if (h.indexOf(gt[0]) > h.indexOf('class="bp-entries"')) bad.push(`${p}: the side-by-side table is not above the entries`);
+      const rowIds = [...gt[1].matchAll(/<th scope="row"><a href="#([\w-]+)"/g)].map(m => m[1]);
+      const entryIds = [...h.matchAll(/<article class="bp-entry[^"]*" id="([\w-]+)"/g)].map(m => m[1]);
+      if (rowIds.join() !== entryIds.join()) bad.push(`${p}: table rows (${rowIds.join(', ')}) do not match the entries (${entryIds.join(', ')})`);
+      if (/Not confirmed/.test(gt[1])) bad.push(`${p}: table says Not confirmed (unknown cells read Not stated)`);
+      if (!/Store details checked [A-Z][a-z]+ \d{1,2}, \d{4}/.test(h)) bad.push(`${p}: no "Store details checked" line under the table`);
+    }
+    for (const m of h.matchAll(/(?:src|data-full)="(img\/[^"]+)"/g)) if (!existsSync(join(ROOT, 'best', m[1]))) bad.push(`${p}: missing image best/${m[1]}`);
+    for (const m of h.matchAll(/<img src="img\/apps\/[^"]+"[^>]*alt="([^"]*)"/g)) if (!/ App Store screenshot$/.test(m[1])) bad.push(`${p}: listing screenshot alt "${m[1]}"`);
   }
   if (/hreflang=/.test(h)) bad.push(`${p}: has hreflang (English only for now)`);
   if (h.split('\n').some(l => DASH.test(l) && !l.includes('<svg') && !l.includes('<path'))) bad.push(`${p}: a dash`);

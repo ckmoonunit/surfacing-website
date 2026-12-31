@@ -30,6 +30,8 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
 const DATA = JSON.parse(readFileSync(join(HERE, 'compare-data/competitors.json'), 'utf8'));
 const CHOOSE = JSON.parse(readFileSync(join(HERE, 'best-data/choose.json'), 'utf8'));
+// Store facts for the table at the top and each app's listing screenshots: scripts/fetch-best-store.py writes it
+const TABLE = JSON.parse(readFileSync(join(HERE, 'best-data/table.json'), 'utf8'));
 const CHECKED = DATA.checked;
 const APP = resolve(process.env.SURFACING_APP || '');
 if (!process.env.SURFACING_APP || !existsSync(join(APP, 'src/config/conditionFields.ts'))) { console.error('Set SURFACING_APP to the app repo.'); process.exit(2); }
@@ -220,7 +222,7 @@ const surfEntry = (c, rank) => {
       <p class="bp-kick"><span class="bp-rank">${String(rank).padStart(2, '0')}</span>${h('Best free private tracker')}<span class="bp-ours">${h('Ours')}</span></p>
       <h2 class="bp-name"><a href="../download.html">${usTile('')}<span>Surfacing</span></a></h2>
       <p class="bp-verdict">${esc(L.verdict)}</p>
-      <div class="bp-shots">${shotsFor(slug).map(s => `<figure><button type="button" class="bp-zoom" data-full="${esc(s.full)}" aria-label="${h('Open full size')}"><img src="${esc(s.src)}"${s.full !== s.src ? ` srcset="${esc(s.src)} 390w, ${esc(s.full)} 900w" sizes="(max-width: 760px) 70vw, 260px"` : ''} width="${s.w}" height="${s.h}" loading="lazy" decoding="async" alt="${esc(s.alt)}"></button></figure>`).join('')}</div>
+      ${shotFigs(shotsFor(slug))}
       ${lists(L.good, L.watch)}
       ${specs([['Price', VOICE.surfacing.price], ['Account', 'No'], ['Collects', 'Data Not Collected'], ['Platforms', VOICE.surfacing.platforms]])}
       <p class="bp-act"><a class="bp-btn" href="../download.html">${h('Get Surfacing free')}</a><span class="bp-also"><a href="${APP_STORE}"${ext}>App Store</a> · <a href="${PLAY_STORE}"${ext}>Google Play</a> · <a href="../conditions/${slug}.html">${h('What it asks for {name}', { name: short })}</a></span></p>
@@ -238,12 +240,68 @@ const entry = (a, general, c, rank) => {
   return `    <article class="bp-entry" id="${anchor(a)}">
       <p class="bp-kick"><span class="bp-rank">${String(rank).padStart(2, '0')}</span>${h('Best for {x}', { x: verdictFor(a) })}</p>
       <h2 class="bp-name"><a href="${esc(main)}"${ext}>${tile(a)}<span>${esc(a.name)}</span></a></h2>${general ? `\n      <p class="bp-gen">${h('A general tracker, not made for {name}.', { name: copy[c.id].short })}</p>` : ''}
-      <p class="bp-verdict">${esc(v.verdict)}</p>
+      <p class="bp-verdict">${esc(v.verdict)}</p>${appShots(a)}
       ${lists(v.good.slice(0, 2), v.watch)}
       ${specs([['Price', v.price], ['Account', accountShort(a.account.v)], ['Collects', dataShort(a.apple.v)], ['Platforms', v.platforms]])}
       <p class="bp-act"><a class="bp-btn bp-btn2" href="${esc(main)}"${ext}>${h('Visit {name}', { name: shortName(a) })}</a>${L.apple || L.play ? `<span class="bp-also">${[L.apple && `<a href="${esc(L.apple)}"${ext}>App Store</a>`, L.play && `<a href="${esc(L.play)}"${ext}>Google Play</a>`].filter(Boolean).join(' · ')}</span>` : ''}</p>
       ${srcToggle(items, a.name)}
     </article>`;
+};
+
+// ── The table at the top: one row per app on the page, every cell from table.json or competitors.json ──
+// table.json (scripts/fetch-best-store.py): App Store listing, rating, privacy label headings; Google Play listing and
+// its "Contains ads" label. competitors.json: price (voice.json's short line of it), account, clinician report.
+// Unknown = "Not stated". Never a guess.
+const NS = 'Not stated';
+const LONG_DATE = d => new Date(`${d}T12:00:00Z`).toLocaleString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const store = k => { const r = TABLE.apps[k]; if (!r) throw new Error(`best-data/table.json has no ${k} (rerun scripts/fetch-best-store.py)`); return r; };
+const reportShort = v => /^Yes\b/.test(v) ? (/\bfree\b/i.test(v) ? 'Yes' : /\bpaid\b/i.test(v) ? 'Yes, paid' : 'Yes') : /^Partly\b/.test(v) ? 'Partly' : NS;
+const glanceRow = (a, platforms) => {
+  const r = store(a.key), as = r.appStore, us = as?.country === 'us';
+  const ios = /iPhone|iOS/.test(platforms), droid = /Android/.test(platforms);
+  return [
+    VOICE[a.key].price,
+    accountShort(a.account.v) === 'Not confirmed' ? NS : accountShort(a.account.v),
+    r.play?.listed ? (r.play.containsAds ? 'Yes' : 'No') : NS,
+    as ? (as.privacy?.[0] || NS) : 'No App Store listing',
+    as ? (us ? 'Yes' : as.country === 'au' ? 'Australia only' : NS) : (ios ? NS : 'No'),
+    r.play?.listed ? 'Yes' : r.play?.listed === false || !droid ? 'No' : NS,
+    reportShort(a.report?.v || ''),
+    !as ? 'No App Store listing' : !us ? 'No US listing' : as.ratingCount ? `${as.rating.toFixed(1)} (${as.ratingCount.toLocaleString('en-US')})` : 'No ratings yet',
+  ];
+};
+const surfRow = () => {
+  const as = store('surfacing').appStore;
+  // Price, account, ads, data, platforms and report: marketing/facts.md in the app repo. Rating: the store, as for the rest.
+  return ['Free, nothing to buy', 'No', 'No', 'Data Not Collected', 'Yes', 'Yes', 'Yes, free',
+    as?.ratingCount ? `${as.rating.toFixed(1)} (${as.ratingCount.toLocaleString('en-US')})` : 'No ratings yet'];
+};
+const GLANCE_COLS = ['Price', 'Account required', 'Ads', 'Data collected', 'iPhone', 'Android', 'Clinician report', 'App Store rating'];
+const cellClass = (col, v) => v === NS ? ' class="bp-ns"' : ['iPhone', 'Android', 'Clinician report'].includes(col) && /^Yes/.test(v) ? ' class="bp-y"' : (['Account required', 'Ads'].includes(col) && v === 'No') || (col === 'Data collected' && v === 'Data Not Collected') ? ' class="bp-g"' : col === 'Price' ? ' class="bp-pr"' : '';
+export let NOT_STATED = 0;
+const glance = shown => {
+  const rows = [['Surfacing', 'app-surfacing', true, surfRow()], ...shown.map(({ app: a }) => [shortName(a), anchor(a), false, glanceRow(a, VOICE[a.key].platforms)])];
+  NOT_STATED += rows.reduce((n, r) => n + r[3].filter(x => x === NS).length, 0);
+  return `  <div class="bp-wide bp-glance">
+    <h2 class="bp-h">${h('Side by side')}</h2>
+    <div class="bp-tablewrap" tabindex="0" role="region" aria-label="${h('Comparison table, scrolls sideways')}">
+    <table class="bp-table bp-gt">
+      <thead><tr><th scope="col">${h('App')}</th>${GLANCE_COLS.map(c => `<th scope="col">${h(c)}</th>`).join('')}</tr></thead>
+      <tbody>
+${rows.map(([n, id, ours, cells]) => `        <tr><th scope="row"><a href="#${id}">${esc(n)}</a>${ours ? `<span class="bp-ours">${h('Ours')}</span>` : ''}</th>${cells.map((x, i) => `<td${cellClass(GLANCE_COLS[i], x)}>${esc(x)}</td>`).join('')}</tr>`).join('\n')}
+      </tbody>
+    </table>
+    </div>
+    <p class="bp-gnote">${h('Store details checked {d}; prices from the listings checked {p}. Prices and ratings change.', { d: LONG_DATE(TABLE.checked), p: LONG_DATE(CHECKED) })} ${h('Data collected is the most a developer told the App Store; ads are Google Play\'s label.')}</p>
+  </div>`;
+};
+// Each other app's first two App Store listing screenshots (best/img/apps, from table.json), shown like Surfacing's.
+const shotFigs = (xs, cap = '') => `<div class="bp-shots">${xs.map(s => `<figure><button type="button" class="bp-zoom" data-full="${esc(s.full)}" aria-label="${h('Open full size')}"><img src="${esc(s.src)}"${s.full !== s.src ? ` srcset="${esc(s.src)} ${s.sw || 390}w, ${esc(s.full)} ${s.fw || 900}w" sizes="(max-width: 760px) 70vw, 260px"` : ''} width="${s.w}" height="${s.h}" loading="lazy" decoding="async" alt="${esc(s.alt)}"></button></figure>`).join('')}</div>${cap ? `<p class="bp-shotcap">${esc(cap)}</p>` : ''}`;
+export const SHOTLESS = new Set();
+const appShots = a => {
+  const xs = (TABLE.apps[a.key]?.shots || []).filter(s => existsSync(join(ROOT, 'best', s.src)) && existsSync(join(ROOT, 'best', s.full)));
+  if (xs.length < 2) { SHOTLESS.add(a.key); return ''; }
+  return `\n      ${shotFigs(xs.slice(0, 2).map(s => ({ ...s, sw: 360, fw: 720, alt: t('{app} App Store screenshot', { app: shortName(a) }) })), t('Screenshot from the App Store listing'))}`;
 };
 
 // ── Site chrome, copied from download.html (as compare.html and the condition pages do) ──
@@ -330,14 +388,29 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-shots figure:last-child { transform: rotate(3deg) translateY(14px); }
 .bp-shots img { display: block; width: 100%; height: auto; border-radius: 26px; border: 6px solid #fff; box-shadow: 0 18px 40px rgba(20,30,40,.18), 0 2px 6px rgba(20,30,40,.1); background: #fff; }
 .bp-shots figcaption { margin: 12px 8px 0; font-size: 14px; line-height: 1.4; color: var(--p-mute); text-align: center; }
+.bp-shotcap { margin: 18px 0 0; font-size: 13.5px; color: var(--p-mute); text-align: center; }
 .bp-sec { margin-top: 64px; }
-.bp-paper h3.bp-h { font-family: var(--serif); font-size: 28px; line-height: 1.2; margin: 0 0 16px; color: var(--p-ink); }
+.bp-paper .bp-h { font-family: var(--serif); font-size: 28px; line-height: 1.2; margin: 0 0 16px; color: var(--p-ink); }
 .bp-tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--p-line); border-radius: 12px; background: #fff; }
 .bp-table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 600px; }
 .bp-table th, .bp-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--p-line); vertical-align: top; }
 .bp-table thead th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--p-mute); background: var(--p-soft); }
 .bp-table tbody tr:nth-child(even) td, .bp-table tbody tr:nth-child(even) th { background: #FAF9F5; }
 .bp-table tbody th { position: sticky; left: 0; background: #fff; font-weight: 700; white-space: nowrap; }
+.bp-glance { margin-top: 36px; max-width: 1120px; }
+.bp-glance .bp-h { font-size: 24px; margin: 0 0 12px; }
+.bp-gt { font-size: 14px; min-width: 1040px; }
+.bp-gt td.bp-pr { min-width: 190px; }
+.bp-gt td.bp-g { color: #0B6F65; font-weight: 600; }
+.bp-gt th, .bp-gt td { padding: 10px 12px; }
+.bp-gt thead th { font-size: 11px; white-space: nowrap; }
+.bp-gt thead th:first-child { position: sticky; left: 0; z-index: 2; }
+.bp-gt tbody th { z-index: 1; box-shadow: 1px 0 0 var(--p-line); }
+.bp-gt tbody th a { color: var(--p-ink); text-decoration: none; }
+.bp-gt tbody th a:hover { text-decoration: underline; }
+.bp-gt td.bp-y::before { content: "\\2713"; margin-right: 5px; color: var(--p-acc); font-weight: 800; }
+.bp-gt td.bp-ns { color: var(--p-mute); font-style: italic; }
+.bp-gnote { margin: 10px 2px 0; font-size: 13.5px; color: var(--p-mute); }
 .bp-picked { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .bp-picked p { margin: 0; font-size: 15.5px; color: #3D444D; }
 .bp-picked strong { display: block; color: var(--p-ink); margin-bottom: 4px; }
@@ -353,12 +426,14 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-gsrc a { overflow-wrap: anywhere; }
 .bp-hub span { display: block; }
 @media (max-width: 760px) {
-  .bp-head::before { inset: -40px -20px -20px; }
+  .bp-head::before { inset: -40px -18px -20px; }
   .bp-paper { padding: calc(var(--nav-h) + 20px) 18px 64px; }
   .bp-gw, .bp-spec, .bp-picked { grid-template-columns: 1fr; }
   .bp-gw { gap: 16px; }
   .bp-name { font-size: 27px; }
   .bp-tile { width: 52px; height: 52px; font-size: 23px; }
+  .bp-gt tbody th { white-space: normal; min-width: 104px; max-width: 120px; }
+  .bp-gt td.bp-pr { min-width: 150px; }
   .bp-shots { justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; margin: 24px -18px 8px; padding: 20px 18px 8px; gap: 14px; }
   .bp-shots figure { flex: 0 0 70vw; margin: 0; transform: none !important; scroll-snap-align: center; }
   .bp-act .bp-btn { width: 100%; justify-content: center; }
@@ -441,10 +516,6 @@ function buildCondition(c) {
   // Render in page order so the global source numbers run from the top down
   const entries = [surfEntry(c, 1), ...shown.map(({ app: a, general }, i) => entry(a, general, c, i + 2))].join('\n');
   const goneLine = gone.length ? `\n    <p class="bp-gen">${h('Also suggested elsewhere, but no longer in the stores: {x}.', { x: gone.map(a => a.name).join(', ') })}</p>` : '';
-  const rows = [
-    ['Surfacing', 'Ours', VOICE.surfacing.price, 'No', 'Data Not Collected', VOICE.surfacing.platforms],
-    ...shown.map(({ app: a }) => [shortName(a), '', VOICE[a.key].price, accountShort(a.account.v), dataShort(a.apple.v), VOICE[a.key].platforms]),
-  ];
   const [p1, p2] = named;
   const bottom = p1
     ? t('For {a}, look at {b}', { a: verdictFor(p1), b: shortName(p1) }) + (p2 ? t('; for {a}, {b}', { a: verdictFor(p2), b: shortName(p2) }) : '') + t('. For a free, private log you can hand your clinician, start with Surfacing.')
@@ -465,22 +536,12 @@ function buildCondition(c) {
     <p class="bp-dek">${h('{n} apps for {name}, picked for what they track, what they cost and what they collect.', { n: all.length, name: short })}</p>
     ${BYLINE()}
   </div>
+${glance(shown)}
   <div class="bp-col">
     <p class="bp-crisis">${h('Apps are not a substitute for treatment. In a crisis in the US, call or text 988; elsewhere, contact local emergency services.')}</p>
     <div class="bp-entries">
 ${entries}
     </div>${goneLine}
-  </div>
-  <div class="bp-wide bp-sec">
-    <h3 class="bp-h">${h('Side by side')}</h3>
-    <div class="bp-tablewrap" tabindex="0" role="region" aria-label="${h('Comparison table, scrolls sideways')}">
-    <table class="bp-table">
-      <thead><tr><th scope="col">${h('App')}</th><th scope="col">${h('Price')}</th><th scope="col">${h('Account needed')}</th><th scope="col">${h('Data collected')}</th><th scope="col">${h('Platforms')}</th></tr></thead>
-      <tbody>
-${rows.map(([n, ours, ...r]) => `        <tr><th scope="row">${esc(n)}${ours ? `<span class="bp-ours">${h(ours)}</span>` : ''}</th>${r.map(x => `<td>${esc(x)}</td>`).join('')}</tr>`).join('\n')}
-      </tbody>
-    </table>
-    </div>
   </div>
   <div class="bp-col">
     <section class="bp-sec">
@@ -591,6 +652,7 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const re = /  <!-- best:start[^\n]*-->\n[\s\S]*?<!-- best:end -->\n/;
   sm = re.test(sm) ? sm.replace(re, () => block) : sm.includes('  <!-- lang -->') ? sm.replace('  <!-- lang -->', () => block + '  <!-- lang -->') : sm.replace('</urlset>', () => block + '</urlset>');
   writeFileSync(f, sm);
+  console.log(`best/: side-by-side tables, ${NOT_STATED} cells Not stated; no listing screenshots for ${[...SHOTLESS].join(", ") || "none"}`);
   if (SHOT_GAPS.length) console.log(`best/: generic store screenshots (no own entry + dashboard set): ${SHOT_GAPS.join(', ')}`);
   console.log(`best/: ${Object.keys(pages).length} pages (${conds.length} conditions + index), year ${YEAR}, Surfacing ${VERSION}, facts of ${CHECKED}`);
 }

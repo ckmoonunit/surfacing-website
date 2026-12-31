@@ -1,0 +1,2280 @@
+{
+ "_about": "Store facts for the side-by-side table on best/*.html, written by scripts/fetch-best-store.py from the iTunes Lookup API, each app's App Store page (privacy label headings) and its Google Play page (listed, \"Contains ads\"). Never edit by hand; rerun the script.",
+ "checked": "2026-12-31",
+ "apps": {
+  "surfacing": {
+   "appStoreId": "6764362634",
+   "playId": "com.surfacing.app",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6764362634",
+    "lookup": "https://itunes.apple.com/lookup?id=6764362634&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 5,
+    "ratingCount": 6,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/59/6d/d9596ded-5fe0-695c-5e54-f3b3cf7b1477/en-US-01.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/68/fa/ef68faac-fb92-b362-d244-f223b8c1e47f/en-US-02.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Collected"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.surfacing.app&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31"
+  },
+  "bearable": {
+   "appStoreId": "1482581097",
+   "playId": "com.bearable",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id1482581097",
+    "lookup": "https://itunes.apple.com/lookup?id=1482581097&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.77,
+    "ratingCount": 7016,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/f9/f4/aef9f4df-a6e5-e077-ae1d-88ecd2f7dff3/57.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/30/6e/ed306e27-11d3-9424-b21f-6b043122338b/66.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Used to Track You",
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.bearable&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/bearable-1.webp",
+     "full": "img/apps/bearable-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/f9/f4/aef9f4df-a6e5-e077-ae1d-88ecd2f7dff3/57.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/bearable-2.webp",
+     "full": "img/apps/bearable-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/30/6e/ed306e27-11d3-9424-b21f-6b043122338b/66.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "daylio": {
+   "appStoreId": "1194023242",
+   "playId": "net.daylio",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id1194023242",
+    "lookup": "https://itunes.apple.com/lookup?id=1194023242&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.77,
+    "ratingCount": 63408,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/d8/84/39d88427-e973-fbfd-9496-6885f6d7c5c9/en_ios_65_01.jpg/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/61/5e/a4615e83-7456-eae3-4254-9f5cd5bdf0c3/en_ios_65_02.jpg/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=net.daylio&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": true
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/daylio-1.webp",
+     "full": "img/apps/daylio-1@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/d8/84/39d88427-e973-fbfd-9496-6885f6d7c5c9/en_ios_65_01.jpg/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/daylio-2.webp",
+     "full": "img/apps/daylio-2@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/61/5e/a4615e83-7456-eae3-4254-9f5cd5bdf0c3/en_ios_65_02.jpg/320x480bb.jpg"
+    }
+   ]
+  },
+  "emoods": {
+   "appStoreId": "1184456130",
+   "playId": "my.tracker",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id1184456130",
+    "lookup": "https://itunes.apple.com/lookup?id=1184456130&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.8,
+    "ratingCount": 4296,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/59/46/5e/59465ed3-fe9e-2261-3887-352efa2b0b8b/mzl.ctjyspfh.png/392x696bb.png",
+     "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/ff/82/70/ff82703f-8bf8-60a2-fab3-c73cc71dfa53/mzl.fmdmtorv.png/392x696bb.png"
+    ],
+    "privacy": [
+     "Data Not Collected"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=my.tracker&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/emoods-1.webp",
+     "full": "img/apps/emoods-1@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/59/46/5e/59465ed3-fe9e-2261-3887-352efa2b0b8b/mzl.ctjyspfh.png/392x696bb.png"
+    },
+    {
+     "src": "img/apps/emoods-2.webp",
+     "full": "img/apps/emoods-2@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/ff/82/70/ff82703f-8bf8-60a2-fab3-c73cc71dfa53/mzl.fmdmtorv.png/392x696bb.png"
+    }
+   ]
+  },
+  "how-we-feel": {
+   "appStoreId": "1562706384",
+   "playId": "org.howwefeel.moodmeter",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id1562706384",
+    "lookup": "https://itunes.apple.com/lookup?id=1562706384&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.87,
+    "ratingCount": 30814,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/71/46/b1714685-ca5c-f1f3-9eba-9635d201701e/b0bad75c-812d-4171-900c-978c52387b04_HWF-5-5in-Screen-2.png/392x696bb.png",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/88/fe/ba88fe44-1cdd-bc9a-6e4d-6d8a8b5677d2/a4e1ddec-20f8-40c1-8fa4-22df1a6f11e8_HWF-5-5in-Screen-3-v9.png/392x696bb.png"
+    ],
+    "privacy": [
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=org.howwefeel.moodmeter&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/how-we-feel-1.webp",
+     "full": "img/apps/how-we-feel-1@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/71/46/b1714685-ca5c-f1f3-9eba-9635d201701e/b0bad75c-812d-4171-900c-978c52387b04_HWF-5-5in-Screen-2.png/392x696bb.png"
+    },
+    {
+     "src": "img/apps/how-we-feel-2.webp",
+     "full": "img/apps/how-we-feel-2@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/88/fe/ba88fe44-1cdd-bc9a-6e4d-6d8a8b5677d2/a4e1ddec-20f8-40c1-8fa4-22df1a6f11e8_HWF-5-5in-Screen-3-v9.png/392x696bb.png"
+    }
+   ]
+  },
+  "addictionstopper": {
+   "appStoreId": null,
+   "playId": "co.lytefast.addictionstopper",
+   "appStore": null,
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=co.lytefast.addictionstopper&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31"
+  },
+  "adhd-tracker": {
+   "appStoreId": "6478482276",
+   "playId": "adhd.test.planner.organizer.kids.adults.cbt.behavior.therapy.treatment.journaling.mental.health",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6478482276",
+    "lookup": "https://itunes.apple.com/lookup?id=6478482276&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 2.5,
+    "ratingCount": 2,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/43/06/36430646-412f-c15f-20b3-43c7a8dfa7f4/01_frame.jpeg/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/e1/11/6be1113d-8412-fed3-7150-bdfe71e51a80/02_frame.jpeg/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=adhd.test.planner.organizer.kids.adults.cbt.behavior.therapy.treatment.journaling.mental.health&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/adhd-tracker-1.webp",
+     "full": "img/apps/adhd-tracker-1@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/43/06/36430646-412f-c15f-20b3-43c7a8dfa7f4/01_frame.jpeg/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/adhd-tracker-2.webp",
+     "full": "img/apps/adhd-tracker-2@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/e1/11/6be1113d-8412-fed3-7150-bdfe71e51a80/02_frame.jpeg/320x480bb.jpg"
+    }
+   ]
+  },
+  "anandly-anxiety-tracker": {
+   "appStoreId": "6474464008",
+   "playId": "anxiety.tracker.log.journal.diary.book.daily.disorder.phobia",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6474464008",
+    "lookup": "https://itunes.apple.com/lookup?id=6474464008&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.93,
+    "ratingCount": 15,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/06/03/f7060322-9d67-629b-c1c7-10c005790787/01-anxiety-tracker.jpg/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/83/e4/2c83e489-d7ff-102d-63ed-b1dfc7d67d38/02-anxiety-check-in.jpg/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=anxiety.tracker.log.journal.diary.book.daily.disorder.phobia&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/anandly-anxiety-tracker-1.webp",
+     "full": "img/apps/anandly-anxiety-tracker-1@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/06/03/f7060322-9d67-629b-c1c7-10c005790787/01-anxiety-tracker.jpg/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/anandly-anxiety-tracker-2.webp",
+     "full": "img/apps/anandly-anxiety-tracker-2@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/83/e4/2c83e489-d7ff-102d-63ed-b1dfc7d67d38/02-anxiety-check-in.jpg/320x480bb.jpg"
+    }
+   ]
+  },
+  "anxiety-tracker": {
+   "appStoreId": "6503705366",
+   "playId": "group.luxgreat.panic.attack.anxiety.mood.tracker",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6503705366",
+    "lookup": "https://itunes.apple.com/lookup?id=6503705366&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.67,
+    "ratingCount": 335,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/c7/91/bac79119-a354-e5e7-fc75-47ec563f41b7/01_hero.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/95/1c/99951c44-124b-2308-6a40-8819e743c47b/02_mood.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Used to Track You",
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=group.luxgreat.panic.attack.anxiety.mood.tracker&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/anxiety-tracker-1.webp",
+     "full": "img/apps/anxiety-tracker-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/c7/91/bac79119-a354-e5e7-fc75-47ec563f41b7/01_hero.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/anxiety-tracker-2.webp",
+     "full": "img/apps/anxiety-tracker-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/95/1c/99951c44-124b-2308-6a40-8819e743c47b/02_mood.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "balm": {
+   "appStoreId": "6789923194",
+   "playId": "com.emotiontracker.mob.app",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6789923194",
+    "lookup": "https://itunes.apple.com/lookup?id=6789923194&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": null,
+    "ratingCount": 0,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/75/e4/fd75e4d2-f05a-a4d0-29eb-c02eb6ac57f0/iphone69-01-hedgehog.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/8e/26/0e8e26f6-5d6f-6c65-0f13-90271cb5958a/iphone69-02-hedgehog.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.emotiontracker.mob.app&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/balm-1.webp",
+     "full": "img/apps/balm-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/75/e4/fd75e4d2-f05a-a4d0-29eb-c02eb6ac57f0/iphone69-01-hedgehog.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/balm-2.webp",
+     "full": "img/apps/balm-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/8e/26/0e8e26f6-5d6f-6c65-0f13-90271cb5958a/iphone69-02-hedgehog.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "behavior-tracker-abc": {
+   "appStoreId": "6768030576",
+   "playId": "com.steadyneuro.behaviortracker",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6768030576",
+    "lookup": "https://itunes.apple.com/lookup?id=6768030576&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 5,
+    "ratingCount": 3,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/ee/87/2bee875b-ba5f-b095-371d-007a3897e51d/1.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/82/70/838270f5-91cf-724a-f2f0-f9a972c06619/2.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.steadyneuro.behaviortracker&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/behavior-tracker-abc-1.webp",
+     "full": "img/apps/behavior-tracker-abc-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/ee/87/2bee875b-ba5f-b095-371d-007a3897e51d/1.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/behavior-tracker-abc-2.webp",
+     "full": "img/apps/behavior-tracker-abc-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/82/70/838270f5-91cf-724a-f2f0-f9a972c06619/2.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "clarity-cbt": {
+   "appStoreId": "1010391170",
+   "playId": "com.moodtools.cbtassistant.app",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id1010391170",
+    "lookup": "https://itunes.apple.com/lookup?id=1010391170&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.84,
+    "ratingCount": 29578,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/5c/5b/355c5baa-7f95-d499-b33f-52d36d9520d2/iOS202606-English1.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/b4/4b/eeb44bb6-f6a3-8441-b625-262ad3f460e6/iOS202606-English2.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Used to Track You",
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.moodtools.cbtassistant.app&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/clarity-cbt-1.webp",
+     "full": "img/apps/clarity-cbt-1@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/5c/5b/355c5baa-7f95-d499-b33f-52d36d9520d2/iOS202606-English1.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/clarity-cbt-2.webp",
+     "full": "img/apps/clarity-cbt-2@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/b4/4b/eeb44bb6-f6a3-8441-b625-262ad3f460e6/iOS202606-English2.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "evive": {
+   "appStoreId": "6450926060",
+   "playId": "app.getevive.production.evive_app",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6450926060",
+    "lookup": "https://itunes.apple.com/lookup?id=6450926060&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.85,
+    "ratingCount": 299,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/a9/e7/13a9e79b-891c-52a4-643e-f2754e159461/screenshot-01.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/b0/1a/12b01a2d-47b6-aacf-ed05-247a40471800/screenshot-02.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=app.getevive.production.evive_app&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/evive-1.webp",
+     "full": "img/apps/evive-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/a9/e7/13a9e79b-891c-52a4-643e-f2754e159461/screenshot-01.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/evive-2.webp",
+     "full": "img/apps/evive-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/b0/1a/12b01a2d-47b6-aacf-ed05-247a40471800/screenshot-02.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "exclaim-recovery": {
+   "appStoreId": "6776317963",
+   "playId": "com.exclaim.mobile",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6776317963",
+    "lookup": "https://itunes.apple.com/lookup?id=6776317963&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 5,
+    "ratingCount": 7,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/48/9c/81/489c8113-daec-8866-9bf3-4a571dea1ac7/screen_1.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/74/36/05743628-300e-fe76-977d-0fb93ab03298/screen_2.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.exclaim.mobile&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/exclaim-recovery-1.webp",
+     "full": "img/apps/exclaim-recovery-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/48/9c/81/489c8113-daec-8866-9bf3-4a571dea1ac7/screen_1.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/exclaim-recovery-2.webp",
+     "full": "img/apps/exclaim-recovery-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/74/36/05743628-300e-fe76-977d-0fb93ab03298/screen_2.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "flare": {
+   "appStoreId": "6761330069",
+   "playId": null,
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6761330069",
+    "lookup": "https://itunes.apple.com/lookup?id=6761330069&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.89,
+    "ratingCount": 27,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/22/34/372234b2-6067-9b39-91db-218c77e42799/track.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/ea/8c/3bea8ceb-1f2c-10c9-294e-b774e8947c9e/trigger.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Linked to You"
+    ]
+   },
+   "play": null,
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/flare-1.webp",
+     "full": "img/apps/flare-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/37/22/34/372234b2-6067-9b39-91db-218c77e42799/track.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/flare-2.webp",
+     "full": "img/apps/flare-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/ea/8c/3bea8ceb-1f2c-10c9-294e-b774e8947c9e/trigger.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "gamblingless": {
+   "appStoreId": "1569561071",
+   "playId": "com.cogniss.deakin.rp",
+   "appStore": {
+    "country": "au",
+    "url": "https://apps.apple.com/au/app/id1569561071",
+    "lookup": "https://itunes.apple.com/lookup?id=1569561071&country=au",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 5,
+    "ratingCount": 1,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/11/98/2e/11982e04-e70c-5735-442d-e86a1605232f/a1c07b53-abee-4f01-8b83-8874a7a49456_ios-5.5-01-app-home.png/392x696bb.png",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/82/d9/58/82d95854-53b8-2f25-1523-1229007f1cfa/3c3140b6-b3fb-4210-bf17-c5e59d8730ee_ios-5.5-02-survey.png/392x696bb.png"
+    ],
+    "privacy": [
+     "Data Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.cogniss.deakin.rp&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/gamblingless-1.webp",
+     "full": "img/apps/gamblingless-1@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/11/98/2e/11982e04-e70c-5735-442d-e86a1605232f/a1c07b53-abee-4f01-8b83-8874a7a49456_ios-5.5-01-app-home.png/392x696bb.png"
+    },
+    {
+     "src": "img/apps/gamblingless-2.webp",
+     "full": "img/apps/gamblingless-2@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/82/d9/58/82d95854-53b8-2f25-1523-1229007f1cfa/3c3140b6-b3fb-4210-bf17-c5e59d8730ee_ios-5.5-02-survey.png/392x696bb.png"
+    }
+   ]
+  },
+  "gentleskin": {
+   "appStoreId": "6789245158",
+   "playId": null,
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6789245158",
+    "lookup": "https://itunes.apple.com/lookup?id=6789245158&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": null,
+    "ratingCount": 0,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/a7/13/bda71310-cb16-d916-1f73-ce6ab0ffa754/01-today.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/c2/c1/52c2c17c-3e52-8785-f529-c0bcf948399d/02-wave.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": null,
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/gentleskin-1.webp",
+     "full": "img/apps/gentleskin-1@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/a7/13/bda71310-cb16-d916-1f73-ce6ab0ffa754/01-today.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/gentleskin-2.webp",
+     "full": "img/apps/gentleskin-2@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/c2/c1/52c2c17c-3e52-8785-f529-c0bcf948399d/02-wave.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "ground-me": {
+   "appStoreId": "6480453384",
+   "playId": null,
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6480453384",
+    "lookup": "https://itunes.apple.com/lookup?id=6480453384&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": null,
+    "ratingCount": 0,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/e8/22/cae822d9-a341-ca64-6c4d-4afe702b99de/Screen_35.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/44/3b/2d443b1d-caa5-0158-d72a-3853ccf80b03/Screen_34.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Collected"
+    ]
+   },
+   "play": null,
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/ground-me-1.webp",
+     "full": "img/apps/ground-me-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/e8/22/cae822d9-a341-ca64-6c4d-4afe702b99de/Screen_35.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/ground-me-2.webp",
+     "full": "img/apps/ground-me-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/44/3b/2d443b1d-caa5-0158-d72a-3853ccf80b03/Screen_34.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "hair-pulling-tracker": {
+   "appStoreId": "6790940060",
+   "playId": "com.coddykit.bfrbtracker",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6790940060",
+    "lookup": "https://itunes.apple.com/lookup?id=6790940060&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": null,
+    "ratingCount": 0,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/9c/e5/bb9ce5d0-08ec-0a9a-366b-2901beabcc0b/01.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/8c/a6/068ca600-302c-49b2-ac3e-8d440c7aadb1/02.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Used to Track You",
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.coddykit.bfrbtracker&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": true
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/hair-pulling-tracker-1.webp",
+     "full": "img/apps/hair-pulling-tracker-1@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/9c/e5/bb9ce5d0-08ec-0a9a-366b-2901beabcc0b/01.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/hair-pulling-tracker-2.webp",
+     "full": "img/apps/hair-pulling-tracker-2@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/8c/a6/068ca600-302c-49b2-ac3e-8d440c7aadb1/02.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "manage-my-pain": {
+   "appStoreId": "1444320523",
+   "playId": "com.lcs.mmp.lite",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id1444320523",
+    "lookup": "https://itunes.apple.com/lookup?id=1444320523&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.73,
+    "ratingCount": 494,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/9f/c7/4a9fc725-fa92-3fc0-b7f5-412830d67f69/e69ce011-a594-45fa-9a5a-425a58ff5993_Slide-01.jpg/392x696bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/03/71/3103712f-8fbb-9813-700d-aab623582006/17ddf47c-bc95-4fe4-ae08-acb224f3bcbc_Slide-02.jpg/392x696bb.jpg"
+    ],
+    "privacy": [
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.lcs.mmp.lite&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/manage-my-pain-1.webp",
+     "full": "img/apps/manage-my-pain-1@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/9f/c7/4a9fc725-fa92-3fc0-b7f5-412830d67f69/e69ce011-a594-45fa-9a5a-425a58ff5993_Slide-01.jpg/392x696bb.jpg"
+    },
+    {
+     "src": "img/apps/manage-my-pain-2.webp",
+     "full": "img/apps/manage-my-pain-2@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/03/71/3103712f-8fbb-9813-700d-aab623582006/17ddf47c-bc95-4fe4-ae08-acb224f3bcbc_Slide-02.jpg/392x696bb.jpg"
+    }
+   ]
+  },
+  "migraine-insight": {
+   "appStoreId": "1364291643",
+   "playId": "com.shinynewapp.migraineinsight2",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id1364291643",
+    "lookup": "https://itunes.apple.com/lookup?id=1364291643&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.49,
+    "ratingCount": 465,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/d1/2a/08d12a84-7cdf-3a08-b5aa-524b5674a5de/0c442f3d-6a53-4a9d-88b5-edd79b58f8fd_5.5_1_2.7_CutoutDeck_StoreScreenshots_PHONE5.5.png/392x696bb.png",
+     "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/bb/4a/95bb4af2-1a39-931b-40a3-ed116cc090bb/a3f895d8-a1fd-4edd-921d-c2a0a546ea4a_iphone55_ab_test1_2.png/392x696bb.png"
+    ],
+    "privacy": [
+     "Data Used to Track You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.shinynewapp.migraineinsight2&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/migraine-insight-1.webp",
+     "full": "img/apps/migraine-insight-1@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/08/d1/2a/08d12a84-7cdf-3a08-b5aa-524b5674a5de/0c442f3d-6a53-4a9d-88b5-edd79b58f8fd_5.5_1_2.7_CutoutDeck_StoreScreenshots_PHONE5.5.png/392x696bb.png"
+    },
+    {
+     "src": "img/apps/migraine-insight-2.webp",
+     "full": "img/apps/migraine-insight-2@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/bb/4a/95bb4af2-1a39-931b-40a3-ed116cc090bb/a3f895d8-a1fd-4edd-921d-c2a0a546ea4a_iphone55_ab_test1_2.png/392x696bb.png"
+    }
+   ]
+  },
+  "mindshift-cbt": {
+   "appStoreId": "634684825",
+   "playId": "com.bstro.MindShift",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id634684825",
+    "lookup": "https://itunes.apple.com/lookup?id=634684825&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.37,
+    "ratingCount": 619,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/30/46/7830463c-9635-f33a-21e5-990ad231c2ae/6.9_U201d_1.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/ef/54/67ef54ad-7de6-7ead-fa24-7a43994c4019/6.9_U201d_2.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.bstro.MindShift&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/mindshift-cbt-1.webp",
+     "full": "img/apps/mindshift-cbt-1@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/30/46/7830463c-9635-f33a-21e5-990ad231c2ae/6.9_U201d_1.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/mindshift-cbt-2.webp",
+     "full": "img/apps/mindshift-cbt-2@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/ef/54/67ef54ad-7de6-7ead-fa24-7a43994c4019/6.9_U201d_2.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "moodfit": {
+   "appStoreId": "1054458809",
+   "playId": "com.robleridge.Moodfit",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id1054458809",
+    "lookup": "https://itunes.apple.com/lookup?id=1054458809&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.7,
+    "ratingCount": 2211,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/54/74/8c5474e1-0e51-1aff-cac9-54d0dacb10ab/658da860-fabc-4a69-8f36-5ed80bab093e_first_screen.png/392x696bb.png",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/29/d4/ae/29d4ae9c-7f96-9e25-d0a7-ee4dd3baf39b/d0f5d038-c850-46c7-b906-6632c00cdb4c_tools.png/392x696bb.png"
+    ],
+    "privacy": [
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.robleridge.Moodfit&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/moodfit-1.webp",
+     "full": "img/apps/moodfit-1@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/54/74/8c5474e1-0e51-1aff-cac9-54d0dacb10ab/658da860-fabc-4a69-8f36-5ed80bab093e_first_screen.png/392x696bb.png"
+    },
+    {
+     "src": "img/apps/moodfit-2.webp",
+     "full": "img/apps/moodfit-2@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/29/d4/ae/29d4ae9c-7f96-9e25-d0a7-ee4dd3baf39b/d0f5d038-c850-46c7-b906-6632c00cdb4c_tools.png/392x696bb.png"
+    }
+   ]
+  },
+  "moodflow": {
+   "appStoreId": "1450736806",
+   "playId": "com.moodpixel",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id1450736806",
+    "lookup": "https://itunes.apple.com/lookup?id=1450736806&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.53,
+    "ratingCount": 223,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/19/40/d61940a2-d648-f482-5495-68b420fd3c7d/01.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/4f/ac/cf4facab-960e-3f76-f01c-e76a8c1f5438/02.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.moodpixel&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/moodflow-1.webp",
+     "full": "img/apps/moodflow-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d6/19/40/d61940a2-d648-f482-5495-68b420fd3c7d/01.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/moodflow-2.webp",
+     "full": "img/apps/moodflow-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/4f/ac/cf4facab-960e-3f76-f01c-e76a8c1f5438/02.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "mypmdd": {
+   "appStoreId": "6816928988",
+   "playId": null,
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6816928988",
+    "lookup": "https://itunes.apple.com/lookup?id=6816928988&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 5,
+    "ratingCount": 1,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/4e/e9/9f4ee9fa-bb03-a43d-1a68-d6a5be186f6e/01.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/7b/d9/937bd933-2f49-9c61-021e-9bce1606d272/02.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Linked to You"
+    ]
+   },
+   "play": null,
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/mypmdd-1.webp",
+     "full": "img/apps/mypmdd-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/4e/e9/9f4ee9fa-bb03-a43d-1a68-d6a5be186f6e/01.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/mypmdd-2.webp",
+     "full": "img/apps/mypmdd-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/7b/d9/937bd933-2f49-9c61-021e-9bce1606d272/02.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "nello": {
+   "appStoreId": "6784738384",
+   "playId": "com.adelyons.nello",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6784738384",
+    "lookup": "https://itunes.apple.com/lookup?id=6784738384&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 5,
+    "ratingCount": 1,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/9b/ee/109beee7-b96d-dcbe-0474-0457f3f3ab94/01_talk.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/dc/9e/c2dc9ec3-3bd6-d94d-c287-6c13460349ae/02_schedule.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.adelyons.nello&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/nello-1.webp",
+     "full": "img/apps/nello-1@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/9b/ee/109beee7-b96d-dcbe-0474-0457f3f3ab94/01_talk.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/nello-2.webp",
+     "full": "img/apps/nello-2@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c2/dc/9e/c2dc9ec3-3bd6-d94d-c287-6c13460349ae/02_schedule.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "neurotrace": {
+   "appStoreId": null,
+   "playId": "com.codewithkin.neurotrace",
+   "appStore": null,
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.codewithkin.neurotrace&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31"
+  },
+  "nocd": {
+   "appStoreId": "1063365447",
+   "playId": "com.treatmyocd.nocd",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id1063365447",
+    "lookup": "https://itunes.apple.com/lookup?id=1063365447&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.85,
+    "ratingCount": 17902,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/12/ab/b612ab9a-370f-35b2-930f-ad809c7af7a6/_U002315.5inch.png/392x696bb.png",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/20/bf/4120bfef-d3a8-936d-4009-e80013e47bfa/_U002325.5inch.png/392x696bb.png"
+    ],
+    "privacy": [
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.treatmyocd.nocd&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/nocd-1.webp",
+     "full": "img/apps/nocd-1@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/12/ab/b612ab9a-370f-35b2-930f-ad809c7af7a6/_U002315.5inch.png/392x696bb.png"
+    },
+    {
+     "src": "img/apps/nocd-2.webp",
+     "full": "img/apps/nocd-2@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/20/bf/4120bfef-d3a8-936d-4009-e80013e47bfa/_U002325.5inch.png/392x696bb.png"
+    }
+   ]
+  },
+  "nourish-arfid-support": {
+   "appStoreId": "6791404298",
+   "playId": "aliaslam.nourish",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6791404298",
+    "lookup": "https://itunes.apple.com/lookup?id=6791404298&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": null,
+    "ratingCount": 0,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/c5/78/edc5788a-4826-3992-a677-20bee476d06a/IMG_5270.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/e4/b6/19e4b662-c492-cfc4-2f5a-e843006ebf29/IMG_5268.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Collected"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=aliaslam.nourish&hl=en_US&gl=US",
+    "listed": false,
+    "containsAds": null
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/nourish-arfid-support-1.webp",
+     "full": "img/apps/nourish-arfid-support-1@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/c5/78/edc5788a-4826-3992-a677-20bee476d06a/IMG_5270.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/nourish-arfid-support-2.webp",
+     "full": "img/apps/nourish-arfid-support-2@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/e4/b6/19e4b662-c492-cfc4-2f5a-e843006ebf29/IMG_5268.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "nourish-eating-disorder-help": {
+   "appStoreId": "6752376815",
+   "playId": "com.litfinger.nourish",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6752376815",
+    "lookup": "https://itunes.apple.com/lookup?id=6752376815&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.5,
+    "ratingCount": 4,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4c/63/67/4c6367f2-b8c0-d70d-7305-66d53a3d3dc7/Slice_1.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/2b/9e/2d2b9ec6-e362-ed09-59ae-e548efe8b414/Slice_2.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.litfinger.nourish&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/nourish-eating-disorder-help-1.webp",
+     "full": "img/apps/nourish-eating-disorder-help-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4c/63/67/4c6367f2-b8c0-d70d-7305-66d53a3d3dc7/Slice_1.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/nourish-eating-disorder-help-2.webp",
+     "full": "img/apps/nourish-eating-disorder-help-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/2b/9e/2d2b9ec6-e362-ed09-59ae-e548efe8b414/Slice_2.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "nourishly": {
+   "appStoreId": "1182819968",
+   "playId": "com.nourishly",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id1182819968",
+    "lookup": "https://itunes.apple.com/lookup?id=1182819968&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.88,
+    "ratingCount": 1920,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/77/71/9a/77719a44-4a14-5a86-566a-9be561df21d2/mzl.coponmyh.png/392x696bb.png",
+     "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/4a/60/5f/4a605fd5-087c-8928-bdef-4ad0bf7319eb/mzl.xmbuiodd.png/392x696bb.png"
+    ],
+    "privacy": [
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.nourishly&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/nourishly-1.webp",
+     "full": "img/apps/nourishly-1@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/77/71/9a/77719a44-4a14-5a86-566a-9be561df21d2/mzl.coponmyh.png/392x696bb.png"
+    },
+    {
+     "src": "img/apps/nourishly-2.webp",
+     "full": "img/apps/nourishly-2@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/4a/60/5f/4a605fd5-087c-8928-bdef-4ad0bf7319eb/mzl.xmbuiodd.png/392x696bb.png"
+    }
+   ]
+  },
+  "ocd-app": {
+   "appStoreId": "1140486359",
+   "playId": "air.com.samuramu.gg.oc",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id1140486359",
+    "lookup": "https://itunes.apple.com/lookup?id=1140486359&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.64,
+    "ratingCount": 3418,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/42/a3/1642a349-4bc5-4d98-507a-ff4435aa4c11/a74f5fd2-d3da-41ab-8b9d-44c906654f87_iPhone_8_Plus_-_1.jpg/392x696bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/e9/42/69e94290-b6d5-09d3-0374-dcc6f07f425a/cc83b9ae-61ef-44dd-81d5-bef62a8f14d1_iPhone_8_Plus_-_2.jpg/392x696bb.jpg"
+    ],
+    "privacy": [
+     "Data Used to Track You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=air.com.samuramu.gg.oc&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/ocd-app-1.webp",
+     "full": "img/apps/ocd-app-1@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/42/a3/1642a349-4bc5-4d98-507a-ff4435aa4c11/a74f5fd2-d3da-41ab-8b9d-44c906654f87_iPhone_8_Plus_-_1.jpg/392x696bb.jpg"
+    },
+    {
+     "src": "img/apps/ocd-app-2.webp",
+     "full": "img/apps/ocd-app-2@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/e9/42/69e94290-b6d5-09d3-0374-dcc6f07f425a/cc83b9ae-61ef-44dd-81d5-bef62a8f14d1_iPhone_8_Plus_-_2.jpg/392x696bb.jpg"
+    }
+   ]
+  },
+  "ocd-tracker": {
+   "appStoreId": null,
+   "playId": "com.glitchlab.ocdtracker",
+   "appStore": null,
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.glitchlab.ocdtracker&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31"
+  },
+  "ocetra": {
+   "appStoreId": "6743565010",
+   "playId": "ocd.tracker.test.tools.journal.therapy",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6743565010",
+    "lookup": "https://itunes.apple.com/lookup?id=6743565010&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4,
+    "ratingCount": 4,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/34/1f/ef341f90-0aa7-6cfa-ec47-76c586bad9e5/01_cover.jpeg/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/7d/f8/767df870-d7a9-f4cd-e2f8-6c4ec214d633/02_symptoms.jpeg/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=ocd.tracker.test.tools.journal.therapy&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/ocetra-1.webp",
+     "full": "img/apps/ocetra-1@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/34/1f/ef341f90-0aa7-6cfa-ec47-76c586bad9e5/01_cover.jpeg/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/ocetra-2.webp",
+     "full": "img/apps/ocetra-2@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/7d/f8/767df870-d7a9-f4cd-e2f8-6c4ec214d633/02_symptoms.jpeg/320x480bb.jpg"
+    }
+   ]
+  },
+  "paniclog": {
+   "appStoreId": "6762559700",
+   "playId": null,
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6762559700",
+    "lookup": "https://itunes.apple.com/lookup?id=6762559700&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": null,
+    "ratingCount": 0,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/f2/1b/9af21bcb-259a-4be5-049d-324ff14acaf9/PanicLog_cover_01_1242x2688.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/f0/ac/78f0ac39-44ce-c6fa-18d1-7c8d2fdef5b7/PanicLog_cover_02_1242x2688.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Collected"
+    ]
+   },
+   "play": null,
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/paniclog-1.webp",
+     "full": "img/apps/paniclog-1@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/f2/1b/9af21bcb-259a-4be5-049d-324ff14acaf9/PanicLog_cover_01_1242x2688.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/paniclog-2.webp",
+     "full": "img/apps/paniclog-2@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/f0/ac/78f0ac39-44ce-c6fa-18d1-7c8d2fdef5b7/PanicLog_cover_02_1242x2688.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "patterns": {
+   "appStoreId": "6762611172",
+   "playId": "com.maskedsyntax.patterns",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6762611172",
+    "lookup": "https://itunes.apple.com/lookup?id=6762611172&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.6,
+    "ratingCount": 5,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/f4/a4/89f4a43f-22a7-e6a5-99b2-55f99caf4b84/01-delay.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/f6/6a/7ff66a3a-b78a-8f02-27f2-804a85924f6e/02-ladder.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.maskedsyntax.patterns&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/patterns-1.webp",
+     "full": "img/apps/patterns-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/f4/a4/89f4a43f-22a7-e6a5-99b2-55f99caf4b84/01-delay.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/patterns-2.webp",
+     "full": "img/apps/patterns-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/f6/6a/7ff66a3a-b78a-8f02-27f2-804a85924f6e/02-ladder.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "pitaya": {
+   "appStoreId": "6448952961",
+   "playId": "konopielko.pitaya",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6448952961",
+    "lookup": "https://itunes.apple.com/lookup?id=6448952961&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.81,
+    "ratingCount": 139,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/7d/79/987d793d-513f-37c3-f034-50d0bc2c5b4c/e013157d-e398-4ce4-8f41-e2b37396821b_s1s.png/392x696bb.png",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/ea/e1/b0eae15e-6bed-6923-e0df-96ff632e0df6/9a8d3664-0e91-49f6-9b10-d18fea0de1f9_s3s.png/392x696bb.png"
+    ],
+    "privacy": [
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=konopielko.pitaya&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/pitaya-1.webp",
+     "full": "img/apps/pitaya-1@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/7d/79/987d793d-513f-37c3-f034-50d0bc2c5b4c/e013157d-e398-4ce4-8f41-e2b37396821b_s1s.png/392x696bb.png"
+    },
+    {
+     "src": "img/apps/pitaya-2.webp",
+     "full": "img/apps/pitaya-2@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b0/ea/e1/b0eae15e-6bed-6923-e0df-96ff632e0df6/9a8d3664-0e91-49f6-9b10-d18fea0de1f9_s3s.png/392x696bb.png"
+    }
+   ]
+  },
+  "pmdd-tracker": {
+   "appStoreId": "6443989675",
+   "playId": "com.czikoapps.pmdd_tracker",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6443989675",
+    "lookup": "https://itunes.apple.com/lookup?id=6443989675&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.73,
+    "ratingCount": 195,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/c1/9e/7fc19ec4-222b-53e7-f270-77f6f234a777/6_9_01_insights_thirty_days.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/44/cf/8d44cfcf-1aed-3ae7-0988-1330d4149c0e/6_9_02_reports_collage.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.czikoapps.pmdd_tracker&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/pmdd-tracker-1.webp",
+     "full": "img/apps/pmdd-tracker-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/c1/9e/7fc19ec4-222b-53e7-f270-77f6f234a777/6_9_01_insights_thirty_days.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/pmdd-tracker-2.webp",
+     "full": "img/apps/pmdd-tracker-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/44/cf/8d44cfcf-1aed-3ae7-0988-1330d4149c0e/6_9_02_reports_collage.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "ptsd-tracker": {
+   "appStoreId": "6743565352",
+   "playId": "ptsd.trauma.stress.disorder.coach.tracker.therapy.symptom.tracker.journal",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6743565352",
+    "lookup": "https://itunes.apple.com/lookup?id=6743565352&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 3.67,
+    "ratingCount": 3,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/5d/3a/d95d3aec-94a6-4cfd-659d-db44ba10a12e/01_cover.jpeg/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/36/11/d73611ca-5880-835e-24d7-8ed262c9de99/02_triggers-flashbacks.jpeg/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=ptsd.trauma.stress.disorder.coach.tracker.therapy.symptom.tracker.journal&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/ptsd-tracker-1.webp",
+     "full": "img/apps/ptsd-tracker-1@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/5d/3a/d95d3aec-94a6-4cfd-659d-db44ba10a12e/01_cover.jpeg/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/ptsd-tracker-2.webp",
+     "full": "img/apps/ptsd-tracker-2@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d7/36/11/d73611ca-5880-835e-24d7-8ed262c9de99/02_triggers-flashbacks.jpeg/320x480bb.jpg"
+    }
+   ]
+  },
+  "pursuecare-reset": {
+   "appStoreId": "1096230845",
+   "playId": "com.pursuecare.RESET",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id1096230845",
+    "lookup": "https://itunes.apple.com/lookup?id=1096230845&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 3.17,
+    "ratingCount": 29,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource123/v4/05/a4/01/05a4017d-4808-1835-77ae-1b92b4e06e72/3ac52941-a6a7-4be6-b1ed-19749bfa04e2_iPhone_8_Plus_-_5.5__-_Home.png/392x696bb.png",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource113/v4/c5/7f/af/c57faf19-8d16-e859-7aad-f3f9c19662a4/050da5e1-888c-4db6-9026-85263cbe0260_iPhone_8_Plus_-_5.5__-_Lessons.png/392x696bb.png"
+    ],
+    "privacy": [
+     "Data Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.pursuecare.RESET&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/pursuecare-reset-1.webp",
+     "full": "img/apps/pursuecare-reset-1@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource123/v4/05/a4/01/05a4017d-4808-1835-77ae-1b92b4e06e72/3ac52941-a6a7-4be6-b1ed-19749bfa04e2_iPhone_8_Plus_-_5.5__-_Home.png/392x696bb.png"
+    },
+    {
+     "src": "img/apps/pursuecare-reset-2.webp",
+     "full": "img/apps/pursuecare-reset-2@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource113/v4/c5/7f/af/c57faf19-8d16-e859-7aad-f3f9c19662a4/050da5e1-888c-4db6-9026-85263cbe0260_iPhone_8_Plus_-_5.5__-_Lessons.png/392x696bb.png"
+    }
+   ]
+  },
+  "rootd": {
+   "appStoreId": "1289018369",
+   "playId": "com.rootd",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id1289018369",
+    "lookup": "https://itunes.apple.com/lookup?id=1289018369&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.81,
+    "ratingCount": 10859,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/fc/ee/d9fcee00-54aa-6f21-17f4-df1c7b54df5a/01.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/14/eb/cd14eb0f-136a-5548-dd33-3b3c14cb43ad/02.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Used to Track You",
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.rootd&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/rootd-1.webp",
+     "full": "img/apps/rootd-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/fc/ee/d9fcee00-54aa-6f21-17f4-df1c7b54df5a/01.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/rootd-2.webp",
+     "full": "img/apps/rootd-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/14/eb/cd14eb0f-136a-5548-dd33-3b3c14cb43ad/02.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "skinaware": {
+   "appStoreId": "6754027225",
+   "playId": "com.aurelius5.SkinAware",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6754027225",
+    "lookup": "https://itunes.apple.com/lookup?id=6754027225&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.79,
+    "ratingCount": 90,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/9c/78/039c78eb-abc2-79b7-763f-0379ab9c6a82/01-break-free-generic.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/95/e7/5995e7d8-d606-64ea-c569-20a168f6eb02/02-check-in.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.aurelius5.SkinAware&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/skinaware-1.webp",
+     "full": "img/apps/skinaware-1@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/9c/78/039c78eb-abc2-79b7-763f-0379ab9c6a82/01-break-free-generic.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/skinaware-2.webp",
+     "full": "img/apps/skinaware-2@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/95/e7/5995e7d8-d606-64ea-c569-20a168f6eb02/02-check-in.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "sleep-diary-cbt4you": {
+   "appStoreId": "6837960284",
+   "playId": "cbt4you.sleepdiary",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6837960284",
+    "lookup": "https://itunes.apple.com/lookup?id=6837960284&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": null,
+    "ratingCount": 0,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/52/c7/0252c7d6-42ba-3868-b5f1-7d55691f5718/SleepDiary_01_Diary.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/7f/a2/0b7fa2ad-5dc3-0511-2b99-2c5e73fd818a/SleepDiary_02_PDF.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Collected"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=cbt4you.sleepdiary&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/sleep-diary-cbt4you-1.webp",
+     "full": "img/apps/sleep-diary-cbt4you-1@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/52/c7/0252c7d6-42ba-3868-b5f1-7d55691f5718/SleepDiary_01_Diary.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/sleep-diary-cbt4you-2.webp",
+     "full": "img/apps/sleep-diary-cbt4you-2@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0b/7f/a2/0b7fa2ad-5dc3-0511-2b99-2c5e73fd818a/SleepDiary_02_PDF.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "sobrietybuddy": {
+   "appStoreId": "6760683946",
+   "playId": "com.arla.sobrietybuddy",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6760683946",
+    "lookup": "https://itunes.apple.com/lookup?id=6760683946&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": null,
+    "ratingCount": 0,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/15/1c/7a151c27-faa0-822b-129d-06f3a0ea683a/iphone16promax_1_home.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/8a/c6/aa8ac6c1-9f8b-e342-9d44-a3f588502dfe/iphone16promax_2_log.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.arla.sobrietybuddy&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/sobrietybuddy-1.webp",
+     "full": "img/apps/sobrietybuddy-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/15/1c/7a151c27-faa0-822b-129d-06f3a0ea683a/iphone16promax_1_home.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/sobrietybuddy-2.webp",
+     "full": "img/apps/sobrietybuddy-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/8a/c6/aa8ac6c1-9f8b-e342-9d44-a3f588502dfe/iphone16promax_2_log.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "solace": {
+   "appStoreId": "6761065876",
+   "playId": null,
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6761065876",
+    "lookup": "https://itunes.apple.com/lookup?id=6761065876&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": null,
+    "ratingCount": 0,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/85/00/5985005b-6a1f-33e4-7dc6-825ccfab6faf/iPhone63_01_journal.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/b4/aa/58b4aa88-dfc9-d686-f152-93f8552ce0ca/iPhone63_02_memories.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Collected"
+    ]
+   },
+   "play": null,
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/solace-1.webp",
+     "full": "img/apps/solace-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/85/00/5985005b-6a1f-33e4-7dc6-825ccfab6faf/iPhone63_01_journal.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/solace-2.webp",
+     "full": "img/apps/solace-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/b4/aa/58b4aa88-dfc9-d686-f152-93f8552ce0ca/iPhone63_02_memories.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "spectrum-unlocked-meltdown-tracker": {
+   "appStoreId": null,
+   "playId": null,
+   "appStore": null,
+   "play": null,
+   "checked": "2026-12-31"
+  },
+  "steady": {
+   "appStoreId": "6790400907",
+   "playId": null,
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6790400907",
+    "lookup": "https://itunes.apple.com/lookup?id=6790400907&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4,
+    "ratingCount": 1,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/53/55/ae5355a4-a734-39db-e442-67fe5823134e/01-today.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/0b/54/7e0b5427-344f-9dc9-c6c1-97b04a38538c/02-urge.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Collected"
+    ]
+   },
+   "play": null,
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/steady-1.webp",
+     "full": "img/apps/steady-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/53/55/ae5355a4-a734-39db-e442-67fe5823134e/01-today.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/steady-2.webp",
+     "full": "img/apps/steady-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/0b/54/7e0b5427-344f-9dc9-c6c1-97b04a38538c/02-urge.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "ticflow": {
+   "appStoreId": "6759267079",
+   "playId": null,
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6759267079",
+    "lookup": "https://itunes.apple.com/lookup?id=6759267079&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 1.5,
+    "ratingCount": 2,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/a9/1f/58a91f63-6f56-d7ad-5ffa-66e54ba49ff0/1.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/f9/26/b2f926a5-d36f-7316-89ba-64f87a97ab4e/2.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Collected"
+    ]
+   },
+   "play": null,
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/ticflow-1.webp",
+     "full": "img/apps/ticflow-1@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/a9/1f/58a91f63-6f56-d7ad-5ffa-66e54ba49ff0/1.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/ticflow-2.webp",
+     "full": "img/apps/ticflow-2@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/f9/26/b2f926a5-d36f-7316-89ba-64f87a97ab4e/2.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "tic-journal": {
+   "appStoreId": "6739474061",
+   "playId": null,
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6739474061",
+    "lookup": "https://itunes.apple.com/lookup?id=6739474061&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 3.5,
+    "ratingCount": 2,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/20/f6/8220f61c-5349-30c4-04ff-d3a6f9ade968/01.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/a1/fc/ada1fc32-217c-8c54-144b-841f502e743f/02.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Linked to You"
+    ]
+   },
+   "play": null,
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/tic-journal-1.webp",
+     "full": "img/apps/tic-journal-1@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/20/f6/8220f61c-5349-30c4-04ff-d3a6f9ade968/01.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/tic-journal-2.webp",
+     "full": "img/apps/tic-journal-2@2x.webp",
+     "w": 360,
+     "h": 780,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/a1/fc/ada1fc32-217c-8c54-144b-841f502e743f/02.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "tictracker": {
+   "appStoreId": "6755763347",
+   "playId": null,
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6755763347",
+    "lookup": "https://itunes.apple.com/lookup?id=6755763347&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4,
+    "ratingCount": 2,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/2d/0d/742d0df2-ec41-540e-84b1-257118671f1d/1.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/af/67/dfaf675d-c346-de43-c7bb-5c1aef21d063/2.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Collected"
+    ]
+   },
+   "play": null,
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/tictracker-1.webp",
+     "full": "img/apps/tictracker-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/2d/0d/742d0df2-ec41-540e-84b1-257118671f1d/1.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/tictracker-2.webp",
+     "full": "img/apps/tictracker-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/af/67/dfaf675d-c346-de43-c7bb-5c1aef21d063/2.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "trace-health": {
+   "appStoreId": "6756234011",
+   "playId": null,
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6756234011",
+    "lookup": "https://itunes.apple.com/lookup?id=6756234011&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.88,
+    "ratingCount": 24,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/f3/4a/26f34aee-c55e-70e0-c5f0-22d99f285534/en_01_today.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/55/ae/3b55ae8b-bd9e-7c25-beb7-df44796bd64e/en_02_privacy.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Linked to You"
+    ]
+   },
+   "play": null,
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/trace-health-1.webp",
+     "full": "img/apps/trace-health-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/f3/4a/26f34aee-c55e-70e0-c5f0-22d99f285534/en_01_today.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/trace-health-2.webp",
+     "full": "img/apps/trace-health-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/55/ae/3b55ae8b-bd9e-7c25-beb7-df44796bd64e/en_02_privacy.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "trich-and-pick": {
+   "appStoreId": "6788925904",
+   "playId": null,
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6788925904",
+    "lookup": "https://itunes.apple.com/lookup?id=6788925904&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 5,
+    "ratingCount": 3,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/07/13/21071379-9056-344a-e840-0671e7abbbbf/01-notice-without-judgment.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/c5/ea/0ac5eac2-6e57-3652-bffc-3b1a3ae3489d/02-track-what-happened.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Collected"
+    ]
+   },
+   "play": null,
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/trich-and-pick-1.webp",
+     "full": "img/apps/trich-and-pick-1@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/07/13/21071379-9056-344a-e840-0671e7abbbbf/01-notice-without-judgment.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/trich-and-pick-2.webp",
+     "full": "img/apps/trich-and-pick-2@2x.webp",
+     "w": 360,
+     "h": 782,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/c5/ea/0ac5eac2-6e57-3652-bffc-3b1a3ae3489d/02-track-what-happened.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "trichstop": {
+   "appStoreId": "1181563053",
+   "playId": "com.trichstop",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id1181563053",
+    "lookup": "https://itunes.apple.com/lookup?id=1181563053&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.2,
+    "ratingCount": 157,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/bc/3d/86bc3de6-f775-f42b-252c-9c1326c15b34/029c308e-8069-4282-bd42-b18f48c388c0_s_01.jpg/392x696bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/3e/b3/e63eb32b-2266-b700-bfba-d60c5c3f838b/c9df57f2-2d3d-4cd1-a3c8-ea9680654eb6_s_02.jpg/392x696bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.trichstop&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/trichstop-1.webp",
+     "full": "img/apps/trichstop-1@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/bc/3d/86bc3de6-f775-f42b-252c-9c1326c15b34/029c308e-8069-4282-bd42-b18f48c388c0_s_01.jpg/392x696bb.jpg"
+    },
+    {
+     "src": "img/apps/trichstop-2.webp",
+     "full": "img/apps/trichstop-2@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/3e/b3/e63eb32b-2266-b700-bfba-d60c5c3f838b/c9df57f2-2d3d-4cd1-a3c8-ea9680654eb6_s_02.jpg/392x696bb.jpg"
+    }
+   ]
+  },
+  "vindra": {
+   "appStoreId": "6814843681",
+   "playId": null,
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id6814843681",
+    "lookup": "https://itunes.apple.com/lookup?id=6814843681&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": null,
+    "ratingCount": 0,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/f4/26/a9f42696-ff5f-4cbd-6af0-6ab6963d4169/en-1.jpg/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/79/e4/bb79e4c8-6b1f-ed5b-698c-11a0517f1f0b/en-2.jpg/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Linked to You"
+    ]
+   },
+   "play": null,
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/vindra-1.webp",
+     "full": "img/apps/vindra-1@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/f4/26/a9f42696-ff5f-4cbd-6af0-6ab6963d4169/en-1.jpg/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/vindra-2.webp",
+     "full": "img/apps/vindra-2@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/79/e4/bb79e4c8-6b1f-ed5b-698c-11a0517f1f0b/en-2.jpg/320x480bb.jpg"
+    }
+   ]
+  },
+  "migraine-buddy": {
+   "appStoreId": "975074413",
+   "playId": "com.healint.migraineapp",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id975074413",
+    "lookup": "https://itunes.apple.com/lookup?id=975074413&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.8,
+    "ratingCount": 43082,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/31/c7/4731c723-a2af-5ff1-393c-4136667f925e/3baac2ed-e645-462c-a9bf-20d645424fbb_Frame_1009.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/7a/b5/937ab5e7-b028-d049-a99b-6df9d0762007/5ac8aa22-bb27-4f49-a4fc-29b630eba46c_Group_1069.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.healint.migraineapp&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/migraine-buddy-1.webp",
+     "full": "img/apps/migraine-buddy-1@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/31/c7/4731c723-a2af-5ff1-393c-4136667f925e/3baac2ed-e645-462c-a9bf-20d645424fbb_Frame_1009.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/migraine-buddy-2.webp",
+     "full": "img/apps/migraine-buddy-2@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/7a/b5/937ab5e7-b028-d049-a99b-6df9d0762007/5ac8aa22-bb27-4f49-a4fc-29b630eba46c_Group_1069.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "cbt-i-coach": {
+   "appStoreId": "655918660",
+   "playId": "gov.va.mobilehealth.ncptsd.cbti",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id655918660",
+    "lookup": "https://itunes.apple.com/lookup?id=655918660&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.59,
+    "ratingCount": 13762,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/fb/8b/af/fb8baf6b-5aad-20df-92f8-62b9f92cd6c0/bf4db98d-019c-4c58-b346-b3a6f86db88d_Screenshot_1_Home.PNG/392x696bb.png",
+     "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/a2/86/32/a28632d7-b8cb-738c-d734-5cf79e604782/8291f9d2-fec2-4b2f-bb61-041415184d6d_Screenshot_2_Sleep_Diary.PNG/392x696bb.png"
+    ],
+    "privacy": [
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=gov.va.mobilehealth.ncptsd.cbti&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/cbt-i-coach-1.webp",
+     "full": "img/apps/cbt-i-coach-1@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/fb/8b/af/fb8baf6b-5aad-20df-92f8-62b9f92cd6c0/bf4db98d-019c-4c58-b346-b3a6f86db88d_Screenshot_1_Home.PNG/392x696bb.png"
+    },
+    {
+     "src": "img/apps/cbt-i-coach-2.webp",
+     "full": "img/apps/cbt-i-coach-2@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/a2/86/32/a28632d7-b8cb-738c-d734-5cf79e604782/8291f9d2-fec2-4b2f-bb61-041415184d6d_Screenshot_2_Sleep_Diary.PNG/392x696bb.png"
+    }
+   ]
+  },
+  "recovery-record": {
+   "appStoreId": "457360959",
+   "playId": "com.recoveryrecord",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id457360959",
+    "lookup": "https://itunes.apple.com/lookup?id=457360959&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.9,
+    "ratingCount": 11875,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/44/c7/21/44c7218d-c6bf-4298-7a65-9363dd949fe2/pr_source.png/392x696bb.png",
+     "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/c1/22/77/c12277d6-b26e-205a-ede9-6053051912a6/pr_source.png/392x696bb.png"
+    ],
+    "privacy": [
+     "Data Linked to You",
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=com.recoveryrecord&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/recovery-record-1.webp",
+     "full": "img/apps/recovery-record-1@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/44/c7/21/44c7218d-c6bf-4298-7a65-9363dd949fe2/pr_source.png/392x696bb.png"
+    },
+    {
+     "src": "img/apps/recovery-record-2.webp",
+     "full": "img/apps/recovery-record-2@2x.webp",
+     "w": 360,
+     "h": 640,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/c1/22/77/c12277d6-b26e-205a-ede9-6053051912a6/pr_source.png/392x696bb.png"
+    }
+   ]
+  },
+  "ptsd-coach": {
+   "appStoreId": "430646302",
+   "playId": "is.vertical.ptsdcoach",
+   "appStore": {
+    "country": "us",
+    "url": "https://apps.apple.com/us/app/id430646302",
+    "lookup": "https://itunes.apple.com/lookup?id=430646302&country=us",
+    "price": 0.0,
+    "formattedPrice": "Free",
+    "rating": 4.74,
+    "ratingCount": 4344,
+    "screenshotUrls": [
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/dc/fe/b4dcfe7f-3c9f-7be3-acbc-cf38477b8632/1_Home.png/320x480bb.jpg",
+     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/6f/a1/6b6fa1a3-ffdf-ed6a-6ef8-a305126268a4/2_Manage.png/320x480bb.jpg"
+    ],
+    "privacy": [
+     "Data Not Linked to You"
+    ]
+   },
+   "play": {
+    "url": "https://play.google.com/store/apps/details?id=is.vertical.ptsdcoach&hl=en_US&gl=US",
+    "listed": true,
+    "containsAds": false
+   },
+   "checked": "2026-12-31",
+   "shots": [
+    {
+     "src": "img/apps/ptsd-coach-1.webp",
+     "full": "img/apps/ptsd-coach-1@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/dc/fe/b4dcfe7f-3c9f-7be3-acbc-cf38477b8632/1_Home.png/320x480bb.jpg"
+    },
+    {
+     "src": "img/apps/ptsd-coach-2.webp",
+     "full": "img/apps/ptsd-coach-2@2x.webp",
+     "w": 360,
+     "h": 779,
+     "from": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/6f/a1/6b6fa1a3-ffdf-ed6a-6ef8-a305126268a4/2_Manage.png/320x480bb.jpg"
+    }
+   ]
+  },
+  "frida-neuro": {
+   "appStoreId": null,
+   "playId": null,
+   "appStore": null,
+   "play": null,
+   "checked": "2026-12-31"
+  }
+ }
+}

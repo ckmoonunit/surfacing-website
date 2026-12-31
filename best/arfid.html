@@ -106,14 +106,29 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-shots figure:last-child { transform: rotate(3deg) translateY(14px); }
 .bp-shots img { display: block; width: 100%; height: auto; border-radius: 26px; border: 6px solid #fff; box-shadow: 0 18px 40px rgba(20,30,40,.18), 0 2px 6px rgba(20,30,40,.1); background: #fff; }
 .bp-shots figcaption { margin: 12px 8px 0; font-size: 14px; line-height: 1.4; color: var(--p-mute); text-align: center; }
+.bp-shotcap { margin: 18px 0 0; font-size: 13.5px; color: var(--p-mute); text-align: center; }
 .bp-sec { margin-top: 64px; }
-.bp-paper h3.bp-h { font-family: var(--serif); font-size: 28px; line-height: 1.2; margin: 0 0 16px; color: var(--p-ink); }
+.bp-paper .bp-h { font-family: var(--serif); font-size: 28px; line-height: 1.2; margin: 0 0 16px; color: var(--p-ink); }
 .bp-tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--p-line); border-radius: 12px; background: #fff; }
 .bp-table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 600px; }
 .bp-table th, .bp-table td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--p-line); vertical-align: top; }
 .bp-table thead th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--p-mute); background: var(--p-soft); }
 .bp-table tbody tr:nth-child(even) td, .bp-table tbody tr:nth-child(even) th { background: #FAF9F5; }
 .bp-table tbody th { position: sticky; left: 0; background: #fff; font-weight: 700; white-space: nowrap; }
+.bp-glance { margin-top: 36px; max-width: 1120px; }
+.bp-glance .bp-h { font-size: 24px; margin: 0 0 12px; }
+.bp-gt { font-size: 14px; min-width: 1040px; }
+.bp-gt td.bp-pr { min-width: 190px; }
+.bp-gt td.bp-g { color: #0B6F65; font-weight: 600; }
+.bp-gt th, .bp-gt td { padding: 10px 12px; }
+.bp-gt thead th { font-size: 11px; white-space: nowrap; }
+.bp-gt thead th:first-child { position: sticky; left: 0; z-index: 2; }
+.bp-gt tbody th { z-index: 1; box-shadow: 1px 0 0 var(--p-line); }
+.bp-gt tbody th a { color: var(--p-ink); text-decoration: none; }
+.bp-gt tbody th a:hover { text-decoration: underline; }
+.bp-gt td.bp-y::before { content: "\2713"; margin-right: 5px; color: var(--p-acc); font-weight: 800; }
+.bp-gt td.bp-ns { color: var(--p-mute); font-style: italic; }
+.bp-gnote { margin: 10px 2px 0; font-size: 13.5px; color: var(--p-mute); }
 .bp-picked { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .bp-picked p { margin: 0; font-size: 15.5px; color: #3D444D; }
 .bp-picked strong { display: block; color: var(--p-ink); margin-bottom: 4px; }
@@ -129,12 +144,14 @@ img.bp-icon { background: none; object-fit: cover; }
 .bp-gsrc a { overflow-wrap: anywhere; }
 .bp-hub span { display: block; }
 @media (max-width: 760px) {
-  .bp-head::before { inset: -40px -20px -20px; }
+  .bp-head::before { inset: -40px -18px -20px; }
   .bp-paper { padding: calc(var(--nav-h) + 20px) 18px 64px; }
   .bp-gw, .bp-spec, .bp-picked { grid-template-columns: 1fr; }
   .bp-gw { gap: 16px; }
   .bp-name { font-size: 27px; }
   .bp-tile { width: 52px; height: 52px; font-size: 23px; }
+  .bp-gt tbody th { white-space: normal; min-width: 104px; max-width: 120px; }
+  .bp-gt td.bp-pr { min-width: 150px; }
   .bp-shots { justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; margin: 24px -18px 8px; padding: 20px 18px 8px; gap: 14px; }
   .bp-shots figure { flex: 0 0 70vw; margin: 0; transform: none !important; scroll-snap-align: center; }
   .bp-act .bp-btn { width: 100%; justify-content: center; }
@@ -185,6 +202,21 @@ img.bp-icon { background: none; object-fit: cover; }
     <p class="bp-dek">4 apps for ARFID, picked for what they track, what they cost and what they collect.</p>
     <p class="bp-by"><img src="../assets/icon-180.png?v=4" width="180" height="180" alt=""><span><strong>By the Surfacing team</strong> · Updated Dec 2026 · Prices checked Dec 2026</span></p>
   </div>
+  <div class="bp-wide bp-glance">
+    <h2 class="bp-h">Side by side</h2>
+    <div class="bp-tablewrap" tabindex="0" role="region" aria-label="Comparison table, scrolls sideways">
+    <table class="bp-table bp-gt">
+      <thead><tr><th scope="col">App</th><th scope="col">Price</th><th scope="col">Account required</th><th scope="col">Ads</th><th scope="col">Data collected</th><th scope="col">iPhone</th><th scope="col">Android</th><th scope="col">Clinician report</th><th scope="col">App Store rating</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><a href="#app-surfacing">Surfacing</a><span class="bp-ours">Ours</span></th><td class="bp-pr">Free, nothing to buy</td><td class="bp-g">No</td><td class="bp-g">No</td><td class="bp-g">Data Not Collected</td><td class="bp-y">Yes</td><td class="bp-y">Yes</td><td class="bp-y">Yes, free</td><td>5.0 (6)</td></tr>
+        <tr><th scope="row"><a href="#app-nourish-arfid-support">Nourish</a></th><td class="bp-pr">Free</td><td class="bp-g">No</td><td class="bp-ns">Not stated</td><td class="bp-g">Data Not Collected</td><td class="bp-y">Yes</td><td>No</td><td class="bp-y">Yes</td><td>No ratings yet</td></tr>
+        <tr><th scope="row"><a href="#app-pitaya">ARFID &amp; Picky Eaters</a></th><td class="bp-pr">Free</td><td class="bp-g">No</td><td class="bp-g">No</td><td>Data Not Linked to You</td><td class="bp-y">Yes</td><td class="bp-y">Yes</td><td class="bp-ns">Not stated</td><td>4.8 (139)</td></tr>
+        <tr><th scope="row"><a href="#app-recovery-record">Recovery Record</a></th><td class="bp-pr">Free on iPhone; Play lists in-app items</td><td class="bp-ns">Not stated</td><td class="bp-g">No</td><td>Data Linked to You</td><td class="bp-y">Yes</td><td class="bp-y">Yes</td><td>Partly</td><td>4.9 (11,875)</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="bp-gnote">Store details checked December 31, 2026; prices from the listings checked December 17, 2026. Prices and ratings change. Data collected is the most a developer told the App Store; ads are Google Play's label.</p>
+  </div>
   <div class="bp-col">
     <p class="bp-crisis">Apps are not a substitute for treatment. In a crisis in the US, call or text 988; elsewhere, contact local emergency services.</p>
     <div class="bp-entries">
@@ -205,6 +237,7 @@ img.bp-icon { background: none; object-fit: cover; }
       <p class="bp-kick"><span class="bp-rank">02</span>Best for safe foods and an exposure log</p>
       <h2 class="bp-name"><a href="https://apps.apple.com/us/app/id6791404298" target="_blank" rel="noopener"><img class="bp-tile bp-icon" src="img/icons/nourish-arfid-support.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span>Nourish: ARFID Support</span></a></h2>
       <p class="bp-verdict">A free ARFID app with a safe foods library and a log for trying new foods.</p>
+      <div class="bp-shots"><figure><button type="button" class="bp-zoom" data-full="img/apps/nourish-arfid-support-1@2x.webp" aria-label="Open full size"><img src="img/apps/nourish-arfid-support-1.webp" srcset="img/apps/nourish-arfid-support-1.webp 360w, img/apps/nourish-arfid-support-1@2x.webp 720w" sizes="(max-width: 760px) 70vw, 260px" width="360" height="780" loading="lazy" decoding="async" alt="Nourish App Store screenshot"></button></figure><figure><button type="button" class="bp-zoom" data-full="img/apps/nourish-arfid-support-2@2x.webp" aria-label="Open full size"><img src="img/apps/nourish-arfid-support-2.webp" srcset="img/apps/nourish-arfid-support-2.webp 360w, img/apps/nourish-arfid-support-2@2x.webp 720w" sizes="(max-width: 760px) 70vw, 260px" width="360" height="780" loading="lazy" decoding="async" alt="Nourish App Store screenshot"></button></figure></div><p class="bp-shotcap">Screenshot from the App Store listing</p>
       <div class="bp-gw">
         <div><h4>Good</h4><ul class="bp-good"><li>Free, no in-app purchases</li><li>No account; App Store label Data Not Collected</li></ul></div>
         <div><h4>Watch out</h4><ul class="bp-watch"><li>iPhone only</li><li>No therapy</li></ul></div>
@@ -217,6 +250,7 @@ img.bp-icon { background: none; object-fit: cover; }
       <p class="bp-kick"><span class="bp-rank">03</span>Best for a food checklist for selective eaters</p>
       <h2 class="bp-name"><a href="https://arfid.app/" target="_blank" rel="noopener"><img class="bp-tile bp-icon" src="img/icons/pitaya.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span>ARFID &amp; Picky Eaters - Pitaya</span></a></h2>
       <p class="bp-verdict">A free food checklist and journal for selective eaters.</p>
+      <div class="bp-shots"><figure><button type="button" class="bp-zoom" data-full="img/apps/pitaya-1@2x.webp" aria-label="Open full size"><img src="img/apps/pitaya-1.webp" srcset="img/apps/pitaya-1.webp 360w, img/apps/pitaya-1@2x.webp 720w" sizes="(max-width: 760px) 70vw, 260px" width="360" height="640" loading="lazy" decoding="async" alt="ARFID &amp; Picky Eaters App Store screenshot"></button></figure><figure><button type="button" class="bp-zoom" data-full="img/apps/pitaya-2@2x.webp" aria-label="Open full size"><img src="img/apps/pitaya-2.webp" srcset="img/apps/pitaya-2.webp 360w, img/apps/pitaya-2@2x.webp 720w" sizes="(max-width: 760px) 70vw, 260px" width="360" height="640" loading="lazy" decoding="async" alt="ARFID &amp; Picky Eaters App Store screenshot"></button></figure></div><p class="bp-shotcap">Screenshot from the App Store listing</p>
       <div class="bp-gw">
         <div><h4>Good</h4><ul class="bp-good"><li>Free, no in-app purchases</li><li>No account; nothing linked to you</li></ul></div>
         <div><h4>Watch out</h4><ul class="bp-watch"><li>Where data is stored is not confirmed</li><li>Not a therapy program</li></ul></div>
@@ -229,6 +263,7 @@ img.bp-icon { background: none; object-fit: cover; }
       <p class="bp-kick"><span class="bp-rank">04</span>Best for working with a treatment team</p>
       <h2 class="bp-name"><a href="https://www.recoveryrecord.com/" target="_blank" rel="noopener"><img class="bp-tile bp-icon" src="img/icons/recovery-record.webp" width="64" height="64" alt="" loading="lazy" decoding="async"><span>RR: Eating Disorder Management</span></a></h2>
       <p class="bp-verdict">A meal, thought and feeling log you can use alone or link to your treatment team's clinician app.</p>
+      <div class="bp-shots"><figure><button type="button" class="bp-zoom" data-full="img/apps/recovery-record-1@2x.webp" aria-label="Open full size"><img src="img/apps/recovery-record-1.webp" srcset="img/apps/recovery-record-1.webp 360w, img/apps/recovery-record-1@2x.webp 720w" sizes="(max-width: 760px) 70vw, 260px" width="360" height="640" loading="lazy" decoding="async" alt="Recovery Record App Store screenshot"></button></figure><figure><button type="button" class="bp-zoom" data-full="img/apps/recovery-record-2@2x.webp" aria-label="Open full size"><img src="img/apps/recovery-record-2.webp" srcset="img/apps/recovery-record-2.webp 360w, img/apps/recovery-record-2@2x.webp 720w" sizes="(max-width: 760px) 70vw, 260px" width="360" height="640" loading="lazy" decoding="async" alt="Recovery Record App Store screenshot"></button></figure></div><p class="bp-shotcap">Screenshot from the App Store listing</p>
       <div class="bp-gw">
         <div><h4>Good</h4><ul class="bp-good"><li>Can link to your treatment team</li><li>Meal, thought and feeling log</li></ul></div>
         <div><h4>Watch out</h4><ul class="bp-watch"><li>Entries live on company servers</li><li>Account needs an email</li></ul></div>
@@ -237,20 +272,6 @@ img.bp-icon { background: none; object-fit: cover; }
       <p class="bp-act"><a class="bp-btn bp-btn2" href="https://www.recoveryrecord.com/" target="_blank" rel="noopener">Visit Recovery Record</a><span class="bp-also"><a href="https://apps.apple.com/us/app/id457360959" target="_blank" rel="noopener">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.recoveryrecord" target="_blank" rel="noopener">Google Play</a></span></p>
       <details class="bp-esrc"><summary>Sources</summary><ul><li><a href="https://apps.apple.com/us/app/id457360959" target="_blank" rel="noopener">RR: Eating Disorder Management on the App Store</a>, checked 2026-12-17</li><li><a href="https://play.google.com/store/apps/details?id=com.recoveryrecord&amp;hl=en_US" target="_blank" rel="noopener">RR: Eating Disorder Management on Google Play</a>, checked 2026-12-17</li><li><a href="https://www.recoveryrecord.com/privacy_policy" target="_blank" rel="noopener">RR: Eating Disorder Management: recoveryrecord.com/privacy_policy</a>, checked 2026-12-17</li></ul></details>
     </article>
-    </div>
-  </div>
-  <div class="bp-wide bp-sec">
-    <h3 class="bp-h">Side by side</h3>
-    <div class="bp-tablewrap" tabindex="0" role="region" aria-label="Comparison table, scrolls sideways">
-    <table class="bp-table">
-      <thead><tr><th scope="col">App</th><th scope="col">Price</th><th scope="col">Account needed</th><th scope="col">Data collected</th><th scope="col">Platforms</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Surfacing<span class="bp-ours">Ours</span></th><td>Free. Nothing to buy.</td><td>No</td><td>Data Not Collected</td><td>iPhone, Android</td></tr>
-        <tr><th scope="row">Nourish</th><td>Free</td><td>No</td><td>Data Not Collected</td><td>iPhone</td></tr>
-        <tr><th scope="row">ARFID &amp; Picky Eaters</th><td>Free</td><td>No</td><td>Some, not linked to you</td><td>iPhone, Android</td></tr>
-        <tr><th scope="row">Recovery Record</th><td>Free on iPhone; Play lists in-app items</td><td>Not confirmed</td><td>Some, linked to you</td><td>iPhone, Android</td></tr>
-      </tbody>
-    </table>
     </div>
   </div>
   <div class="bp-col">
