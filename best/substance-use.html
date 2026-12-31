@@ -33,49 +33,41 @@
 <link rel="stylesheet" href="../css/style.css?v=22">
 <link rel="stylesheet" href="../css/conditions.css?v=ba2083d8">
 <style>
-.bp-disclose { margin: 14px 0 0; font-size: 14.5px; color: var(--text2); border-left: 3px solid var(--teal); padding: 6px 0 6px 12px; max-width: 760px; }
-.bp-picks { list-style: none; margin: 18px 0 0; padding: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; max-width: 760px; }
+.bp-disclose { margin: 10px 0 0; font-size: 14px; color: var(--text3); }
+.bp-picks { list-style: none; margin: 14px 0 0; padding: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; max-width: 680px; }
 .bp-picks li { border-top: 1px solid var(--border2); }
 .bp-picks li:first-child { border-top: 0; background: #07172c; }
-.bp-picks a { display: flex; gap: 14px; justify-content: space-between; align-items: baseline; padding: 12px 16px; color: var(--text); text-decoration: none; }
+.bp-picks a { display: flex; gap: 14px; justify-content: space-between; align-items: baseline; padding: 10px 16px; color: var(--text); text-decoration: none; }
 .bp-picks a:hover { background: var(--surface2); }
-.bp-picks strong { font-weight: 700; }
 .bp-picks span { color: var(--text2); font-size: 14px; text-align: right; }
-.bp-cards { display: grid; gap: 18px; margin-top: 18px; }
-.bp-card { border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; background: var(--surface); scroll-margin-top: calc(var(--nav-h) + 16px); }
+.bp-cards { display: grid; gap: 16px; margin-top: 18px; max-width: 760px; }
+.bp-card { border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 20px; background: var(--surface); scroll-margin-top: calc(var(--nav-h) + 16px); }
 .bp-card.bp-us { background: #07172c; border-color: var(--teal); }
-.bp-card h3 { margin: 2px 0 6px; font-size: 20px; color: var(--text); }
-.bp-for { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: .4px; text-transform: uppercase; color: var(--teal); }
-.bp-what { margin: 0 0 10px; color: var(--text2); font-size: 15px; }
+.bp-card h3 { margin: 2px 0 8px; font-size: 22px; color: var(--text); display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.bp-for { margin: 0; font-size: 14px; font-weight: 700; color: var(--teal); }
+.bp-chip { display: inline-block; font-size: 12.5px; font-weight: 600; color: var(--text); background: var(--surface2); border: 1px solid var(--border); border-radius: 999px; padding: 2px 10px; }
 .bp-gen { margin: 0 0 6px; color: var(--text3); font-size: 13.5px; font-style: italic; }
-.bp-facts { margin: 0; display: grid; gap: 8px; }
-.bp-facts > div { display: grid; grid-template-columns: 170px 1fr; gap: 12px; font-size: 14px; line-height: 1.55; }
-.bp-facts dt { color: var(--text3); font-weight: 600; }
-.bp-facts dd { margin: 0; color: var(--text2); }
-.bp-facts dd strong { color: var(--text); }
-.bp-detail { display: block; font-size: 12.5px; color: var(--text3); }
-.bp-q { margin: 0; padding-left: 16px; }
-.bp-q li { margin: 0 0 2px; }
-.bp-links .btn, .cp-sec .bp-links a.btn { color: #fff; }
-.bp-links { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; }
-.bp-choose { margin: 14px 0 0; padding: 0; list-style: none; max-width: 820px; }
-.bp-choose li { margin: 0 0 12px; color: var(--text2); font-size: 15px; line-height: 1.6; }
-.bp-choose strong { color: var(--text); display: block; }
-.bp-gone { color: var(--text3); font-size: 13.5px; margin: 14px 0 0; }
-.bp-src { font-size: 10.5px; line-height: 0; white-space: nowrap; }
-.bp-src a { color: var(--blue); text-decoration: none; }
+.bp-pts { margin: 0; padding-left: 18px; color: var(--text2); font-size: 15px; line-height: 1.6; }
+.bp-shots { display: flex; gap: 12px; margin: 6px 0 12px; }
+.bp-shots img { width: 150px; height: auto; border-radius: 14px; border: 1px solid var(--border); }
+.bp-links { margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14.5px; font-weight: 600; }
+.bp-links a::after { content: " \2192"; }
+.bp-look { margin: 10px 0 0; padding-left: 18px; color: var(--text2); font-size: 15px; line-height: 1.7; }
+.bp-gone { color: var(--text3); font-size: 13px; margin: 12px 0 0; }
+.bp-src { font-size: 10px; line-height: 0; white-space: nowrap; }
+.bp-src a { color: var(--text3); text-decoration: none; }
 .bp-nc { color: var(--text3); }
-.bp-sources { margin: 14px 0 0; padding-left: 22px; font-size: 13.5px; line-height: 1.6; color: var(--text2); }
-.bp-sources li { margin-bottom: 8px; scroll-margin-top: calc(var(--nav-h) + 16px); }
+.bp-srcbox { margin-top: 28px; font-size: 13px; color: var(--text3); }
+.bp-srcbox summary { cursor: pointer; font-weight: 600; color: var(--text2); }
+.bp-sources { margin: 10px 0 0; padding-left: 22px; line-height: 1.55; }
+.bp-sources li { margin-bottom: 6px; scroll-margin-top: calc(var(--nav-h) + 16px); }
 .bp-sources li:target { background: var(--blue-dim); border-radius: 6px; }
 .bp-sources a { overflow-wrap: anywhere; }
-.bp-url { display: block; color: var(--text3); font-size: 12px; word-break: break-all; }
-.bp-cta { text-align: left; }
 .bp-hub span { display: block; }
 @media (max-width: 560px) {
-  .bp-facts > div { grid-template-columns: 1fr; gap: 2px; }
   .bp-picks a { flex-direction: column; gap: 2px; }
   .bp-picks span { text-align: left; }
+  .bp-shots img { width: calc(50% - 6px); }
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://surfacingapp.com/best/substance-use.html","url":"https://surfacingapp.com/best/substance-use.html","name":"Best Substance Use Recovery Apps in 2027","description":"Substance Use Recovery apps compared for 2027: Surfacing, SobrietyBuddy App, Addiction Stopper and PursueCare RESET. Price, account, privacy label and what each one is best for, with dated sources. From the makers of Surfacing.","inLanguage":"en","dateModified":"2026-12-17","about":{"@id":"https://surfacingapp.com/#softwareapplication"},"publisher":{"@id":"https://knightdevelopers.com/#organization"},"isPartOf":{"@id":"https://surfacingapp.com/#website"},"breadcrumb":{"@id":"https://surfacingapp.com/best/substance-use.html#crumbs"},"mainEntity":{"@type":"ItemList","name":"Best Substance Use Recovery Apps in 2027","itemListElement":[{"@type":"ListItem","position":1,"name":"Surfacing","url":"https://surfacingapp.com/best/substance-use.html#app-surfacing"},{"@type":"ListItem","position":2,"name":"SobrietyBuddy App","url":"https://surfacingapp.com/best/substance-use.html#app-sobrietybuddy"},{"@type":"ListItem","position":3,"name":"Addiction Stopper","url":"https://surfacingapp.com/best/substance-use.html#app-addictionstopper"},{"@type":"ListItem","position":4,"name":"PursueCare RESET","url":"https://surfacingapp.com/best/substance-use.html#app-pursuecare-reset"}]}},{"@type":"BreadcrumbList","@id":"https://surfacingapp.com/best/substance-use.html#crumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Surfacing","item":"https://surfacingapp.com/"},{"@type":"ListItem","position":2,"name":"Best apps","item":"https://surfacingapp.com/best/"},{"@type":"ListItem","position":3,"name":"Substance Use Recovery","item":"https://surfacingapp.com/best/substance-use.html"}]},{"@type":"SoftwareApplication","@id":"https://surfacingapp.com/#softwareapplication","name":"Surfacing","alternateName":["Surfacing: Symptom Tracker","Surfacing mental health symptom tracker"],"url":"https://surfacingapp.com/","description":"Surfacing is a mental health symptom tracker by Knight Developers LLC for iPhone and Android. A person logs what happened, how intense it was, the trigger and the coping skill they used, keeps a mood and symptom journal and a medication tracker with every dose change dated, sees their patterns over time, and can share a password-protected report with their clinician. Free, no account, works offline, and the data stays on the phone.","applicationCategory":"HealthApplication","applicationSubCategory":"Mental health symptom tracker","operatingSystem":"iOS, Android","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://knightdevelopers.com/#organization"},"author":{"@id":"https://knightdevelopers.com/#organization"},"image":{"@type":"ImageObject","@id":"https://surfacingapp.com/#icon","caption":"Surfacing app icon","url":"https://surfacingapp.com/assets/surfacing-mental-health-symptom-tracker-icon-1024.png","contentUrl":"https://surfacingapp.com/assets/surfacing-mental-health-symptom-tracker-icon-1024.png","width":1024,"height":1024},"screenshot":[{"@type":"ImageObject","caption":"Journal entry: what happened, an intensity from 1 to 10, feelings, symptoms, location and the skills used.","url":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-journal-entry.webp","contentUrl":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-journal-entry.webp","width":720,"height":1045},{"@type":"ImageObject","caption":"Dashboard: average and highest intensity week by week, with an option to show when skills were used.","url":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-intensity-trend.webp","contentUrl":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-intensity-trend.webp","width":720,"height":1045},{"@type":"ImageObject","caption":"A chart turned sideways: slide the dates and group by anything from 1 hour to 1 year.","url":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-sideways-chart.webp","contentUrl":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-sideways-chart.webp","width":720,"height":1045},{"@type":"ImageObject","caption":"Charts for each condition the person tracks, such as PTSD and generalized anxiety disorder.","url":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-condition-charts.webp","contentUrl":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-condition-charts.webp","width":720,"height":1045},{"@type":"ImageObject","caption":"History: every entry in the person's own words, filtered by date, intensity, time or segment.","url":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-history.webp","contentUrl":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-history.webp","width":720,"height":1045},{"@type":"ImageObject","caption":"The clinician report: a password-protected file that opens offline in any browser, on a computer or a phone.","url":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-clinician-report.webp","contentUrl":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-clinician-report.webp","width":720,"height":1045},{"@type":"ImageObject","caption":"The app lock: a PIN, fingerprint or face unlock, and entries stay on the phone.","url":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-pin-lock.webp","contentUrl":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-pin-lock.webp","width":720,"height":1045},{"@type":"ImageObject","caption":"The journal entry form in Simplified Chinese, one of the app's languages.","url":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-languages.webp","contentUrl":"https://surfacingapp.com/assets/shots/surfacing-symptom-tracker-screenshot-languages.webp","width":720,"height":1045}],"installUrl":"https://surfacingapp.com/download.html","downloadUrl":["https://apps.apple.com/us/app/surfacing/id6764362634","https://play.google.com/store/apps/details?id=com.surfacing.app"],"thumbnailUrl":"https://surfacingapp.com/assets/surfacing-mental-health-symptom-tracker-icon-512.png","sameAs":["https://apps.apple.com/us/app/surfacing/id6764362634","https://play.google.com/store/apps/details?id=com.surfacing.app","https://www.wikidata.org/wiki/Q142555720","https://alternativeto.net/software/surfacing/about/","https://www.instagram.com/surfacingapp/","https://x.com/SurfacingApp","https://www.reddit.com/user/SurfacingApp/"],"featureList":["Quick check-ins: what happened, intensity from 1 to 10, the trigger, the coping skill used and whether it helped","Field sets for 40+ conditions (PTSD, anxiety, depression, OCD, ADHD, grief, period tracking and more), plus custom conditions","Mood log and medication tracker: medications with dose and schedule, every dose change dated on the charts and in the report, dose and refill reminders, as needed medications with \"Did it help?\"","Feelings library and body sensations, with writing prompts","Charts, filters and segments that show patterns over time","Password-protected, AES-256 encrypted HTML report for clinicians, with CSV and AI-readable JSON downloads","Encrypted on-device storage, no account, works offline, no data collected","Available in 60 languages"]},{"@type":"Organization","@id":"https://knightdevelopers.com/#organization","name":"Knight Developers LLC","url":"https://knightdevelopers.com/","contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"service@surfacingapp.com"}}]}</script>
@@ -119,126 +111,87 @@
   <div class="cp-crumbs" role="navigation" aria-label="Breadcrumb"><a href="../">Surfacing</a><span aria-hidden="true">/</span><a href="./">Best apps</a><span aria-hidden="true">/</span><span aria-current="page">Substance use</span></div>
 
   <header class="cp-top">
-    <p class="cp-kicker">Best apps<span>Behavioral / Impulse</span></p>
     <h1>Best Substance Use Recovery Apps in 2027</h1>
-    <p class="bp-disclose">We make Surfacing, so weigh our pick accordingly. Every fact about the other apps is sourced and dated below.</p>
-    <p class="cp-lede">A short list: what each app is, what it costs, whether it needs an account, and where your entries live.</p>
-  </header>
-
-  <section class="cp-sec" id="picks">
-    <h2>Quick picks</h2>
+    <p class="bp-disclose">We make Surfacing. Facts about other apps are sourced below.</p>
     <ol class="bp-picks">
       <li><a href="#app-surfacing"><strong>Surfacing</strong><span>Best free private tracker</span></a></li>
-      <li><a href="#app-sobrietybuddy"><strong>SobrietyBuddy App</strong><span>Best for: Sobriety streaks</span></a></li>
-      <li><a href="#app-addictionstopper"><strong>Addiction Stopper</strong><span>Best for: Cravings and a days-clean count</span></a></li>
-      <li><a href="#app-pursuecare-reset"><strong>PursueCare RESET</strong><span>Best for: Prescribed CBT with a care team</span></a></li>
+      <li><a href="#app-sobrietybuddy"><strong>SobrietyBuddy App</strong><span>Best for sobriety streaks</span></a></li>
+      <li><a href="#app-addictionstopper"><strong>Addiction Stopper</strong><span>Best for cravings and a days-clean count</span></a></li>
+      <li><a href="#app-pursuecare-reset"><strong>PursueCare RESET</strong><span>Best for prescribed CBT with a care team</span></a></li>
     </ol>
-  </section>
+  </header>
 
   <section class="cp-sec" id="apps">
-    <h2>The apps</h2>
     <div class="bp-cards">
     <article class="bp-card bp-us" id="app-surfacing">
       <p class="bp-for">Best free private tracker</p>
-      <h3>Surfacing</h3>
-      <p class="bp-what">A private symptom tracker and journal for iPhone and Android, with a form for Substance Use Disorder.</p>
-      <dl class="bp-facts">
-        <div><dt>Asks about Substance use</dt><dd><ul class="bp-q"><li>Trigger: what set it off</li><li>Substance</li><li>Used today</li><li>Sober day</li><li>Craving level</li><li>How long did the craving last?</li></ul> <sup class="bp-src"><a href="#src-1">1</a></sup></dd></div>
-        <div><dt>Price</dt><dd>Free. Nothing to buy: no in-app purchases, ads or subscriptions. <sup class="bp-src"><a href="#src-2">2</a> <a href="#src-3">3</a></sup></dd></div>
-        <div><dt>Account</dt><dd>No. No login, email or username. <sup class="bp-src"><a href="#src-4">4</a></sup></dd></div>
-        <div><dt>Where data lives</dt><dd>On your phone, in an encrypted database. No server and no cloud copy. <sup class="bp-src"><a href="#src-4">4</a></sup></dd></div>
-        <div><dt>App Store privacy label</dt><dd><strong>Data Not Collected</strong> <sup class="bp-src"><a href="#src-2">2</a></sup></dd></div>
-        <div><dt>Clinician report</dt><dd>Free and unlimited: a password-protected file with charts and every entry, opens in any browser. <sup class="bp-src"><a href="#src-5">5</a></sup></dd></div>
-        <div><dt>Keep in mind</dt><dd>No cloud backup, so a lost phone means lost entries unless you saved an export. No therapy, lessons or coach. <sup class="bp-src"><a href="#src-4">4</a></sup></dd></div>
-      </dl>
-      <p class="bp-links"><a href="../conditions/substance-use.html">What Surfacing tracks for Substance use</a> <a class="btn btn-primary" href="../download.html">Download free</a></p>
+      <h3>Surfacing <span class="bp-chip">Free, nothing to buy</span> <sup class="bp-src"><a href="#src-4">4</a> <a href="#src-5">5</a></sup></h3>
+      <div class="bp-shots"><img src="/assets/shots/en/substance-use/02.webp" width="390" height="847" loading="lazy" decoding="async" alt="Sober days, one square at a time. Used or sober by day, from your own entries."><img src="/assets/shots/en/substance-use/03.webp" width="390" height="847" loading="lazy" decoding="async" alt="Where cravings hit hardest. Craving level, alone or with others."></div>
+      <ul class="bp-pts"><li>6 questions made for Substance use <sup class="bp-src"><a href="#src-1">1</a></sup></li><li>Free clinician report with charts <sup class="bp-src"><a href="#src-2">2</a></sup></li><li>No account. App Store label: Data Not Collected <sup class="bp-src"><a href="#src-3">3</a> <a href="#src-4">4</a></sup></li></ul>
+      <p class="bp-links"><a href="https://apps.apple.com/us/app/surfacing/id6764362634" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=com.surfacing.app" target="_blank" rel="noopener">Google Play</a><a href="../conditions/substance-use.html">What it tracks for Substance use</a></p>
     </article>
     <article class="bp-card" id="app-sobrietybuddy">
-      <p class="bp-for">Best for: Sobriety streaks <sup class="bp-src"><a href="#src-6">6</a> <a href="#src-7">7</a></sup></p>
-      <h3>SobrietyBuddy App</h3>
-      <p class="bp-what">Subscription recovery journal for cravings, triggers, mood and sobriety streaks. Says it is not a medical device. <sup class="bp-src"><a href="#src-6">6</a> <a href="#src-7">7</a></sup></p>
-      <dl class="bp-facts">
-        <div><dt>For Substance use</dt><dd>Craving level 1 to 10 and duration, triggers and situations, mood, confidence, stress, recovery intentions, daily focus, slips, sobriety day count. <sup class="bp-src"><a href="#src-6">6</a> <a href="#src-7">7</a></sup></dd></div>
-        <div><dt>Price</dt><dd>Free download, but creating entries, insights and export need a subscription: Pro $2.99/month or $29.99/year. <sup class="bp-src"><a href="#src-6">6</a> <a href="#src-7">7</a></sup></dd></div>
-        <div><dt>Account</dt><dd><span class="bp-nc">Not confirmed</span>. Email is listed as collected (optional on Play). <sup class="bp-src"><a href="#src-6">6</a> <a href="#src-8">8</a></sup></dd></div>
-        <div><dt>Where data lives</dt><dd>On the device, per the Play listing. <sup class="bp-src"><a href="#src-7">7</a></sup></dd></div>
-        <div><dt>App Store privacy label</dt><dd><strong>Some data linked to you</strong><span class="bp-detail">Data Linked to You: purchases, contact info (email), user content, identifiers (user ID, device ID), diagnostics. <sup class="bp-src"><a href="#src-6">6</a></sup></span></dd></div>
-      </dl>
+      <p class="bp-for">Best for sobriety streaks <sup class="bp-src"><a href="#src-6">6</a> <a href="#src-7">7</a></sup></p>
+      <h3>SobrietyBuddy App <span class="bp-chip">Subscription to log</span> <sup class="bp-src"><a href="#src-6">6</a> <a href="#src-7">7</a></sup></h3>
+      <ul class="bp-pts"><li>Subscription recovery journal for cravings and sobriety streaks <sup class="bp-src"><a href="#src-6">6</a> <a href="#src-7">7</a></sup></li><li>App Store label: some data linked to you <sup class="bp-src"><a href="#src-6">6</a></sup></li><li>Entries stay on the device <sup class="bp-src"><a href="#src-7">7</a></sup></li></ul>
+      <p class="bp-links"><a href="https://apps.apple.com/us/app/id6760683946" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=com.arla.sobrietybuddy" target="_blank" rel="noopener">Google Play</a></p>
     </article>
     <article class="bp-card" id="app-addictionstopper">
-      <p class="bp-for">Best for: Cravings and a days-clean count <sup class="bp-src"><a href="#src-9">9</a></sup></p>
-      <h3>Addiction Stopper</h3>
-      <p class="bp-what">Recovery tracker with coping tools (breathing, relaxation, CBT-based techniques). Says it is not therapy or medical advice. <sup class="bp-src"><a href="#src-9">9</a></sup></p>
-      <dl class="bp-facts">
-        <div><dt>For Substance use</dt><dd>Craving intensity, triggers, coping strategies used, mood and notes; days clean and streaks; site adds an urge-surfing craving button. <sup class="bp-src"><a href="#src-9">9</a> <a href="#src-10">10</a></sup></dd></div>
-        <div><dt>Price</dt><dd>Free. Play shows no in-app purchases or ads label. <sup class="bp-src"><a href="#src-9">9</a> <a href="#src-10">10</a></sup></dd></div>
-        <div><dt>Account</dt><dd>No. <sup class="bp-src"><a href="#src-9">9</a> <a href="#src-10">10</a></sup></dd></div>
-        <div><dt>Where data lives</dt><dd>On device. Cloud backup of the recovery database is intentionally excluded. <sup class="bp-src"><a href="#src-9">9</a></sup></dd></div>
-        <div><dt>App Store privacy label</dt><dd><strong>No App Store listing. <sup class="bp-src"><a href="#src-11">11</a></sup></strong></dd></div>
-      </dl>
+      <p class="bp-for">Best for cravings and a days-clean count <sup class="bp-src"><a href="#src-8">8</a></sup></p>
+      <h3>Addiction Stopper <span class="bp-chip">Free</span> <sup class="bp-src"><a href="#src-8">8</a> <a href="#src-9">9</a></sup></h3>
+      <ul class="bp-pts"><li>Craving log, days-clean counter, coping tools <sup class="bp-src"><a href="#src-8">8</a> <a href="#src-9">9</a></sup></li><li>Not on the App Store <sup class="bp-src"><a href="#src-10">10</a></sup></li><li>Entries on the device, cloud optional <sup class="bp-src"><a href="#src-8">8</a></sup></li></ul>
+      <p class="bp-links"><a href="https://play.google.com/store/apps/details?id=co.lytefast.addictionstopper" target="_blank" rel="noopener">Google Play</a><a href="https://addictionstopper.com/" target="_blank" rel="noopener">Website</a></p>
     </article>
     <article class="bp-card" id="app-pursuecare-reset">
-      <p class="bp-for">Best for: Prescribed CBT with a care team <sup class="bp-src"><a href="#src-12">12</a> <a href="#src-13">13</a></sup></p>
-      <h3>PursueCare RESET</h3>
-      <p class="bp-what">12-week prescription CBT program for substance use disorder. Needs a prescription and clinician-supervised outpatient treatment. <sup class="bp-src"><a href="#src-12">12</a> <a href="#src-13">13</a></sup></p>
-      <dl class="bp-facts">
-        <div><dt>For Substance use</dt><dd>Substance use, cravings and triggers. <sup class="bp-src"><a href="#src-12">12</a></sup></dd></div>
-        <div><dt>Price</dt><dd>Free download; needs a prescription. Prescription cost and insurance coverage: <span class="bp-nc">Not confirmed</span>. No in-app purchases. <sup class="bp-src"><a href="#src-12">12</a> <a href="#src-13">13</a></sup></dd></div>
-        <div><dt>Account</dt><dd>Yes. Username and password. <sup class="bp-src"><a href="#src-12">12</a></sup></dd></div>
-        <div><dt>Where data lives</dt><dd>Uploaded to the program; the care team can track progress. <sup class="bp-src"><a href="#src-12">12</a> <a href="#src-13">13</a></sup></dd></div>
-        <div><dt>App Store privacy label</dt><dd><strong>Some data linked to you</strong><span class="bp-detail">Data Linked to You: Health &amp; Fitness, Contact Info (email), Identifiers, Usage Data, Sensitive Info, Diagnostics. Not used to track you. <sup class="bp-src"><a href="#src-12">12</a></sup></span></dd></div>
-      </dl>
+      <p class="bp-for">Best for prescribed CBT with a care team <sup class="bp-src"><a href="#src-11">11</a> <a href="#src-12">12</a></sup></p>
+      <h3>PursueCare RESET <span class="bp-chip">Needs a prescription</span> <sup class="bp-src"><a href="#src-11">11</a> <a href="#src-12">12</a></sup></h3>
+      <ul class="bp-pts"><li>12-week CBT lessons for substance use disorder <sup class="bp-src"><a href="#src-11">11</a> <a href="#src-12">12</a></sup></li><li>App Store label: some data linked to you <sup class="bp-src"><a href="#src-11">11</a></sup></li><li>Entries stored on company servers <sup class="bp-src"><a href="#src-11">11</a> <a href="#src-12">12</a></sup></li></ul>
+      <p class="bp-links"><a href="https://apps.apple.com/us/app/id1096230845" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=com.pursuecare.RESET" target="_blank" rel="noopener">Google Play</a><a href="https://www.reachforreset.com/" target="_blank" rel="noopener">Website</a></p>
     </article>
     </div>
   </section>
 
-  <section class="cp-sec" id="choose">
-    <h2>How to choose an app for Substance use</h2>
-    <ul class="bp-choose">
-      <li><strong>Prescribed program or self-help?</strong>Some apps are prescription programs tied to treatment. Others are self-help journals and counters.</li>
-      <li><strong>Does it track cravings?</strong>Craving strength and how long it lasted show progress before use stops.</li>
-      <li><strong>Does it track triggers?</strong>People, places and feelings that lead to cravings are the core of relapse prevention.</li>
-      <li><strong>What does it cost to log?</strong>Some recovery journals need a subscription just to make entries.</li>
+  <section class="cp-sec" id="look">
+    <h2>What to look for</h2>
+    <ul class="bp-look">
+      <li>Prescribed program or self-help?</li>
+      <li>Does it track cravings?</li>
+      <li>Does it track triggers?</li>
     </ul>
-    <p class="cp-note">The full table, with more rows for every app: <a href="../compare.html#c-substance_use">Surfacing compared, Substance use</a></p>
   </section>
 
-  <section class="cp-sec bp-cta" id="get">
-    <h2>Try Surfacing for Substance use</h2>
-    <p>Free on iPhone and Android. No account, nothing to buy, and your entries stay on your phone.</p>
+  <section class="cp-sec" id="get">
+    <h2>Try Surfacing free</h2>
     <div class="cp-get">
       <div class="footer-badges-row">
         <a href="https://apps.apple.com/us/app/surfacing/id6764362634" class="store-badge-official" target="_blank" rel="noopener"><img class="sb-img sb-apple" src="../assets/badges/apple-en.svg" alt="Download on the App Store" width="120" height="40"></a>
         <a href="https://play.google.com/store/apps/details?id=com.surfacing.app" class="store-badge-official" target="_blank" rel="noopener"><img class="sb-img sb-google" src="../assets/badges/google-play-en.png" alt="Get it on Google Play" width="154" height="60" style="--s:1.4881;--t:0.244;--r:0.244;--b:0.244;--l:0.244"></a>
       </div>
-      <a class="btn btn-ghost" href="../sample-report.html">See a sample report</a>
     </div>
-  </section>
-
-  <section class="cp-sec" id="sources">
-    <h2>Sources</h2>
-    <p class="cp-note">Store listings are the US App Store and Google Play. Privacy labels are what each developer told the store. If a source did not say it, the page says Not confirmed. Surfacing version 1.6.34.</p>
-    <ol class="bp-sources">
-      <li id="src-1"><a href="https://surfacingapp.com/conditions/substance-use.html" target="_blank" rel="noopener">Surfacing: the Substance use page (its questions come from the app, version 1.6.34)</a><span class="bp-url">https://surfacingapp.com/conditions/substance-use.html</span> Checked 2026-12-17.</li>
-      <li id="src-2"><a href="https://apps.apple.com/us/app/surfacing/id6764362634" target="_blank" rel="noopener">Surfacing on the App Store (privacy label, price)</a><span class="bp-url">https://apps.apple.com/us/app/surfacing/id6764362634</span> Checked 2026-12-17.</li>
-      <li id="src-3"><a href="https://play.google.com/store/apps/datasafety?id=com.surfacing.app&amp;hl=en_US" target="_blank" rel="noopener">Surfacing on Google Play, Data safety</a><span class="bp-url">https://play.google.com/store/apps/datasafety?id=com.surfacing.app&amp;hl=en_US</span> Checked 2026-12-17.</li>
-      <li id="src-4"><a href="https://surfacingapp.com/hipaa.html" target="_blank" rel="noopener">Surfacing: privacy and data handling</a><span class="bp-url">https://surfacingapp.com/hipaa.html</span> Checked 2026-12-17.</li>
-      <li id="src-5"><a href="https://surfacingapp.com/reporting.html" target="_blank" rel="noopener">Surfacing: the clinician report</a><span class="bp-url">https://surfacingapp.com/reporting.html</span> Checked 2026-12-17.</li>
-      <li id="src-6"><a href="https://apps.apple.com/us/app/sobrietybuddy-app/id6760683946" target="_blank" rel="noopener">SobrietyBuddy App on the App Store</a><span class="bp-url">https://apps.apple.com/us/app/sobrietybuddy-app/id6760683946</span> Checked 2026-12-17.</li>
-      <li id="src-7"><a href="https://play.google.com/store/apps/details?id=com.arla.sobrietybuddy" target="_blank" rel="noopener">SobrietyBuddy App on Google Play</a><span class="bp-url">https://play.google.com/store/apps/details?id=com.arla.sobrietybuddy</span> Checked 2026-12-17.</li>
-      <li id="src-8"><a href="https://play.google.com/store/apps/datasafety?id=com.arla.sobrietybuddy" target="_blank" rel="noopener">SobrietyBuddy App on Google Play, Data safety</a><span class="bp-url">https://play.google.com/store/apps/datasafety?id=com.arla.sobrietybuddy</span> Checked 2026-12-17.</li>
-      <li id="src-9"><a href="https://play.google.com/store/apps/details?id=co.lytefast.addictionstopper" target="_blank" rel="noopener">Addiction Stopper on Google Play</a><span class="bp-url">https://play.google.com/store/apps/details?id=co.lytefast.addictionstopper</span> Checked 2026-12-17.</li>
-      <li id="src-10"><a href="https://addictionstopper.com" target="_blank" rel="noopener">Addiction Stopper: addictionstopper.com</a><span class="bp-url">https://addictionstopper.com</span> Checked 2026-12-17.</li>
-      <li id="src-11"><a href="https://itunes.apple.com/search?term=addictionstopper&amp;entity=software&amp;country=us" target="_blank" rel="noopener">App Store search (Addiction Stopper)</a><span class="bp-url">https://itunes.apple.com/search?term=addictionstopper&amp;entity=software&amp;country=us</span> Checked 2026-12-17.</li>
-      <li id="src-12"><a href="https://apps.apple.com/us/app/id1096230845" target="_blank" rel="noopener">PursueCare RESET on the App Store</a><span class="bp-url">https://apps.apple.com/us/app/id1096230845</span> Checked 2026-12-17.</li>
-      <li id="src-13"><a href="https://www.reachforreset.com/" target="_blank" rel="noopener">PursueCare RESET: reachforreset.com</a><span class="bp-url">https://www.reachforreset.com/</span> Checked 2026-12-17.</li>
-    </ol>
+    <details class="bp-srcbox" id="sources">
+      <summary>Sources (12)</summary>
+      <p>US App Store and Google Play listings and each app's own site. Privacy labels are what each developer told the store. Surfacing version 1.6.34. Full table: <a href="../compare.html#c-substance_use">Surfacing compared</a>.</p>
+      <ol class="bp-sources">
+      <li id="src-1"><a href="https://surfacingapp.com/conditions/substance-use.html" target="_blank" rel="noopener">Surfacing: the Substance use page (its questions come from the app, version 1.6.34)</a>. Checked 2026-12-17.</li>
+      <li id="src-2"><a href="https://surfacingapp.com/reporting.html" target="_blank" rel="noopener">Surfacing: the clinician report</a>. Checked 2026-12-17.</li>
+      <li id="src-3"><a href="https://surfacingapp.com/hipaa.html" target="_blank" rel="noopener">Surfacing: privacy and data handling</a>. Checked 2026-12-17.</li>
+      <li id="src-4"><a href="https://apps.apple.com/us/app/surfacing/id6764362634" target="_blank" rel="noopener">Surfacing on the App Store (privacy label, price)</a>. Checked 2026-12-17.</li>
+      <li id="src-5"><a href="https://play.google.com/store/apps/datasafety?id=com.surfacing.app&amp;hl=en_US" target="_blank" rel="noopener">Surfacing on Google Play, Data safety</a>. Checked 2026-12-17.</li>
+      <li id="src-6"><a href="https://apps.apple.com/us/app/sobrietybuddy-app/id6760683946" target="_blank" rel="noopener">SobrietyBuddy App on the App Store</a>. Checked 2026-12-17.</li>
+      <li id="src-7"><a href="https://play.google.com/store/apps/details?id=com.arla.sobrietybuddy" target="_blank" rel="noopener">SobrietyBuddy App on Google Play</a>. Checked 2026-12-17.</li>
+      <li id="src-8"><a href="https://play.google.com/store/apps/details?id=co.lytefast.addictionstopper" target="_blank" rel="noopener">Addiction Stopper on Google Play</a>. Checked 2026-12-17.</li>
+      <li id="src-9"><a href="https://addictionstopper.com" target="_blank" rel="noopener">Addiction Stopper: addictionstopper.com</a>. Checked 2026-12-17.</li>
+      <li id="src-10"><a href="https://itunes.apple.com/search?term=addictionstopper&amp;entity=software&amp;country=us" target="_blank" rel="noopener">App Store search (Addiction Stopper)</a>. Checked 2026-12-17.</li>
+      <li id="src-11"><a href="https://apps.apple.com/us/app/id1096230845" target="_blank" rel="noopener">PursueCare RESET on the App Store</a>. Checked 2026-12-17.</li>
+      <li id="src-12"><a href="https://www.reachforreset.com/" target="_blank" rel="noopener">PursueCare RESET: reachforreset.com</a>. Checked 2026-12-17.</li>
+      </ol>
+    </details>
   </section>
 
   <aside class="cp-care">
-    <p><strong>Not a medical device.</strong> Surfacing is a personal tracking and self-monitoring tool. It does not diagnose or treat. Work with a qualified mental health professional for your care.</p>
-    <p><strong>In crisis?</strong> In the US, call or text 988. Elsewhere, contact local emergency services.</p>
+    <p>Surfacing is a tracking tool, not a medical device. In a crisis in the US, call or text 988; elsewhere, local emergency services.</p>
   </aside>
+  <script>addEventListener('click',e=>{if(e.target.closest('a[href^="#src-"]'))document.getElementById('sources').open=true});if(location.hash.startsWith('#src-'))document.getElementById('sources').open=true;</script>
 </main>
 
 <footer>

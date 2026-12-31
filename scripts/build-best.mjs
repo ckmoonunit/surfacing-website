@@ -24,7 +24,7 @@
 import { readFileSync, writeFileSync, existsSync, readdirSync, mkdirSync } from 'node:fs';
 import { join, dirname, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { APP as APP_LD, APP_ID, ORG, ORG_ID, SITE, APP_STORE } from './identity.mjs';
+import { APP as APP_LD, APP_ID, ORG, ORG_ID, SITE, APP_STORE, PLAY_STORE, SHOTS as STORE_SHOTS } from './identity.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
@@ -153,48 +153,79 @@ const text = s => esc(s).replace(new RegExp(NC, 'g'), `<span class="bp-nc">${NC}
 /** A sourced value from competitors.json: its text plus its source numbers, dated by its own check date. */
 const fact = (v, name) => `${text(v.v)}${sup(v.src || [], name, v.checked || CHECKED)}`;
 
+// ── Short facts, read with exact tests on each sourced value (the build stops on a value no test reads) ──
+const DEVICE_FIRST = /^(On (the )?(device|phone|iPhone)|On device|In the browser's local storage|Listing says entries stay on device)/;
+const SERVER_FIRST = /^(Cloud|Company servers|Uploaded to the program|On Bearable's servers)/;
+const priceChip = (v, key) => /needs a prescription/.test(v) ? 'Needs a prescription'
+  : /need a subscription/.test(v) ? 'Subscription to log'
+  : /^Paid: (\$[\d.]+)/.test(v) ? v.match(/^Paid: (\$[\d.]+)/)[1]
+  : /Therapy paid|Therapist program/.test(v) ? 'App free, therapy paid'
+  : /\$\d/.test(v) ? 'Free, paid upgrades'
+  : /^Free\b/.test(v) ? 'Free'
+  : (() => { throw new Error(`${key}: no price chip for "${v}"`); })();
+const appleBullet = v => ({ 'Data Not Collected': 'App Store label: Data Not Collected', 'Some data used to track you': 'App Store label: some data used to track you',
+  'Some data linked to you': 'App Store label: some data linked to you', 'Data not linked to you': 'App Store label: data not linked to you', 'No App Store listing': 'Not on the App Store' })[appleShort(v)];
+/** 2 or 3 bullets: what it is (its own "what"), its App Store label, then where entries live or the account rule. */
+const bulletsFor = a => {
+  const out = [];
+  const what = a.what?.v?.replace(/^[^:]*:\s*/, '').replace(/\.$/, '');
+  if (what) out.push([what[0].toUpperCase() + what.slice(1), a.what]);
+  const ab = appleBullet(a.apple.v); if (ab) out.push([ab, a.apple]);
+  if (SERVER_FIRST.test(a.data.v)) out.push(['Entries stored on company servers', a.data]);
+  else if (DEVICE_FIRST.test(a.data.v)) out.push([/backup|sync|cloud|drive/i.test(a.data.v) ? 'Entries on the device, cloud optional' : 'Entries stay on the device', a.data]);
+  else if (/^No\b/.test(a.account.v)) out.push(['No account needed', a.account]);
+  else if (/^Yes\b/.test(a.account.v)) out.push(['Account required', a.account]);
+  return out.slice(0, 3);
+};
+/** Store and website links, from the app's own source URLs in competitors.json. */
+const linksFor = a => {
+  const urls = [...new Set(Object.values(a).flatMap(v => v && typeof v === 'object' ? [...(v.src || []), ...Object.values(v).flatMap(x => x?.src || [])] : []))];
+  const apple = urls.map(u => u.match(/^https:\/\/apps\.apple\.com\/.*?(id\d+)/)).find(Boolean);
+  const play = urls.map(u => u.match(/^https:\/\/play\.google\.com\/store\/apps\/(?:details|datasafety)\?id=([\w.]+)/)).find(Boolean);
+  const OTHER = /apple\.com|google\.com|wikipedia|healthify|ncbi|ftc\.gov|substack|reddit|youtube/;
+  const site = urls.find(u => !OTHER.test(new URL(u).hostname));
+  return [apple && ['App Store', `https://apps.apple.com/us/app/${apple[1]}`], play && ['Google Play', `https://play.google.com/store/apps/details?id=${play[1]}`], site && ['Website', `${new URL(site).origin}/`]].filter(Boolean);
+};
+const linkRow = xs => `<p class="bp-links">${xs.map(([l, u]) => `<a href="${esc(u)}"${/^https?:/.test(u) ? ' target="_blank" rel="noopener"' : ''}>${h(l)}</a>`).join('')}</p>`;
+const chip = (s, refs, name, date) => `<span class="bp-chip">${esc(s)}</span>${sup(refs, name, date)}`;
+const ul = xs => `<ul class="bp-pts">${xs.map(x => `<li>${x}</li>`).join('')}</ul>`;
+
 // ── Surfacing ────────────────────────────────────────────────────────────────
 const SKIP = new Set(['social_context', 'medication_taken']); // asked by most conditions; the condition page lists them
-const questions = id => [...(TRIGGER_CONDITIONS.has(id) ? ['Trigger: what set it off'] : []), ...builtInFieldsFor(id).filter(f => !SKIP.has(f.key)).map(f => f.label)];
+const nQuestions = id => (TRIGGER_CONDITIONS.has(id) ? 1 : 0) + builtInFieldsFor(id).filter(f => !SKIP.has(f.key)).length;
+// Real phone screenshots: the condition's own set (scripts/condition-shots.json, from build-condition-shots.py), the
+// 2nd and 3rd (the 1st is the title card); the store screenshots for a condition without a set.
+const COND_SHOTS = JSON.parse(readFileSync(join(HERE, 'condition-shots.json'), 'utf8')).en || {};
+const shotsFor = slug => {
+  const xs = COND_SHOTS[slug];
+  if (xs?.length >= 3) return xs.slice(1, 3).map(x => ({ src: x.src, w: x.w, h: x.h, alt: x.alt }));
+  return STORE_SHOTS.filter(s => /journal-entry|condition-charts/.test(s.file)).map(s => ({ src: `/${s.file}`, w: s.width, h: s.height, alt: s.caption }));
+};
 const surfCard = c => {
-  const qs = questions(c.id), slug = slugOf(c), page = `${SITE}/conditions/${slug}.html`;
-  num(page, 'Surfacing', CHECKED, `Surfacing: the ${copy[c.id].short} page (its questions come from the app, version ${VERSION})`);
-  const pageSrc = sup([page]);
+  const slug = slugOf(c), page = `${SITE}/conditions/${slug}.html`, short = copy[c.id].short, n = nQuestions(c.id);
+  num(page, 'Surfacing', CHECKED, `Surfacing: the ${short} page (its questions come from the app, version ${VERSION})`);
+  const pts = [
+    `${n ? h('{n} questions made for {name}', { n, name: short }) : h('Trigger, intensity, feelings and skills on every entry')}${sup([page])}`,
+    `${h('Free clinician report with charts')}${sup(['s-report'])}`,
+    `${h('No account. App Store label: Data Not Collected')}${sup(['s-hipaa', 's-as'])}`,
+  ];
   return `    <article class="bp-card bp-us" id="app-surfacing">
       <p class="bp-for">${h('Best free private tracker')}</p>
-      <h3>Surfacing</h3>
-      <p class="bp-what">${h('A private symptom tracker and journal for iPhone and Android, with a form for {cond}.', { cond: c.name })}</p>
-      <dl class="bp-facts">
-        <div><dt>${h('Asks about {name}', { name: copy[c.id].short })}</dt><dd>${qs.length ? `<ul class="bp-q">${qs.map(q => `<li>${esc(q)}</li>`).join('')}</ul>` : h('Intensity, feelings, body symptoms, triggers and skills on every entry.')}${pageSrc}</dd></div>
-        <div><dt>${h('Price')}</dt><dd>${h('Free. Nothing to buy: no in-app purchases, ads or subscriptions.')}${sup(['s-as', 's-play'])}</dd></div>
-        <div><dt>${h('Account')}</dt><dd>${h('No. No login, email or username.')}${sup(['s-hipaa'])}</dd></div>
-        <div><dt>${h('Where data lives')}</dt><dd>${h('On your phone, in an encrypted database. No server and no cloud copy.')}${sup(['s-hipaa'])}</dd></div>
-        <div><dt>${h('App Store privacy label')}</dt><dd><strong>${h('Data Not Collected')}</strong>${sup(['s-as'])}</dd></div>
-        <div><dt>${h('Clinician report')}</dt><dd>${h('Free and unlimited: a password-protected file with charts and every entry, opens in any browser.')}${sup(['s-report'])}</dd></div>
-        <div><dt>${h('Keep in mind')}</dt><dd>${h('No cloud backup, so a lost phone means lost entries unless you saved an export. No therapy, lessons or coach.')}${sup(['s-hipaa'])}</dd></div>
-      </dl>
-      <p class="bp-links"><a href="../conditions/${slug}.html">${h('What Surfacing tracks for {name}', { name: copy[c.id].short })}</a> <a class="btn btn-primary" href="../download.html">${h('Download free')}</a></p>
+      <h3>Surfacing ${chip(t('Free, nothing to buy'), ['s-as', 's-play'])}</h3>
+      <div class="bp-shots">${shotsFor(slug).map(s => `<img src="${esc(s.src)}" width="${s.w}" height="${s.h}" loading="lazy" decoding="async" alt="${esc(s.alt)}">`).join('')}</div>
+      ${ul(pts)}
+      ${linkRow([['App Store', APP_STORE], ['Google Play', PLAY_STORE], [t('What it tracks for {name}', { name: short }), `../conditions/${slug}.html`]])}
     </article>`;
 };
 
 // ── One app's card ───────────────────────────────────────────────────────────
 const anchor = a => `app-${a.key}`;
-const card = (a, general, c) => {
-  const cv = a.conditions?.[c.id];
-  const asks = cv?.asks ? `\n        <div><dt>${h('For {name}', { name: copy[c.id].short })}</dt><dd>${fact(cv.asks, a.name)}</dd></div>` : '';
-  const gen = general ? `\n      <p class="bp-gen">${h('A general tracker, not made for {name}.', { name: copy[c.id].short })}</p>` : '';
-  return `    <article class="bp-card" id="${anchor(a)}">
-      <p class="bp-for">${h('Best for: {x}', { x: BEST_FOR[a.key] })}${sup(a.type.src, a.name, a.type.checked)}</p>
-      <h3>${esc(a.name)}</h3>${gen}
-      <p class="bp-what">${fact(a.type, a.name)}</p>
-      <dl class="bp-facts">${asks}
-        <div><dt>${h('Price')}</dt><dd>${fact(a.price, a.name)}</dd></div>
-        <div><dt>${h('Account')}</dt><dd>${fact(a.account, a.name)}</dd></div>
-        <div><dt>${h('Where data lives')}</dt><dd>${fact(a.data, a.name)}</dd></div>
-        <div><dt>${h('App Store privacy label')}</dt><dd>${appleShort(a.apple.v) === a.apple.v.replace(/\.$/, '') ? `<strong>${fact(a.apple, a.name)}</strong>` : `<strong>${text(appleShort(a.apple.v))}</strong><span class="bp-detail">${fact(a.apple, a.name)}</span>`}</dd></div>
-      </dl>
+const card = (a, general, c) => `    <article class="bp-card" id="${anchor(a)}">
+      <p class="bp-for">${h('Best for {x}', { x: BEST_FOR[a.key].replace(/^(A|An) /, m => m.toLowerCase()).replace(/^[A-Z](?![A-Z])/, m => m.toLowerCase()) })}${sup(a.type.src, a.name, a.type.checked)}</p>
+      <h3>${esc(a.name)} ${chip(priceChip(a.price.v, a.key), a.price.src, a.name, a.price.checked)}</h3>${general ? `\n      <p class="bp-gen">${h('A general tracker, not made for {name}.', { name: copy[c.id].short })}</p>` : ''}
+      ${ul(bulletsFor(a).map(([s, v]) => `${esc(s)}${sup(v.src || [], a.name, v.checked)}`))}
+      ${linkRow(linksFor(a))}
     </article>`;
-};
 
 // ── Site chrome, copied from download.html (as compare.html and the condition pages do) ──
 const shell = readFileSync(join(ROOT, 'download.html'), 'utf8');
@@ -207,49 +238,41 @@ const css = readFileSync(join(ROOT, 'css/conditions.css'), 'utf8');
 const cssV = [...css].reduce((x, ch) => (x * 31 + ch.charCodeAt(0)) >>> 0, 7).toString(16);
 
 const STYLE = `<style>
-.bp-disclose { margin: 14px 0 0; font-size: 14.5px; color: var(--text2); border-left: 3px solid var(--teal); padding: 6px 0 6px 12px; max-width: 760px; }
-.bp-picks { list-style: none; margin: 18px 0 0; padding: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; max-width: 760px; }
+.bp-disclose { margin: 10px 0 0; font-size: 14px; color: var(--text3); }
+.bp-picks { list-style: none; margin: 14px 0 0; padding: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; max-width: 680px; }
 .bp-picks li { border-top: 1px solid var(--border2); }
 .bp-picks li:first-child { border-top: 0; background: #07172c; }
-.bp-picks a { display: flex; gap: 14px; justify-content: space-between; align-items: baseline; padding: 12px 16px; color: var(--text); text-decoration: none; }
+.bp-picks a { display: flex; gap: 14px; justify-content: space-between; align-items: baseline; padding: 10px 16px; color: var(--text); text-decoration: none; }
 .bp-picks a:hover { background: var(--surface2); }
-.bp-picks strong { font-weight: 700; }
 .bp-picks span { color: var(--text2); font-size: 14px; text-align: right; }
-.bp-cards { display: grid; gap: 18px; margin-top: 18px; }
-.bp-card { border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; background: var(--surface); scroll-margin-top: calc(var(--nav-h) + 16px); }
+.bp-cards { display: grid; gap: 16px; margin-top: 18px; max-width: 760px; }
+.bp-card { border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 20px; background: var(--surface); scroll-margin-top: calc(var(--nav-h) + 16px); }
 .bp-card.bp-us { background: #07172c; border-color: var(--teal); }
-.bp-card h3 { margin: 2px 0 6px; font-size: 20px; color: var(--text); }
-.bp-for { margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: .4px; text-transform: uppercase; color: var(--teal); }
-.bp-what { margin: 0 0 10px; color: var(--text2); font-size: 15px; }
+.bp-card h3 { margin: 2px 0 8px; font-size: 22px; color: var(--text); display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+.bp-for { margin: 0; font-size: 14px; font-weight: 700; color: var(--teal); }
+.bp-chip { display: inline-block; font-size: 12.5px; font-weight: 600; color: var(--text); background: var(--surface2); border: 1px solid var(--border); border-radius: 999px; padding: 2px 10px; }
 .bp-gen { margin: 0 0 6px; color: var(--text3); font-size: 13.5px; font-style: italic; }
-.bp-facts { margin: 0; display: grid; gap: 8px; }
-.bp-facts > div { display: grid; grid-template-columns: 170px 1fr; gap: 12px; font-size: 14px; line-height: 1.55; }
-.bp-facts dt { color: var(--text3); font-weight: 600; }
-.bp-facts dd { margin: 0; color: var(--text2); }
-.bp-facts dd strong { color: var(--text); }
-.bp-detail { display: block; font-size: 12.5px; color: var(--text3); }
-.bp-q { margin: 0; padding-left: 16px; }
-.bp-q li { margin: 0 0 2px; }
-.bp-links .btn, .cp-sec .bp-links a.btn { color: #fff; }
-.bp-links { margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; }
-.bp-choose { margin: 14px 0 0; padding: 0; list-style: none; max-width: 820px; }
-.bp-choose li { margin: 0 0 12px; color: var(--text2); font-size: 15px; line-height: 1.6; }
-.bp-choose strong { color: var(--text); display: block; }
-.bp-gone { color: var(--text3); font-size: 13.5px; margin: 14px 0 0; }
-.bp-src { font-size: 10.5px; line-height: 0; white-space: nowrap; }
-.bp-src a { color: var(--blue); text-decoration: none; }
+.bp-pts { margin: 0; padding-left: 18px; color: var(--text2); font-size: 15px; line-height: 1.6; }
+.bp-shots { display: flex; gap: 12px; margin: 6px 0 12px; }
+.bp-shots img { width: 150px; height: auto; border-radius: 14px; border: 1px solid var(--border); }
+.bp-links { margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14.5px; font-weight: 600; }
+.bp-links a::after { content: " \\2192"; }
+.bp-look { margin: 10px 0 0; padding-left: 18px; color: var(--text2); font-size: 15px; line-height: 1.7; }
+.bp-gone { color: var(--text3); font-size: 13px; margin: 12px 0 0; }
+.bp-src { font-size: 10px; line-height: 0; white-space: nowrap; }
+.bp-src a { color: var(--text3); text-decoration: none; }
 .bp-nc { color: var(--text3); }
-.bp-sources { margin: 14px 0 0; padding-left: 22px; font-size: 13.5px; line-height: 1.6; color: var(--text2); }
-.bp-sources li { margin-bottom: 8px; scroll-margin-top: calc(var(--nav-h) + 16px); }
+.bp-srcbox { margin-top: 28px; font-size: 13px; color: var(--text3); }
+.bp-srcbox summary { cursor: pointer; font-weight: 600; color: var(--text2); }
+.bp-sources { margin: 10px 0 0; padding-left: 22px; line-height: 1.55; }
+.bp-sources li { margin-bottom: 6px; scroll-margin-top: calc(var(--nav-h) + 16px); }
 .bp-sources li:target { background: var(--blue-dim); border-radius: 6px; }
 .bp-sources a { overflow-wrap: anywhere; }
-.bp-url { display: block; color: var(--text3); font-size: 12px; word-break: break-all; }
-.bp-cta { text-align: left; }
 .bp-hub span { display: block; }
 @media (max-width: 560px) {
-  .bp-facts > div { grid-template-columns: 1fr; gap: 2px; }
   .bp-picks a { flex-direction: column; gap: 2px; }
   .bp-picks span { text-align: left; }
+  .bp-shots img { width: calc(50% - 6px); }
 }
 </style>`;
 
@@ -305,31 +328,32 @@ ${up(footer)}
 </html>
 `;
 
-const DISCLOSE = 'We make Surfacing, so weigh our pick accordingly. Every fact about the other apps is sourced and dated below.';
+const DISCLOSE = 'We make Surfacing. Facts about other apps are sourced below.';
 const CARE = `  <aside class="cp-care">
-    <p><strong>${h('Not a medical device.')}</strong> ${h('Surfacing is a personal tracking and self-monitoring tool. It does not diagnose or treat. Work with a qualified mental health professional for your care.')}</p>
-    <p><strong>${h('In crisis?')}</strong> ${h('In the US, call or text 988. Elsewhere, contact local emergency services.')}</p>
+    <p>${h('Surfacing is a tracking tool, not a medical device. In a crisis in the US, call or text 988; elsewhere, local emergency services.')}</p>
   </aside>`;
 const HUB_URL = `${SITE}/best/`;
 const listNames = xs => xs.length < 3 ? xs.join(' and ') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`;
 
 // ── One condition page ───────────────────────────────────────────────────────
+// Short on purpose (operator 12/31: punchy, readable in under 30 seconds): verdict, 2 or 3 points, a price chip and
+// links per app; screenshots for Surfacing only (never another app's art); sources folded at the bottom.
 function buildCondition(c) {
   resetSources();
   const name = nameOf(c), short = copy[c.id].short, slug = slugOf(c), url = `${SITE}/best/${slug}.html`;
   const { shown, gone } = appsFor(c.id);
-  const anyNamed = shown.some(x => !x.general);
   // The search term twice ("best X apps", "X tracker apps") when it fits in a search result, the H1 alone when not
   const long = t('Best {name} Apps in {y}: {name} Tracker Apps Compared', { name, y: YEAR });
   const title = long.length <= 65 ? long : t('Best {name} Apps in {y}', { name, y: YEAR });
   const desc = t('{name} apps compared for {y}: {apps}. Price, account, privacy label and what each one is best for, with dated sources. From the makers of Surfacing.', { name, y: YEAR, apps: listNames(['Surfacing', ...shown.map(x => x.app.name.replace(/:.*$/, '').replace(/ - .*$/, ''))]) });
-  // Render in page order so sources number from the top down
+  const verdict = a => BEST_FOR[a.key].replace(/^(A|An) /, m => m.toLowerCase()).replace(/^[A-Z](?![A-Z])/, m => m.toLowerCase());
   const picks = [`      <li><a href="#app-surfacing"><strong>Surfacing</strong><span>${h('Best free private tracker')}</span></a></li>`,
-    ...shown.map(({ app: a }) => `      <li><a href="#${anchor(a)}"><strong>${esc(a.name)}</strong><span>${h('Best for: {x}', { x: BEST_FOR[a.key] })}</span></a></li>`)].join('\n');
+    ...shown.map(({ app: a }) => `      <li><a href="#${anchor(a)}"><strong>${esc(a.name.replace(/:.*$/, ''))}</strong><span>${h('Best for {x}', { x: verdict(a) })}</span></a></li>`)].join('\n');
+  // Render in page order so sources number from the top down
   const cards = [surfCard(c), ...shown.map(({ app: a, general }) => card(a, general, c))].join('\n');
-  const goneLine = gone.length ? `\n    <p class="bp-gone">${h('Also suggested elsewhere but no longer in the stores:')} ${gone.map(a => `${esc(a.name)}${sup(a.conditions[c.id].src, a.name, a.conditions[c.id].checked)}`).join(', ')} (${h('checked {d}', { d: CHECKED })}).</p>` : '';
-  const choose = CHOOSE[c.id].map(([q, a]) => `      <li><strong>${esc(q)}</strong>${esc(a)}</li>`).join('\n');
-  const sources = SRC.map((s, i) => `      <li id="src-${i + 1}"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a><span class="bp-url">${esc(s.url)}</span> ${h('Checked {d}.', { d: [...s.dates].sort().join(' and ') })}</li>`).join('\n');
+  const goneLine = gone.length ? `\n    <p class="bp-gone">${h('No longer in the stores:')} ${gone.map(a => `${esc(a.name)}${sup(a.conditions[c.id].src, a.name, a.conditions[c.id].checked)}`).join(', ')}.</p>` : '';
+  const look = CHOOSE[c.id].slice(0, 3).map(([q]) => `      <li>${esc(q)}</li>`).join('\n');
+  const sources = SRC.map((s, i) => `      <li id="src-${i + 1}"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>. ${h('Checked {d}.', { d: [...s.dates].sort().join(' and ') })}</li>`).join('\n');
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'WebPage', '@id': url, url, name: title, description: desc, inLanguage: LANG, dateModified: CHECKED,
       about: { '@id': APP_ID }, publisher: { '@id': ORG_ID }, isPartOf: { '@id': `${SITE}/#website` }, breadcrumb: { '@id': `${url}#crumbs` },
@@ -341,54 +365,42 @@ function buildCondition(c) {
   <div class="cp-crumbs" role="navigation" aria-label="${h('Breadcrumb')}"><a href="../">Surfacing</a><span aria-hidden="true">/</span><a href="./">${h('Best apps')}</a><span aria-hidden="true">/</span><span aria-current="page">${esc(short)}</span></div>
 
   <header class="cp-top">
-    <p class="cp-kicker">${h('Best apps')}<span>${esc(c.group)}</span></p>
     <h1>${h('Best {name} Apps in {y}', { name, y: YEAR })}</h1>
     <p class="bp-disclose">${h(DISCLOSE)}</p>
-    <p class="cp-lede">${anyNamed
-      ? h('A short list: what each app is, what it costs, whether it needs an account, and where your entries live.')
-      : h('We did not check an app made for {name}, so Surfacing is listed next to the general trackers people use. What each one is, what it costs, and where your entries live.', { name: short })}</p>
-  </header>
-
-  <section class="cp-sec" id="picks">
-    <h2>${h('Quick picks')}</h2>
     <ol class="bp-picks">
 ${picks}
     </ol>
-  </section>
+  </header>
 
   <section class="cp-sec" id="apps">
-    <h2>${h('The apps')}</h2>
     <div class="bp-cards">
 ${cards}
     </div>${goneLine}
   </section>
 
-  <section class="cp-sec" id="choose">
-    <h2>${h('How to choose an app for {name}', { name: short })}</h2>
-    <ul class="bp-choose">
-${choose}
+  <section class="cp-sec" id="look">
+    <h2>${h('What to look for')}</h2>
+    <ul class="bp-look">
+${look}
     </ul>
-    <p class="cp-note">${h('The full table, with more rows for every app:')} <a href="../compare.html#c-${c.id}">${h('Surfacing compared, {name}', { name: short })}</a></p>
   </section>
 
-  <section class="cp-sec bp-cta" id="get">
-    <h2>${h('Try Surfacing for {name}', { name: short })}</h2>
-    <p>${h('Free on iPhone and Android. No account, nothing to buy, and your entries stay on your phone.')}</p>
+  <section class="cp-sec" id="get">
+    <h2>${h('Try Surfacing free')}</h2>
     <div class="cp-get">
       ${up(badges)}
-      <a class="btn btn-ghost" href="../sample-report.html">${h('See a sample report')}</a>
     </div>
-  </section>
-
-  <section class="cp-sec" id="sources">
-    <h2>${h('Sources')}</h2>
-    <p class="cp-note">${h('Store listings are the US App Store and Google Play. Privacy labels are what each developer told the store. If a source did not say it, the page says Not confirmed. Surfacing version {v}.', { v: VERSION })}</p>
-    <ol class="bp-sources">
+    <details class="bp-srcbox" id="sources">
+      <summary>${h('Sources ({n})', { n: SRC.length })}</summary>
+      <p>${h('US App Store and Google Play listings and each app\'s own site. Privacy labels are what each developer told the store. Surfacing version {v}. Full table:', { v: VERSION })} <a href="../compare.html#c-${c.id}">${h('Surfacing compared')}</a>.</p>
+      <ol class="bp-sources">
 ${sources}
-    </ol>
+      </ol>
+    </details>
   </section>
 
 ${CARE}
+  <script>addEventListener('click',e=>{if(e.target.closest('a[href^="#src-"]'))document.getElementById('sources').open=true});if(location.hash.startsWith('#src-'))document.getElementById('sources').open=true;</script>
 </main>`;
   return page({ url, title, desc, ld, main, source: `the Surfacing app ${VERSION}, compare-data/competitors.json (checked ${CHECKED}) and best-data/choose.json` });
 }
@@ -409,8 +421,8 @@ function buildHub() {
   <div class="cp-crumbs" role="navigation" aria-label="${h('Breadcrumb')}"><a href="../">Surfacing</a><span aria-hidden="true">/</span><span aria-current="page">${h('Best apps')}</span></div>
   <header class="cp-top">
     <h1>${h('Best mental health tracker apps for every condition')}</h1>
-    <p class="bp-disclose">${h('We make Surfacing, so weigh our picks accordingly. Every fact about the other apps is sourced and dated on each page.')}</p>
-    <p class="cp-lede">${h('One short page per condition: our quick picks, what each app costs, whether it needs an account, and where your entries live. {n} conditions, grouped the way the Surfacing app groups them.', { n: conds.length })}</p>
+    <p class="bp-disclose">${h('We make Surfacing. Facts about other apps are sourced on each page.')}</p>
+    <p class="cp-lede">${h('Our quick picks for {n} conditions: price, privacy and links.', { n: conds.length })}</p>
   </header>
 ${groups.map(({ g, cs }) => `  <section class="cp-sec">
     <h2>${esc(g.name)}</h2>
