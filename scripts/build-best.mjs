@@ -174,13 +174,14 @@ const linksFor = a => {
   const site = urls.find(u => !OTHER.test(new URL(u).hostname));
   return { apple: apple && `https://apps.apple.com/us/app/${apple[1]}`, play: play && `https://play.google.com/store/apps/details?id=${play[1]}`, site: site && `${new URL(site).origin}/` };
 };
-// A monogram tile for each other app (we may not use their icons): a muted color from the app's key, its initial.
+// A monogram tile for each other app: a muted color from the app's key, its initial. The fallback when the app has
+// no icon on disk.
 const hue = k => [...k].reduce((x, ch) => (x * 31 + ch.charCodeAt(0)) % 360, 7);
-// One component for every other app's tile: a monogram now; set TILE_IMG[key] = path to show that image instead
-// (only once the operator approves using other apps' icons).
-const TILE_IMG = {};
+// Each other app's own App Store icon (operator approved 12/31), 128px WebP at best/img/icons/<key>.webp, fetched
+// from Apple's iTunes Lookup API by the App Store id in competitors.json. No file = the monogram tile.
+const TILE_IMG = Object.fromEntries(DATA.apps.filter(a => existsSync(join(ROOT, 'best/img/icons', `${a.key}.webp`))).map(a => [a.key, `img/icons/${a.key}.webp`]));
 const tile = (a, size = '') => TILE_IMG[a.key]
-  ? `<img class="bp-tile${size} bp-icon" src="${esc(TILE_IMG[a.key])}" width="64" height="64" alt="" loading="lazy">`
+  ? `<img class="bp-tile${size} bp-icon" src="${esc(TILE_IMG[a.key])}" width="64" height="64" alt="" loading="lazy" decoding="async">`
   : `<span class="bp-tile${size}" style="--h:${hue(a.key)}" aria-hidden="true">${esc(shortName(a).replace(/^The /, '')[0])}</span>`;
 const usTile = (size = '') => `<img class="bp-tile${size} bp-icon" src="../assets/icon-180.png?v=4" width="180" height="180" alt="">`;
 const ext = ' target="_blank" rel="noopener"';
